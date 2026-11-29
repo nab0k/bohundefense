@@ -102833,7 +102833,7 @@
       "developments": [
         {
           "date": "26 Oct 2026",
-          "title": "TALON — Tactical Affordable Loitering Ordnance and Nodes",
+          "title": "European Defence Fund project 101304941",
           "tags": [
             "EDF"
           ],
@@ -102842,7 +102842,7 @@
         },
         {
           "date": "21 Aug 2026",
-          "title": "SALUBRIS — Strategic Autonomous Logistic Uncrewed Battlefield tRiage Intervention System",
+          "title": "European Defence Fund project 101304840",
           "tags": [
             "EDF"
           ],
@@ -102858,12 +102858,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L3 · verified · European Defence Fund projects"
+          "Defence participation L1 · supported · named military products"
         ]
       ],
       "about": {
-        "workspace": "REBEL ALLIANCE S.R.L. is a Italian company registered in 2010, with its seat in Firenze. It takes part in 2 European Defence Fund projects (2026). Of these, 1 ongoing, EU funding to the company €564K.",
-        "overview": "REBEL ALLIANCE S.R.L. is a Italian company registered in 2010, with its seat in Firenze. It takes part in 2 European Defence Fund projects (2026). Of these, 1 ongoing, EU funding to the company €564K."
+        "workspace": "REBEL ALLIANCE S.R.L. is a Italian company registered in 2010, with its seat in Firenze. It takes part in 2 European Defence Fund projects (2026). Its website presents military products including Argo.",
+        "overview": "REBEL ALLIANCE S.R.L. is a Italian company registered in 2010, with its seat in Firenze. It takes part in 2 European Defence Fund projects (2026). Its website presents military products including Argo."
       },
       "facts": {
         "workspace": [
@@ -102896,7 +102896,7 @@
         ]
       },
       "attributes": [
-        "Defence L3"
+        "Defence L1"
       ],
       "taxonomy": {
         "domains": [],
@@ -102908,51 +102908,82 @@
       "programmes": {
         "workspace": [
           {
-            "title": "SALUBRIS — Strategic Autonomous Logistic Uncrewed Battlefield tRiage Intervention System",
-            "sub": "Participant · EU funding €311K of €10.0M · 19 partners · 2026–2029",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "21 Aug 2026",
-            "desc": "EDF EDF-2025-RA-MCBRN-ATE",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304840/EDF"
-          },
-          {
-            "title": "TALON — Tactical Affordable Loitering Ordnance and Nodes",
-            "sub": "Participant · EU funding €253K of €9.8M · 12 partners · 2026–2028",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101304941",
+            "sub": "EU defence research and development · call EDF-2025-DA-SI",
+            "status": "Grant",
             "icon": "coins",
             "date": "26 Oct 2026",
-            "desc": "EDF EDF-2025-DA-SI-GROUND-DAMM",
+            "desc": "Call EDF-2025-DA-SI",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304941/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101304840",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "21 Aug 2026",
+            "desc": "Call EDF-2025-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304840/EDF"
           }
         ],
         "overview": [
           {
-            "title": "SALUBRIS — Strategic Autonomous Logistic Uncrewed Battlefield tRiage Intervention System",
-            "sub": "Participant · EU funding €311K of €10.0M · 19 partners · 2026–2029",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "21 Aug 2026",
-            "desc": "EDF EDF-2025-RA-MCBRN-ATE",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304840/EDF"
-          },
-          {
-            "title": "TALON — Tactical Affordable Loitering Ordnance and Nodes",
-            "sub": "Participant · EU funding €253K of €9.8M · 12 partners · 2026–2028",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101304941",
+            "sub": "EU defence research and development · call EDF-2025-DA-SI",
+            "status": "Grant",
             "icon": "coins",
             "date": "26 Oct 2026",
-            "desc": "EDF EDF-2025-DA-SI-GROUND-DAMM",
+            "desc": "Call EDF-2025-DA-SI",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304941/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101304840",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "21 Aug 2026",
+            "desc": "Call EDF-2025-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304840/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Argo",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        },
+        {
+          "label": "Safe Strike",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Argo",
+              "Argo is a tactical Battlefield Management System, based on a comprehensive network architecture designed to enable EDGE Command and Control ",
+              "green"
+            ],
+            [
+              "Safe Strike",
+              "Safe Strike is our legacy product focused on 2D navigation and fire control support.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -103002,6 +103033,14 @@
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304840/EDF"
         },
         {
+          "claim": "Argo: “Argo is a tactical Battlefield Management System, based on a comprehensive network architecture designed to enable EDGE Command and Control as per NATO N2C2 Maturity Model.”",
+          "sources": 1,
+          "date": "25 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.rebelalliance.it/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "25 Nov 2026",
@@ -103018,45 +103057,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "REBEL ALLIANCE S.R.L. is a Italian company registered in 2010, with its seat in Firenze. It takes part in 2 European Defence Fund projects (2026). Of these, 1 ongoing, EU funding to the company €564K.",
+        "lead": "REBEL ALLIANCE S.R.L. is a Italian company registered in 2010, with its seat in Firenze. It takes part in 2 European Defence Fund projects (2026). Its website presents military products including Argo.",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€564K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2,
-              3
-            ]
-          },
-          {
-            "value": "2",
-            "label": "European Defence Fund projects",
-            "src": [
-              2,
-              3
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2,
-              3
-            ]
-          },
-          {
-            "value": "29",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2,
-              3
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2010",
@@ -103076,18 +103082,18 @@
         ],
         "activity": [
           {
-            "title": "SALUBRIS — Strategic Autonomous Logistic Uncrewed Battlefield tRiage Intervention System",
-            "sub": "Participant · EU funding €311K of €10.0M · 19 partners · 2026–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101304840",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "21 Aug 2026",
             "iso": "2026-08-21",
-            "ongoing": true,
+            "ongoing": false,
             "src": 3
           },
           {
-            "title": "TALON — Tactical Affordable Loitering Ordnance and Nodes",
-            "sub": "Participant · EU funding €253K of €9.8M · 12 partners · 2026–2028",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101304941",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "26 Oct 2026",
             "iso": "2026-10-26",
             "ongoing": false,
@@ -103098,94 +103104,24 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "2 grants · €564K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "ALMA MATER STUDIORUM - UNIVERSITA DI BOLOGNA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              3
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ALPHA CONSULTANTS S.R.L.",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BIODRONE AS",
-            "country": "NO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              3
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BORN GMBH KNITWEAR FOR FASHION & ENGINEERING",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              3
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CELLOCK LTD",
-            "country": "CY",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DEFSECINTEL SOLUTIONS OU",
-            "country": "EE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              3
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DIGITAL UNIFORMS - TECHNOLOGIES & SOLUTIONS SRL",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              3
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ENGINEERING - INGEGNERIA INFORMATICA SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
             ]
           }
         ],
-        "products": [],
+        "products": [
+          {
+            "name": "Argo",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Argo is a tactical Battlefield Management System, based on a comprehensive network architecture designed to enable EDGE Command and Control as per NATO N2C2 Maturity Model.",
+            "src": [
+              4
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -103193,16 +103129,20 @@
             "url": "https://api.gleif.org/api/v1/lei-records/815600A131144BF61C20"
           },
           {
-            "title": "EU Funding & Tenders portal · TALON",
+            "title": "EU Funding & Tenders portal · 101304941",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304941/EDF"
           },
           {
-            "title": "EU Funding & Tenders portal · SALUBRIS",
+            "title": "EU Funding & Tenders portal · 101304840",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304840/EDF"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.rebelalliance.it/"
           }
         ]
       },
-      "card_hash": "6da53f8ce28ceb8e"
+      "card_hash": "6a4dfcb59674b8b0"
     },
     "hensoldt-optronics-gmbh": {
       "developments": [
