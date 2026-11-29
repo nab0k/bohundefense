@@ -89761,6 +89761,18 @@
           },
           {
             "type": "customer",
+            "name": "Danish Armed Forces",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "BAE Systems has secured a $90m contract to supply simulation equipment to the Danish Armed Forces, supporting the introduction of Denmark's new fleet of CV90 vehicles.",
+            "src": [
+              3
+            ]
+          },
+          {
+            "type": "customer",
             "name": "Denmark",
             "country": null,
             "in_catalogue": false,
@@ -89768,7 +89780,7 @@
             "status": "verified",
             "quote": "Denmark has ordered 123 crew simulators from BAE Systems Hägglunds to train soldiers for its 159 new CV9035 MkIIIC infantry fighting vehicles",
             "src": [
-              3
+              4
             ]
           },
           {
@@ -89780,7 +89792,19 @@
             "status": "verified",
             "quote": "The Danish Defence Acquisition and Logistics Organization (DALO) has signed a contract with BAE Systems Hägglunds for 123 crew simulators.",
             "src": [
-              3
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Sweden",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Sweden, Finland, Lithuania, the Netherlands and Norway signed a joint contract on November 27 for more than 400 CV90 infantry fighting vehicles from BAE Systems Hägglunds.",
+            "src": [
+              5
             ]
           },
           {
@@ -89792,7 +89816,7 @@
             "status": "candidate",
             "quote": "Il Ministro della Difesa Antti Häkkänen ha annunciato di aver autorizzato le Forze di Difesa finlandesi ad acquistare 160 veicoli da combattimento CV9035 Mk IV Nordic Edition per l’Esercito dalla società svedese BAE Systems Hägglunds AB.",
             "src": [
-              4
+              6
             ]
           }
         ],
@@ -89803,8 +89827,17 @@
             "status": "verified",
             "quote": "First Czech Army BAE Systems Hägglunds CV90 MkIV on show",
             "src": [
-              5,
-              6
+              7,
+              8
+            ]
+          },
+          {
+            "name": "CV9035 MkIV Nordic Edition",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "The vehicles will be built by BAE Systems Hägglunds in Örnsköldsvik, northern Sweden, with a supplier network spread across the five buyer countries.",
+            "src": [
+              5
             ]
           },
           {
@@ -89813,11 +89846,19 @@
             "status": "candidate",
             "quote": "Il Ministro della Difesa Antti Häkkänen ha annunciato di aver autorizzato le Forze di Difesa finlandesi ad acquistare 160 veicoli da combattimento CV9035 Mk IV Nordic Edition per l’Esercito dalla società svedese BAE Systems Hägglunds AB.",
             "src": [
-              4
+              6
             ]
           }
         ],
-        "news": [],
+        "news": [
+          {
+            "iso": "2026-11-27",
+            "kind": "Customer",
+            "title": "Customer: Sweden",
+            "line": "Sweden, Finland, Lithuania, the Netherlands and Norway signed a joint contract on November 27 for more than 400 CV90 infantry fighting vehicles from BAE Systems Hägglunds.",
+            "src": 5
+          }
+        ],
         "sources": [
           {
             "title": "GLEIF · LEI 54930083N88R07OVSM92",
@@ -89828,8 +89869,16 @@
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103595/EDF"
           },
           {
+            "title": "indefencemag.com",
+            "url": "https://indefencemag.com/bae-wins-90m-danish-vehicle-simulation-contract/"
+          },
+          {
             "title": "nordicdefencesector.com",
             "url": "https://nordicdefencesector.com/en/article/denmark-orders-123-cv90-simulators-from-bae-systems-hagglunds"
+          },
+          {
+            "title": "euroarsenal.com",
+            "url": "https://euroarsenal.com/five-nations-sign-joint-cv90-contract-for-more-than-400-vehicles-worth-about-6-billion/"
           },
           {
             "title": "aresdifesa.it",
@@ -89845,7 +89894,7 @@
           }
         ]
       },
-      "card_hash": "748e6ca1672e2ca9"
+      "card_hash": "593ec6254ea3e8d4"
     },
     "eurenco-bofors-aktiebolag": {
       "developments": [
@@ -150887,6 +150936,253 @@
         ]
       },
       "card_hash": "741a3e7951d79a17"
+    },
+    "tecnobit-sl": {
+      "developments": [
+        {
+          "date": "16 Dec 2022",
+          "title": "European Defence Fund project 101103596",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
+        }
+      ],
+      "country": "ES",
+      "reviewed": "2026-11-29",
+      "status_label": "Reviewed card · 29 Nov 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "TECNOBIT SL is a Spanish company registered in 1985, with its seat in Rivas-Vaciamadrid. It takes part in 1 European Defence Fund project (2022).",
+        "overview": "TECNOBIT SL is a Spanish company registered in 1985, with its seat in Rivas-Vaciamadrid. It takes part in 1 European Defence Fund project (2022)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1985",
+            "Registered"
+          ],
+          [
+            "Rivas-Vaciamadrid, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500AKXCTLD7WGAB75",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1985",
+            "Registered"
+          ],
+          [
+            "Rivas-Vaciamadrid, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500AKXCTLD7WGAB75",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101103596",
+            "sub": "EU defence research and development · call EDF-2021-SPACE-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "16 Dec 2022",
+            "desc": "Call EDF-2021-SPACE-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101103596",
+            "sub": "EU defence research and development · call EDF-2021-SPACE-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "16 Dec 2022",
+            "desc": "Call EDF-2021-SPACE-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TECNOBIT SL, LEI 894500AKXCTLD7WGAB75",
+          "sources": 1,
+          "date": "29 Nov 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/894500AKXCTLD7WGAB75"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101103596",
+          "sources": 1,
+          "date": "16 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "29 Nov 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rivas-Vaciamadrid",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TECNOBIT SL is a Spanish company registered in 1985, with its seat in Rivas-Vaciamadrid. It takes part in 1 European Defence Fund project (2022).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1985",
+            "Registered",
+            null
+          ],
+          [
+            "Rivas-Vaciamadrid, Spain",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 894500AKXCTLD7WGAB75",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101103596",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "16 Dec 2022",
+            "iso": "2022-12-16",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Ejército del Aire y del Espacio",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "El Ejército del Aire y del Espacio ha adjudicado a la empresa española Tecnobit, perteneciente al Grupo Oesía, el suministro de un entrenador cognitivo destinado a mejorar la preparación y evaluar las capacidades de sus pilotos.",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "products": [
+          {
+            "name": "Spectre",
+            "role": "makes",
+            "status": "verified",
+            "quote": "El sistema que se incorporará es Spectre (System for Personnel Evaluation and Cognitive Training in Realistic Environment), una plataforma de simulación que permite entrenar y evaluar diferentes procesos cognitivos relacionados con el desempeño de los pilotos militares.",
+            "src": [
+              3
+            ]
+          },
+          {
+            "name": "Simulador de Artillería de Campaña (Simaca)",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Entre sus principales proyectos figura el Simulador de Artillería de Campaña (Simaca), empleado para el adiestramiento de las unidades de artillería del Ejército de Tierra en la Academia de Artillería de Segovia, así como diferentes sistemas de simulación de duelo para soldados y vehículos acorazado",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 894500AKXCTLD7WGAB75",
+            "url": "https://api.gleif.org/api/v1/lei-records/894500AKXCTLD7WGAB75"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101103596",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
+          },
+          {
+            "title": "infodefensa.com",
+            "url": "https://www.infodefensa.com/texto-diario/mostrar/6110128/ejercito-aire-usara-entrenador-cognitivo-saber-como-pilotos-gestionan-varias-tareas-simultaneas-medir-respuesta-cerebral"
+          }
+        ]
+      },
+      "card_hash": "362b39077b8e7e16"
     }
   }
 }
