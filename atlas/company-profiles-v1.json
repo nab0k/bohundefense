@@ -17697,7 +17697,7 @@
       "developments": [
         {
           "date": "27 Nov 2023",
-          "title": "REACTS — Responsive European Architecture for Space",
+          "title": "European Defence Fund project 101121212",
           "tags": [
             "EDF"
           ],
@@ -17717,8 +17717,8 @@
         ]
       ],
       "about": {
-        "workspace": "ANDØYA SPACEPORT AS is a Norwegian company registered in 2018, with its seat in Andenes. It takes part in 1 European Defence Fund project (2023). Of these, EU funding to the company €271K.",
-        "overview": "ANDØYA SPACEPORT AS is a Norwegian company registered in 2018, with its seat in Andenes. It takes part in 1 European Defence Fund project (2023). Of these, EU funding to the company €271K."
+        "workspace": "ANDØYA SPACEPORT AS is a Norwegian company registered in 2018, with its seat in Andenes. It takes part in 1 European Defence Fund project (2023).",
+        "overview": "ANDØYA SPACEPORT AS is a Norwegian company registered in 2018, with its seat in Andenes. It takes part in 1 European Defence Fund project (2023)."
       },
       "facts": {
         "workspace": [
@@ -17763,31 +17763,92 @@
       "programmes": {
         "workspace": [
           {
-            "title": "REACTS — Responsive European Architecture for Space",
-            "sub": "Participant · EU funding €271K of €19.3M · 37 partners · 2023–2025",
-            "status": "Grant · Ended",
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "27 Nov 2023",
-            "desc": "EDF EDF-2022-RA-SPACE-RSS",
+            "desc": "Call EDF-2022-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
           }
         ],
         "overview": [
           {
-            "title": "REACTS — Responsive European Architecture for Space",
-            "sub": "Participant · EU funding €271K of €19.3M · 37 partners · 2023–2025",
-            "status": "Grant · Ended",
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "27 Nov 2023",
-            "desc": "EDF EDF-2022-RA-SPACE-RSS",
+            "desc": "Call EDF-2022-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Sub‑orbital and science services",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Orbital launch services",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Space education services",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Defence‑related services",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Launch site for small satellites",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Sub‑orbital and science services",
+              "Sub‑orbital and science services",
+              "grey"
+            ],
+            [
+              "Orbital launch services",
+              "Orbital launch services",
+              "grey"
+            ],
+            [
+              "Space education services",
+              "Space education services",
+              "grey"
+            ],
+            [
+              "Defence‑related services",
+              "Defence‑related services",
+              "grey"
+            ],
+            [
+              "Launch site for small satellites",
+              "Andøya Space is in the process of establishing a launch site for small satellites at Andøya.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -17845,34 +17906,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "ANDØYA SPACEPORT AS is a Norwegian company registered in 2018, with its seat in Andenes. It takes part in 1 European Defence Fund project (2023). Of these, EU funding to the company €271K.",
+        "lead": "ANDØYA SPACEPORT AS is a Norwegian company registered in 2018, with its seat in Andenes. It takes part in 1 European Defence Fund project (2023).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€271K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "33",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2018",
@@ -17892,9 +17931,9 @@
         ],
         "activity": [
           {
-            "title": "REACTS — Responsive European Architecture for Space",
-            "sub": "Participant · EU funding €271K of €19.3M · 37 partners · 2023–2025",
-            "status": "Grant · Ended",
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "27 Nov 2023",
             "iso": "2023-11-27",
             "ongoing": false,
@@ -17905,87 +17944,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €271K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AIRBUS DEFENCE AND SPACE GMBH",
-            "country": "DE",
-            "sub": "3 joint EDF projects",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ARIANEGROUP GMBH",
-            "country": "DE",
-            "sub": "2 joint EDF projects",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AEROSPACE PROPULSION PRODUCTS (A. P.P.) BV",
-            "country": "NL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "AGENTIA SPATIALA ROMANA",
-            "country": "RO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ARIANESPACE SAS",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BAYERN-CHEMIE GESELLSCHAFTFUR FUR FLUGCHEMISCHE ANTRIEBE MITBESCHRANKTER HAFTUNG",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CREOTECH INSTRUMENTS SPOLKA AKCYJNA",
-            "country": "PL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "D-ORBIT SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -17993,18 +17952,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · Org.nr 922042748",
             "url": "https://data.brreg.no/enhetsregisteret/api/enheter/922042748"
           },
           {
-            "title": "EU Funding & Tenders portal · REACTS",
+            "title": "EU Funding & Tenders portal · 101121212",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
           }
         ]
       },
-      "card_hash": "2452b4224f26644b"
+      "card_hash": "2f59b082229ad60e"
     },
     "biodrone-as": {
       "developments": [
@@ -56591,7 +56551,7 @@
       "developments": [
         {
           "date": "29 Oct 2025",
-          "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
+          "title": "European Defence Fund project 101223924",
           "tags": [
             "EDF"
           ],
@@ -56611,8 +56571,8 @@
         ]
       ],
       "about": {
-        "workspace": "SERCEL is a French company registered in 1990, with its seat in Carquefou. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €602K.",
-        "overview": "SERCEL is a French company registered in 1990, with its seat in Carquefou. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €602K."
+        "workspace": "SERCEL is a French company registered in 1990, with its seat in Carquefou. It takes part in 1 European Defence Fund project (2025).",
+        "overview": "SERCEL is a French company registered in 1990, with its seat in Carquefou. It takes part in 1 European Defence Fund project (2025)."
       },
       "facts": {
         "workspace": [
@@ -56657,31 +56617,82 @@
       "programmes": {
         "workspace": [
           {
-            "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
-            "sub": "Participant · EU funding €602K of €23.2M · 24 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101223924",
+            "sub": "EU defence research and development · call EDF-2024-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "29 Oct 2025",
-            "desc": "EDF EDF-2024-RA-UWW-SACOM-STEP",
+            "desc": "Call EDF-2024-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223924/EDF"
           }
         ],
         "overview": [
           {
-            "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
-            "sub": "Participant · EU funding €602K of €23.2M · 24 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101223924",
+            "sub": "EU defence research and development · call EDF-2024-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "29 Oct 2025",
-            "desc": "EDF EDF-2024-RA-UWW-SACOM-STEP",
+            "desc": "Call EDF-2024-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223924/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "WiNG land seismic analog nodes",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Marlin",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "QuietSea",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "QuietSea Service",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "WiNG land seismic analog nodes",
+              "Sercel has been awarded a contract for 80,000 additional WiNG land seismic analog nodes by Sinopec Geophysical Corporation (SGC).",
+              "grey"
+            ],
+            [
+              "Marlin",
+              "ExxonMobil Global Projects has selected Marlin to assist in SIMOPS management on the Whiptail project.",
+              "grey"
+            ],
+            [
+              "QuietSea",
+              "QuietSea is a Passive Acoustic Monitoring (PAM) method that enable to detect the acoustic signals of marine mammals, such as whales, while p",
+              "grey"
+            ],
+            [
+              "QuietSea Service",
+              "QuietSea Service available with buoys is real‑time autonomous passive acoustic monitoring equipment (PAM).",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -56739,41 +56750,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SERCEL is a French company registered in 1990, with its seat in Carquefou. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €602K.",
+        "lead": "SERCEL is a French company registered in 1990, with its seat in Carquefou. It takes part in 1 European Defence Fund project (2025).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€602K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "23",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "1990",
@@ -56793,12 +56775,12 @@
         ],
         "activity": [
           {
-            "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
-            "sub": "Participant · EU funding €602K of €23.2M · 24 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101223924",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "29 Oct 2025",
             "iso": "2025-10-29",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -56806,87 +56788,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €602K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DOTOCEAN",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "E-PHORS SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "EVOLOGICS GMBH",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "FINCANTIERI SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FORSVARETS FORSKNINGINSTITUTT",
-            "country": "NO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "I.D.S. INGEGNERIA DEI SISTEMI SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "INFODAS GESELLSCHAFT FUR SYSTEMENTWICKLUNG UND INFORMATIONSVERARBEITUNG MBH",
-            "country": "DE",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -56894,18 +56796,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 378040497",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=378040497"
           },
           {
-            "title": "EU Funding & Tenders portal · ASTERION",
+            "title": "EU Funding & Tenders portal · 101223924",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223924/EDF"
           }
         ]
       },
-      "card_hash": "3e9174b080ca3a56"
+      "card_hash": "927cf272c922441d"
     },
     "silmach": {
       "developments": [
