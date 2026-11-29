@@ -83142,6 +83142,18 @@
             "src": [
               1
             ]
+          },
+          {
+            "type": "owner",
+            "name": "General Motors",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Owner",
+            "status": "verified",
+            "quote": "General Motors has pointed to the manufacturing capabilities of its GM Defense subsidiary without publicly confirming a specific drone production agreement.",
+            "src": [
+              10
+            ]
           }
         ],
         "products": [
@@ -83151,7 +83163,7 @@
             "status": "candidate",
             "quote": "The ISV, from GM Defense, is based on General Motors’s commercial Colorado and Silverado pickups.",
             "src": [
-              10
+              11
             ]
           }
         ],
@@ -83194,12 +83206,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0070_9700_W56HZV20D0066_9700"
           },
           {
+            "title": "defencematters.eu",
+            "url": "https://defencematters.eu/pentagon-automotive-industry-military-drone-production/"
+          },
+          {
             "title": "defensenews.com",
             "url": "https://www.defensenews.com/industry/2026/10/27/us-army-queries-industrys-ability-to-build-21000-infantry-squad-vehicles/"
           }
         ]
       },
-      "card_hash": "6a4d78cc33c89286"
+      "card_hash": "9467b791b4169bd8"
     },
     "micro-systems-inc": {
       "developments": [],
@@ -89832,21 +89848,22 @@
             ]
           },
           {
+            "name": "CV9035 MkIV Nordic Edition",
+            "role": "makes",
+            "status": "verified",
+            "quote": "BAE Systems Hägglunds builds it in Örnsköldsvik, Sweden",
+            "src": [
+              9,
+              5
+            ]
+          },
+          {
             "name": "CV90",
             "role": "makes",
             "status": "verified",
             "quote": "BAE Systems Hägglunds, headquartered in Örnsköldsvik, Sweden, is the manufacturer behind the CV90 family",
             "src": [
-              9
-            ]
-          },
-          {
-            "name": "CV9035 MkIV Nordic Edition",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "The vehicles will be built by BAE Systems Hägglunds in Örnsköldsvik, northern Sweden, with a supplier network spread across the five buyer countries.",
-            "src": [
-              5
+              10
             ]
           },
           {
@@ -89902,12 +89919,16 @@
             "url": "https://www.edrmagazine.eu/fff-2026-first-czech-army-bae-systems-hagglunds-cv90-mkiv-on-show"
           },
           {
+            "title": "defensebook.com",
+            "url": "https://defensebook.com/five-nations-award-bae-systems-6b-for-more-than-400-cv90-combat-vehicles/"
+          },
+          {
             "title": "balticnews.com",
             "url": "https://balticnews.com/swedens-bae-systems-hagglunds-wins-6-billion-five-nation-cv90-combat-vehicle-contract-including-lithuania/"
           }
         ]
       },
-      "card_hash": "ba745aac7efc8991"
+      "card_hash": "c4e7fa04346539f7"
     },
     "eurenco-bofors-aktiebolag": {
       "developments": [
@@ -151453,6 +151474,284 @@
         ]
       },
       "card_hash": "846cdf1754c7d35d"
+    },
+    "irving-shipbuilding-inc": {
+      "developments": [],
+      "country": "CA",
+      "reviewed": "2026-11-29",
+      "status_label": "Reviewed card · 29 Nov 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Irving Shipbuilding Inc is a Canadian company, with its seat in Saint-John. Canada’s open contract records list 8 federal contracts with it (2014–2025), 2 of them defence contracts (a defence buyer, defence goods or R&D).",
+        "overview": "Irving Shipbuilding Inc is a Canadian company, with its seat in Saint-John. Canada’s open contract records list 8 federal contracts with it (2014–2025), 2 of them defence contracts (a defence buyer, defence goods or R&D)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Saint-John, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300EITHYP4U3C9211",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Saint-John, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300EITHYP4U3C9211",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Irving Shipbuilding Inc, LEI 549300EITHYP4U3C9211",
+          "sources": 1,
+          "date": "29 Nov 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/549300EITHYP4U3C9211"
+        },
+        {
+          "claim": "Contracts with the Government of Canada",
+          "sources": 1,
+          "date": "29 Nov 2026",
+          "status": "Verified",
+          "source": "Open Government Canada",
+          "href": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "29 Nov 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Saint-John",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Irving Shipbuilding Inc is a Canadian company, with its seat in Saint-John. Canada’s open contract records list 8 federal contracts with it (2014–2025), 2 of them defence contracts (a defence buyer, defence goods or R&D).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "8",
+            "label": "contracts on record (2 defence contracts)",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "value": "C$10.8B",
+            "label": "largest: National Defence, 2025",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Saint-John, Canada",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300EITHYP4U3C9211",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Ships and boats",
+            "sub": "National Defence · C$10.8B · 2025–2037",
+            "status": "Contract",
+            "date": "03 Mar 2025",
+            "iso": "2025-03-03",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Ships and boats",
+            "sub": "National Defence · C$8.0B · 2025–2037",
+            "status": "Contract",
+            "date": "03 Mar 2025",
+            "iso": "2025-03-03",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Engineering consultants-Other",
+            "sub": "National Defence · C$6.1B · 2014–2026",
+            "status": "Contract",
+            "date": "03 Dec 2014",
+            "iso": "2014-12-03",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Engineering consultants-Other",
+            "sub": "National Defence · C$5.8B · 2014–2025",
+            "status": "Contract",
+            "date": "03 Dec 2014",
+            "iso": "2014-12-03",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Engineering consultants-Other",
+            "sub": "National Defence · C$5.2B · 2014–2025",
+            "status": "Contract",
+            "date": "03 Dec 2014",
+            "iso": "2014-12-03",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Engineering consultants-Other",
+            "sub": "National Defence · C$3.3B · 2014–2025",
+            "status": "Contract",
+            "date": "03 Dec 2014",
+            "iso": "2014-12-03",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Engineering consultants-Other",
+            "sub": "National Defence · C$2.6B · 2014–2024",
+            "status": "Contract",
+            "date": "03 Dec 2014",
+            "iso": "2014-12-03",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Engineering consultants-Other",
+            "sub": "National Defence · C$2.6B · 2014–2024",
+            "status": "Contract",
+            "date": "03 Dec 2014",
+            "iso": "2014-12-03",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "National Defence",
+            "sub": "Customer · C$44.4B · 8 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Royal Canadian",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "The ship is an adapted version of the six Harry DeWolf-class patrol ships Irving built for the Royal Canadian […]",
+            "src": [
+              11
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300EITHYP4U3C9211",
+            "url": "https://search.gleif.org/#/record/549300EITHYP4U3C9211"
+          },
+          {
+            "title": "Open Government Canada · C-2025-2026-Q4-02382",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2025-2026-Q4-02382"
+          },
+          {
+            "title": "Open Government Canada · C-2024-2025-Q4-00975",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2024-2025-Q4-00975"
+          },
+          {
+            "title": "Open Government Canada · C-2025-2026-Q1-04643",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2025-2026-Q1-04643"
+          },
+          {
+            "title": "Open Government Canada · C-2023-2024-Q4-005304",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2023-2024-Q4-005304"
+          },
+          {
+            "title": "Open Government Canada · C-2023-2024-Q1-04775",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2023-2024-Q1-04775"
+          },
+          {
+            "title": "Open Government Canada · 2018-2019-Q4-00024",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,2018-2019-Q4-00024"
+          },
+          {
+            "title": "Open Government Canada · C-2018-2019-Q2-00018",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2018-2019-Q2-00018"
+          },
+          {
+            "title": "Open Government Canada · C-2017-2018-Q2-00018",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2017-2018-Q2-00018"
+          },
+          {
+            "title": "Open Government Canada · contracts",
+            "url": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+          },
+          {
+            "title": "defence-blog.com",
+            "url": "https://defence-blog.com/canadas-coast-guard-gets-its-first-arctic-patrol-ship/"
+          }
+        ]
+      },
+      "card_hash": "8401060052f74883"
     }
   }
 }
