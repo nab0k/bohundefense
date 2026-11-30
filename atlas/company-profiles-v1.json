@@ -130488,8 +130488,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Plataforma de Seguridad",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Plataforma de Seguridad",
+              "Somos expertos en el procesado de imagen térmica y convencional y disponemos de nuestra propia Plataforma de Seguridad que permite integrar ",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -130605,7 +130626,7 @@
           }
         ]
       },
-      "card_hash": "aed1cec4babd69ec"
+      "card_hash": "9dff53dbf8d9001b"
     },
     "nammo-palencia-s-l": {
       "developments": [
