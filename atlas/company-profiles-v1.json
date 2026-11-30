@@ -72862,8 +72862,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Land Rover vehicle service",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Land Rover vehicle service",
+              "Complete LAND ROVER vehicle service from 1 290 CZK excluding VAT.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -72943,7 +72964,78 @@
           "Registered office"
         ]
       ],
-      "card_hash": "52542c8ae3a6e162"
+      "page": {
+        "v": 2,
+        "lead": "ARAMY s.r.o. is a Czech company registered in 2010, with its seat in Praha. EU procurement records (TED) list a contract award by Ministerstvo obrany (06 Sep 2024). EU procurement records (TED) list a contract award by Ministerstvo obrany (13 Feb 2024).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "2",
+            "label": "contract awards on record",
+            "src": [
+              3,
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2010",
+            "Registered",
+            null
+          ],
+          [
+            "Praha, Czechia",
+            "Headquarters",
+            null
+          ],
+          [
+            "IČO 29026121",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · Ministerstvo obrany",
+            "sub": "TED notice 91594-2024",
+            "status": "Contract award",
+            "date": "13 Feb 2024",
+            "iso": "2024-02-13",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract award · Ministerstvo obrany",
+            "sub": "TED notice 534867-2024",
+            "status": "Contract award",
+            "date": "06 Sep 2024",
+            "iso": "2024-09-06",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Company register · IČO 29026121",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/29026121"
+          },
+          {
+            "title": "TED notice 534867-2024",
+            "url": "https://ted.europa.eu/en/notice/-/detail/534867-2024"
+          },
+          {
+            "title": "TED notice 91594-2024",
+            "url": "https://ted.europa.eu/en/notice/-/detail/91594-2024"
+          }
+        ]
+      },
+      "card_hash": "7e30eb3a09e662f1"
     },
     "atomvet-cz-s-r-o": {
       "developments": [
