@@ -13055,7 +13055,7 @@
       "developments": [
         {
           "date": "14 Oct 2026",
-          "title": "SHARP — Sovereign High-performance Architecture for Rotorcraft Propulsion",
+          "title": "European Defence Fund project 101300447",
           "tags": [
             "EDF"
           ],
@@ -13071,12 +13071,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L3 · verified · European Defence Fund projects"
+          "Defence participation L1 · supported · named military products"
         ]
       ],
       "about": {
-        "workspace": "EURA SAS is a French company registered in 2024, with its seat in Bordes. It takes part in 1 European Defence Fund project (2026). Of these, coordinates 1, EU funding to the company €535K.",
-        "overview": "EURA SAS is a French company registered in 2024, with its seat in Bordes. It takes part in 1 European Defence Fund project (2026). Of these, coordinates 1, EU funding to the company €535K."
+        "workspace": "EURA SAS is a French company registered in 2024, with its seat in Bordes. It takes part in 1 European Defence Fund project (2026). Its website presents military products including new high‑performance turbo‑shaft engine.",
+        "overview": "EURA SAS is a French company registered in 2024, with its seat in Bordes. It takes part in 1 European Defence Fund project (2026). Its website presents military products including new high‑performance turbo‑shaft engine."
       },
       "facts": {
         "workspace": [
@@ -13109,7 +13109,7 @@
         ]
       },
       "attributes": [
-        "Defence L3"
+        "Defence L1"
       ],
       "taxonomy": {
         "domains": [],
@@ -13121,31 +13121,52 @@
       "programmes": {
         "workspace": [
           {
-            "title": "SHARP — Sovereign High-performance Architecture for Rotorcraft Propulsion",
-            "sub": "Coordinator · EU funding €535K of €25.0M · 25 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101300447",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "14 Oct 2026",
-            "desc": "EDF EDF-2025-RA-ENERENV-PSR",
+            "desc": "Call EDF-2025-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101300447/EDF"
           }
         ],
         "overview": [
           {
-            "title": "SHARP — Sovereign High-performance Architecture for Rotorcraft Propulsion",
-            "sub": "Coordinator · EU funding €535K of €25.0M · 25 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101300447",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "14 Oct 2026",
-            "desc": "EDF EDF-2025-RA-ENERENV-PSR",
+            "desc": "Call EDF-2025-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101300447/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "new high‑performance turbo‑shaft engine",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "new high‑performance turbo‑shaft engine",
+              "development of a new high‑performance turbo‑shaft engine to power the next generation of European military rotorcraft.",
+              "green"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -13187,6 +13208,14 @@
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101300447/EDF"
         },
         {
+          "claim": "new high‑performance turbo‑shaft engine: “development of a new high‑performance turbo‑shaft engine to power the next generation of European military rotorcraft.”",
+          "sources": 1,
+          "date": "21 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://eura-engine.eu/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "21 Nov 2026",
@@ -13203,34 +13232,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "EURA SAS is a French company registered in 2024, with its seat in Bordes. It takes part in 1 European Defence Fund project (2026). Of these, coordinates 1, EU funding to the company €535K.",
+        "lead": "EURA SAS is a French company registered in 2024, with its seat in Bordes. It takes part in 1 European Defence Fund project (2026). Its website presents military products including new high‑performance turbo‑shaft engine.",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€535K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "projects it coordinates",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2024",
@@ -13250,9 +13257,9 @@
         ],
         "activity": [
           {
-            "title": "SHARP — Sovereign High-performance Architecture for Rotorcraft Propulsion",
-            "sub": "Coordinator · EU funding €535K of €25.0M · 25 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101300447",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "14 Oct 2026",
             "iso": "2026-10-14",
             "ongoing": false,
@@ -13263,106 +13270,41 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €535K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ADVANCED DRIVETRAIN TECHNOLOGIES GMBH",
-            "country": "AT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "DEUTSCHES ZENTRUM FUR LUFT - UND RAUMFAHRT EV",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "eMoSys GmbH",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ERGON RESEARCH SRL",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FUNDACION TECNALIA RESEARCH & INNOVATION",
-            "country": "ES",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "GDTECH FRANCE SAS",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "GE AVIO SRL",
-            "country": "IT",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
             ]
           }
         ],
-        "products": [],
+        "products": [
+          {
+            "name": "new high‑performance turbo‑shaft engine",
+            "role": "makes",
+            "status": "supported",
+            "quote": "development of a new high‑performance turbo‑shaft engine to power the next generation of European military rotorcraft.",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 931662167",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=931662167"
           },
           {
-            "title": "EU Funding & Tenders portal · SHARP",
+            "title": "EU Funding & Tenders portal · 101300447",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101300447/EDF"
+          },
+          {
+            "title": "Company website",
+            "url": "https://eura-engine.eu/"
           }
         ]
       },
-      "card_hash": "b45d88da1fd0af78"
+      "card_hash": "b9e1098654dbe38c"
     },
     "eyelights": {
       "developments": [
@@ -33119,7 +33061,7 @@
       "developments": [
         {
           "date": "29 Oct 2025",
-          "title": "VANTAGE — Vertical Autonomous Next-generation Tactical Aerial European drone",
+          "title": "European Defence Fund project 101224352",
           "tags": [
             "EDF"
           ],
@@ -33139,8 +33081,8 @@
         ]
       ],
       "about": {
-        "workspace": "CAVOK UAS is a French company registered in 2021, with its seat in Sainte-Menehould. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €2.7M.",
-        "overview": "CAVOK UAS is a French company registered in 2021, with its seat in Sainte-Menehould. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €2.7M."
+        "workspace": "CAVOK UAS is a French company registered in 2021, with its seat in Sainte-Menehould. It takes part in 1 European Defence Fund project (2025).",
+        "overview": "CAVOK UAS is a French company registered in 2021, with its seat in Sainte-Menehould. It takes part in 1 European Defence Fund project (2025)."
       },
       "facts": {
         "workspace": [
@@ -33185,31 +33127,162 @@
       "programmes": {
         "workspace": [
           {
-            "title": "VANTAGE — Vertical Autonomous Next-generation Tactical Aerial European drone",
-            "sub": "Participant · EU funding €2.7M of €10.1M · 8 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224352",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "29 Oct 2025",
-            "desc": "EDF EDF-2024-DA-C4ISR-SEEU-STEP",
+            "desc": "Call EDF-2024-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224352/EDF"
           }
         ],
         "overview": [
           {
-            "title": "VANTAGE — Vertical Autonomous Next-generation Tactical Aerial European drone",
-            "sub": "Participant · EU funding €2.7M of €10.1M · 8 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224352",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "29 Oct 2025",
-            "desc": "EDF EDF-2024-DA-C4ISR-SEEU-STEP",
+            "desc": "Call EDF-2024-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224352/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "CK 4",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "CK 7",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 9",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 23 VE",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 23 VH",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 25 Quadri Hybrid",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 25 Quadri",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 25X8",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 50",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "FUS 35",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CK 280X8",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CD 1360",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "CK 4",
+              "Drone CK 4",
+              "grey"
+            ],
+            [
+              "CK 7",
+              "Drone CK 7",
+              "grey"
+            ],
+            [
+              "CK 9",
+              "Drone CK 9",
+              "grey"
+            ],
+            [
+              "CK 23 VE",
+              "Drone CK 23 VE",
+              "grey"
+            ],
+            [
+              "CK 23 VH",
+              "Drone CK 23 VH",
+              "grey"
+            ],
+            [
+              "CK 25 Quadri Hybrid",
+              "Drone CK 25 Quadri Hybrid",
+              "grey"
+            ],
+            [
+              "CK 25 Quadri",
+              "Drone CK 25 Quadri",
+              "grey"
+            ],
+            [
+              "CK 25X8",
+              "Drone CK 25X8",
+              "grey"
+            ],
+            [
+              "CK 50",
+              "Drone CK 50",
+              "grey"
+            ],
+            [
+              "FUS 35",
+              "Drone FUS 35",
+              "grey"
+            ],
+            [
+              "CK 280X8",
+              "Drone CK 280X8",
+              "grey"
+            ],
+            [
+              "CD 1360",
+              "Drone CD 1360",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -33267,41 +33340,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "CAVOK UAS is a French company registered in 2021, with its seat in Sainte-Menehould. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €2.7M.",
+        "lead": "CAVOK UAS is a French company registered in 2021, with its seat in Sainte-Menehould. It takes part in 1 European Defence Fund project (2025).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€2.7M",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "7",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2021",
@@ -33321,12 +33365,12 @@
         ],
         "activity": [
           {
-            "title": "VANTAGE — Vertical Autonomous Next-generation Tactical Aerial European drone",
-            "sub": "Participant · EU funding €2.7M of €10.1M · 8 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224352",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "29 Oct 2025",
             "iso": "2025-10-29",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -33334,77 +33378,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €2.7M",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "C&V DEFENCE",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CENTRO DE OBSERVACION Y TELEDETECCION ESPACIAL SAU",
-            "country": "ES",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "Defensphere OÜ",
-            "country": "EE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "\"INSTITUTUL NATIONAL DE CERCETARE-DEZVOLTARE AEROSPATIALA \"\"ELIE CARAFOLI\"\"- INCAS BUCURESTI\"",
-            "country": "RO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "LATVIJAS MOBILAIS TELEFONS SIA",
-            "country": "LV",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "M3 SYSTEMS BELGIUM",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "UAV NAVIGATION SLU",
-            "country": "ES",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -33412,18 +33386,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 903238491",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=903238491"
           },
           {
-            "title": "EU Funding & Tenders portal · VANTAGE",
+            "title": "EU Funding & Tenders portal · 101224352",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224352/EDF"
           }
         ]
       },
-      "card_hash": "1094a1dfccb62313"
+      "card_hash": "1c61995c3df0fdb3"
     },
     "cedrat-technologies-sas": {
       "developments": [
@@ -129797,8 +129772,139 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Kabelwerkstatt & Service",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Launch & Recovery Systeme Winden",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Schleifringe",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Lastterminierungen",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "A‑Rahmen",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Kundenspezifische Anpassungen",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Service & Support Kalibriereinrichtung",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Reparatur | Wartung",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Systemintegration Inbetriebnahme Schulung",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Kabelkonfektionierung",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Geräteverleih",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Service",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Kabelwerkstatt & Service",
+              "Kabelwerkstatt & Service",
+              "grey"
+            ],
+            [
+              "Launch & Recovery Systeme Winden",
+              "Launch & Recovery Systeme Winden",
+              "grey"
+            ],
+            [
+              "Schleifringe",
+              "Schleifringe",
+              "grey"
+            ],
+            [
+              "Lastterminierungen",
+              "Lastterminierungen",
+              "grey"
+            ],
+            [
+              "A‑Rahmen",
+              "A‑Rahmen",
+              "grey"
+            ],
+            [
+              "Kundenspezifische Anpassungen",
+              "Kundenspezifische Anpassungen",
+              "grey"
+            ],
+            [
+              "Service & Support Kalibriereinrichtung",
+              "Service & Support Kalibriereinrichtung",
+              "grey"
+            ],
+            [
+              "Reparatur | Wartung",
+              "Reparatur | Wartung",
+              "grey"
+            ],
+            [
+              "Systemintegration Inbetriebnahme Schulung",
+              "Systemintegration Inbetriebnahme Schulung",
+              "grey"
+            ],
+            [
+              "Kabelkonfektionierung",
+              "Kabelkonfektionierung",
+              "grey"
+            ],
+            [
+              "Geräteverleih",
+              "Geräteverleih",
+              "grey"
+            ],
+            [
+              "Service",
+              "Service",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -129911,7 +130017,7 @@
           }
         ]
       },
-      "card_hash": "925a3117280d5e3f"
+      "card_hash": "ef912a896998d867"
     },
     "mindconsole-gmbh": {
       "developments": [
