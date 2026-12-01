@@ -89,6 +89,8 @@ def build(co, claims, sources, country, reviewed, network=None, products=None):
 
     if lvl['level'] == 'L1':
         meta = 'Defence participation L1 · supported · named military products'
+    elif lvl['level'] == 'L2':  # FIELD R02 since 01.12.2026: a specialised component or programme role
+        meta = 'Defence participation L2 · supported · specialised components for defence systems'
     elif lvl['level'] == 'L4' and lvl['confidence'] == 'verified':
         meta = 'Defence participation L4 · verified · relevant competence, no military sale on record'
     elif lvl['level'] == 'L4':

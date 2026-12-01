@@ -78,6 +78,13 @@ def apply(companies, root, news=(), withdrawn=()):
         if not {'b4:level', 'b4:regno', 'b4:legal_name', 'b4:reg'} <= refs | {s['ref'] for s in sources}:
             skipped.append((co['name'], 'incomplete claims'))
             continue
+        # one card the builder cannot build (an unknown level, a malformed claim) is skipped and reported; it must not
+        # stop the other cards of the dispatch (01.12.2026: the first L2 card failed whole parts)
+        try:
+            card = build(co['company_id'], claims, sources, co['country'], co['reviewed'], co.get('network'), co.get('products'))
+        except Exception as e:  # noqa: BLE001
+            skipped.append((co['name'], f'card not built: {type(e).__name__}: {e}'[:200]))
+            continue
         name = by_key.get((catalogue_norm(co['name']), co['country']))
         if not name:
             city = next((c['value'] for c in claims if c['ref'] == 'b4:city'), None)
@@ -93,7 +100,6 @@ def apply(companies, root, news=(), withdrawn=()):
                 by_country[rec['country']]['properties']['count'] += 1
             catalogue.append(name)
         k = slug(name)
-        card = build(co['company_id'], claims, sources, co['country'], co['reviewed'], co.get('network'), co.get('products'))
         card['card_hash'] = card_hash(claims, sources, co.get('network'), co.get('products'))
         old = profiles['profiles'].get(k)
         if old is not None:

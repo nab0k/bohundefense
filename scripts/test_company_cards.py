@@ -82,6 +82,29 @@ class CardsFromDb(unittest.TestCase):
         self.assertEqual((rec['status'], rec['country'], rec['city']), ('from_news', None, None))
         self.assertEqual(M.apply([], self.root, news)['news_added'], [])  # second run: no duplicates
 
+    def test_level_l2_card(self):  # FIELD R02, first L2 card 01.12.2026
+        co = copy.deepcopy(CO)
+        for c in co['claims']:
+            if c['ref'] == 'b4:level':
+                c['value'] = {'level': 'L2', 'confidence': 'supported', 'rule': 'R02'}
+        self.assertEqual(M.apply([co], self.root)['profiles_added'], ['FI Testfirma Oy'])
+        prof = json.loads((self.root / 'atlas/company-profiles-v1.json').read_text())['profiles']['testfirma-oy']
+        self.assertEqual(prof['attributes'], ['Defence L2'])
+
+    def test_one_bad_card_does_not_stop_the_others(self):  # 01.12.2026: one card failed whole dispatch parts
+        bad = copy.deepcopy(CO)
+        bad.update(name='Badfirma Oy', company_id='co_bad')
+        for c in bad['claims']:
+            if c['ref'] == 'b4:level':
+                c['value'] = {'level': 'L9', 'confidence': 'supported', 'rule': 'R99'}
+        before = (self.root / 'atlas/companies-directory-v1.json').read_text()
+        out = M.apply([bad, copy.deepcopy(CO)], self.root)
+        self.assertEqual(out['profiles_added'], ['FI Testfirma Oy'])
+        self.assertEqual([s[0] for s in out['skipped']], ['Badfirma Oy'])
+        self.assertTrue(out['skipped'][0][1].startswith('card not built: AssertionError'))
+        self.assertNotIn('Badfirma', (self.root / 'atlas/companies-directory-v1.json').read_text())
+        self.assertNotIn('Badfirma', before)
+
     def test_incomplete_or_unplaceable_is_skipped(self):
         co = copy.deepcopy(CO)
         co['claims'] = [c for c in co['claims'] if c['ref'] != 'b4:level']
