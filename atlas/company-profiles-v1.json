@@ -57690,7 +57690,7 @@
       "developments": [
         {
           "date": "11 Dec 2023",
-          "title": "EUCINF — EUropean Cyber and INFormation warfare toolbox",
+          "title": "European Defence Fund project 101121418",
           "tags": [
             "EDF"
           ],
@@ -57710,8 +57710,8 @@
         ]
       ],
       "about": {
-        "workspace": "STORYZY is a French company registered in 2012, with its seat in Paris. It takes part in 1 European Defence Fund project (2023). Of these, 1 ongoing, EU funding to the company €189K.",
-        "overview": "STORYZY is a French company registered in 2012, with its seat in Paris. It takes part in 1 European Defence Fund project (2023). Of these, 1 ongoing, EU funding to the company €189K."
+        "workspace": "STORYZY is a French company registered in 2012, with its seat in Paris. It takes part in 1 European Defence Fund project (2023).",
+        "overview": "STORYZY is a French company registered in 2012, with its seat in Paris. It takes part in 1 European Defence Fund project (2023)."
       },
       "facts": {
         "workspace": [
@@ -57756,31 +57756,72 @@
       "programmes": {
         "workspace": [
           {
-            "title": "EUCINF — EUropean Cyber and INFormation warfare toolbox",
-            "sub": "Participant · EU funding €189K of €32.3M · 22 partners · 2023–2026",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101121418",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "11 Dec 2023",
-            "desc": "EDF EDF-2022-DA-CYBER-CIWT",
+            "desc": "Call EDF-2022-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121418/EDF"
           }
         ],
         "overview": [
           {
-            "title": "EUCINF — EUropean Cyber and INFormation warfare toolbox",
-            "sub": "Participant · EU funding €189K of €32.3M · 22 partners · 2023–2026",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101121418",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "11 Dec 2023",
-            "desc": "EDF EDF-2022-DA-CYBER-CIWT",
+            "desc": "Call EDF-2022-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121418/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Storyzy's platform",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Automated monitoring in more than 54 languages",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Ongoing training, support and assistance",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Storyzy's platform",
+              "Storyzy's platform empowers investigators to detect information manipulation and retrieve intelligence from open sources.",
+              "grey"
+            ],
+            [
+              "Automated monitoring in more than 54 languages",
+              "From automated monitoring in more than 54 languages and on multiple sources to in-depth investigation, Storyzy’s platform can identify clues",
+              "grey"
+            ],
+            [
+              "Ongoing training, support and assistance",
+              "Our teams also provide ongoing training, support and assistance to all users.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -57838,41 +57879,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "STORYZY is a French company registered in 2012, with its seat in Paris. It takes part in 1 European Defence Fund project (2023). Of these, 1 ongoing, EU funding to the company €189K.",
+        "lead": "STORYZY is a French company registered in 2012, with its seat in Paris. It takes part in 1 European Defence Fund project (2023).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€189K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "20",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2012",
@@ -57892,12 +57904,12 @@
         ],
         "activity": [
           {
-            "title": "EUCINF — EUropean Cyber and INFormation warfare toolbox",
-            "sub": "Participant · EU funding €189K of €32.3M · 22 partners · 2023–2026",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101121418",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "11 Dec 2023",
             "iso": "2023-12-11",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -57905,87 +57917,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €189K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AIRBUS DEFENCE AND SPACE SAS",
-            "country": "FR",
-            "sub": "2 joint EDF projects",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AIRBUS CYBERSECURITY SAS",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "AIT AUSTRIAN INSTITUTE OF TECHNOLOGY GMBH",
-            "country": "AT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ANOZRWAY",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "APPROACH BELGIUM SA",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BLOOM",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CYBERNETICA AS",
-            "country": "EE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CYEX KORLATOLT FELELOSSEGU TARSASAG",
-            "country": "HU",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -57993,18 +57925,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 789279205",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=789279205"
           },
           {
-            "title": "EU Funding & Tenders portal · EUCINF",
+            "title": "EU Funding & Tenders portal · 101121418",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121418/EDF"
           }
         ]
       },
-      "card_hash": "fbba6137a12c1495"
+      "card_hash": "5b87be5a7ac22305"
     },
     "synergie-cad-group": {
       "developments": [
