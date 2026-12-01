@@ -82826,8 +82826,29 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Tomahawk GCS",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Tomahawk GCS",
+              "Tomahawk GCS",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -83127,7 +83148,7 @@
           }
         ]
       },
-      "card_hash": "b107ba45ea91e40f"
+      "card_hash": "9323633c12d0a406"
     },
     "gm-defense": {
       "developments": [],
