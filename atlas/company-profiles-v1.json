@@ -45451,8 +45451,109 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Fourniture de pièces moteur, transmission, périphériques pour véhicules militaires terrestre, navals et industriels",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Re-fabrication de pièces obsolètes via plusieurs méthodes",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Reverse engineering",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Kits complets pour la maintenance préventive, corrective et l'amélioration du Maintien en Condition Opérationnelle (MCO)",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Gestion de l’obsolescence",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Support Logistique",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Prototypage rapide",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Optimisation des performances et prolongation de la durée de vie des équipements via des améliorations techniques ciblées",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Importation / Exportation sans contraintes – Licences d’exportation militaires multiples délivrées par la DGA",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Fourniture de pièces moteur, transmission, périphériques pour véhicules militaires terrestre, navals et industriels",
+              "Fourniture de pièces moteur, transmission, périphériques pour véhicules militaires terrestre, navals et industriels:",
+              "grey"
+            ],
+            [
+              "Re-fabrication de pièces obsolètes via plusieurs méthodes",
+              "Re-fabrication de pièces obsolètes via plusieurs méthodes: Usinage CNC, fabrication mécano-soudée, impression 3D, moulage ou fonderie selon ",
+              "grey"
+            ],
+            [
+              "Reverse engineering",
+              "Reverse engineering selon votre échantillon ou échantillon que source LGE-MILIPARTS et selon le cahier des charges du client",
+              "grey"
+            ],
+            [
+              "Kits complets pour la maintenance préventive, corrective et l'amélioration du Maintien en Condition Opérationnelle (MCO)",
+              "Kits complets pour la maintenance préventive, corrective et l'amélioration du Maintien en Condition Opérationnelle (MCO): Conception de kits",
+              "grey"
+            ],
+            [
+              "Gestion de l’obsolescence",
+              "Gestion de l’obsolescence",
+              "grey"
+            ],
+            [
+              "Support Logistique",
+              "Support Logistique",
+              "grey"
+            ],
+            [
+              "Prototypage rapide",
+              "Prototypage rapide, création de notice d’installation/utilisation, amélioration continue possible, etc.",
+              "grey"
+            ],
+            [
+              "Optimisation des performances et prolongation de la durée de vie des équipements via des améliorations techniques ciblées",
+              "Optimisation des performances et prolongation de la durée de vie des équipements via des améliorations techniques ciblées: Amélioration cibl",
+              "grey"
+            ],
+            [
+              "Importation / Exportation sans contraintes – Licences d’exportation militaires multiples délivrées par la DGA",
+              "Importation / Exportation sans contraintes – Licences d’exportation militaires multiples délivrées par la DGA",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -45531,7 +45632,79 @@
           "Brest",
           "Registered office"
         ]
-      ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LGE MILIPARTS is a French company registered in 2023, with its seat in Brest. EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/Brest (25 Jul 2024). EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/Brest (25 Jul 2024).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "2",
+            "label": "contract awards on record",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2023",
+            "Registered",
+            null
+          ],
+          [
+            "Brest, France",
+            "Headquarters",
+            null
+          ],
+          [
+            "SIREN 949460406",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · MARINE/DCSSF/DSSF/Brest",
+            "sub": "TED notice 445921-2024",
+            "status": "Contract award",
+            "date": "25 Jul 2024",
+            "iso": "2024-07-25",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract award · MARINE/DCSSF/DSSF/Brest",
+            "sub": "TED notice 448266-2024",
+            "status": "Contract award",
+            "date": "25 Jul 2024",
+            "iso": "2024-07-25",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Company register · SIREN 949460406",
+            "url": "https://recherche-entreprises.api.gouv.fr/search?q=949460406"
+          },
+          {
+            "title": "TED notice 445921-2024",
+            "url": "https://ted.europa.eu/en/notice/-/detail/445921-2024"
+          },
+          {
+            "title": "TED notice 448266-2024",
+            "url": "https://ted.europa.eu/en/notice/-/detail/448266-2024"
+          }
+        ]
+      },
+      "card_hash": "b175bf2dcac68a16"
     },
     "lisi-aerospace-additive-manufacturing": {
       "developments": [
@@ -132697,8 +132870,59 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Diversionary Devices",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Colored smoke",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Screening smoke Multi Use (MU)",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Signal Cartridges and Illuminating",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Diversionary Devices",
+              "Diversionary Devices",
+              "grey"
+            ],
+            [
+              "Colored smoke",
+              "Colored smoke",
+              "grey"
+            ],
+            [
+              "Screening smoke Multi Use (MU)",
+              "Screening smoke Multi Use (MU)",
+              "grey"
+            ],
+            [
+              "Signal Cartridges and Illuminating",
+              "Signal Cartridges and Illuminating",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -132811,7 +133035,7 @@
           }
         ]
       },
-      "card_hash": "b3b2e631871ff241"
+      "card_hash": "d38a1ac0ff0fc02a"
     },
     "odense-maritime-technology-a-s": {
       "developments": [
