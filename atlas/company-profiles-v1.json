@@ -80909,8 +80909,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Kamizelki kuloodporne i nośniki płyt",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Kamizelki kuloodporne i nośniki płyt",
+              "Kamizelki kuloodporne i nośniki płyt o wysokiej ochronie i komforcie dla wojska i służb.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -81011,6 +81032,7 @@
         ],
         "network": [],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · KRS 0000456864",
@@ -81022,7 +81044,7 @@
           }
         ]
       },
-      "card_hash": "7cd0adae5605f569"
+      "card_hash": "b5f937f570d4fa3d"
     },
     "lockheed-martin-corporation": {
       "developments": [],
@@ -136789,8 +136811,129 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "IaaS - Public Cloud",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Private Cloud",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Business Continuity & Disaster Recovery",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Cloud Backup",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Cloud Storage",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Hybrid Cloud Storage",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Cloud Native Professional Service",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Cloud Native Managed Service",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "DevSecOps",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Cloud Native Kubernetes Training",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SOC as a Service H24",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "IaaS - Public Cloud",
+              "IaaS - Public Cloud",
+              "grey"
+            ],
+            [
+              "Private Cloud",
+              "Private Cloud",
+              "grey"
+            ],
+            [
+              "Business Continuity & Disaster Recovery",
+              "Business Continuity & Disaster Recovery",
+              "grey"
+            ],
+            [
+              "Cloud Backup",
+              "Cloud Backup",
+              "grey"
+            ],
+            [
+              "Cloud Storage",
+              "Cloud Storage",
+              "grey"
+            ],
+            [
+              "Hybrid Cloud Storage",
+              "Hybrid Cloud Storage",
+              "grey"
+            ],
+            [
+              "Cloud Native Professional Service",
+              "Cloud Native Professional Service",
+              "grey"
+            ],
+            [
+              "Cloud Native Managed Service",
+              "Cloud Native Managed Service",
+              "grey"
+            ],
+            [
+              "DevSecOps",
+              "DevSecOps",
+              "grey"
+            ],
+            [
+              "Cloud Native Kubernetes Training",
+              "Cloud Native Kubernetes Training",
+              "grey"
+            ],
+            [
+              "SOC as a Service H24",
+              "SOC as a Service H24",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -136906,7 +137049,7 @@
           }
         ]
       },
-      "card_hash": "f8e349ea6c2e45a3"
+      "card_hash": "e81706094db10c8d"
     },
     "exodus-advanced-communications-corp": {
       "developments": [],
