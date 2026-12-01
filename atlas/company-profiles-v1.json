@@ -44000,7 +44000,7 @@
               3,
               5
             ],
-            "sub": "Group entity · in LATACC, in iMUGS2",
+            "sub": "Group entity · in iMUGS2, in LATACC",
             "status": "verified"
           },
           {
@@ -44095,6 +44095,30 @@
               2,
               5
             ]
+          },
+          {
+            "type": "customer",
+            "name": "Francia",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Il contratto di Fase 1, assegnato nel 2024 ad un consorzio composto da KNDS France e Arquus",
+            "src": [
+              7
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Belgio",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Il contratto di Fase 1, assegnato nel 2024 ad un consorzio composto da KNDS France e Arquus",
+            "src": [
+              7
+            ]
           }
         ],
         "products": [
@@ -44102,9 +44126,10 @@
             "name": "ARX30",
             "role": "makes",
             "status": "verified",
-            "quote": "The vehicle carries KNDS France’s ARX30 remote-controlled weapon station.",
+            "quote": "KNDS France’s ARX30 remote-controlled turret",
             "src": [
-              7
+              8,
+              9
             ]
           },
           {
@@ -44113,8 +44138,24 @@
             "status": "candidate",
             "quote": "The prototype is equipped with KNDS France’s ARX30 Remote Controlled Weapon System and its 30 mm cannon, chambered for 30×113 mm ammunition.",
             "src": [
-              8
+              10
             ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2024-01-01",
+            "kind": "Customer",
+            "title": "Customer: Francia",
+            "line": "Il contratto di Fase 1, assegnato nel 2024 ad un consorzio composto da KNDS France e Arquus",
+            "src": 7
+          },
+          {
+            "iso": "2024-01-01",
+            "kind": "Customer",
+            "title": "Customer: Belgio",
+            "line": "Il contratto di Fase 1, assegnato nel 2024 ad un consorzio composto da KNDS France e Arquus",
+            "src": 7
           }
         ],
         "sources": [
@@ -44143,6 +44184,14 @@
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121409/EDF"
           },
           {
+            "title": "aresdifesa.it",
+            "url": "https://aresdifesa.it/completata-da-occar-la-fase-di-preprogettazione-del-vbae-per-francia-e-belgio/"
+          },
+          {
+            "title": "timesofdefence.com.tr",
+            "url": "https://www.timesofdefence.com.tr/knds-deutschland-unveils-fennek-air-counter-uas-prototype-at-neds-2026-in-rotterdam/"
+          },
+          {
             "title": "defenseandtech.com",
             "url": "https://defenseandtech.com/knds-fennek-air-counter-drone-prototype/"
           },
@@ -44152,7 +44201,7 @@
           }
         ]
       },
-      "card_hash": "91977035baea9fd8"
+      "card_hash": "7eccc1a86fcb96dc"
     },
     "knds-france-robotics": {
       "developments": [
@@ -64513,7 +64562,7 @@
       "developments": [
         {
           "date": "16 Dec 2024",
-          "title": "ECOSYSTEM — European COmon SupplY chain for Sovereign T2SL and infrarEd Modules.",
+          "title": "European Defence Fund project 101167777",
           "tags": [
             "EDF"
           ],
@@ -64533,8 +64582,8 @@
         ]
       ],
       "about": {
-        "workspace": "Comptek Solutions Oy is a Finnish company registered in 2017, with its seat in Turku. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €1.2M.",
-        "overview": "Comptek Solutions Oy is a Finnish company registered in 2017, with its seat in Turku. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €1.2M."
+        "workspace": "Comptek Solutions Oy is a Finnish company registered in 2017, with its seat in Turku. It takes part in 1 European Defence Fund project (2024).",
+        "overview": "Comptek Solutions Oy is a Finnish company registered in 2017, with its seat in Turku. It takes part in 1 European Defence Fund project (2024)."
       },
       "facts": {
         "workspace": [
@@ -64579,31 +64628,92 @@
       "programmes": {
         "workspace": [
           {
-            "title": "ECOSYSTEM — European COmon SupplY chain for Sovereign T2SL and infrarEd Modules.",
-            "sub": "Participant · EU funding €1.2M of €20.0M · 15 partners · 2024–2027",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167777",
+            "sub": "EU defence research and development · call EDF-2023-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "16 Dec 2024",
-            "desc": "EDF EDF-2023-RA-SENS-OPTD",
+            "desc": "Call EDF-2023-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167777/EDF"
           }
         ],
         "overview": [
           {
-            "title": "ECOSYSTEM — European COmon SupplY chain for Sovereign T2SL and infrarEd Modules.",
-            "sub": "Participant · EU funding €1.2M of €20.0M · 15 partners · 2024–2027",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167777",
+            "sub": "EU defence research and development · call EDF-2023-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "16 Dec 2024",
-            "desc": "EDF EDF-2023-RA-SENS-OPTD",
+            "desc": "Call EDF-2023-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167777/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Kontrox",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Kontrox LASE 16",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Karat",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Kontrox LASE 16 R&D Platform",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Kontrox LASE 16 Industrial",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Kontrox",
+              "Comptek Solutions drives semiconductor innovation with industry-leading passivation technology powered by our proprietary nanosurface engine",
+              "grey"
+            ],
+            [
+              "Kontrox LASE 16",
+              "To streamline the integration of advanced passivation technology into laser manufacturers' production lines, Comptek has launched the turnke",
+              "grey"
+            ],
+            [
+              "Karat",
+              "Drawing on our expertise in passivation and surface diagnostics, Comptek Solutions has developed Karat — a versatile micro‑spectroscopy plat",
+              "grey"
+            ],
+            [
+              "Kontrox LASE 16 R&D Platform",
+              "The Kontrox LASE 16 R&D Platform is a versatile process reactor that optimizes passivation processes for a wide range of applications, from ",
+              "grey"
+            ],
+            [
+              "Kontrox LASE 16 Industrial",
+              "The fully automated Kontrox LASE 16 Industrial is our flagship commercial solution for high-volume edge-emitting laser facet passivation.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -64661,41 +64771,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Comptek Solutions Oy is a Finnish company registered in 2017, with its seat in Turku. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €1.2M.",
+        "lead": "Comptek Solutions Oy is a Finnish company registered in 2017, with its seat in Turku. It takes part in 1 European Defence Fund project (2024).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€1.2M",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "14",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2017",
@@ -64715,12 +64796,12 @@
         ],
         "activity": [
           {
-            "title": "ECOSYSTEM — European COmon SupplY chain for Sovereign T2SL and infrarEd Modules.",
-            "sub": "Participant · EU funding €1.2M of €20.0M · 15 partners · 2024–2027",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167777",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "16 Dec 2024",
             "iso": "2024-12-16",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -64728,87 +64809,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €1.2M",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AIM INFRAROT-MODULE GMBH",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "ENSEMBLE3 SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA",
-            "country": "PL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "EXOSENS ADVANCED IMAGING BELGIUM",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FORSCHUNGSVERBUND BERLIN EV",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "III-V LAB",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "LYNRED",
-            "country": "FR",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -64816,18 +64817,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · Y-tunnus 2815285-8",
             "url": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2815285-8"
           },
           {
-            "title": "EU Funding & Tenders portal · ECOSYSTEM",
+            "title": "EU Funding & Tenders portal · 101167777",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167777/EDF"
           }
         ]
       },
-      "card_hash": "cc46e98f28886bcc"
+      "card_hash": "2c7133c420459631"
     },
     "conlog-oy": {
       "developments": [],
@@ -108447,7 +108449,7 @@
       "developments": [
         {
           "date": "13 Oct 2026",
-          "title": "SWORD — Stand-off Anti-Submarine Warfare Operations by Remote Deployment",
+          "title": "European Defence Fund project 101300787",
           "tags": [
             "EDF"
           ],
@@ -108456,7 +108458,7 @@
         },
         {
           "date": "28 Nov 2025",
-          "title": "NEREUS — Naval systEm of systems and integRatEd sUrvivability of future EU platformS",
+          "title": "European Defence Fund project 101224749",
           "tags": [
             "EDF"
           ],
@@ -108465,7 +108467,7 @@
         },
         {
           "date": "29 Oct 2025",
-          "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
+          "title": "European Defence Fund project 101223924",
           "tags": [
             "EDF"
           ],
@@ -108474,7 +108476,7 @@
         },
         {
           "date": "10 Dec 2024",
-          "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
+          "title": "European Defence Fund project 101168134",
           "tags": [
             "EDF"
           ],
@@ -108483,7 +108485,7 @@
         },
         {
           "date": "18 Nov 2024",
-          "title": "EequalMCM — European Extended Mine Countermeasures (E=MCM)",
+          "title": "European Defence Fund project 101167894",
           "tags": [
             "EDF"
           ],
@@ -108492,7 +108494,7 @@
         },
         {
           "date": "04 Dec 2023",
-          "title": "SCUALE — Sustainable Components for Underwater Acoustics using Lead-free materials in Europe",
+          "title": "European Defence Fund project 101121213",
           "tags": [
             "EDF"
           ],
@@ -108508,12 +108510,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L3 · verified · European Defence Fund projects"
+          "Defence participation L1 · supported · named military products"
         ]
       ],
       "about": {
-        "workspace": "TKMS ATLAS ELEKTRONIK GmbH is a German company registered in 2005, with its seat in Bremen. It takes part in 7 European Defence Fund projects (2022–2026). Of these, coordinates 1, 5 ongoing, EU funding to the company €13.1M.",
-        "overview": "TKMS ATLAS ELEKTRONIK GmbH is a German company registered in 2005, with its seat in Bremen. It takes part in 7 European Defence Fund projects (2022–2026). Of these, coordinates 1, 5 ongoing, EU funding to the company €13.1M."
+        "workspace": "TKMS ATLAS ELEKTRONIK GmbH is a German company registered in 2005, with its seat in Bremen. It takes part in 7 European Defence Fund projects (2022–2026). Its website presents military products including HDW Class 212CD.",
+        "overview": "TKMS ATLAS ELEKTRONIK GmbH is a German company registered in 2005, with its seat in Bremen. It takes part in 7 European Defence Fund projects (2022–2026). Its website presents military products including HDW Class 212CD."
       },
       "facts": {
         "workspace": [
@@ -108546,7 +108548,7 @@
         ]
       },
       "attributes": [
-        "Defence L3"
+        "Defence L1"
       ],
       "taxonomy": {
         "domains": [],
@@ -108558,121 +108560,142 @@
       "programmes": {
         "workspace": [
           {
-            "title": "EequalMCM — European Extended Mine Countermeasures (E=MCM)",
-            "sub": "Participant · EU funding €3.8M of €45.0M · 22 partners · 2024–2027",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "18 Nov 2024",
-            "desc": "EDF EDF-2023-DA-UWW-MCMC",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167894/EDF"
-          },
-          {
-            "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
-            "sub": "Participant · EU funding €2.4M of €44.4M · 36 partners · 2024–2028",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "10 Dec 2024",
-            "desc": "EDF EDF-2023-DA-UWW-ASW",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
-          },
-          {
-            "title": "SCUALE — Sustainable Components for Underwater Acoustics using Lead-free materials in Europe",
-            "sub": "Participant · EU funding €1.2M of €19.3M · 17 partners · 2023–2026",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "04 Dec 2023",
-            "desc": "EDF EDF-2022-RA-ENERENV-CUW",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121213/EDF"
-          },
-          {
-            "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
-            "sub": "Participant · EU funding €1.2M of €23.2M · 24 partners · 2025–2028",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "29 Oct 2025",
-            "desc": "EDF EDF-2024-RA-UWW-SACOM-STEP",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223924/EDF"
-          },
-          {
-            "title": "NEREUS — Naval systEm of systems and integRatEd sUrvivability of future EU platformS",
-            "sub": "Partner · EU funding €716K of €45.0M · 36 partners · 2025–2029",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "28 Nov 2025",
-            "desc": "EDF EDF-2024-DA-NAVAL-FNP",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224749/EDF"
-          },
-          {
-            "title": "SWORD — Stand-off Anti-Submarine Warfare Operations by Remote Deployment",
-            "sub": "Coordinator · EU funding €3.6M of €19.9M · 15 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101300787",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "13 Oct 2026",
-            "desc": "EDF EDF-2025-RA-UWW-SOASW",
+            "desc": "Call EDF-2025-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101300787/EDF"
           },
           {
-            "title": "dTHOR — Digital Ship Structural Health Monitoring",
-            "sub": "Partner · EU funding €103K of €14.5M · 37 partners · 2022–2025",
-            "status": "Grant · Ended",
+            "title": "European Defence Fund project 101224749",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "28 Nov 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224749/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101223924",
+            "sub": "EU defence research and development · call EDF-2024-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "29 Oct 2025",
+            "desc": "Call EDF-2024-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223924/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101168134",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "10 Dec 2024",
+            "desc": "Call EDF-2023-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101167894",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "18 Nov 2024",
+            "desc": "Call EDF-2023-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167894/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121213",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "04 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121213/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103257",
+            "sub": "EU defence research and development · call EDF-2021-NAVAL-R-2",
+            "status": "Grant",
             "icon": "coins",
             "date": "07 Dec 2022",
-            "desc": "EDF EDF-2021-NAVAL-R-SSHM-2",
+            "desc": "Call EDF-2021-NAVAL-R-2",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103257/EDF"
           }
         ],
         "overview": [
           {
-            "title": "EequalMCM — European Extended Mine Countermeasures (E=MCM)",
-            "sub": "Participant · EU funding €3.8M of €45.0M · 22 partners · 2024–2027",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101300787",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
             "icon": "coins",
-            "date": "18 Nov 2024",
-            "desc": "EDF EDF-2023-DA-UWW-MCMC",
+            "date": "13 Oct 2026",
+            "desc": "Call EDF-2025-RA",
             "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167894/EDF"
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101300787/EDF"
           },
           {
-            "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
-            "sub": "Participant · EU funding €2.4M of €44.4M · 36 partners · 2024–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224749",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
             "icon": "coins",
-            "date": "10 Dec 2024",
-            "desc": "EDF EDF-2023-DA-UWW-ASW",
+            "date": "28 Nov 2025",
+            "desc": "Call EDF-2024-DA",
             "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224749/EDF"
           },
           {
-            "title": "SCUALE — Sustainable Components for Underwater Acoustics using Lead-free materials in Europe",
-            "sub": "Participant · EU funding €1.2M of €19.3M · 17 partners · 2023–2026",
-            "status": "Grant · Ongoing",
-            "icon": "coins",
-            "date": "04 Dec 2023",
-            "desc": "EDF EDF-2022-RA-ENERENV-CUW",
-            "color": "orange",
-            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121213/EDF"
-          },
-          {
-            "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
-            "sub": "Participant · EU funding €1.2M of €23.2M · 24 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101223924",
+            "sub": "EU defence research and development · call EDF-2024-RA",
+            "status": "Grant",
             "icon": "coins",
             "date": "29 Oct 2025",
-            "desc": "EDF EDF-2024-RA-UWW-SACOM-STEP",
+            "desc": "Call EDF-2024-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223924/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101168134",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "10 Dec 2024",
+            "desc": "Call EDF-2023-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "HDW Class 212CD",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "HDW Class 212CD",
+              "Developed jointly by Germany and Norway, the HDW Class 212CD (Common Design) submarine is a milestone in non-nuclear submarine technology.",
+              "green"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -108762,6 +108785,14 @@
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103257/EDF"
         },
         {
+          "claim": "HDW Class 212CD: “Developed jointly by Germany and Norway, the HDW Class 212CD (Common Design) submarine is a milestone in non-nuclear submarine technology.”",
+          "sources": 1,
+          "date": "25 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.tkmsgroup.com/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "25 Nov 2026",
@@ -108778,65 +108809,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "TKMS ATLAS ELEKTRONIK GmbH is a German company registered in 2005, with its seat in Bremen. It takes part in 7 European Defence Fund projects (2022–2026). Of these, coordinates 1, 5 ongoing, EU funding to the company €13.1M.",
+        "lead": "TKMS ATLAS ELEKTRONIK GmbH is a German company registered in 2005, with its seat in Bremen. It takes part in 7 European Defence Fund projects (2022–2026). Its website presents military products including HDW Class 212CD.",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€13.1M",
-            "label": "EU defence funding to the company",
-            "src": [
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ]
-          },
-          {
-            "value": "7",
-            "label": "European Defence Fund projects",
-            "src": [
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ]
-          },
-          {
-            "value": "5",
-            "label": "ongoing now",
-            "src": [
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ]
-          },
-          {
-            "value": "1",
-            "label": "projects it coordinates",
-            "src": [
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2005",
@@ -108856,188 +108834,91 @@
         ],
         "activity": [
           {
-            "title": "EequalMCM — European Extended Mine Countermeasures (E=MCM)",
-            "sub": "Participant · EU funding €3.8M of €45.0M · 22 partners · 2024–2027",
-            "status": "Grant · Ongoing",
-            "date": "18 Nov 2024",
-            "iso": "2024-11-18",
-            "ongoing": true,
-            "src": 6
-          },
-          {
-            "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
-            "sub": "Participant · EU funding €2.4M of €44.4M · 36 partners · 2024–2028",
-            "status": "Grant · Ongoing",
-            "date": "10 Dec 2024",
-            "iso": "2024-12-10",
-            "ongoing": true,
-            "src": 5
-          },
-          {
-            "title": "SCUALE — Sustainable Components for Underwater Acoustics using Lead-free materials in Europe",
-            "sub": "Participant · EU funding €1.2M of €19.3M · 17 partners · 2023–2026",
-            "status": "Grant · Ongoing",
-            "date": "04 Dec 2023",
-            "iso": "2023-12-04",
-            "ongoing": true,
-            "src": 7
-          },
-          {
-            "title": "ASTERION — Adaptive and Secure Technology-Enabling Reliable and Integrated Opto-acoustic underwater Networking",
-            "sub": "Participant · EU funding €1.2M of €23.2M · 24 partners · 2025–2028",
-            "status": "Grant · Ongoing",
-            "date": "29 Oct 2025",
-            "iso": "2025-10-29",
-            "ongoing": true,
-            "src": 4
-          },
-          {
-            "title": "NEREUS — Naval systEm of systems and integRatEd sUrvivability of future EU platformS",
-            "sub": "Partner · EU funding €716K of €45.0M · 36 partners · 2025–2029",
-            "status": "Grant · Ongoing",
-            "date": "28 Nov 2025",
-            "iso": "2025-11-28",
-            "ongoing": true,
-            "src": 3
-          },
-          {
-            "title": "SWORD — Stand-off Anti-Submarine Warfare Operations by Remote Deployment",
-            "sub": "Coordinator · EU funding €3.6M of €19.9M · 15 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
-            "date": "13 Oct 2026",
-            "iso": "2026-10-13",
-            "ongoing": false,
-            "src": 2
-          },
-          {
-            "title": "dTHOR — Digital Ship Structural Health Monitoring",
-            "sub": "Partner · EU funding €103K of €14.5M · 37 partners · 2022–2025",
-            "status": "Grant · Ended",
+            "title": "European Defence Fund project 101103257",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "07 Dec 2022",
             "iso": "2022-12-07",
             "ongoing": false,
             "src": 8
+          },
+          {
+            "title": "European Defence Fund project 101121213",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "04 Dec 2023",
+            "iso": "2023-12-04",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "European Defence Fund project 101167894",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "18 Nov 2024",
+            "iso": "2024-11-18",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "European Defence Fund project 101168134",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "10 Dec 2024",
+            "iso": "2024-12-10",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "European Defence Fund project 101223924",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "29 Oct 2025",
+            "iso": "2025-10-29",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "European Defence Fund project 101224749",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "28 Nov 2025",
+            "iso": "2025-11-28",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "European Defence Fund project 101300787",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "13 Oct 2026",
+            "iso": "2026-10-13",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "7 grants · €13.1M",
+            "sub": "7 grants",
             "status": "verified",
             "src": [
               2
             ]
-          },
+          }
+        ],
+        "products": [
           {
-            "type": "group",
-            "name": "Tkms Gmbh",
-            "country": "DE",
+            "name": "HDW Class 212CD",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Developed jointly by Germany and Norway, the HDW Class 212CD (Common Design) submarine is a milestone in non-nuclear submarine technology.",
             "src": [
-              3,
-              8
-            ],
-            "sub": "Group entity · in NEREUS, in dTHOR",
-            "status": "verified"
-          },
-          {
-            "type": "research",
-            "name": "NEDERLANDSE ORGANISATIE VOOR TOEGEPAST NATUURWETENSCHAPPELIJK ONDERZOEK TNO",
-            "country": "NL",
-            "sub": "6 joint EDF projects",
-            "status": "verified",
-            "src": [
-              2,
-              3,
-              4
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "NAVAL GROUP",
-            "country": "FR",
-            "sub": "5 joint EDF projects",
-            "status": "verified",
-            "src": [
-              3,
-              4,
-              5
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "SAAB KOCKUMS AKTIEBOLAG",
-            "country": "SE",
-            "sub": "5 joint EDF projects",
-            "status": "verified",
-            "src": [
-              3,
-              4,
-              5
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "THALES DMS FRANCE SAS",
-            "country": "FR",
-            "sub": "5 joint EDF projects",
-            "status": "verified",
-            "src": [
-              2,
-              4,
-              5
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "KONGSBERG DISCOVERY AS",
-            "country": "NO",
-            "sub": "4 joint EDF projects",
-            "status": "verified",
-            "src": [
-              3,
-              4,
-              5
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "NAVANTIA SA",
-            "country": "ES",
-            "sub": "4 joint EDF projects",
-            "status": "verified",
-            "src": [
-              3,
-              5,
-              6
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DOTOCEAN",
-            "country": "BE",
-            "sub": "3 joint EDF projects",
-            "status": "verified",
-            "src": [
-              3,
-              4,
-              6
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "FINCANTIERI SPA",
-            "country": "IT",
-            "sub": "3 joint EDF projects",
-            "status": "verified",
-            "src": [
-              3,
-              4,
-              5
+              9
             ]
           }
         ],
-        "products": [],
         "news": [],
         "sources": [
           {
@@ -109045,36 +108926,40 @@
             "url": "https://api.gleif.org/api/v1/lei-records/529900W080ZUNJJI6P76"
           },
           {
-            "title": "EU Funding & Tenders portal · SWORD",
+            "title": "EU Funding & Tenders portal · 101300787",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101300787/EDF"
           },
           {
-            "title": "EU Funding & Tenders portal · NEREUS",
+            "title": "EU Funding & Tenders portal · 101224749",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224749/EDF"
           },
           {
-            "title": "EU Funding & Tenders portal · ASTERION",
+            "title": "EU Funding & Tenders portal · 101223924",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223924/EDF"
           },
           {
-            "title": "EU Funding & Tenders portal · SEACURE",
+            "title": "EU Funding & Tenders portal · 101168134",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
           },
           {
-            "title": "EU Funding & Tenders portal · EequalMCM",
+            "title": "EU Funding & Tenders portal · 101167894",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167894/EDF"
           },
           {
-            "title": "EU Funding & Tenders portal · SCUALE",
+            "title": "EU Funding & Tenders portal · 101121213",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121213/EDF"
           },
           {
-            "title": "EU Funding & Tenders portal · dTHOR",
+            "title": "EU Funding & Tenders portal · 101103257",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103257/EDF"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.tkmsgroup.com/"
           }
         ]
       },
-      "card_hash": "2edca7f28c0605c4"
+      "card_hash": "e942b91be0d7672d"
     },
     "aim-infrarot-module-gmbh": {
       "developments": [
@@ -125343,9 +125228,10 @@
           {
             "name": "MEKO A-200 DEU",
             "role": "makes",
-            "status": "candidate",
-            "quote": "l’Allemagne porte à huit le nombre de frégates MEKO A-200 DEU commandées à son chantier national",
+            "status": "verified",
+            "quote": "TKMS adapted its MEKO A-200 DEU design to meet the German Navy’s requirements for the F128.",
             "src": [
+              11,
               4
             ]
           },
@@ -125393,8 +125279,8 @@
             "url": "https://www.forum-militaire.fr/apres-le-fiasco-des-fregates-f126-lallemagne-investit-finalement-116-milliards-deuros-dans-un-projet-plus-realiste-pour-huit-meko-a-200-deu/"
           },
           {
-            "title": "navalnews.com",
-            "url": "https://www.navalnews.com/naval-news/2026/11/tkms-and-baainbw-sign-contract-for-four-additional-meko-a-200-deu-frigates/"
+            "title": "zonearmee.com",
+            "url": "https://www.zonearmee.com/allemagne-signature-du-contrat-pour-8-fragates-meko-a-200-deu-antisubmarines/"
           },
           {
             "title": "canadiandefencereview.com",
@@ -125415,10 +125301,14 @@
           {
             "title": "rumaniamilitary.ro",
             "url": "https://www.rumaniamilitary.ro/submarine-noi-pentru-argentina"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/canadas-osi-maritime-systems-says-it-will-supply-bridge-systems-for-the-german-navys-first-four-f128-frigates/"
           }
         ]
       },
-      "card_hash": "87bca71398557a62"
+      "card_hash": "efe9b44251426433"
     },
     "bluehalo-llc": {
       "developments": [
