@@ -65908,7 +65908,7 @@
       "developments": [
         {
           "date": "12 Dec 2025",
-          "title": "AI-WASP — Artificial Intelligence Warfare Adaptive Swarm Platform",
+          "title": "European Defence Fund project 101224193",
           "tags": [
             "EDF"
           ],
@@ -65928,8 +65928,8 @@
         ]
       ],
       "about": {
-        "workspace": "Kradient Intelligence Oy is a Finnish company registered in 2016, with its seat in Turku. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €247K.",
-        "overview": "Kradient Intelligence Oy is a Finnish company registered in 2016, with its seat in Turku. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €247K."
+        "workspace": "Kradient Intelligence Oy is a Finnish company registered in 2016, with its seat in Turku. It takes part in 1 European Defence Fund project (2025).",
+        "overview": "Kradient Intelligence Oy is a Finnish company registered in 2016, with its seat in Turku. It takes part in 1 European Defence Fund project (2025)."
       },
       "facts": {
         "workspace": [
@@ -65974,31 +65974,82 @@
       "programmes": {
         "workspace": [
           {
-            "title": "AI-WASP — Artificial Intelligence Warfare Adaptive Swarm Platform",
-            "sub": "Partner · EU funding €247K of €44.9M · 19 partners · 2025–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224193",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "12 Dec 2025",
-            "desc": "EDF EDF-2024-DA-C4ISR-AIMA-STEP",
+            "desc": "Call EDF-2024-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
           }
         ],
         "overview": [
           {
-            "title": "AI-WASP — Artificial Intelligence Warfare Adaptive Swarm Platform",
-            "sub": "Partner · EU funding €247K of €44.9M · 19 partners · 2025–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224193",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "12 Dec 2025",
-            "desc": "EDF EDF-2024-DA-C4ISR-AIMA-STEP",
+            "desc": "Call EDF-2024-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "AFSA software",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Retrofit",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "AFSA software license",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Label inspection",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "AFSA software",
+              "Order a complete inspection system, use your existing cameras or develop your own applications with AFSA software.",
+              "grey"
+            ],
+            [
+              "Retrofit",
+              "Retrofit Add intelligence into existing cameras.",
+              "grey"
+            ],
+            [
+              "AFSA software license",
+              "AFSA software license Your team. Our technology. Build and manage inspection and monitoring applications with AFSA.",
+              "grey"
+            ],
+            [
+              "Label inspection",
+              "Label inspection for beverage and packaging lines. Verify label presence, position, print quality, and color at 2500+ units/minute",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -66056,41 +66107,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Kradient Intelligence Oy is a Finnish company registered in 2016, with its seat in Turku. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €247K.",
+        "lead": "Kradient Intelligence Oy is a Finnish company registered in 2016, with its seat in Turku. It takes part in 1 European Defence Fund project (2025).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€247K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "17",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2016",
@@ -66110,12 +66132,12 @@
         ],
         "activity": [
           {
-            "title": "AI-WASP — Artificial Intelligence Warfare Adaptive Swarm Platform",
-            "sub": "Partner · EU funding €247K of €44.9M · 19 partners · 2025–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224193",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "12 Dec 2025",
             "iso": "2025-12-12",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -66123,87 +66145,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €247K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AIRBUS DEFENCE AND SPACE GMBH",
-            "country": "DE",
-            "sub": "2 joint EDF projects",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "BALTIJOS PAZANGIU TECHNOLOGIJU INSTITUTAS",
-            "country": "LT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BITTIUM WIRELESS OY",
-            "country": "FI",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CYBERNETICA AS",
-            "country": "EE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ELETTRONICA SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "INDRA SISTEMAS SA",
-            "country": "ES",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ISD LYSEIS OLOKRIROMENON SYSTIMATONANONYMOS ETAIREIA",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "LEONARDO - SOCIETA PER AZIONI",
-            "country": "IT",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -66211,18 +66153,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · Y-tunnus 2795174-6",
             "url": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2795174-6"
           },
           {
-            "title": "EU Funding & Tenders portal · AI-WASP",
+            "title": "EU Funding & Tenders portal · 101224193",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
           }
         ]
       },
-      "card_hash": "ad10d13311c8808d"
+      "card_hash": "bba0edc66e9693a3"
     },
     "lingsoft-language-services-oy": {
       "developments": [
@@ -126032,12 +125975,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L4 · verified · relevant competence, no military sale on record"
+          "Defence participation L1 · supported · named military products"
         ]
       ],
       "about": {
-        "workspace": "EuroSpike GmbH is a German company registered in 2004, with its seat in Röthenbach An Der Pegnitz. EU procurement records (TED) list a contract award by National Company Romtehnica S.A. (09 Apr 2024).",
-        "overview": "EuroSpike GmbH is a German company registered in 2004, with its seat in Röthenbach An Der Pegnitz. EU procurement records (TED) list a contract award by National Company Romtehnica S.A. (09 Apr 2024)."
+        "workspace": "EuroSpike GmbH is a German company registered in 2004, with its seat in Röthenbach An Der Pegnitz. EU procurement records (TED) list a contract award by National Company Romtehnica S.A. (09 Apr 2024). Its website presents military products including Spike NLOS.",
+        "overview": "EuroSpike GmbH is a German company registered in 2004, with its seat in Röthenbach An Der Pegnitz. EU procurement records (TED) list a contract award by National Company Romtehnica S.A. (09 Apr 2024). Its website presents military products including Spike NLOS."
       },
       "facts": {
         "workspace": [
@@ -126070,7 +126013,7 @@
         ]
       },
       "attributes": [
-        "Defence L4"
+        "Defence L1"
       ],
       "taxonomy": {
         "domains": [],
@@ -126103,8 +126046,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Spike NLOS",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        },
+        {
+          "label": "MELLS",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Spike SR",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Spike NLOS",
+              "SPIKE NLOS, the largest member in the SPIKE Family of precision‑guided electrooptical missiles, is a multi‑purpose missile providing pinpoin",
+              "green"
+            ],
+            [
+              "MELLS",
+              "MELLS range: 4/5.5 km",
+              "grey"
+            ],
+            [
+              "Spike SR",
+              "Spike SR range: 2 km",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -126146,6 +126130,14 @@
           "href": "https://ted.europa.eu/en/notice/-/detail/207012-2024"
         },
         {
+          "claim": "Spike NLOS: “SPIKE NLOS, the largest member in the SPIKE Family of precision‑guided electrooptical missiles, is a multi‑purpose missile providing pinpoint precision, with an exceptional operating range of up to 32 km – and up to 50 km from rotary platforms – successfully engaging Non‑Line‑of‑Sight targets.”",
+          "sources": 1,
+          "date": "25 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://eurospike.com/system/spike-nlos/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "25 Nov 2026",
@@ -126162,7 +126154,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "EuroSpike GmbH is a German company registered in 2004, with its seat in Röthenbach An Der Pegnitz. EU procurement records (TED) list a contract award by National Company Romtehnica S.A. (09 Apr 2024).",
+        "lead": "EuroSpike GmbH is a German company registered in 2004, with its seat in Röthenbach An Der Pegnitz. EU procurement records (TED) list a contract award by National Company Romtehnica S.A. (09 Apr 2024). Its website presents military products including Spike NLOS.",
         "lead_src": [
           1
         ],
@@ -126204,7 +126196,17 @@
           }
         ],
         "network": [],
-        "products": [],
+        "products": [
+          {
+            "name": "Spike NLOS",
+            "role": "makes",
+            "status": "supported",
+            "quote": "SPIKE NLOS, the largest member in the SPIKE Family of precision‑guided electrooptical missiles, is a multi‑purpose missile providing pinpoint precision, with an exceptional operating range of up to 32",
+            "src": [
+              3
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -126214,10 +126216,14 @@
           {
             "title": "TED notice 207012-2024",
             "url": "https://ted.europa.eu/en/notice/-/detail/207012-2024"
+          },
+          {
+            "title": "Company website",
+            "url": "https://eurospike.com/system/spike-nlos/"
           }
         ]
       },
-      "card_hash": "52a30863f0e5db7d"
+      "card_hash": "a7c25bad23c01453"
     },
     "exide-technologies-gmbh": {
       "developments": [
