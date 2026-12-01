@@ -18327,7 +18327,7 @@
       "developments": [
         {
           "date": "12 Dec 2025",
-          "title": "EUROSWEEP — European Autonomous Heavy Minesweeping System",
+          "title": "European Defence Fund project 101223978",
           "tags": [
             "EDF"
           ],
@@ -18347,8 +18347,8 @@
         ]
       ],
       "about": {
-        "workspace": "CHANGENEERING AS is a Norwegian company registered in 2023, with its seat in Harstad. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €663K.",
-        "overview": "CHANGENEERING AS is a Norwegian company registered in 2023, with its seat in Harstad. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €663K."
+        "workspace": "CHANGENEERING AS is a Norwegian company registered in 2023, with its seat in Harstad. It takes part in 1 European Defence Fund project (2025).",
+        "overview": "CHANGENEERING AS is a Norwegian company registered in 2023, with its seat in Harstad. It takes part in 1 European Defence Fund project (2025)."
       },
       "facts": {
         "workspace": [
@@ -18393,31 +18393,92 @@
       "programmes": {
         "workspace": [
           {
-            "title": "EUROSWEEP — European Autonomous Heavy Minesweeping System",
-            "sub": "Participant · EU funding €663K of €28.5M · 18 partners · 2025–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101223978",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "12 Dec 2025",
-            "desc": "EDF EDF-2024-DA-UWW-AHMS",
+            "desc": "Call EDF-2024-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223978/EDF"
           }
         ],
         "overview": [
           {
-            "title": "EUROSWEEP — European Autonomous Heavy Minesweeping System",
-            "sub": "Participant · EU funding €663K of €28.5M · 18 partners · 2025–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101223978",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "12 Dec 2025",
-            "desc": "EDF EDF-2024-DA-UWW-AHMS",
+            "desc": "Call EDF-2024-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223978/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Hybrid electric energy systems",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Design, consulting and analysis of multi source hybrid electric systems",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Modern automation systems",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "PLC control systems",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Hybrid electric propulsion systems for ships",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Hybrid electric energy systems",
+              "Hybrid electric energy systems",
+              "grey"
+            ],
+            [
+              "Design, consulting and analysis of multi source hybrid electric systems",
+              "Novel design, consulting and analysis of multi source hybrid electric systems.",
+              "grey"
+            ],
+            [
+              "Modern automation systems",
+              "Design and delivery of modern automation systems.",
+              "grey"
+            ],
+            [
+              "PLC control systems",
+              "PLC control systems that seamlessly meld with your infrastructure, enabling effortless remote management.",
+              "grey"
+            ],
+            [
+              "Hybrid electric propulsion systems for ships",
+              "design of hybrid electric propulsion systems for ships",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -18475,41 +18536,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "CHANGENEERING AS is a Norwegian company registered in 2023, with its seat in Harstad. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €663K.",
+        "lead": "CHANGENEERING AS is a Norwegian company registered in 2023, with its seat in Harstad. It takes part in 1 European Defence Fund project (2025).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€663K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "17",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2023",
@@ -18529,12 +18561,12 @@
         ],
         "activity": [
           {
-            "title": "EUROSWEEP — European Autonomous Heavy Minesweeping System",
-            "sub": "Participant · EU funding €663K of €28.5M · 18 partners · 2025–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101223978",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "12 Dec 2025",
             "iso": "2025-12-12",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -18542,87 +18574,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €663K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ABEKING & RASMUSSEN SCHIFFS- UND YACHTWERFT SE",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "BALTIJOS PAZANGIU TECHNOLOGIJU INSTITUTAS",
-            "country": "LT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CYEX KORLATOLT FELELOSSEGU TARSASAG",
-            "country": "HU",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FORSVARETS FORSKNINGINSTITUTT",
-            "country": "NO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "H. HENRIKSEN AS",
-            "country": "NO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "KONGSBERG DISCOVERY AS",
-            "country": "NO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "marinom GmbH",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "MTG Marinetechnik GmbH",
-            "country": "DE",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -18630,18 +18582,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · Org.nr 931806467",
             "url": "https://data.brreg.no/enhetsregisteret/api/enheter/931806467"
           },
           {
-            "title": "EU Funding & Tenders portal · EUROSWEEP",
+            "title": "EU Funding & Tenders portal · 101223978",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101223978/EDF"
           }
         ]
       },
-      "card_hash": "aa1a31f7380c99ad"
+      "card_hash": "03ed80bc138d0fc8"
     },
     "chemring-nobel-as": {
       "developments": [
@@ -42007,7 +41960,7 @@
       "developments": [
         {
           "date": "03 Apr 2025",
-          "title": "VICTORIOUS — INNOVATIVE AI-ENHANCED, REMOTELY POWERED, INDIRECT FIRE OBSERVATION SYSTEM UTILIZING UNMANNED VEHICLES",
+          "title": "European Defence Fund project 101167898",
           "tags": [
             "EDF"
           ],
@@ -42027,8 +41980,8 @@
         ]
       ],
       "about": {
-        "workspace": "INFINITIVITY DESIGN LABS is a French company registered in 2018, with its seat in Laussonne. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €389K.",
-        "overview": "INFINITIVITY DESIGN LABS is a French company registered in 2018, with its seat in Laussonne. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €389K."
+        "workspace": "INFINITIVITY DESIGN LABS is a French company registered in 2018, with its seat in Laussonne. It takes part in 1 European Defence Fund project (2025).",
+        "overview": "INFINITIVITY DESIGN LABS is a French company registered in 2018, with its seat in Laussonne. It takes part in 1 European Defence Fund project (2025)."
       },
       "facts": {
         "workspace": [
@@ -42073,31 +42026,122 @@
       "programmes": {
         "workspace": [
           {
-            "title": "VICTORIOUS — INNOVATIVE AI-ENHANCED, REMOTELY POWERED, INDIRECT FIRE OBSERVATION SYSTEM UTILIZING UNMANNED VEHICLES",
-            "sub": "Participant · EU funding €389K of €4.0M · 12 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167898",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-DIS",
+            "status": "Grant",
             "icon": "coins",
             "date": "03 Apr 2025",
-            "desc": "EDF EDF-2023-LS-RA-DIS-NT",
+            "desc": "Call EDF-2023-LS-RA-DIS",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167898/EDF"
           }
         ],
         "overview": [
           {
-            "title": "VICTORIOUS — INNOVATIVE AI-ENHANCED, REMOTELY POWERED, INDIRECT FIRE OBSERVATION SYSTEM UTILIZING UNMANNED VEHICLES",
-            "sub": "Participant · EU funding €389K of €4.0M · 12 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167898",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-DIS",
+            "status": "Grant",
             "icon": "coins",
             "date": "03 Apr 2025",
-            "desc": "EDF EDF-2023-LS-RA-DIS-NT",
+            "desc": "Call EDF-2023-LS-RA-DIS",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167898/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Learning Management Systems Setup and Maintenance",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Gamification & e-learning interactive content",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Phygital Board Games for Behavioural Change",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Web Comics & Design News under the DesignZoneIO brand name",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "AI-Driven Soundscape Analysis for Citizen Science",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Kabuji: A Blockchain-powered narrative universe",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "BlueScope – Wireless Stethoscope & Patient Management",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Training: Playful Experience Design",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Learning Management Systems Setup and Maintenance",
+              "Learning Management Systems Setup and Maintenance digital transformation / E-learning / Learning Management Systems",
+              "grey"
+            ],
+            [
+              "Gamification & e-learning interactive content",
+              "Gamification & e-learning interactive content e-learning content / Gamification / Instructional design / LMS",
+              "grey"
+            ],
+            [
+              "Phygital Board Games for Behavioural Change",
+              "Phygital Board Games for Behavioural Change Board games / Game based learning / phygital / playful experience design",
+              "grey"
+            ],
+            [
+              "Web Comics & Design News under the DesignZoneIO brand name",
+              "Web Comics & Design News under the DesignZoneIO brand name Communication / Dissemination / Gamification / Social Media / Web Comics",
+              "grey"
+            ],
+            [
+              "AI-Driven Soundscape Analysis for Citizen Science",
+              "AI-Driven Soundscape Analysis for Citizen Science Augmented Reality / Game based learning / Geolocalization / Soundscapes",
+              "grey"
+            ],
+            [
+              "Kabuji: A Blockchain-powered narrative universe",
+              "Kabuji: A Blockchain-powered narrative universe Blockchain / Digital storytelling / Gamification / Narraverse / NFTs / Web3",
+              "grey"
+            ],
+            [
+              "BlueScope – Wireless Stethoscope & Patient Management",
+              "BlueScope – Wireless Stethoscope & Patient Management Health apps / Medical apps",
+              "grey"
+            ],
+            [
+              "Training: Playful Experience Design",
+              "Training: Playful Experience Design Gamification & Play / Instructional design / Training & Certification",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -42155,41 +42199,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "INFINITIVITY DESIGN LABS is a French company registered in 2018, with its seat in Laussonne. It takes part in 1 European Defence Fund project (2025). Of these, 1 ongoing, EU funding to the company €389K.",
+        "lead": "INFINITIVITY DESIGN LABS is a French company registered in 2018, with its seat in Laussonne. It takes part in 1 European Defence Fund project (2025).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€389K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "11",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2018",
@@ -42209,12 +42224,12 @@
         ],
         "activity": [
           {
-            "title": "VICTORIOUS — INNOVATIVE AI-ENHANCED, REMOTELY POWERED, INDIRECT FIRE OBSERVATION SYSTEM UTILIZING UNMANNED VEHICLES",
-            "sub": "Participant · EU funding €389K of €4.0M · 12 partners · 2025–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167898",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "03 Apr 2025",
             "iso": "2025-04-03",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -42222,87 +42237,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €389K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AKMON VIOMICHANIKI KAI EMPORIKI ANONYMI ETAIREIA",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "APPLIED INTELLIGENCE ANALYTICS LIMITED",
-            "country": "IE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DIDZHITAL LAYTS",
-            "country": "BG",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "HELLENIC INSTRUMENTS IKE",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "INESC TEC - INSTITUTO DE ENGENHARIADE SISTEMAS E COMPUTADORES, TECNOLOGIA E CIENCIA",
-            "country": "PT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "STAM SRL",
-            "country": "IT",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -42310,18 +42245,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 839082880",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=839082880"
           },
           {
-            "title": "EU Funding & Tenders portal · VICTORIOUS",
+            "title": "EU Funding & Tenders portal · 101167898",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167898/EDF"
           }
         ]
       },
-      "card_hash": "d354d237375ae38e"
+      "card_hash": "f5c2f588e4f69d13"
     },
     "ingespace": {
       "developments": [
@@ -49774,7 +49710,7 @@
       "developments": [
         {
           "date": "05 Aug 2026",
-          "title": "CoPaNA — Concatenated Parity codes on Neutral Atoms",
+          "title": "European Defence Fund project 101304930",
           "tags": [
             "EDF"
           ],
@@ -49794,8 +49730,8 @@
         ]
       ],
       "about": {
-        "workspace": "PASQAL is a French company registered in 2019, with its seat in Palaiseau. It takes part in 1 European Defence Fund project (2026). Of these, coordinates 1, EU funding to the company €2.3M.",
-        "overview": "PASQAL is a French company registered in 2019, with its seat in Palaiseau. It takes part in 1 European Defence Fund project (2026). Of these, coordinates 1, EU funding to the company €2.3M."
+        "workspace": "PASQAL is a French company registered in 2019, with its seat in Palaiseau. It takes part in 1 European Defence Fund project (2026).",
+        "overview": "PASQAL is a French company registered in 2019, with its seat in Palaiseau. It takes part in 1 European Defence Fund project (2026)."
       },
       "facts": {
         "workspace": [
@@ -49840,31 +49776,52 @@
       "programmes": {
         "workspace": [
           {
-            "title": "CoPaNA — Concatenated Parity codes on Neutral Atoms",
-            "sub": "Coordinator · EU funding €2.3M of €3.8M · 3 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101304930",
+            "sub": "EU defence research and development · call EDF-2025-LS-RA-DIS",
+            "status": "Grant",
             "icon": "coins",
             "date": "05 Aug 2026",
-            "desc": "EDF EDF-2025-LS-RA-DIS-NT",
+            "desc": "Call EDF-2025-LS-RA-DIS",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304930/EDF"
           }
         ],
         "overview": [
           {
-            "title": "CoPaNA — Concatenated Parity codes on Neutral Atoms",
-            "sub": "Coordinator · EU funding €2.3M of €3.8M · 3 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101304930",
+            "sub": "EU defence research and development · call EDF-2025-LS-RA-DIS",
+            "status": "Grant",
             "icon": "coins",
             "date": "05 Aug 2026",
-            "desc": "EDF EDF-2025-LS-RA-DIS-NT",
+            "desc": "Call EDF-2025-LS-RA-DIS",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304930/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Pasqal Cloud",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Pasqal Cloud",
+              "Pasqal Cloud is now open for everyone. Experiment and prototype freely on our emulators.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -49922,34 +49879,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "PASQAL is a French company registered in 2019, with its seat in Palaiseau. It takes part in 1 European Defence Fund project (2026). Of these, coordinates 1, EU funding to the company €2.3M.",
+        "lead": "PASQAL is a French company registered in 2019, with its seat in Palaiseau. It takes part in 1 European Defence Fund project (2026).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€2.3M",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "projects it coordinates",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2019",
@@ -49969,9 +49904,9 @@
         ],
         "activity": [
           {
-            "title": "CoPaNA — Concatenated Parity codes on Neutral Atoms",
-            "sub": "Coordinator · EU funding €2.3M of €3.8M · 3 partners · 2026–2029",
-            "status": "Grant · Forthcoming",
+            "title": "European Defence Fund project 101304930",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "05 Aug 2026",
             "iso": "2026-08-05",
             "ongoing": false,
@@ -49982,27 +49917,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €2.3M",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "PARITY QUANTUM COMPUTING GMBH",
-            "country": "AT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "THALES NEDERLAND BV",
-            "country": "NL",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -50010,18 +49925,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 849441522",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=849441522"
           },
           {
-            "title": "EU Funding & Tenders portal · CoPaNA",
+            "title": "EU Funding & Tenders portal · 101304930",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304930/EDF"
           }
         ]
       },
-      "card_hash": "7af123daccdb167d"
+      "card_hash": "98fb7335f477bb23"
     },
     "paul-boye-technologies-sas": {
       "developments": [
