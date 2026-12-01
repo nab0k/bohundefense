@@ -39489,7 +39489,7 @@
       "developments": [
         {
           "date": "20 Nov 2024",
-          "title": "AIDA — Artificial Intelligence Deployable Agent",
+          "title": "European Defence Fund project 101168202",
           "tags": [
             "EDF"
           ],
@@ -39509,8 +39509,8 @@
         ]
       ],
       "about": {
-        "workspace": "HARFANGLAB is a French company registered in 2018, with its seat in Puteaux. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €322K.",
-        "overview": "HARFANGLAB is a French company registered in 2018, with its seat in Puteaux. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €322K."
+        "workspace": "HARFANGLAB is a French company registered in 2018, with its seat in Puteaux. It takes part in 1 European Defence Fund project (2024).",
+        "overview": "HARFANGLAB is a French company registered in 2018, with its seat in Puteaux. It takes part in 1 European Defence Fund project (2024)."
       },
       "facts": {
         "workspace": [
@@ -39555,24 +39555,24 @@
       "programmes": {
         "workspace": [
           {
-            "title": "AIDA — Artificial Intelligence Deployable Agent",
-            "sub": "Participant · EU funding €322K of €26.0M · 28 partners · 2024–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101168202",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "20 Nov 2024",
-            "desc": "EDF EDF-2023-DA-CYBER-DAAI",
+            "desc": "Call EDF-2023-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168202/EDF"
           }
         ],
         "overview": [
           {
-            "title": "AIDA — Artificial Intelligence Deployable Agent",
-            "sub": "Participant · EU funding €322K of €26.0M · 28 partners · 2024–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101168202",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "20 Nov 2024",
-            "desc": "EDF EDF-2023-DA-CYBER-DAAI",
+            "desc": "Call EDF-2023-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168202/EDF"
           }
@@ -39580,10 +39580,15 @@
       },
       "productTree": [
         {
-          "label": "Attack Surface Management (ASM)",
+          "label": "EDR",
           "level": "L0",
           "icon": "box",
           "selected": true
+        },
+        {
+          "label": "Attack Surface Management (ASM)",
+          "level": "L0",
+          "icon": "box"
         },
         {
           "label": "Endpoint Protection Platform (EPP)",
@@ -39601,6 +39606,11 @@
           "icon": "box"
         },
         {
+          "label": "Email Security",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
           "label": "AI Detection and Response (AIDR)",
           "level": "L0",
           "icon": "box"
@@ -39613,6 +39623,11 @@
           "dot": "blue",
           "open": true,
           "items": [
+            [
+              "EDR",
+              "HarfangLab EDR can send the security events to an IBM QRadar SIEM for further alert correlation and aggregation.",
+              "grey"
+            ],
             [
               "Attack Surface Management (ASM)",
               "Attack Surface Management (ASM) Identify vulnerabilities and exposed assets before attackers do.",
@@ -39631,6 +39646,11 @@
             [
               "Identity Threat Detection and Response (ITDR)",
               "Identity Threat Detection and Response (ITDR) Bring identities into the same detection and response picture.",
+              "grey"
+            ],
+            [
+              "Email Security",
+              "Email Security Protect the inbox and control the flow of email with detection and filtering for malware, spam, phishing, and malicious URLs.",
               "grey"
             ],
             [
@@ -39698,41 +39718,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "HARFANGLAB is a French company registered in 2018, with its seat in Puteaux. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €322K.",
+        "lead": "HARFANGLAB is a French company registered in 2018, with its seat in Puteaux. It takes part in 1 European Defence Fund project (2024).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€322K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "27",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2018",
@@ -39752,12 +39743,12 @@
         ],
         "activity": [
           {
-            "title": "AIDA — Artificial Intelligence Deployable Agent",
-            "sub": "Participant · EU funding €322K of €26.0M · 28 partners · 2024–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101168202",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "20 Nov 2024",
             "iso": "2024-11-20",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -39765,87 +39756,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €322K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ADVOKAADIBUROO SORAINEN OU",
-            "country": "EE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "AIT AUSTRIAN INSTITUTE OF TECHNOLOGY GMBH",
-            "country": "AT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AKHEROS SAS",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ALITER TECHNOLOGIES, AS",
-            "country": "SK",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DECENT CYBERSECURITY S.R.O.",
-            "country": "SK",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DOTOCEAN",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "EVIDEN TECHNOLOGIES SRL",
-            "country": "RO",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FORSVARETS FORSKNINGINSTITUTT",
-            "country": "NO",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -39853,18 +39764,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 839045697",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=839045697"
           },
           {
-            "title": "EU Funding & Tenders portal · AIDA",
+            "title": "EU Funding & Tenders portal · 101168202",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168202/EDF"
           }
         ]
       },
-      "card_hash": "93a019ad56b54cfe"
+      "card_hash": "8837d54a1f6ff6b7"
     },
     "hensoldt-france-sas": {
       "developments": [
@@ -54921,7 +54833,7 @@
       "developments": [
         {
           "date": "16 Dec 2022",
-          "title": "NAVGUARD — Advanced Galileo PRS resilience for EU Defence",
+          "title": "European Defence Fund project 101103596",
           "tags": [
             "EDF"
           ],
@@ -54941,8 +54853,8 @@
         ]
       ],
       "about": {
-        "workspace": "SAFRAN TRUSTED 4D SAS is a French company registered in 2013, with its seat in Les Ulis. It takes part in 1 European Defence Fund project (2022). Of these, 1 ongoing, EU funding to the company €200K.",
-        "overview": "SAFRAN TRUSTED 4D SAS is a French company registered in 2013, with its seat in Les Ulis. It takes part in 1 European Defence Fund project (2022). Of these, 1 ongoing, EU funding to the company €200K."
+        "workspace": "SAFRAN TRUSTED 4D SAS is a French company registered in 2013, with its seat in Les Ulis. It takes part in 1 European Defence Fund project (2022).",
+        "overview": "SAFRAN TRUSTED 4D SAS is a French company registered in 2013, with its seat in Les Ulis. It takes part in 1 European Defence Fund project (2022)."
       },
       "facts": {
         "workspace": [
@@ -54987,24 +54899,24 @@
       "programmes": {
         "workspace": [
           {
-            "title": "NAVGUARD — Advanced Galileo PRS resilience for EU Defence",
-            "sub": "Participant · EU funding €200K of €24.4M · 28 partners · 2022–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101103596",
+            "sub": "EU defence research and development · call EDF-2021-SPACE-D-2",
+            "status": "Grant",
             "icon": "coins",
             "date": "16 Dec 2022",
-            "desc": "EDF EDF-2021-SPACE-D-SGNS-2",
+            "desc": "Call EDF-2021-SPACE-D-2",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
           }
         ],
         "overview": [
           {
-            "title": "NAVGUARD — Advanced Galileo PRS resilience for EU Defence",
-            "sub": "Participant · EU funding €200K of €24.4M · 28 partners · 2022–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101103596",
+            "sub": "EU defence research and development · call EDF-2021-SPACE-D-2",
+            "status": "Grant",
             "icon": "coins",
             "date": "16 Dec 2022",
-            "desc": "EDF EDF-2021-SPACE-D-SGNS-2",
+            "desc": "Call EDF-2021-SPACE-D-2",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
           }
@@ -55012,28 +54924,38 @@
       },
       "productTree": [
         {
-          "label": "White Rabbit Solutions",
+          "label": "SecureSync® Time Server",
           "level": "L0",
           "icon": "box",
           "selected": true
         },
         {
-          "label": "PCIe Timing Boards",
+          "label": "StarSync™ U4",
           "level": "L0",
           "icon": "box"
         },
         {
-          "label": "Skydel GNSS Simulation Software",
+          "label": "MicroGEONYX™ M",
           "level": "L0",
           "icon": "box"
         },
         {
-          "label": "Skydel GSG-7",
+          "label": "TIGR™",
           "level": "L0",
           "icon": "box"
         },
         {
-          "label": "Skydel GSG-8 Gen2",
+          "label": "DRAGN™",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SubWAVE™",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Constellator™",
           "level": "L0",
           "icon": "box"
         },
@@ -55043,12 +54965,12 @@
           "icon": "box"
         },
         {
-          "label": "Inertial Measurement Units",
+          "label": "Skydel GNSS Simulation Software",
           "level": "L0",
           "icon": "box"
         },
         {
-          "label": "TimeLynx",
+          "label": "TimeLynx™",
           "level": "L0",
           "icon": "box"
         },
@@ -55066,28 +54988,38 @@
           "open": true,
           "items": [
             [
-              "White Rabbit Solutions",
-              "White Rabbit Solutions",
+              "SecureSync® Time Server",
+              "SecureSync® Time Server",
               "grey"
             ],
             [
-              "PCIe Timing Boards",
-              "PCIe Timing Boards",
+              "StarSync™ U4",
+              "StarSync™ U4 Sub-nanosecond time transfer accuracy using White Rabbit",
               "grey"
             ],
             [
-              "Skydel GNSS Simulation Software",
-              "Skydel GNSS Simulation Software",
+              "MicroGEONYX™ M",
+              "MicroGEONYX™ M Navigation-grade performance in a compact footprint",
               "grey"
             ],
             [
-              "Skydel GSG-7",
-              "Skydel GSG-7",
+              "TIGR™",
+              "TIGR™ Internal, rechargeable, non‑extractible battery",
               "grey"
             ],
             [
-              "Skydel GSG-8 Gen2",
-              "Skydel GSG-8 Gen2",
+              "DRAGN™",
+              "DRAGN™ In-house technology ITAR Free",
+              "grey"
+            ],
+            [
+              "SubWAVE™",
+              "SubWAVE™ Universal Positioning Solution Seamless transition between outdoor & underground",
+              "grey"
+            ],
+            [
+              "Constellator™",
+              "Constellator™",
               "grey"
             ],
             [
@@ -55096,12 +55028,12 @@
               "grey"
             ],
             [
-              "Inertial Measurement Units",
-              "Inertial Measurement Units",
+              "Skydel GNSS Simulation Software",
+              "Skydel GNSS Simulation Software",
               "grey"
             ],
             [
-              "TimeLynx",
+              "TimeLynx™",
               "TimeLynx™ is a Time-as-a-Service (TaaS), delivering UTC traceable time directly to your rack using the White Rabbit protocol and Precise Tim",
               "grey"
             ],
@@ -55170,41 +55102,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SAFRAN TRUSTED 4D SAS is a French company registered in 2013, with its seat in Les Ulis. It takes part in 1 European Defence Fund project (2022). Of these, 1 ongoing, EU funding to the company €200K.",
+        "lead": "SAFRAN TRUSTED 4D SAS is a French company registered in 2013, with its seat in Les Ulis. It takes part in 1 European Defence Fund project (2022).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€200K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "27",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2013",
@@ -55224,12 +55127,12 @@
         ],
         "activity": [
           {
-            "title": "NAVGUARD — Advanced Galileo PRS resilience for EU Defence",
-            "sub": "Participant · EU funding €200K of €24.4M · 28 partners · 2022–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101103596",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "16 Dec 2022",
             "iso": "2022-12-16",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -55237,87 +55140,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €200K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "AEROSPACELAB",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ANTWERP SPACE N.V.",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BEYOND GRAVITY AUSTRIA GMBH",
-            "country": "AT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BEYOND GRAVITY GERMANY GMBH",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "BEYOND GRAVITY SWEDEN AB",
-            "country": "SE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "CIPHERBIT SL",
-            "country": "ES",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DIEHL DEFENCE GMBH & CO. KG",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ELETTRONICA SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -55325,18 +55148,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 793904426",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=793904426"
           },
           {
-            "title": "EU Funding & Tenders portal · NAVGUARD",
+            "title": "EU Funding & Tenders portal · 101103596",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103596/EDF"
           }
         ]
       },
-      "card_hash": "4a1d293296befb1a"
+      "card_hash": "844b5ad225a5bde8"
     },
     "safran-ai": {
       "developments": [
@@ -160984,6 +160808,1764 @@
         ]
       },
       "card_hash": "06d4458c0469110a"
+    },
+    "media-broadcast-satellite-gmbh": {
+      "developments": [
+        {
+          "date": "07 Dec 2022",
+          "title": "European Defence Fund project 101102640",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+        }
+      ],
+      "country": "DE",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "Media Broadcast Satellite GmbH is a German company registered in 2010, with its seat in Usingen. It takes part in 1 European Defence Fund project (2022).",
+        "overview": "Media Broadcast Satellite GmbH is a German company registered in 2010, with its seat in Usingen. It takes part in 1 European Defence Fund project (2022)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2010",
+            "Registered"
+          ],
+          [
+            "Usingen, Germany",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500RQCWQ78L4E4259",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2010",
+            "Registered"
+          ],
+          [
+            "Usingen, Germany",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500RQCWQ78L4E4259",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101102640",
+            "sub": "EU defence research and development · call EDF-2021-OPEN-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2022",
+            "desc": "Call EDF-2021-OPEN-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101102640",
+            "sub": "EU defence research and development · call EDF-2021-OPEN-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2022",
+            "desc": "Call EDF-2021-OPEN-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Media Broadcast Satellite GmbH, LEI 894500RQCWQ78L4E4259",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/894500RQCWQ78L4E4259"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101102640",
+          "sources": 1,
+          "date": "07 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Usingen",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Media Broadcast Satellite GmbH is a German company registered in 2010, with its seat in Usingen. It takes part in 1 European Defence Fund project (2022).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2010",
+            "Registered",
+            null
+          ],
+          [
+            "Usingen, Germany",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 894500RQCWQ78L4E4259",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101102640",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "07 Dec 2022",
+            "iso": "2022-12-07",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 894500RQCWQ78L4E4259",
+            "url": "https://api.gleif.org/api/v1/lei-records/894500RQCWQ78L4E4259"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101102640",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+          }
+        ]
+      },
+      "card_hash": "f68916bb8b862d05"
+    },
+    "aicox-soluciones-sa": {
+      "developments": [
+        {
+          "date": "07 Dec 2022",
+          "title": "European Defence Fund project 101102640",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+        }
+      ],
+      "country": "ES",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "AICOX SOLUCIONES S.A. is a Spanish company registered in 1990, with its seat in San Sebastián De Los Reyes. It takes part in 1 European Defence Fund project (2022).",
+        "overview": "AICOX SOLUCIONES S.A. is a Spanish company registered in 1990, with its seat in San Sebastián De Los Reyes. It takes part in 1 European Defence Fund project (2022)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1990",
+            "Registered"
+          ],
+          [
+            "San Sebastián De Los Reyes, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 95980020140005980809",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1990",
+            "Registered"
+          ],
+          [
+            "San Sebastián De Los Reyes, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 95980020140005980809",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101102640",
+            "sub": "EU defence research and development · call EDF-2021-OPEN-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2022",
+            "desc": "Call EDF-2021-OPEN-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101102640",
+            "sub": "EU defence research and development · call EDF-2021-OPEN-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2022",
+            "desc": "Call EDF-2021-OPEN-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "Smart Sentinel",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "inhibidores de frecuencia",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Demostradores LTE tácticos",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Smart Sentinel",
+              "Sistema propio Smart Sentinel.",
+              "grey"
+            ],
+            [
+              "inhibidores de frecuencia",
+              "Equipamiento de inhibidores de frecuencia e integración vehiculares.",
+              "grey"
+            ],
+            [
+              "Demostradores LTE tácticos",
+              "Demostradores LTE tácticos.",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AICOX SOLUCIONES S.A., LEI 95980020140005980809",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/95980020140005980809"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101102640",
+          "sources": 1,
+          "date": "07 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Sebastián De Los Reyes",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AICOX SOLUCIONES S.A. is a Spanish company registered in 1990, with its seat in San Sebastián De Los Reyes. It takes part in 1 European Defence Fund project (2022).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1990",
+            "Registered",
+            null
+          ],
+          [
+            "San Sebastián De Los Reyes, Spain",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 95980020140005980809",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101102640",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "07 Dec 2022",
+            "iso": "2022-12-07",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 95980020140005980809",
+            "url": "https://api.gleif.org/api/v1/lei-records/95980020140005980809"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101102640",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102640/EDF"
+          }
+        ]
+      },
+      "card_hash": "d682141786d2a477"
+    },
+    "ct-ingenieros-aeronauticos-de-automocion-e-industriales-sl": {
+      "developments": [
+        {
+          "date": "13 Dec 2022",
+          "title": "European Defence Fund project 101103770",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103770/EDF"
+        }
+      ],
+      "country": "ES",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "CT INGENIEROS AERONAUTICOS DE AUTOMOCION E INDUSTRIALES SL is a Spanish company registered in 1994, with its seat in Getafe. It takes part in 1 European Defence Fund project (2022).",
+        "overview": "CT INGENIEROS AERONAUTICOS DE AUTOMOCION E INDUSTRIALES SL is a Spanish company registered in 1994, with its seat in Getafe. It takes part in 1 European Defence Fund project (2022)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1994",
+            "Registered"
+          ],
+          [
+            "Getafe, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 959800PJ15W3C5UGBT51",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1994",
+            "Registered"
+          ],
+          [
+            "Getafe, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 959800PJ15W3C5UGBT51",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101103770",
+            "sub": "EU defence research and development · call EDF-2021-DIGIT-R-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "13 Dec 2022",
+            "desc": "Call EDF-2021-DIGIT-R-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103770/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101103770",
+            "sub": "EU defence research and development · call EDF-2021-DIGIT-R-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "13 Dec 2022",
+            "desc": "Call EDF-2021-DIGIT-R-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103770/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CT INGENIEROS AERONAUTICOS DE AUTOMOCION E INDUSTRIALES SL, LEI 959800PJ15W3C5UGBT51",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/959800PJ15W3C5UGBT51"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101103770",
+          "sources": 1,
+          "date": "13 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103770/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Getafe",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CT INGENIEROS AERONAUTICOS DE AUTOMOCION E INDUSTRIALES SL is a Spanish company registered in 1994, with its seat in Getafe. It takes part in 1 European Defence Fund project (2022).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1994",
+            "Registered",
+            null
+          ],
+          [
+            "Getafe, Spain",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 959800PJ15W3C5UGBT51",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101103770",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "13 Dec 2022",
+            "iso": "2022-12-13",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 959800PJ15W3C5UGBT51",
+            "url": "https://api.gleif.org/api/v1/lei-records/959800PJ15W3C5UGBT51"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101103770",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103770/EDF"
+          }
+        ]
+      },
+      "card_hash": "9a3aff6d79452f03"
+    },
+    "fundacio-institut-de-ciencies-fotoniques": {
+      "developments": [
+        {
+          "date": "28 Apr 2025",
+          "title": "European Defence Fund project 101168064",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168064/EDF"
+        }
+      ],
+      "country": "ES",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "FUNDACIO INSTITUT DE CIENCIES FOTONIQUES is a Spanish company registered in 2002, with its seat in Castelldefels. It takes part in 1 European Defence Fund project (2025).",
+        "overview": "FUNDACIO INSTITUT DE CIENCIES FOTONIQUES is a Spanish company registered in 2002, with its seat in Castelldefels. It takes part in 1 European Defence Fund project (2025)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2002",
+            "Registered"
+          ],
+          [
+            "Castelldefels, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 95980020140005370582",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2002",
+            "Registered"
+          ],
+          [
+            "Castelldefels, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 95980020140005370582",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101168064",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-SMERO",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "28 Apr 2025",
+            "desc": "Call EDF-2023-LS-RA-SMERO",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168064/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101168064",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-SMERO",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "28 Apr 2025",
+            "desc": "Call EDF-2023-LS-RA-SMERO",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168064/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FUNDACIO INSTITUT DE CIENCIES FOTONIQUES, LEI 95980020140005370582",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/95980020140005370582"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101168064",
+          "sources": 1,
+          "date": "28 Apr 2025",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168064/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Castelldefels",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FUNDACIO INSTITUT DE CIENCIES FOTONIQUES is a Spanish company registered in 2002, with its seat in Castelldefels. It takes part in 1 European Defence Fund project (2025).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2002",
+            "Registered",
+            null
+          ],
+          [
+            "Castelldefels, Spain",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 95980020140005370582",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101168064",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "28 Apr 2025",
+            "iso": "2025-04-28",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 95980020140005370582",
+            "url": "https://api.gleif.org/api/v1/lei-records/95980020140005370582"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101168064",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168064/EDF"
+          }
+        ]
+      },
+      "card_hash": "1478f66651a3c974"
+    },
+    "seaplace-sl": {
+      "developments": [
+        {
+          "date": "15 Dec 2022",
+          "title": "European Defence Fund project 101102515",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102515/EDF"
+        }
+      ],
+      "country": "ES",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "SEAPLACE SL is a Spanish company registered in 1992, with its seat in Madrid. It takes part in 1 European Defence Fund project (2022).",
+        "overview": "SEAPLACE SL is a Spanish company registered in 1992, with its seat in Madrid. It takes part in 1 European Defence Fund project (2022)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1992",
+            "Registered"
+          ],
+          [
+            "Madrid, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 959800AR2R4ACYSTGN73",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1992",
+            "Registered"
+          ],
+          [
+            "Madrid, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 959800AR2R4ACYSTGN73",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101102515",
+            "sub": "EU defence research and development · call EDF-2021-OPEN-R-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "15 Dec 2022",
+            "desc": "Call EDF-2021-OPEN-R-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102515/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101102515",
+            "sub": "EU defence research and development · call EDF-2021-OPEN-R-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "15 Dec 2022",
+            "desc": "Call EDF-2021-OPEN-R-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102515/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "DP services",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "DP services",
+              "DP services",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SEAPLACE SL, LEI 959800AR2R4ACYSTGN73",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/959800AR2R4ACYSTGN73"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101102515",
+          "sources": 1,
+          "date": "15 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102515/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Madrid",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SEAPLACE SL is a Spanish company registered in 1992, with its seat in Madrid. It takes part in 1 European Defence Fund project (2022).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1992",
+            "Registered",
+            null
+          ],
+          [
+            "Madrid, Spain",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 959800AR2R4ACYSTGN73",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101102515",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "15 Dec 2022",
+            "iso": "2022-12-15",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 959800AR2R4ACYSTGN73",
+            "url": "https://api.gleif.org/api/v1/lei-records/959800AR2R4ACYSTGN73"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101102515",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101102515/EDF"
+          }
+        ]
+      },
+      "card_hash": "5b733b9b36eab231"
+    },
+    "n7-holding-nemzeti-vedelmi-ipari-innovacios-zartkoruen-mukodo-reszvenytarsasag": {
+      "developments": [
+        {
+          "date": "23 Jul 2024",
+          "title": "European Defence Fund project 101171560",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171560/EDF"
+        }
+      ],
+      "country": "HU",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "N7 Holding Nemzeti Védelmi Ipari Innovációs Zártkörűen Működő Részvénytársaság is a company registered in 2021, with its seat in Budapest. It takes part in 1 European Defence Fund project (2024).",
+        "overview": "N7 Holding Nemzeti Védelmi Ipari Innovációs Zártkörűen Működő Részvénytársaság is a company registered in 2021, with its seat in Budapest. It takes part in 1 European Defence Fund project (2024)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2021",
+            "Registered"
+          ],
+          [
+            "Budapest, HU",
+            "Headquarters"
+          ],
+          [
+            "LEI 984500DFA498BC7DD549",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2021",
+            "Registered"
+          ],
+          [
+            "Budapest, HU",
+            "Headquarters"
+          ],
+          [
+            "LEI 984500DFA498BC7DD549",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101171560",
+            "sub": "EU defence research and development · call EDF-ASAP-2023-LS-SHL",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "23 Jul 2024",
+            "desc": "Call EDF-ASAP-2023-LS-SHL",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171560/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101171560",
+            "sub": "EU defence research and development · call EDF-ASAP-2023-LS-SHL",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "23 Jul 2024",
+            "desc": "Call EDF-ASAP-2023-LS-SHL",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171560/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity N7 Holding Nemzeti Védelmi Ipari Innovációs Zártkörűen Működő Részvénytársaság, LEI 984500DFA498BC7DD549",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/984500DFA498BC7DD549"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101171560",
+          "sources": 1,
+          "date": "23 Jul 2024",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171560/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Budapest",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "N7 Holding Nemzeti Védelmi Ipari Innovációs Zártkörűen Működő Részvénytársaság is a company registered in 2021, with its seat in Budapest. It takes part in 1 European Defence Fund project (2024).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2021",
+            "Registered",
+            null
+          ],
+          [
+            "Budapest, HU",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 984500DFA498BC7DD549",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101171560",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "23 Jul 2024",
+            "iso": "2024-07-23",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 984500DFA498BC7DD549",
+            "url": "https://api.gleif.org/api/v1/lei-records/984500DFA498BC7DD549"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101171560",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171560/EDF"
+          }
+        ]
+      },
+      "card_hash": "674aa0ce30870be0"
+    },
+    "stichting-koninklijk-nederlands-lucht-en-ruimtevaartcentrum": {
+      "developments": [
+        {
+          "date": "29 Oct 2025",
+          "title": "European Defence Fund project 101224389",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224389/EDF"
+        }
+      ],
+      "country": "NL",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "Stichting Koninklijk Nederlands Lucht- en Ruimtevaartcentrum is a Dutch company registered in 1937, with its seat in Amsterdam. It takes part in 1 European Defence Fund project (2025).",
+        "overview": "Stichting Koninklijk Nederlands Lucht- en Ruimtevaartcentrum is a Dutch company registered in 1937, with its seat in Amsterdam. It takes part in 1 European Defence Fund project (2025)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1937",
+            "Registered"
+          ],
+          [
+            "Amsterdam, Netherlands",
+            "Headquarters"
+          ],
+          [
+            "LEI 724500T2DTHJHM97VT91",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1937",
+            "Registered"
+          ],
+          [
+            "Amsterdam, Netherlands",
+            "Headquarters"
+          ],
+          [
+            "LEI 724500T2DTHJHM97VT91",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101224389",
+            "sub": "EU defence research and development · call EDF-2024-LS-RA-CHALLENGE",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "29 Oct 2025",
+            "desc": "Call EDF-2024-LS-RA-CHALLENGE",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224389/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101224389",
+            "sub": "EU defence research and development · call EDF-2024-LS-RA-CHALLENGE",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "29 Oct 2025",
+            "desc": "Call EDF-2024-LS-RA-CHALLENGE",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224389/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Stichting Koninklijk Nederlands Lucht- en Ruimtevaartcentrum, LEI 724500T2DTHJHM97VT91",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/724500T2DTHJHM97VT91"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101224389",
+          "sources": 1,
+          "date": "29 Oct 2025",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224389/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Amsterdam",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Stichting Koninklijk Nederlands Lucht- en Ruimtevaartcentrum is a Dutch company registered in 1937, with its seat in Amsterdam. It takes part in 1 European Defence Fund project (2025).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1937",
+            "Registered",
+            null
+          ],
+          [
+            "Amsterdam, Netherlands",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 724500T2DTHJHM97VT91",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101224389",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "29 Oct 2025",
+            "iso": "2025-10-29",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 724500T2DTHJHM97VT91",
+            "url": "https://api.gleif.org/api/v1/lei-records/724500T2DTHJHM97VT91"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101224389",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224389/EDF"
+          }
+        ]
+      },
+      "card_hash": "35006efb657e4605"
+    },
+    "shortlink-ab": {
+      "developments": [
+        {
+          "date": "30 Nov 2023",
+          "title": "European Defence Fund project 101121459",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121459/EDF"
+        }
+      ],
+      "country": "SE",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "Shortlink AB is a Swedish company registered in 1995, with its seat in Karlstad. It takes part in 1 European Defence Fund project (2023).",
+        "overview": "Shortlink AB is a Swedish company registered in 1995, with its seat in Karlstad. It takes part in 1 European Defence Fund project (2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1995",
+            "Registered"
+          ],
+          [
+            "Karlstad, Sweden",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300VEO6XKUOCZTN31",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1995",
+            "Registered"
+          ],
+          [
+            "Karlstad, Sweden",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300VEO6XKUOCZTN31",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101121459",
+            "sub": "EU defence research and development · call EDF-2022-LS-DA-SME",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "30 Nov 2023",
+            "desc": "Call EDF-2022-LS-DA-SME",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121459/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101121459",
+            "sub": "EU defence research and development · call EDF-2022-LS-DA-SME",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "30 Nov 2023",
+            "desc": "Call EDF-2022-LS-DA-SME",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121459/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 1 project",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Shortlink AB, LEI 549300VEO6XKUOCZTN31",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300VEO6XKUOCZTN31"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121459",
+          "sources": 1,
+          "date": "30 Nov 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121459/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Karlstad",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Shortlink AB is a Swedish company registered in 1995, with its seat in Karlstad. It takes part in 1 European Defence Fund project (2023).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1995",
+            "Registered",
+            null
+          ],
+          [
+            "Karlstad, Sweden",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300VEO6XKUOCZTN31",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101121459",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "30 Nov 2023",
+            "iso": "2023-11-30",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "1 grant",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300VEO6XKUOCZTN31",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300VEO6XKUOCZTN31"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101121459",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121459/EDF"
+          }
+        ]
+      },
+      "card_hash": "d1f4b89d008caad8"
     }
   }
 }
