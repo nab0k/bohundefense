@@ -51153,7 +51153,7 @@
       "developments": [
         {
           "date": "10 Dec 2024",
-          "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
+          "title": "European Defence Fund project 101168134",
           "tags": [
             "EDF"
           ],
@@ -51173,8 +51173,8 @@
         ]
       ],
       "about": {
-        "workspace": "RTSYS UNDERWATER TECHNOLOGIES is a French company registered in 2010, with its seat in Lanester. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €646K.",
-        "overview": "RTSYS UNDERWATER TECHNOLOGIES is a French company registered in 2010, with its seat in Lanester. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €646K."
+        "workspace": "RTSYS UNDERWATER TECHNOLOGIES is a French company registered in 2010, with its seat in Lanester. It takes part in 1 European Defence Fund project (2024).",
+        "overview": "RTSYS UNDERWATER TECHNOLOGIES is a French company registered in 2010, with its seat in Lanester. It takes part in 1 European Defence Fund project (2024)."
       },
       "facts": {
         "workspace": [
@@ -51219,31 +51219,72 @@
       "programmes": {
         "workspace": [
           {
-            "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
-            "sub": "Participant · EU funding €646K of €44.4M · 36 partners · 2024–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101168134",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "10 Dec 2024",
-            "desc": "EDF EDF-2023-DA-UWW-ASW",
+            "desc": "Call EDF-2023-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
           }
         ],
         "overview": [
           {
-            "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
-            "sub": "Participant · EU funding €646K of €44.4M · 36 partners · 2024–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101168134",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
             "icon": "coins",
             "date": "10 Dec 2024",
-            "desc": "EDF EDF-2023-DA-UWW-ASW",
+            "desc": "Call EDF-2023-DA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Comet-300 AUV",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "NemoSens® μAUV",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "RT-Live Monitor software",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Comet-300 AUV",
+              "Comet-300 AUV",
+              "grey"
+            ],
+            [
+              "NemoSens® μAUV",
+              "NemoSens® μAUV",
+              "grey"
+            ],
+            [
+              "RT-Live Monitor software",
+              "Paired with a buoy, RT-Live Monitor software helps to mitigate noise levels in real-time and ensure compliance with current rules and regula",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -51301,41 +51342,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "RTSYS UNDERWATER TECHNOLOGIES is a French company registered in 2010, with its seat in Lanester. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €646K.",
+        "lead": "RTSYS UNDERWATER TECHNOLOGIES is a French company registered in 2010, with its seat in Lanester. It takes part in 1 European Defence Fund project (2024).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€646K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "35",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2010",
@@ -51355,12 +51367,12 @@
         ],
         "activity": [
           {
-            "title": "SEACURE — SEabed and Anti-submarine warfare Capability through Unmanned featuRe for Europe",
-            "sub": "Participant · EU funding €646K of €44.4M · 36 partners · 2024–2028",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101168134",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "10 Dec 2024",
             "iso": "2024-12-10",
-            "ongoing": true,
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -51368,87 +51380,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €646K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ALSEAMAR",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "CEIIA - CENTRO DE ENGENHARIA E DESENVOLVIMENTO (ASSOCIACAO)",
-            "country": "PT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "DRASS GALEAZZI SRL",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ESG Elektroniksystem- und Logistik-Gesellschaft mit beschrankter Haftung",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ETME PEPPAS & ASSOCIATES SOCIETE ANONYME",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "EXAIL ROBOTICS",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "FEAC ENGINEERING PRIVATE COMPANY",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "FINCANTIERI SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
+            "sub": "1 grant",
             "status": "verified",
             "src": [
               2
@@ -51466,13 +51398,14 @@
             ]
           }
         ],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 524201134",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=524201134"
           },
           {
-            "title": "EU Funding & Tenders portal · SEACURE",
+            "title": "EU Funding & Tenders portal · 101168134",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168134/EDF"
           },
           {
@@ -51481,7 +51414,7 @@
           }
         ]
       },
-      "card_hash": "8d23e9dac9f550b6"
+      "card_hash": "dd88b0bedb81173f"
     },
     "saertex-france": {
       "developments": [
@@ -152165,6 +152098,268 @@
         ]
       },
       "card_hash": "8401060052f74883"
+    },
+    "enamor-international-spolka-z-ograniczona-odpowiedzialnoscia": {
+      "developments": [
+        {
+          "date": "17 Aug 2026",
+          "title": "European Defence Fund project 101304685",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304685/EDF"
+        },
+        {
+          "date": "19 Nov 2025",
+          "title": "European Defence Fund project 101224382",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224382/EDF"
+        }
+      ],
+      "country": "PL",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "ENAMOR INTERNATIONAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ is a Polish company registered in 2013, with its seat in Warszawa. It takes part in 2 European Defence Fund projects (2025–2026).",
+        "overview": "ENAMOR INTERNATIONAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ is a Polish company registered in 2013, with its seat in Warszawa. It takes part in 2 European Defence Fund projects (2025–2026)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2013",
+            "Registered"
+          ],
+          [
+            "Warszawa, Poland",
+            "Headquarters"
+          ],
+          [
+            "LEI 259400IU2SVB77X7VV49",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2013",
+            "Registered"
+          ],
+          [
+            "Warszawa, Poland",
+            "Headquarters"
+          ],
+          [
+            "LEI 259400IU2SVB77X7VV49",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101304685",
+            "sub": "EU defence research and development · call EDF-2025-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "17 Aug 2026",
+            "desc": "Call EDF-2025-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304685/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224382",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "19 Nov 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224382/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101304685",
+            "sub": "EU defence research and development · call EDF-2025-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "17 Aug 2026",
+            "desc": "Call EDF-2025-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304685/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224382",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "19 Nov 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224382/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ENAMOR INTERNATIONAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ, LEI 259400IU2SVB77X7VV49",
+          "sources": 1,
+          "date": "01 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/259400IU2SVB77X7VV49"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101304685",
+          "sources": 1,
+          "date": "17 Aug 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304685/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101224382",
+          "sources": 1,
+          "date": "19 Nov 2025",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224382/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "01 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Warszawa",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ENAMOR INTERNATIONAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ is a Polish company registered in 2013, with its seat in Warszawa. It takes part in 2 European Defence Fund projects (2025–2026).",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2013",
+            "Registered",
+            null
+          ],
+          [
+            "Warszawa, Poland",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 259400IU2SVB77X7VV49",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101224382",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "19 Nov 2025",
+            "iso": "2025-11-19",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "European Defence Fund project 101304685",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "17 Aug 2026",
+            "iso": "2026-08-17",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "2 grants",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 259400IU2SVB77X7VV49",
+            "url": "https://api.gleif.org/api/v1/lei-records/259400IU2SVB77X7VV49"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101304685",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101304685/EDF"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101224382",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224382/EDF"
+          }
+        ]
+      },
+      "card_hash": "eac24df0d91076e5"
     }
   }
 }
