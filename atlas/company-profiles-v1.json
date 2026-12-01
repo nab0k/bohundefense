@@ -73954,12 +73954,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L3 · verified · contracts with defence customers"
+          "Defence participation L1 · supported · named military products"
         ]
       ],
       "about": {
-        "workspace": "Colt CZ Defence Solutions s.r.o. is a Czech company registered in 1993, with its seat in Uherský Brod. EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (29 Apr 2024). EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (15 Mar 2024).",
-        "overview": "Colt CZ Defence Solutions s.r.o. is a Czech company registered in 1993, with its seat in Uherský Brod. EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (29 Apr 2024). EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (15 Mar 2024)."
+        "workspace": "Colt CZ Defence Solutions s.r.o. is a Czech company registered in 1993, with its seat in Uherský Brod. EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (29 Apr 2024). EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (15 Mar 2024). Its website presents military products including MK47.",
+        "overview": "Colt CZ Defence Solutions s.r.o. is a Czech company registered in 1993, with its seat in Uherský Brod. EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (29 Apr 2024). EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (15 Mar 2024). Its website presents military products including MK47."
       },
       "facts": {
         "workspace": [
@@ -73992,7 +73992,7 @@
         ]
       },
       "attributes": [
-        "Defence L3"
+        "Defence L1"
       ],
       "taxonomy": {
         "domains": [],
@@ -74043,8 +74043,79 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "MK47",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        },
+        {
+          "label": "Complex Weapon Solutions",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Ammunition Solutions",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Water Solutions",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Optoelectronic Solutions",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Transfer Solutions",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "MK47",
+              "The MK47 is a lightweight, portable 40mm grenade weapon system suited for light infantry vehicles and tripod applications.",
+              "green"
+            ],
+            [
+              "Complex Weapon Solutions",
+              "Complex Weapon Solutions",
+              "grey"
+            ],
+            [
+              "Ammunition Solutions",
+              "Ammunition Solutions",
+              "grey"
+            ],
+            [
+              "Water Solutions",
+              "Water Solutions",
+              "grey"
+            ],
+            [
+              "Optoelectronic Solutions",
+              "Optoelectronic Solutions",
+              "grey"
+            ],
+            [
+              "Transfer Solutions",
+              "Transfer Solutions",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -74110,6 +74181,14 @@
           "href": "https://ted.europa.eu/en/notice/-/detail/159292-2024"
         },
         {
+          "claim": "MK47: “The MK47 is a lightweight, portable 40mm grenade weapon system suited for light infantry vehicles and tripod applications.”",
+          "sources": 1,
+          "date": "23 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.coltczdefence.com/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "23 Nov 2026",
@@ -74126,7 +74205,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Colt CZ Defence Solutions s.r.o. is a Czech company registered in 1993, with its seat in Uherský Brod. EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (29 Apr 2024). EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (15 Mar 2024).",
+        "lead": "Colt CZ Defence Solutions s.r.o. is a Czech company registered in 1993, with its seat in Uherský Brod. EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (29 Apr 2024). EU procurement records (TED) list a contract award by Česká republika - Ministerstvo obrany (15 Mar 2024). Its website presents military products including MK47.",
         "lead_src": [
           1
         ],
@@ -74178,7 +74257,18 @@
           }
         ],
         "network": [],
-        "products": [],
+        "products": [
+          {
+            "name": "MK47",
+            "role": "makes",
+            "status": "supported",
+            "quote": "The MK47 is a lightweight, portable 40mm grenade weapon system suited for light infantry vehicles and tripod applications.",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "news": [],
         "sources": [
           {
             "title": "Company register · IČO 49451961",
@@ -74191,10 +74281,14 @@
           {
             "title": "TED notice 159292-2024",
             "url": "https://ted.europa.eu/en/notice/-/detail/159292-2024"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.coltczdefence.com/"
           }
         ]
       },
-      "card_hash": "9d3c74d2ea212cdb"
+      "card_hash": "49a05ee87e9fbfb1"
     },
     "gisat-s-r-o": {
       "developments": [
