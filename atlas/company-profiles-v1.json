@@ -9686,8 +9686,8 @@
     "raytheon-company": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-11-21",
-      "status_label": "Reviewed card · 21 Nov 2026",
+      "reviewed": "2026-12-02",
+      "status_label": "Reviewed card · 02 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -9697,35 +9697,27 @@
         ]
       ],
       "about": {
-        "workspace": "RAYTHEON COMPANY is a US company registered in 1953, with its seat in Wilmington. US federal spending records show US$19.5B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 1,238 contracts; the largest customer is the Department of the Navy.",
-        "overview": "RAYTHEON COMPANY is a US company registered in 1953, with its seat in Wilmington. US federal spending records show US$19.5B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 1,238 contracts; the largest customer is the Department of the Navy."
+        "workspace": "RAYTHEON COMPANY is a US company, with its seat in Andover. US federal spending records show US$22.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 1,401 contracts; the largest customer is the Department of the Navy.",
+        "overview": "RAYTHEON COMPANY is a US company, with its seat in Andover. US federal spending records show US$22.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 1,401 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
           [
-            "1953",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Andover, United States",
             "Headquarters"
           ],
           [
-            "LEI YR6K3WJN0KKLUPZSNL57",
+            "UEI CCGBEVKUU2F3",
             "Register"
           ]
         ],
         "overview": [
           [
-            "1953",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Andover, United States",
             "Headquarters"
           ],
           [
-            "LEI YR6K3WJN0KKLUPZSNL57",
+            "UEI CCGBEVKUU2F3",
             "Register"
           ]
         ]
@@ -9741,83 +9733,37 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ],
-        "overview": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ],
-        "overview": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "evidence": [
         {
-          "claim": "Legal entity RAYTHEON COMPANY, LEI YR6K3WJN0KKLUPZSNL57",
+          "claim": "Legal entity RAYTHEON COMPANY, UEI CCGBEVKUU2F3",
           "sources": 1,
-          "date": "21 Nov 2026",
+          "date": "02 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://api.gleif.org/api/v1/lei-records/YR6K3WJN0KKLUPZSNL57"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 2 Dec 2026",
           "sources": 1,
-          "date": "21 Nov 2026",
+          "date": "02 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
         },
         {
-          "claim": "Recipient of US Department of Defense contracts",
-          "sources": 1,
-          "date": "",
-          "status": "Verified",
-          "source": "USAspending.gov",
-          "href": "https://www.usaspending.gov/recipient/01c4a3a3-b4c5-ce4e-822b-d17f09985001-C/latest"
-        },
-        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "21 Nov 2026",
+          "date": "02 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -9825,52 +9771,47 @@
       ],
       "footprint": [
         [
-          "Wilmington",
+          "Andover",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "RAYTHEON COMPANY is a US company registered in 1953, with its seat in Wilmington. US federal spending records show US$19.5B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 1,238 contracts; the largest customer is the Department of the Navy.",
+        "lead": "RAYTHEON COMPANY is a US company, with its seat in Andover. US federal spending records show US$22.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 1,401 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$19.5B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Nov 2026",
+            "value": "US$22.6B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 2 Dec 2026",
             "src": [
-              11
+              1
             ]
           },
           {
-            "value": "1,238",
-            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
+            "value": "1,401",
+            "label": "contracts with activity, FY2026–27, to 2 Dec 2026",
             "src": [
-              11
+              1
             ]
           },
           {
-            "value": "US$7.4B",
+            "value": "US$9.4B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              11
+              1
             ]
           }
         ],
         "facts": [
           [
-            "1953",
-            "Registered",
-            null
-          ],
-          [
-            "Wilmington, United States",
+            "Andover, United States",
             "Headquarters",
             null
           ],
           [
-            "LEI YR6K3WJN0KKLUPZSNL57",
+            "UEI CCGBEVKUU2F3",
             "Register",
             1
           ]
@@ -9883,16 +9824,16 @@
             "date": "19 Dec 2014",
             "iso": "2014-12-19",
             "ongoing": false,
-            "src": 3
+            "src": 2
           },
           {
             "title": "AN/SPY-6(V) hardware production",
-            "sub": "Department of the Navy · US$5.1B · 2022–2031",
+            "sub": "Department of the Navy · US$5.2B · 2022–2031",
             "status": "Contract",
             "date": "31 Mar 2022",
             "iso": "2022-03-31",
             "ongoing": true,
-            "src": 4
+            "src": 3
           },
           {
             "title": "Undefinitized contract action (UCA) for lower TIER AIR and missile defense system (LTAMDS)",
@@ -9901,7 +9842,7 @@
             "date": "31 Jul 2024",
             "iso": "2024-07-31",
             "ongoing": true,
-            "src": 5
+            "src": 4
           },
           {
             "title": "Advanced medium range AIR-TO-AIR missile (AMRAAM)LOTS 39-40",
@@ -9910,7 +9851,7 @@
             "date": "31 Jul 2025",
             "iso": "2025-07-31",
             "ongoing": true,
-            "src": 6
+            "src": 5
           },
           {
             "title": "FY 23-25 SM-3 block IIA AURS",
@@ -9919,25 +9860,25 @@
             "date": "25 Jul 2024",
             "iso": "2024-07-25",
             "ongoing": true,
-            "src": 7
+            "src": 6
           },
           {
             "title": "Lot 24-26 production - FMS",
-            "sub": "Department of the Navy · US$3.1B · 2024–2029",
+            "sub": "Defense Contract Management Agency · US$3.1B · 2024–2029",
             "status": "Contract",
             "date": "27 Sep 2024",
             "iso": "2024-09-27",
             "ongoing": true,
-            "src": 8
+            "src": 7
           },
           {
             "title": "SM-3 BLK IIA RDT&E guided missile rounds",
-            "sub": "Defense Contract Management Agency · US$2.8B · 2015–2025",
+            "sub": "Missile Defense Agency · US$2.8B · 2015–2026",
             "status": "Contract",
             "date": "22 Jul 2015",
             "iso": "2015-07-22",
             "ongoing": false,
-            "src": 9
+            "src": 8
           },
           {
             "title": "Advanced medium range AIR to AIR missile (AMRAAM) production lot 37",
@@ -9946,31 +9887,19 @@
             "date": "20 Jun 2023",
             "iso": "2023-06-20",
             "ongoing": true,
-            "src": 10
-          },
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "date": "",
-            "iso": "",
-            "ongoing": false,
-            "src": 2
+            "src": 9
           }
         ],
         "network": [
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$15.7B · 2 contracts",
+            "sub": "Customer · US$14.5B · 1 contract",
             "status": "verified",
             "src": [
-              4,
-              8,
-              11,
-              16
-            ],
-            "quote": "The U.S. Navy has ordered $6.3 million in initial logistics support and training from Raytheon"
+              1,
+              3
+            ]
           },
           {
             "type": "customer",
@@ -9978,49 +9907,49 @@
             "sub": "Customer · US$14.4B · 2 contracts",
             "status": "verified",
             "src": [
-              3,
-              5,
-              11
+              1,
+              2,
+              4
             ]
           },
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$10.4B · 2 contracts",
+            "sub": "Customer · US$10.6B · 2 contracts",
             "status": "verified",
             "src": [
-              6,
-              10,
-              11
+              1,
+              5,
+              9
             ]
           },
           {
             "type": "customer",
             "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$6.1B · 2 contracts",
+            "sub": "Customer · US$6.5B · 2 contracts",
             "status": "verified",
             "src": [
-              7,
-              9,
-              11
+              6,
+              7
             ]
           },
           {
             "type": "customer",
             "name": "Missile Defense Agency",
-            "sub": "Customer · US$2.1B",
+            "sub": "Customer · US$5.5B · 1 contract",
             "status": "verified",
             "src": [
-              11
+              1,
+              8
             ]
           },
           {
             "type": "customer",
-            "name": "Defense Logistics Agency",
-            "sub": "Customer · US$309.0M",
+            "name": "Defense Microelectronics Activity",
+            "sub": "Customer · US$408.1M",
             "status": "verified",
             "src": [
-              11
+              1
             ]
           },
           {
@@ -10030,7 +9959,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10040,7 +9969,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10050,7 +9979,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10060,7 +9989,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10070,7 +9999,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10080,7 +10009,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10090,7 +10019,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10100,7 +10029,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10110,7 +10039,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10120,7 +10049,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10130,7 +10059,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
+              10
             ]
           },
           {
@@ -10140,151 +10069,16 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              12
-            ]
-          },
-          {
-            "type": "supplier",
-            "name": "Ursa Major",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Supplier",
-            "status": "verified",
-            "quote": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
-            "src": [
-              13
-            ]
-          },
-          {
-            "type": "supplier",
-            "name": "Avio USA",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Supplier",
-            "status": "verified",
-            "quote": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
-            "src": [
-              13
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "DARPA",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer",
-            "status": "verified",
-            "quote": "Raytheon to develop all-optical signal processing for DARPA to speed threat response",
-            "src": [
-              14
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Department of War",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer",
-            "status": "verified",
-            "quote": "The SM-6 is one of several munitions Raytheon is producing at accelerated rates under a series of contracts with the Department of War.",
-            "src": [
-              15
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Taiwan’s air force",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer · US$6.3M · reported, not confirmed",
-            "status": "candidate",
-            "quote": "The U.S. Navy has ordered $6.3 million in initial logistics support and training from Raytheon so Taiwan’s air force can use the AGM-154C Joint Standoff Weapon on its F-16 Block 20 fighters",
-            "src": [
-              16
+              10
             ]
           }
         ],
-        "products": [
-          {
-            "name": "SM-6",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The SM-6 is one of several munitions Raytheon is producing at accelerated rates under a series of contracts with the Department of War.",
-            "src": [
-              15
-            ]
-          },
-          {
-            "name": "ESSM Block 2",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Raytheon leads the multinational industry consortium responsible for the manufacture and delivery of ESSM Block 2.",
-            "src": [
-              17,
-              18
-            ]
-          },
-          {
-            "name": "AIM-120 Advanced Medium-Range Air-to-Air Missiles (AMRAAMs)",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "The announcement follows a September award to RTX subsidiary Raytheon for a five-year AMRAAM production contract , with options for two additional years, valued at up to $20.7 billion.",
-            "src": [
-              19
-            ]
-          },
-          {
-            "name": "Marine-Flugkörper",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "baut der zu RTX gehörende US-Rüstungskonzern Raytheon seine Produktion in dieser Waffenkategorie",
-            "src": [
-              20
-            ]
-          },
-          {
-            "name": "Photonic Integrated Circuit Architectures for Scalable System Objectives, or PICASSO, program",
-            "role": "supplies to",
-            "status": "verified",
-            "quote": "The RTX business will design and demonstrate photonic circuits under the Photonic Integrated Circuit Architectures for Scalable System Objectives, or PICASSO, program.",
-            "src": [
-              14
-            ]
-          },
-          {
-            "name": "AN/APG-82(V)1 AESA radar",
-            "role": "supplies to",
-            "status": "candidate",
-            "quote": "Equipped with Raytheon’s AN/APG-82(V)1 AESA radar",
-            "src": [
-              21
-            ]
-          }
-        ],
-        "news": [
-          {
-            "iso": "2026-11-01",
-            "kind": "Supplier",
-            "title": "Supplier: Ursa Major",
-            "line": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
-            "src": 13
-          },
-          {
-            "iso": "2026-11-01",
-            "kind": "Supplier",
-            "title": "Supplier: Avio USA",
-            "line": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
-            "src": 13
-          }
-        ],
+        "products": [],
+        "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI YR6K3WJN0KKLUPZSNL57",
-            "url": "https://api.gleif.org/api/v1/lei-records/YR6K3WJN0KKLUPZSNL57"
-          },
-          {
-            "title": "USAspending.gov recipient profile",
-            "url": "https://www.usaspending.gov/recipient/01c4a3a3-b4c5-ce4e-822b-d17f09985001-C/latest"
+            "title": "Register · UEI CCGBEVKUU2F3",
+            "url": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
           },
           {
             "title": "USAspending.gov · W31P4Q15C0022",
@@ -10319,52 +10113,12 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA867523C0037_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 25 Nov 2026",
-            "url": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
-          },
-          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
-          },
-          {
-            "title": "timesofdefence.com.tr",
-            "url": "https://www.timesofdefence.com.tr/raytheon-awards-joint-multi-year-contract-to-ursa-major-and-avio-usa-to-design-develop-and-qualify-solid-rocket-motor-booster-for-tomahawk-cruise-missile/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/raytheon-to-develop-all-optical-signal-processing-for-darpa-to-speed-threat-response/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/raytheon-ramps-up-sm-6-production-to-reach-hundreds-of-missiles-a-year/"
-          },
-          {
-            "title": "defence-blog.com",
-            "url": "https://defence-blog.com/taiwans-f-16s-get-jsow-support-as-missiles-run-years-late/"
-          },
-          {
-            "title": "navalnews.com",
-            "url": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/raytheon-continues-essm-block-2-production-ramp-up-as-programme-marks-1000th-missile-delivery/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/u-s-navy-says-essm-block-2-deliveries-reach-1000-for-12-nation-nato-seasparrow-consortium/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/air/japan-to-assemble-amraam-missiles-as-u-s-moves-to-dramatically-boost-aim-120-production"
-          },
-          {
-            "title": "hartpunkt.de",
-            "url": "https://www.hartpunkt.de/raytheon-sondiert-moegliche-koproduktion-von-marine-flugkoerpern-in-deutschland/"
-          },
-          {
-            "title": "timesofdefence.com.tr",
-            "url": "https://www.timesofdefence.com.tr/u-s-air-force-begins-permanent-f-15ex-eagle-ii-deployment-at-kadena-air-base-okinawa-restoring-resident-air-superiority-presence-after-47-years/"
           }
         ]
       },
-      "card_hash": "d3c704895a70e11c"
+      "card_hash": "2404ca25fdf73efe"
     },
     "mbda-france": {
       "developments": [
@@ -272892,6 +272646,1480 @@
         ]
       },
       "card_hash": "757cff54e656ea8e"
+    },
+    "safetech-innovations-sa": {
+      "developments": [
+        {
+          "date": "08 Dec 2022",
+          "title": "European Defence Fund project 101103208",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+        },
+        {
+          "date": "08 Dec 2022",
+          "title": "European Defence Fund project 101103208",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+        },
+        {
+          "date": "08 Dec 2022",
+          "title": "European Defence Fund project 101103208",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+        }
+      ],
+      "country": "RO",
+      "reviewed": "2026-12-02",
+      "status_label": "Reviewed card · 02 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "SAFETECH INNOVATIONS SA is a Romanian company, with its seat in Bucharest. It takes part in 3 European Defence Fund projects (2022).",
+        "overview": "SAFETECH INNOVATIONS SA is a Romanian company, with its seat in Bucharest. It takes part in 3 European Defence Fund projects (2022)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Bucharest, Romania",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 952426414",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Bucharest, Romania",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 952426414",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development · call EDF-2021-CYBER-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "08 Dec 2022",
+            "desc": "Call EDF-2021-CYBER-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development · call EDF-2021-CYBER-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "08 Dec 2022",
+            "desc": "Call EDF-2021-CYBER-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development · call EDF-2021-CYBER-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "08 Dec 2022",
+            "desc": "Call EDF-2021-CYBER-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development · call EDF-2021-CYBER-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "08 Dec 2022",
+            "desc": "Call EDF-2021-CYBER-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development · call EDF-2021-CYBER-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "08 Dec 2022",
+            "desc": "Call EDF-2021-CYBER-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development · call EDF-2021-CYBER-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "08 Dec 2022",
+            "desc": "Call EDF-2021-CYBER-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "ISAM",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "ICS Detect",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "THREATECHO",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "MMI",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "ISAM",
+              "ISAM Aplicaţie pentru automatizarea managementului securităţii informaţiei",
+              "grey"
+            ],
+            [
+              "ICS Detect",
+              "ICS Detect Pachet de servicii pentru securizarea sistemelor de control industrial cu tehnologia Honeypot",
+              "grey"
+            ],
+            [
+              "THREATECHO",
+              "THREATECHO Platformă integrată pentru analiza și reducerea automată a riscurilor digitale",
+              "grey"
+            ],
+            [
+              "MMI",
+              "MMI Platforma software integrată pentru analiza malware a terminalelor mobile",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 3 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 3 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SAFETECH INNOVATIONS SA, EU_PIC 952426414",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101103208",
+          "sources": 1,
+          "date": "08 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101103208",
+          "sources": 1,
+          "date": "08 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101103208",
+          "sources": 1,
+          "date": "08 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "02 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Bucharest",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SAFETECH INNOVATIONS SA is a Romanian company, with its seat in Bucharest. It takes part in 3 European Defence Fund projects (2022).",
+        "lead_src": [
+          1,
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Bucharest, Romania",
+            "Headquarters",
+            null
+          ],
+          [
+            "EU_PIC 952426414",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "08 Dec 2022",
+            "iso": "2022-12-08",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "08 Dec 2022",
+            "iso": "2022-12-08",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101103208",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "08 Dec 2022",
+            "iso": "2022-12-08",
+            "ongoing": false,
+            "src": 1
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "3 grants",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "European Commission funding portal · EU_PIC 952426414",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103208/EDF"
+          }
+        ]
+      },
+      "card_hash": "5144bea25b38bf98"
+    },
+    "slf-svenska-laserfabriken-ab": {
+      "developments": [
+        {
+          "date": "27 Nov 2023",
+          "title": "European Defence Fund project 101121447",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+        },
+        {
+          "date": "27 Nov 2023",
+          "title": "European Defence Fund project 101121447",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+        },
+        {
+          "date": "27 Nov 2023",
+          "title": "European Defence Fund project 101121447",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+        }
+      ],
+      "country": "SE",
+      "reviewed": "2026-12-02",
+      "status_label": "Reviewed card · 02 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "SLF SVENSKA LASERFABRIKEN AB is a Swedish company, with its seat in Rimbo. It takes part in 3 European Defence Fund projects (2023).",
+        "overview": "SLF SVENSKA LASERFABRIKEN AB is a Swedish company, with its seat in Rimbo. It takes part in 3 European Defence Fund projects (2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Rimbo, Sweden",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 884426407",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Rimbo, Sweden",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 884426407",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "Periodically poled KTP crystal (PPKTP)",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Devices based on PPKTP",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Custom PPKTP",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "AMETIST",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Periodically poled KTP crystal (PPKTP)",
+              "We produce periodically poled KTP crystal (PPKTP) and devices based on PPKTP.",
+              "grey"
+            ],
+            [
+              "Devices based on PPKTP",
+              "We produce periodically poled KTP crystal (PPKTP) and devices based on PPKTP.",
+              "grey"
+            ],
+            [
+              "Custom PPKTP",
+              "We offer both standard and custom PPKTP to meet all needs our customers might have.",
+              "grey"
+            ],
+            [
+              "AMETIST",
+              "AMETIST",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 3 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 3 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SLF SVENSKA LASERFABRIKEN AB, EU_PIC 884426407",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121447",
+          "sources": 1,
+          "date": "27 Nov 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121447",
+          "sources": 1,
+          "date": "27 Nov 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121447",
+          "sources": 1,
+          "date": "27 Nov 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "02 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rimbo",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SLF SVENSKA LASERFABRIKEN AB is a Swedish company, with its seat in Rimbo. It takes part in 3 European Defence Fund projects (2023).",
+        "lead_src": [
+          1,
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Rimbo, Sweden",
+            "Headquarters",
+            null
+          ],
+          [
+            "EU_PIC 884426407",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "27 Nov 2023",
+            "iso": "2023-11-27",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "27 Nov 2023",
+            "iso": "2023-11-27",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101121447",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "27 Nov 2023",
+            "iso": "2023-11-27",
+            "ongoing": false,
+            "src": 1
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "3 grants",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "European Commission funding portal · EU_PIC 884426407",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121447/EDF"
+          }
+        ]
+      },
+      "card_hash": "ce3083af89ea99a3"
+    },
+    "fedtribe-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-02",
+      "status_label": "Reviewed card · 02 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FEDTRIBE LLC is a US company, with its seat in King William. US federal spending records show US$3.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 18 contracts; the largest customer is the Department of the Navy.",
+        "overview": "FEDTRIBE LLC is a US company, with its seat in King William. US federal spending records show US$3.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 18 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "King William, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI H1LMRXJG66H3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "King William, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI H1LMRXJG66H3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FEDTRIBE LLC, UEI H1LMRXJG66H3",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/211b01f6-65df-c4b2-53b7-fbb0bd80c2fc-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 2 Dec 2026",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/211b01f6-65df-c4b2-53b7-fbb0bd80c2fc-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "02 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "King William",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FEDTRIBE LLC is a US company, with its seat in King William. US federal spending records show US$3.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 18 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 2 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "18",
+            "label": "contracts with activity, FY2026–27, to 2 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "King William, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI H1LMRXJG66H3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Delivery order for M205 and M192 tripods",
+            "sub": "Department of the Army · US$7.0M · 2024–2026",
+            "status": "Contract",
+            "date": "30 Sep 2024",
+            "iso": "2024-09-30",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Spare parts for thailand",
+            "sub": "Department of the Navy · US$5.7M · 2026",
+            "status": "Contract",
+            "date": "30 Jun 2026",
+            "iso": "2026-06-30",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Maintainer earplug",
+            "sub": "Department of the Navy · US$3.7M · 2025–2026",
+            "status": "Contract",
+            "date": "01 Sep 2025",
+            "iso": "2025-09-01",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Basic operator and maintenance courseware",
+            "sub": "Department of the Navy · US$2.9M · 2025–2027",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Hydraulic testing",
+            "sub": "Department of the Navy · US$2.0M · 2025–2026",
+            "status": "Contract",
+            "date": "27 Oct 2025",
+            "iso": "2025-10-27",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Headset ICS cables",
+            "sub": "Department of the Navy · US$1.9M · 2025–2026",
+            "status": "Contract",
+            "date": "03 Sep 2025",
+            "iso": "2025-09-03",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Compact MK4 launcher",
+            "sub": "Department of the Navy · US$814K · 2025–2026",
+            "status": "Contract",
+            "date": "25 Sep 2025",
+            "iso": "2025-09-25",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Refurbished RQ-21A AIR vehicle",
+            "sub": "Department of the Navy · US$644K · 2025–2026",
+            "status": "Contract",
+            "date": "30 Nov 2025",
+            "iso": "2025-11-30",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$21.0M · 7 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$7.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI H1LMRXJG66H3",
+            "url": "https://www.usaspending.gov/recipient/211b01f6-65df-c4b2-53b7-fbb0bd80c2fc-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W15QKN24F0567",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN24F0567_9700_W15QKN24D0055_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042125F0324",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125F0324_9700_N0042124G0005_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042125F0237",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125F0237_9700_N0042124G0005_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042125F0132",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125F0132_9700_N0042124G0005_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042125F0004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125F0004_9700_N0042124G0005_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042125F0311",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125F0311_9700_N0042124G0005_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042125F0389",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125F0389_9700_N0042124G0005_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042126F0337",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F0337_9700_N0042124G0005_9700"
+          }
+        ]
+      },
+      "card_hash": "329b8736f1f3cfbd"
+    },
+    "glock-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-02",
+      "status_label": "Reviewed card · 02 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GLOCK, INC is a US company, with its seat in Smyrna. US federal spending records show US$5.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 14 contracts; the largest customer is the Department of the Army.",
+        "overview": "GLOCK, INC is a US company, with its seat in Smyrna. US federal spending records show US$5.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 14 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Smyrna, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TPX8Q4RBBYK4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Smyrna, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TPX8Q4RBBYK4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GLOCK, INC, UEI TPX8Q4RBBYK4",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4b43dc5b-0fb7-7ce4-c874-a1fdd4bdc6cf-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 2 Dec 2026",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4b43dc5b-0fb7-7ce4-c874-a1fdd4bdc6cf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "02 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Smyrna",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GLOCK, INC is a US company, with its seat in Smyrna. US federal spending records show US$5.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 14 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$5.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 2 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "14",
+            "label": "contracts with activity, FY2026–27, to 2 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Smyrna, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI TPX8Q4RBBYK4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Purchase of 10505 glock 17 GEN 5 with night SIGHTS.",
+            "sub": "Department of the Army · US$3.8M · 2025",
+            "status": "Contract",
+            "date": "05 Aug 2025",
+            "iso": "2025-08-05",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Purchase of 1200 EACH glock 19C PISTOLS, 150 EACH glock G26 PISTOLS, and 1 EACH glock spare parts and KITS.",
+            "sub": "Department of the Army · US$1.3M · 2025–2027",
+            "status": "Contract",
+            "date": "09 Dec 2025",
+            "iso": "2025-12-09",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Delivery order for glock systems and spare PARTS.",
+            "sub": "Department of the Army · US$1.1M · 2025–2026",
+            "status": "Contract",
+            "date": "22 Dec 2025",
+            "iso": "2025-12-22",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Glock delivery order of 2,400 glock 19X with night SIGHTS, 24 glock 19X CSP, 3 armorer TRAINING, 500 glock 43X night SIG",
+            "sub": "Department of the Army · US$1.1M · 2025–2026",
+            "status": "Contract",
+            "date": "20 Mar 2025",
+            "iso": "2025-03-20",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "G17 and G17T",
+            "sub": "Department of the Navy · US$217K · 2025–2026",
+            "status": "Contract",
+            "date": "26 Nov 2025",
+            "iso": "2025-11-26",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Glock delivery order MONGOLIA, CAPE VERDE, and KENYA.",
+            "sub": "Department of the Army · US$95K · 2026",
+            "status": "Contract",
+            "date": "25 Aug 2026",
+            "iso": "2026-08-25",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Glock delivery of 140 glock 17 GEN 5 with night sights and 420 glock 17 GEN 5 MAGAZINES.",
+            "sub": "Department of the Army · US$58K · 2025–2026",
+            "status": "Contract",
+            "date": "12 May 2025",
+            "iso": "2025-05-12",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "This delivery order is for the purchase of 140 EACH glock 17 GEN 4 W/ night SIGHTS, 5 EACH glock 17 GEN 4 CSP, and 33 EA",
+            "sub": "Department of the Army · US$54K · 2026",
+            "status": "Contract",
+            "date": "27 May 2026",
+            "iso": "2026-05-27",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$12.8M · 7 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$434K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              6
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI TPX8Q4RBBYK4",
+            "url": "https://www.usaspending.gov/recipient/4b43dc5b-0fb7-7ce4-c874-a1fdd4bdc6cf-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W15QKN25F0282",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25F0282_9700_W15QKN21D0050_9700"
+          },
+          {
+            "title": "USAspending.gov · W15QKN26C0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26C0002_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W15QKN26F0057",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26F0057_9700_W15QKN21D0050_9700"
+          },
+          {
+            "title": "USAspending.gov · W15QKN25F0172",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25F0172_9700_W15QKN21D0050_9700"
+          },
+          {
+            "title": "USAspending.gov · N0010426PK902",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PK902_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W15QKN26FA297",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26FA297_9700_W15QKN21D0050_9700"
+          },
+          {
+            "title": "USAspending.gov · W15QKN25F0225",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25F0225_9700_W15QKN21D0050_9700"
+          },
+          {
+            "title": "USAspending.gov · W15QKN26F0168",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26F0168_9700_W15QKN21D0050_9700"
+          }
+        ]
+      },
+      "card_hash": "4f4d68c071bc864e"
+    },
+    "ohio-ordnance-works-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-02",
+      "status_label": "Reviewed card · 02 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "OHIO ORDNANCE WORKS INC is a US company, with its seat in Chardon. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "OHIO ORDNANCE WORKS INC is a US company, with its seat in Chardon. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Chardon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G1RNJ1863DE1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Chardon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G1RNJ1863DE1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity OHIO ORDNANCE WORKS INC, UEI G1RNJ1863DE1",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/ee858dfa-fbbf-9d16-44b2-467a3eec32e4-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 2 Dec 2026",
+          "sources": 1,
+          "date": "02 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ee858dfa-fbbf-9d16-44b2-467a3eec32e4-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "02 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Chardon",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "OHIO ORDNANCE WORKS INC is a US company, with its seat in Chardon. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 2 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "16",
+            "label": "contracts with activity, FY2026–27, to 2 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Chardon, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI G1RNJ1863DE1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Delivery order for M2A1 machine GUNS, M2A1 enhanced BARRELS, and M2A1 special tools KITS",
+            "sub": "Department of the Army · US$12.4M · 2024–2027",
+            "status": "Contract",
+            "date": "30 Sep 2024",
+            "iso": "2024-09-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7L125P7741",
+            "sub": "Defense Logistics Agency · US$579K · 2025–2027",
+            "status": "Contract",
+            "date": "02 Jul 2025",
+            "iso": "2025-07-02",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "M2 group weapons and associated items",
+            "sub": "Department of the Army · US$577K · 2024–2025",
+            "status": "Contract",
+            "date": "12 Sep 2024",
+            "iso": "2024-09-12",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7L126P4884",
+            "sub": "Defense Logistics Agency · US$514K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L425P1553",
+            "sub": "Defense Logistics Agency · US$485K · 2025–2026",
+            "status": "Contract",
+            "date": "14 Mar 2025",
+            "iso": "2025-03-14",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L126P6105",
+            "sub": "Defense Logistics Agency · US$401K · 2026–2027",
+            "status": "Contract",
+            "date": "16 Apr 2026",
+            "iso": "2026-04-16",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L126P5962",
+            "sub": "Defense Logistics Agency · US$291K · 2026–2027",
+            "status": "Contract",
+            "date": "05 May 2026",
+            "iso": "2026-05-05",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "FIRM fixed price (FFP) purchase order in support of foreign military sales (FMS) REQUIREMENTS.",
+            "sub": "Department of the Army · US$191K · 2025–2026",
+            "status": "Contract",
+            "date": "25 Sep 2025",
+            "iso": "2025-09-25",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$13.3M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$3.6M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI G1RNJ1863DE1",
+            "url": "https://www.usaspending.gov/recipient/ee858dfa-fbbf-9d16-44b2-467a3eec32e4-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W15QKN24F0575",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN24F0575_9700_W15QKN24D0046_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L125P7741",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L125P7741_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W15QKN24F0433",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN24F0433_9700_W15QKN24D0046_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P4884",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P4884_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L425P1553",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L425P1553_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P6105",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P6105_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P5962",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P5962_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W15QKN25P0011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25P0011_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "83ff48e04ce99035"
     }
   }
 }
