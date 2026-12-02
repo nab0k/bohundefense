@@ -140269,8 +140269,10 @@
             "src": [
               1,
               3,
-              4
-            ]
+              4,
+              11
+            ],
+            "quote": "BAE Systems Land & Armaments received a $56.3 million contract modification from the US Army on Monday for the production and delivery of new M88A2 armored recovery vehicles and for service life extension work on the type."
           },
           {
             "type": "customer",
@@ -140351,7 +140353,15 @@
           }
         ],
         "products": [],
-        "news": [],
+        "news": [
+          {
+            "iso": "2026-12-01",
+            "kind": "Customer",
+            "title": "Customer: US Army",
+            "line": "BAE Systems Land & Armaments received a $56.3 million contract modification from the US Army on Monday for the production and delivery of new M88A2 armored recovery vehicles and for service life extension work on the type.",
+            "src": 11
+          }
+        ],
         "sources": [
           {
             "title": "Register · UEI TJ6PLVEXMA47",
@@ -140392,10 +140402,14 @@
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "defensebook.com",
+            "url": "https://defensebook.com/bae-m88a2-recovery-vehicles/"
           }
         ]
       },
-      "card_hash": "fa3973eb9114c5bd"
+      "card_hash": "630b1ec5e0b63a7d"
     },
     "raventek-solution-partners-llc": {
       "developments": [],
