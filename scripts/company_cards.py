@@ -84,7 +84,7 @@ def build(co, claims, sources, country, reviewed, network=None, products=None):
     ted = [p for p in progs if p['kind'] == 'tender_award']
     us = [p for p in progs if p['kind'] == 'us_federal_contract']
     mil = [p for p in prods if p['specialized']]
-    city = (v.get('b4:city') or '').title()
+    city = '' if country == 'UA' else (v.get('b4:city') or '').title()  # Ukraine rule: no location is published
     year = (v.get('b4:founded') or '')[:4]
 
     if lvl['level'] == 'L1':

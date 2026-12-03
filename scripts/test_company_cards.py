@@ -110,8 +110,26 @@ class CardsFromDb(unittest.TestCase):
         co['claims'] = [c for c in co['claims'] if c['ref'] != 'b4:level']
         self.assertEqual(M.apply([co], self.root)['skipped'], [('Testfirma Oy', 'incomplete claims')])
         co = copy.deepcopy(CO)
+        co['country'] = None
+        self.assertEqual(M.apply([co], self.root)['skipped'], [('Testfirma Oy', 'no catalogue page and no country to add one')])
+
+    def test_card_without_city_or_map_group_is_published(self):  # 03.12.2026: ~100 cards never reached the site
+        groups = json.loads((self.root / 'atlas/company-country-groups.geojson').read_text())
+        co = copy.deepcopy(CO)
+        co.update(name='Testfirma OU', country='EE', company_id='co_ee')
         co['claims'] = [c for c in co['claims'] if c['ref'] != 'b4:city']
-        self.assertEqual(M.apply([co], self.root)['profiles_added'], [])
+        out = M.apply([co], self.root)
+        self.assertEqual(out['profiles_added'], ['EE Testfirma OU'])
+        rows = json.loads((self.root / 'atlas/companies-directory-v1.json').read_text())['companies']
+        self.assertEqual([r['city'] for r in rows if r['name'] == 'Testfirma OU'], [None])
+        self.assertEqual(json.loads((self.root / 'atlas/company-country-groups.geojson').read_text()), groups)  # no map count
+        ua = copy.deepcopy(CO)
+        ua.update(name='Testbrand', country='UA', company_id='co_ua')  # Ukraine: a city is never published
+        M.apply([ua], self.root)
+        rows = json.loads((self.root / 'atlas/companies-directory-v1.json').read_text())['companies']
+        self.assertEqual([r['city'] for r in rows if r['name'] == 'Testbrand'], [None])
+        prof = json.loads((self.root / 'atlas/company-profiles-v1.json').read_text())['profiles']['testbrand']
+        self.assertNotIn('Tampere', json.dumps(prof, ensure_ascii=False))
 
     def test_page_v2_figures_network_sources(self):  # EXP-035
         co = copy.deepcopy(CO)
