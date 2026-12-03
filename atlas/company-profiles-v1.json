@@ -513523,6 +513523,213 @@
         ]
       },
       "card_hash": "b803f4f111ccf150"
+    },
+    "storm-elektro-as": {
+      "developments": [
+        {
+          "date": "13 Nov 2026",
+          "title": "Contract award by Fredrikstad kommune",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/789614-2026"
+        }
+      ],
+      "country": "NO",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L4 · verified · relevant competence, no military sale on record"
+        ]
+      ],
+      "about": {
+        "workspace": "STORM ELEKTRO AS is a Norwegian company registered in 2019, with its seat in Gressvik. EU procurement records (TED) list a contract award by Fredrikstad kommune (13 Nov 2026).",
+        "overview": "STORM ELEKTRO AS is a Norwegian company registered in 2019, with its seat in Gressvik. EU procurement records (TED) list a contract award by Fredrikstad kommune (13 Nov 2026)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2019",
+            "Registered"
+          ],
+          [
+            "Gressvik, Norway",
+            "Headquarters"
+          ],
+          [
+            "Org.nr 922633959",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2019",
+            "Registered"
+          ],
+          [
+            "Gressvik, Norway",
+            "Headquarters"
+          ],
+          [
+            "Org.nr 922633959",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L4"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "Contract award · Fredrikstad kommune",
+            "sub": "TED notice 789614-2026",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "13 Nov 2026",
+            "desc": "TED notice 789614-2026",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · Fredrikstad kommune",
+            "sub": "TED notice 789614-2026",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "13 Nov 2026",
+            "desc": "TED notice 789614-2026",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "Fredrikstad kommune",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "Fredrikstad kommune",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity STORM ELEKTRO AS, Org.nr 922633959",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "Company register",
+          "href": "https://data.brreg.no/enhetsregisteret/api/enheter/922633959"
+        },
+        {
+          "claim": "Contract award by Fredrikstad kommune (TED 789614-2026)",
+          "sources": 1,
+          "date": "13 Nov 2026",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/789614-2026"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Gressvik",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "STORM ELEKTRO AS is a Norwegian company registered in 2019, with its seat in Gressvik. EU procurement records (TED) list a contract award by Fredrikstad kommune (13 Nov 2026).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "1",
+            "label": "contract awards on record",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2019",
+            "Registered",
+            null
+          ],
+          [
+            "Gressvik, Norway",
+            "Headquarters",
+            null
+          ],
+          [
+            "Org.nr 922633959",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · Fredrikstad kommune",
+            "sub": "TED notice 789614-2026",
+            "status": "Contract award",
+            "date": "13 Nov 2026",
+            "iso": "2026-11-13",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Company register · Org.nr 922633959",
+            "url": "https://data.brreg.no/enhetsregisteret/api/enheter/922633959"
+          },
+          {
+            "title": "TED notice 789614-2026",
+            "url": "https://ted.europa.eu/en/notice/-/detail/789614-2026"
+          }
+        ]
+      },
+      "card_hash": "c9aa752adfb1edbd"
     }
   }
 }
