@@ -159325,8 +159325,8 @@
     "the-boeing-company": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-01",
-      "status_label": "Reviewed card · 01 Dec 2026",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -159336,8 +159336,8 @@
         ]
       ],
       "about": {
-        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -159346,7 +159346,7 @@
             "Headquarters"
           ],
           [
-            "LEI RVHJWBXLJ1RFUBSY1F30",
+            "UEI MF2LE5RK6L84",
             "Register"
           ]
         ],
@@ -159356,7 +159356,7 @@
             "Headquarters"
           ],
           [
-            "LEI RVHJWBXLJ1RFUBSY1F30",
+            "UEI MF2LE5RK6L84",
             "Register"
           ]
         ]
@@ -159384,17 +159384,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity THE BOEING COMPANY, LEI RVHJWBXLJ1RFUBSY1F30",
+          "claim": "Legal entity THE BOEING COMPANY, UEI MF2LE5RK6L84",
           "sources": 1,
-          "date": "01 Dec 2026",
+          "date": "03 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://search.gleif.org/#/record/RVHJWBXLJ1RFUBSY1F30"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 1 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
           "sources": 1,
-          "date": "01 Dec 2026",
+          "date": "03 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
@@ -159402,7 +159402,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "01 Dec 2026",
+          "date": "03 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -159416,30 +159416,30 @@
       ],
       "page": {
         "v": 2,
-        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$20.4B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 1 Dec 2026",
+            "value": "US$13.8B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
-            "value": "3,734",
-            "label": "contracts with activity, FY2026–27, to 1 Dec 2026",
+            "value": "3,904",
+            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
-            "value": "US$11.4B",
+            "value": "US$5.7B",
             "label": "largest customer: Department of the Air Force",
             "src": [
-              10
+              1
             ]
           }
         ],
@@ -159450,7 +159450,7 @@
             null
           ],
           [
-            "LEI RVHJWBXLJ1RFUBSY1F30",
+            "UEI MF2LE5RK6L84",
             "Register",
             1
           ]
@@ -159458,7 +159458,7 @@
         "activity": [
           {
             "title": "KC-X modernization program",
-            "sub": "Department of the Air Force · US$32.0B · 2011–2027",
+            "sub": "Department of the Air Force · US$31.7B · 2011–2028",
             "status": "Contract",
             "date": "24 Feb 2011",
             "iso": "2011-02-24",
@@ -159475,40 +159475,22 @@
             "src": 3
           },
           {
-            "title": "RSAF F-15 fleet modernization program",
-            "sub": "Department of the Air Force · US$11.2B · 2012–2023",
-            "status": "Contract",
-            "date": "08 Mar 2012",
-            "iso": "2012-03-08",
-            "ongoing": false,
-            "src": 4
-          },
-          {
             "title": "Contract N0001904C3146",
             "sub": "Department of the Navy · US$7.6B · 2004–2028",
             "status": "Contract",
             "date": "29 Jun 2004",
             "iso": "2004-06-29",
             "ongoing": true,
-            "src": 5
-          },
-          {
-            "title": "F-15, FMS, F-15QA AIR vehicle development",
-            "sub": "Department of the Air Force · US$7.0B · 2017–2028",
-            "status": "Contract",
-            "date": "22 Dec 2017",
-            "iso": "2017-12-22",
-            "ongoing": true,
-            "src": 6
+            "src": 4
           },
           {
             "title": "Canada and germany lot 13 P-8A aircraft",
-            "sub": "Defense Contract Management Agency · US$5.8B · 2024–2030",
+            "sub": "Defense Contract Management Agency · US$5.8B · 2024–2031",
             "status": "Contract",
             "date": "29 Feb 2024",
             "iso": "2024-02-29",
             "ongoing": true,
-            "src": 7
+            "src": 5
           },
           {
             "title": "P-8A FRP lot I long lead material",
@@ -159517,14 +159499,32 @@
             "date": "31 Aug 2012",
             "iso": "2012-08-31",
             "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "CH-47F chinook HELICOPTER, multiyear II CONTRACT. 121 renew helicopters and 34 new build helicopters",
+            "sub": "Defense Contract Management Agency · US$4.9B · 2013–2022",
+            "status": "Contract",
+            "date": "10 Jun 2013",
+            "iso": "2013-06-10",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "ACAT I, AFLCMC/WLJK, presidential aircraft recapitalization",
+            "sub": "Defense Contract Management Agency · US$4.1B · 2016–2025",
+            "status": "Contract",
+            "date": "04 Jan 2016",
+            "iso": "2016-01-04",
+            "ongoing": false,
             "src": 8
           },
           {
-            "title": "F/A-18E aircraft",
-            "sub": "Department of the Navy · US$5.5B · 2018–2028",
+            "title": "E-7A rapid prototyping",
+            "sub": "Department of the Air Force · US$2.8B · 2023–2031",
             "status": "Contract",
-            "date": "08 May 2018",
-            "iso": "2018-05-08",
+            "date": "28 Feb 2023",
+            "iso": "2023-02-28",
             "ongoing": true,
             "src": 9
           }
@@ -159533,68 +159533,61 @@
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$61.6B · 3 contracts",
+            "sub": "Customer · US$40.2B · 2 contracts",
             "status": "verified",
             "src": [
+              1,
               2,
-              4,
-              6,
-              12
-            ],
-            "quote": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s."
+              9
+            ]
           },
           {
             "type": "customer",
             "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$29.5B · 3 contracts",
+            "sub": "Customer · US$38.5B · 5 contracts",
             "status": "verified",
             "src": [
+              1,
               3,
-              7,
-              8
+              5
             ]
           },
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$17.8B · 2 contracts",
+            "sub": "Customer · US$11.4B · 1 contract",
             "status": "verified",
             "src": [
-              5,
-              9,
-              10,
-              14
-            ],
-            "quote": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones"
+              1,
+              4
+            ]
           },
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$3.2B",
+            "sub": "Customer · US$3.1B",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$600.6M",
+            "sub": "Customer · US$613.5M",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
             "type": "customer",
             "name": "U.S. Special Operations Command",
-            "sub": "Customer · US$496.7M",
+            "sub": "Customer · US$549.6M",
             "status": "verified",
             "src": [
-              10,
-              13
-            ],
-            "quote": "U.S. Special Operations Command has obligated $197.3 million in fiscal 2027 funds for Boeing MH-47G Chinook procurement at Ridley Park, with work running to September 2031."
+              1
+            ]
           },
           {
             "type": "supplier",
@@ -159603,7 +159596,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -159613,7 +159606,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -159623,7 +159616,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -159633,7 +159626,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -159643,7 +159636,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -159653,7 +159646,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -159663,151 +159656,16 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           }
         ],
-        "products": [
-          {
-            "name": "MQ-25A Stingray",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The first painted MQ‑25A Stingray sits on the ramp outside Boeing’s dedicated MQ‑25 production facility in Mascoutah, Illinois.",
-            "src": [
-              16
-            ]
-          },
-          {
-            "name": "F/A-XX",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Boeing won the Navy’s next-generation fighter competition to develop the F/A-XX in September",
-            "src": [
-              14,
-              17
-            ]
-          },
-          {
-            "name": "B-17 Flying Fortress",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The film traces why Consolidated's boxy, Davis-wing bomber beat Boeing's B-17 Flying Fortress in sheer numbers despite losing almost every popularity contest.",
-            "src": [
-              18
-            ]
-          },
-          {
-            "name": "B-52 Stratofortress",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Fabriqué par Boeing, le B-52 Stratofortress vole depuis plus de 70 ans.",
-            "src": [
-              19
-            ]
-          },
-          {
-            "name": "F-15EX Eagle II",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Boeing spokesman Josh Roth told Air & Space Forces Magazine that the company is working closely with USAF and the Pentagon to “ramp up F-15EX production.”",
-            "src": [
-              20,
-              21
-            ]
-          },
-          {
-            "name": "F-15EX Eagle II aircraft",
-            "role": "makes",
-            "status": "verified",
-            "quote": "More recently, the Air Force awarded Boeing a $2.38 billion contract to produce 22 F-15EX Eagle II aircraft, bringing the total number of aircraft to be manufactured by the defense company to 120 under Lots 1 through 7.",
-            "src": [
-              22
-            ]
-          },
-          {
-            "name": "AH-64E",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "Boeing’s services will include engineering support for further development of the AH-64E.",
-            "src": [
-              23
-            ]
-          },
-          {
-            "name": "F-47",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s.",
-            "src": [
-              12,
-              21
-            ]
-          },
-          {
-            "name": "E-4B Nightwatch",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "September 11th, 2001 – Boeing E-4B NAOC callsign ADDIS77 scrambled from Andrews AFB.",
-            "src": [
-              24
-            ]
-          },
-          {
-            "name": "MQ-28 Ghost Bat",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "la construcción de la planta de producción del Ghost Bat en Toowoomba (Queensland) concluirá este año",
-            "src": [
-              25
-            ]
-          },
-          {
-            "name": "V-22 Osprey",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "The V-22 is a twin-engine tiltrotor built by Bell and Boeing.",
-            "src": [
-              26
-            ]
-          },
-          {
-            "name": "VC-25B",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "Boeing has won an $11.7 million cost-type modification to repair unique parts on the two VC-25B jets",
-            "src": [
-              15,
-              27
-            ]
-          }
-        ],
-        "news": [
-          {
-            "iso": "2027-01-01",
-            "kind": "Customer",
-            "title": "Customer: U.S. Special Operations Command",
-            "line": "U.S. Special Operations Command has obligated $197.3 million in fiscal 2027 funds for Boeing MH-47G Chinook procurement at Ridley Park, with work running to September 2031.",
-            "src": 13
-          },
-          {
-            "iso": "2025-03-01",
-            "kind": "Customer",
-            "title": "Customer: U.S. Air Force",
-            "line": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s.",
-            "src": 12
-          },
-          {
-            "iso": "2025-01-01",
-            "kind": "Customer",
-            "title": "Customer: U.S. Navy",
-            "line": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones",
-            "src": 14
-          }
-        ],
+        "products": [],
+        "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI RVHJWBXLJ1RFUBSY1F30",
-            "url": "https://search.gleif.org/#/record/RVHJWBXLJ1RFUBSY1F30"
+            "title": "Register · UEI MF2LE5RK6L84",
+            "url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
           },
           {
             "title": "USAspending.gov · FA862511C6600",
@@ -159818,16 +159676,8 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001914C0067_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · FA863412C2651",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA863412C2651_9700_-NONE-_-NONE-"
-          },
-          {
             "title": "USAspending.gov · N0001904C3146",
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001904C3146_9700_-NONE-_-NONE-"
-          },
-          {
-            "title": "USAspending.gov · FA863418C2701",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA863418C2701_9700_-NONE-_-NONE-"
           },
           {
             "title": "USAspending.gov · N0001924C0025",
@@ -159838,84 +159688,24 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001912C0112_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · N0001918C1046",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001918C1046_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · W58RGZ13C0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ13C0002_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 1 Dec 2026",
-            "url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
+            "title": "USAspending.gov · FA862516C6599",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA862516C6599_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA873023C0025",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA873023C0025_9700_-NONE-_-NONE-"
           },
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/u-s-air-force-plans-1-billion-campus-at-nellis-to-test-f-47-sixth-generation-fighter/"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/11/24/ussocom-boeing-mh-47g-chinook-order/"
-          },
-          {
-            "title": "militarywatchmagazine.com",
-            "url": "https://militarywatchmagazine.com/article/us-navy-carrier-based-unmanned-fighter"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/11/24/boeing-vc-25b-contract-unique-parts-repair/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026"
-          },
-          {
-            "title": "defenseone.com",
-            "url": "https://www.defenseone.com/defense-systems/2026/11/navy-will-likely-fly-ccas-sooner-f-xx-white-house-nom-says/417365/"
-          },
-          {
-            "title": "youtube.com",
-            "url": "https://www.youtube.com/watch?v=7oTe4fWho8k"
-          },
-          {
-            "title": "armees.com",
-            "url": "https://armees.com/ces-bombardiers-b-52-ont-70-ans-et-larmee-americaine-les-envoie-encore-au-combat-rien-ne-peut-les-remplacer-affirment-les-pilotes/"
-          },
-          {
-            "title": "airandspaceforces.com",
-            "url": "https://www.airandspaceforces.com/first-f-15ex-kadena-end-in-sight-fighter-rotations/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/air/new-facilities-to-pump-out-upgraded-f-a-18e-f-super-hornets-eyed-by-navy"
-          },
-          {
-            "title": "defensenews.com",
-            "url": "https://www.defensenews.com/air/2026/11/16/first-permanently-assigned-f-15exs-touch-down-at-kadena-air-base/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/boeing-signs-framework-agreement-worth-up-to-500-million-for-apache-attack-helicopter-support/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/news-features/why-the-e-4b-doomsday-plane-always-shadows-air-force-one-when-the-president-travels-abroad"
-          },
-          {
-            "title": "infodefensa.com",
-            "url": "https://www.infodefensa.com/texto-diario/mostrar/6116014/dron-combate-colaborativo-mq-28-ghost-bat-boeing-completa-primer-ataque-aire-suelo-bomba-gbu-39"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/rolls-royce-gets-88m-us-navy-option-to-keep-sustaining-v-22-osprey-engines/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/air-force-one-record-flight-vc-25b/"
           }
         ]
       },
-      "card_hash": "6d0b310a5a4a6c71"
+      "card_hash": "09e0cb913e402065"
     },
     "media-broadcast-satellite-gmbh": {
       "developments": [
@@ -391183,6 +390973,1897 @@
         ]
       },
       "card_hash": "236cfa24328b924f"
+    },
+    "societe-belge-de-materiaux-composites": {
+      "developments": [
+        {
+          "date": "07 Dec 2023",
+          "title": "European Defence Fund project 101121450",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+        },
+        {
+          "date": "07 Dec 2023",
+          "title": "European Defence Fund project 101121450",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+        }
+      ],
+      "country": "BE",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "SOCIETE BELGE DE MATERIAUX COMPOSITES is a Belgian company, with its seat in Ans. It takes part in 2 European Defence Fund projects (2023).",
+        "overview": "SOCIETE BELGE DE MATERIAUX COMPOSITES is a Belgian company, with its seat in Ans. It takes part in 2 European Defence Fund projects (2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ans, Belgium",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 933687469",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ans, Belgium",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 933687469",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SOCIETE BELGE DE MATERIAUX COMPOSITES, EU_PIC 933687469",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121450",
+          "sources": 1,
+          "date": "07 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121450",
+          "sources": 1,
+          "date": "07 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ans",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SOCIETE BELGE DE MATERIAUX COMPOSITES is a Belgian company, with its seat in Ans. It takes part in 2 European Defence Fund projects (2023).",
+        "lead_src": [
+          1,
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Ans, Belgium",
+            "Headquarters",
+            null
+          ],
+          [
+            "EU_PIC 933687469",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "07 Dec 2023",
+            "iso": "2023-12-07",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "07 Dec 2023",
+            "iso": "2023-12-07",
+            "ongoing": false,
+            "src": 1
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "2 grants",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "European Commission funding portal · EU_PIC 933687469",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+          }
+        ]
+      },
+      "card_hash": "933cf7619afc9423"
+    },
+    "true-communication-technologies-limited": {
+      "developments": [
+        {
+          "date": "06 Dec 2023",
+          "title": "European Defence Fund project 101121330",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "date": "06 Dec 2023",
+          "title": "European Defence Fund project 101121330",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        }
+      ],
+      "country": "IE",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L1 · supported · named military products"
+        ]
+      ],
+      "about": {
+        "workspace": "TRUE COMMUNICATION TECHNOLOGIES LIMITED is a company, with its seat in Dublin. It takes part in 2 European Defence Fund projects (2023). Its website presents military products including VADE.",
+        "overview": "TRUE COMMUNICATION TECHNOLOGIES LIMITED is a company, with its seat in Dublin. It takes part in 2 European Defence Fund projects (2023). Its website presents military products including VADE."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Dublin, IE",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 904732484",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Dublin, IE",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 904732484",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L1"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "HEAT",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "VADE",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "Winching Simulator",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ReACT",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Revolution",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "HEAT",
+              "We developed HEAT as a solution to extract this resource and transform it into something useful - actionable insights.",
+              "grey"
+            ],
+            [
+              "VADE",
+              "VADE (Virtual All-Domain Environment) is a real-time, XR platform that transforms military mission planning, briefing, and rehearsal.",
+              "green"
+            ],
+            [
+              "Winching Simulator",
+              "Products HEAT VADE Winching Simulator ReACT Revolution",
+              "grey"
+            ],
+            [
+              "ReACT",
+              "Products HEAT VADE Winching Simulator ReACT Revolution",
+              "grey"
+            ],
+            [
+              "Revolution",
+              "Products HEAT VADE Winching Simulator ReACT Revolution",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TRUE COMMUNICATION TECHNOLOGIES LIMITED, EU_PIC 904732484",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121330",
+          "sources": 1,
+          "date": "06 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121330",
+          "sources": 1,
+          "date": "06 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "claim": "VADE: “VADE (Virtual All-Domain Environment) is a real-time, XR platform that transforms military mission planning, briefing, and rehearsal.”",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.vraisimulation.com/products/vade"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dublin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TRUE COMMUNICATION TECHNOLOGIES LIMITED is a company, with its seat in Dublin. It takes part in 2 European Defence Fund projects (2023). Its website presents military products including VADE.",
+        "lead_src": [
+          1,
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Dublin, IE",
+            "Headquarters",
+            null
+          ],
+          [
+            "EU_PIC 904732484",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "06 Dec 2023",
+            "iso": "2023-12-06",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "06 Dec 2023",
+            "iso": "2023-12-06",
+            "ongoing": false,
+            "src": 1
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "2 grants",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [
+          {
+            "name": "VADE",
+            "role": "makes",
+            "status": "supported",
+            "quote": "VADE (Virtual All-Domain Environment) is a real-time, XR platform that transforms military mission planning, briefing, and rehearsal.",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "news": [],
+        "sources": [
+          {
+            "title": "European Commission funding portal · EU_PIC 904732484",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.vraisimulation.com/products/vade"
+          }
+        ]
+      },
+      "card_hash": "71b2b54e4b955b88"
+    },
+    "software-imagination-and-vision-srl": {
+      "developments": [
+        {
+          "date": "06 Dec 2023",
+          "title": "European Defence Fund project 101121330",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "date": "06 Dec 2023",
+          "title": "European Defence Fund project 101121330",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        }
+      ],
+      "country": "RO",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "SOFTWARE IMAGINATION AND VISION SRL is a Romanian company, with its seat in Bucuresti. It takes part in 2 European Defence Fund projects (2023).",
+        "overview": "SOFTWARE IMAGINATION AND VISION SRL is a Romanian company, with its seat in Bucuresti. It takes part in 2 European Defence Fund projects (2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Bucuresti, Romania",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 897024185",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Bucuresti, Romania",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 897024185",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development · call EDF-2022-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2023",
+            "desc": "Call EDF-2022-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "SIVABON",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "SIVADOC",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SIVECO Portal",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SVAP2025",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SIVECO Applications",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "SIVABON",
+              "Cât ai da un click: 1 secundă este timpul mediu de răspuns la o cerere de raport de credit cu ajutorul soluţiei SIVABON implementată la Biro",
+              "grey"
+            ],
+            [
+              "SIVADOC",
+              "SIVADOC rezolvă problemele critice ale companiilor privind arhivarea electronică, workflow-ul, indexarea, căutarea, securitatea, administrar",
+              "grey"
+            ],
+            [
+              "SIVECO Portal",
+              "Bazată pe produsul Liferay Community Edition, SIVECO Portal este o platformă modulară, care acoperă cerințele beneficiarului prin componente",
+              "grey"
+            ],
+            [
+              "SVAP2025",
+              "Retehnologizarea prin implementare SVAP2025 înseamnă o arhitectură modernă, tehnologii web actuale, compatibilitate cu noile sisteme de oper",
+              "grey"
+            ],
+            [
+              "SIVECO Applications",
+              "1300 de organizații din țară și din străinătate folosesc soluțiile noastre EAS , SIVECO Applications , pentru a-și gestiona eficient activit",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SOFTWARE IMAGINATION AND VISION SRL, EU_PIC 897024185",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121330",
+          "sources": 1,
+          "date": "06 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121330",
+          "sources": 1,
+          "date": "06 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Bucuresti",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SOFTWARE IMAGINATION AND VISION SRL is a Romanian company, with its seat in Bucuresti. It takes part in 2 European Defence Fund projects (2023).",
+        "lead_src": [
+          1,
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Bucuresti, Romania",
+            "Headquarters",
+            null
+          ],
+          [
+            "EU_PIC 897024185",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "06 Dec 2023",
+            "iso": "2023-12-06",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101121330",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "06 Dec 2023",
+            "iso": "2023-12-06",
+            "ongoing": false,
+            "src": 1
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "2 grants",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "European Commission funding portal · EU_PIC 897024185",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121330/EDF"
+          }
+        ]
+      },
+      "card_hash": "2bc1a7aeef39cb38"
+    },
+    "centroid-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CENTROID, INC. is a US company, with its seat in Plainview. US federal spending records show US$6.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 46 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CENTROID, INC. is a US company, with its seat in Plainview. US federal spending records show US$6.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 46 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Plainview, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XC2TA2E5YMR9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Plainview, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XC2TA2E5YMR9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CENTROID, INC., UEI XC2TA2E5YMR9",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c6d1b4ca-f92b-0644-cf6e-02d753326008-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c6d1b4ca-f92b-0644-cf6e-02d753326008-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Plainview",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CENTROID, INC. is a US company, with its seat in Plainview. US federal spending records show US$6.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 46 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$6.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "46",
+            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Plainview, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI XC2TA2E5YMR9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A722C0087",
+            "sub": "Defense Logistics Agency · US$2.3M · 2022–2028",
+            "status": "Contract",
+            "date": "31 Mar 2022",
+            "iso": "2022-03-31",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M226C0011",
+            "sub": "Defense Logistics Agency · US$1.9M · 2026–2028",
+            "status": "Contract",
+            "date": "22 Jul 2026",
+            "iso": "2026-07-22",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A626PN933",
+            "sub": "Defense Logistics Agency · US$1000K · 2026–2028",
+            "status": "Contract",
+            "date": "29 Apr 2026",
+            "iso": "2026-04-29",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M125P9942",
+            "sub": "Defense Logistics Agency · US$794K · 2025–2028",
+            "status": "Contract",
+            "date": "20 Aug 2025",
+            "iso": "2025-08-20",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M225P1225",
+            "sub": "Defense Logistics Agency · US$680K · 2025–2027",
+            "status": "Contract",
+            "date": "27 Jan 2025",
+            "iso": "2025-01-27",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M226P0031",
+            "sub": "Defense Logistics Agency · US$450K · 2025–2028",
+            "status": "Contract",
+            "date": "15 Oct 2025",
+            "iso": "2025-10-15",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M026P1893",
+            "sub": "Defense Logistics Agency · US$350K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7L126P7962",
+            "sub": "Defense Logistics Agency · US$348K · 2026–2027",
+            "status": "Contract",
+            "date": "17 Jun 2026",
+            "iso": "2026-06-17",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$13.9M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI XC2TA2E5YMR9",
+            "url": "https://www.usaspending.gov/recipient/c6d1b4ca-f92b-0644-cf6e-02d753326008-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A722C0087",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A722C0087_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226C0011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226C0011_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PN933",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PN933_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M125P9942",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M125P9942_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M225P1225",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M225P1225_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P0031",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P0031_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P1893",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P1893_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P7962",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P7962_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "90a445b3d9296f83"
+    },
+    "indus-precision-mfg-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "INDUS PRECISION MFG., INC is a US company, with its seat in Congers. US federal spending records show US$624K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 21 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "INDUS PRECISION MFG., INC is a US company, with its seat in Congers. US federal spending records show US$624K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 21 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Congers, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KASZH2N1QNG7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Congers, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KASZH2N1QNG7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity INDUS PRECISION MFG., INC, UEI KASZH2N1QNG7",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/18b6c86f-d7c3-3e74-67e0-fda58cb646c7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/18b6c86f-d7c3-3e74-67e0-fda58cb646c7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Congers",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "INDUS PRECISION MFG., INC is a US company, with its seat in Congers. US federal spending records show US$624K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 21 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$624K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "21",
+            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Congers, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KASZH2N1QNG7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L126P7560",
+            "sub": "Defense Logistics Agency · US$142K · 2026–2027",
+            "status": "Contract",
+            "date": "01 Jul 2026",
+            "iso": "2026-07-01",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7L326V1524",
+            "sub": "Defense Logistics Agency · US$119K · 2026",
+            "status": "Contract",
+            "date": "08 Jan 2026",
+            "iso": "2026-01-08",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7L326V1621",
+            "sub": "Defense Logistics Agency · US$88K · 2026",
+            "status": "Contract",
+            "date": "15 Jan 2026",
+            "iso": "2026-01-15",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7L126P4712",
+            "sub": "Defense Logistics Agency · US$42K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L426P1037",
+            "sub": "Defense Logistics Agency · US$37K · 2026–2027",
+            "status": "Contract",
+            "date": "13 May 2026",
+            "iso": "2026-05-13",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L726P2107",
+            "sub": "Defense Logistics Agency · US$36K · 2026–2027",
+            "status": "Contract",
+            "date": "13 May 2026",
+            "iso": "2026-05-13",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M526P3298",
+            "sub": "Defense Logistics Agency · US$28K · 2026–2027",
+            "status": "Contract",
+            "date": "19 May 2026",
+            "iso": "2026-05-19",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7L726P0523",
+            "sub": "Defense Logistics Agency · US$18K · 2025–2026",
+            "status": "Contract",
+            "date": "13 Nov 2025",
+            "iso": "2025-11-13",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1.1M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KASZH2N1QNG7",
+            "url": "https://www.usaspending.gov/recipient/18b6c86f-d7c3-3e74-67e0-fda58cb646c7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P7560",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P7560_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326V1524",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326V1524_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326V1621",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326V1621_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P4712",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P4712_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L426P1037",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L426P1037_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L726P2107",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L726P2107_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P3298",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P3298_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L726P0523",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L726P0523_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "72c06a2d16ccfa7d"
+    },
+    "mtc-engineering-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MTC ENGINEERING, LLC is a US company, with its seat in Westerville. US federal spending records show US$590K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 79 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "MTC ENGINEERING, LLC is a US company, with its seat in Westerville. US federal spending records show US$590K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 79 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Westerville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N2TTTDF2VG67",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Westerville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N2TTTDF2VG67",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MTC ENGINEERING, LLC, UEI N2TTTDF2VG67",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/3e888b6f-c8d5-4b52-9fc7-bab5ba4424e6-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3e888b6f-c8d5-4b52-9fc7-bab5ba4424e6-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Westerville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MTC ENGINEERING, LLC is a US company, with its seat in Westerville. US federal spending records show US$590K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 79 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$590K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "79",
+            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Westerville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI N2TTTDF2VG67",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L526P0725",
+            "sub": "Defense Logistics Agency · US$416K · 2025–2026",
+            "status": "Contract",
+            "date": "19 Dec 2025",
+            "iso": "2025-12-19",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE8E926V1009",
+            "sub": "Defense Logistics Agency · US$57K · 2026",
+            "status": "Contract",
+            "date": "16 Mar 2026",
+            "iso": "2026-03-16",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726P9772",
+            "sub": "Defense Logistics Agency · US$49K · 2026",
+            "status": "Contract",
+            "date": "18 May 2026",
+            "iso": "2026-05-18",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE8EF24V0463",
+            "sub": "Defense Logistics Agency · US$38K · 2024–2025",
+            "status": "Contract",
+            "date": "06 May 2024",
+            "iso": "2024-05-06",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A726P2770",
+            "sub": "Defense Logistics Agency · US$32K · 2025–2026",
+            "status": "Contract",
+            "date": "19 Nov 2025",
+            "iso": "2025-11-19",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L525P1806",
+            "sub": "Defense Logistics Agency · US$29K · 2025–2026",
+            "status": "Contract",
+            "date": "16 Jul 2025",
+            "iso": "2025-07-16",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M226V3986",
+            "sub": "Defense Logistics Agency · US$27K · 2026",
+            "status": "Contract",
+            "date": "17 Jun 2026",
+            "iso": "2026-06-17",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE8ED26P0954",
+            "sub": "Defense Logistics Agency · US$22K · 2026–2027",
+            "status": "Contract",
+            "date": "23 Jun 2026",
+            "iso": "2026-06-23",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1.3M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI N2TTTDF2VG67",
+            "url": "https://www.usaspending.gov/recipient/3e888b6f-c8d5-4b52-9fc7-bab5ba4424e6-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P0725",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P0725_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8E926V1009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8E926V1009_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P9772",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P9772_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8EF24V0463",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EF24V0463_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P2770",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P2770_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L525P1806",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L525P1806_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V3986",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V3986_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8ED26P0954",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8ED26P0954_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "ae70fe3647ae4869"
+    },
+    "par-defense-industries-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PAR DEFENSE INDUSTRIES, LLC is a US company, with its seat in Warminster. US federal spending records show US$12.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 549 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "PAR DEFENSE INDUSTRIES, LLC is a US company, with its seat in Warminster. US federal spending records show US$12.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 549 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Warminster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI H6XNGZD77H77",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Warminster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI H6XNGZD77H77",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PAR DEFENSE INDUSTRIES, LLC, UEI H6XNGZD77H77",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cd0638a6-8485-238b-6656-9944e29993c3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cd0638a6-8485-238b-6656-9944e29993c3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Warminster",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PAR DEFENSE INDUSTRIES, LLC is a US company, with its seat in Warminster. US federal spending records show US$12.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 549 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$12.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "549",
+            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Warminster, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI H6XNGZD77H77",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A626PAW72",
+            "sub": "Defense Logistics Agency · US$875K · 2026–2027",
+            "status": "Contract",
+            "date": "17 Aug 2026",
+            "iso": "2026-08-17",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A626P1360",
+            "sub": "Defense Logistics Agency · US$704K · 2025–2026",
+            "status": "Contract",
+            "date": "07 Nov 2025",
+            "iso": "2025-11-07",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "One TIME BUY with 100% option FOR: 1. MAST assembly 2. NSN 5985-01-699-8588 3. quantity of 10 EACH (100% OPTION)",
+            "sub": "Defense Logistics Agency · US$485K · 2026–2027",
+            "status": "Contract",
+            "date": "12 May 2026",
+            "iso": "2026-05-12",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126P0907",
+            "sub": "Defense Logistics Agency · US$483K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Oct 2025",
+            "iso": "2025-10-22",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526P0784",
+            "sub": "Defense Logistics Agency · US$451K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Dec 2025",
+            "iso": "2025-12-01",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A625P9665",
+            "sub": "Defense Logistics Agency · US$444K · 2024–2026",
+            "status": "Contract",
+            "date": "20 Dec 2024",
+            "iso": "2024-12-20",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M126P3204",
+            "sub": "Defense Logistics Agency · US$438K · 2026–2027",
+            "status": "Contract",
+            "date": "27 Jan 2026",
+            "iso": "2026-01-27",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M526V5324",
+            "sub": "Defense Logistics Agency · US$319K · 2026–2027",
+            "status": "Contract",
+            "date": "10 Jun 2026",
+            "iso": "2026-06-10",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$16.2M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI H6XNGZD77H77",
+            "url": "https://www.usaspending.gov/recipient/cd0638a6-8485-238b-6656-9944e29993c3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PAW72",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PAW72_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626P1360",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626P1360_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRDL126C0099",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRDL126C0099_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P0907",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P0907_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P0784",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P0784_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A625P9665",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A625P9665_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P3204",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P3204_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V5324",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V5324_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b19044597b48edb4"
     }
   }
 }
