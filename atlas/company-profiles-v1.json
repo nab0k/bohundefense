@@ -471716,13 +471716,17 @@
         ]
       ],
       "about": {
-        "workspace": "AM GENERAL LLC is a US company, with its seat in South Bend. US federal spending records show US$390.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 569 contracts; the largest customer is the Department of the Army.",
-        "overview": "AM GENERAL LLC is a US company, with its seat in South Bend. US federal spending records show US$390.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 569 contracts; the largest customer is the Department of the Army."
+        "workspace": "AM GENERAL LLC is a US company registered in 1991, with its seat in Wilmington. US federal spending records show US$390.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 569 contracts; the largest customer is the Department of the Army.",
+        "overview": "AM GENERAL LLC is a US company registered in 1991, with its seat in Wilmington. US federal spending records show US$390.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 569 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
           [
-            "South Bend, United States",
+            "1991",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
@@ -471732,7 +471736,11 @@
         ],
         "overview": [
           [
-            "South Bend, United States",
+            "1991",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
@@ -471752,15 +471760,104 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "HUMVEE 2-CT",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "HUMVEE 4-CT",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "HUMVEE 13-Series Chassis",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Unmanned Ground Vehicle (UGV)",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "HUMVEE 2-CT",
+              "HUMVEE 2-CT ™",
+              "grey"
+            ],
+            [
+              "HUMVEE 4-CT",
+              "HUMVEE 4-CT ™",
+              "grey"
+            ],
+            [
+              "HUMVEE 13-Series Chassis",
+              "HUMVEE 13-Series Chassis",
+              "grey"
+            ],
+            [
+              "Unmanned Ground Vehicle (UGV)",
+              "Unmanned Ground Vehicle (UGV)",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
       },
       "evidence": [
         {
@@ -471769,7 +471866,7 @@
           "date": "03 Dec 2026",
           "status": "Verified",
           "source": "GLEIF",
-          "href": "https://search.gleif.org/#/record/5493005NTOCU0CX6IL72"
+          "href": "https://api.gleif.org/api/v1/lei-records/5493005NTOCU0CX6IL72"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
@@ -471778,6 +471875,14 @@
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/8af25486-0968-17b8-5802-b353f36e9374-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/38035c6a-6cb8-22a3-c613-3e5b7cfc8226-C/latest"
         },
         {
           "claim": "Technologies, financials and relationships beyond these records",
@@ -471790,13 +471895,13 @@
       ],
       "footprint": [
         [
-          "South Bend",
+          "Wilmington",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "AM GENERAL LLC is a US company, with its seat in South Bend. US federal spending records show US$390.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 569 contracts; the largest customer is the Department of the Army.",
+        "lead": "AM GENERAL LLC is a US company registered in 1991, with its seat in Wilmington. US federal spending records show US$390.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 569 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
@@ -471805,20 +471910,25 @@
             "value": "US$390.0M",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026, almost all Department of the Army",
             "src": [
-              10
+              11
             ]
           },
           {
             "value": "569",
             "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
             "src": [
-              10
+              11
             ]
           }
         ],
         "facts": [
           [
-            "South Bend, United States",
+            "1991",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters",
             null
           ],
@@ -471836,7 +471946,7 @@
             "date": "31 Jul 2024",
             "iso": "2024-07-31",
             "ongoing": true,
-            "src": 2
+            "src": 3
           },
           {
             "title": "Joint light tactical vehcile (JLTV) family of vehicles priced delivery order for 513 trucks and 273 trailers to support ",
@@ -471845,7 +471955,7 @@
             "date": "24 May 2023",
             "iso": "2023-05-24",
             "ongoing": true,
-            "src": 3
+            "src": 4
           },
           {
             "title": "Delivery order to purchase hmmwvs for IRAQ, SYRIA, US ARMY reserves and ARMY APS.",
@@ -471854,7 +471964,7 @@
             "date": "23 Aug 2024",
             "iso": "2024-08-23",
             "ongoing": false,
-            "src": 4
+            "src": 5
           },
           {
             "title": "Hmmwv SECM production CONTRACT.",
@@ -471863,7 +471973,7 @@
             "date": "09 Sep 2022",
             "iso": "2022-09-09",
             "ongoing": false,
-            "src": 5
+            "src": 6
           },
           {
             "title": "Hmmwv production contract",
@@ -471872,7 +471982,7 @@
             "date": "21 Sep 2022",
             "iso": "2022-09-21",
             "ongoing": false,
-            "src": 6
+            "src": 7
           },
           {
             "title": "Procure 131 hmmwv",
@@ -471881,7 +471991,7 @@
             "date": "21 Jul 2021",
             "iso": "2021-07-21",
             "ongoing": false,
-            "src": 7
+            "src": 8
           },
           {
             "title": "Contract to procure HIGH mobility multipurpose wheeled vehicles (HMMWVS) for the USG ARMY forces and various FMS CUSTOME",
@@ -471890,7 +472000,7 @@
             "date": "30 Aug 2023",
             "iso": "2023-08-30",
             "ongoing": false,
-            "src": 8
+            "src": 9
           },
           {
             "title": "Joint light tactical vehicle (JLTV) family of vehicles (FOV) delivery order for FAT VEHICLES, KITS, trailers and product",
@@ -471899,7 +472009,16 @@
             "date": "09 Feb 2023",
             "iso": "2023-02-09",
             "ongoing": true,
-            "src": 9
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
@@ -471909,9 +472028,9 @@
             "sub": "Customer · US$3.5B · 8 contracts",
             "status": "verified",
             "src": [
-              2,
               3,
-              4
+              4,
+              5
             ]
           },
           {
@@ -471920,7 +472039,7 @@
             "sub": "Customer · US$25.0M",
             "status": "verified",
             "src": [
-              10
+              11
             ]
           }
         ],
@@ -471929,7 +472048,11 @@
         "sources": [
           {
             "title": "GLEIF · LEI 5493005NTOCU0CX6IL72",
-            "url": "https://search.gleif.org/#/record/5493005NTOCU0CX6IL72"
+            "url": "https://api.gleif.org/api/v1/lei-records/5493005NTOCU0CX6IL72"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/38035c6a-6cb8-22a3-c613-3e5b7cfc8226-C/latest"
           },
           {
             "title": "USAspending.gov · W912CH24F0207",
@@ -471969,7 +472092,7 @@
           }
         ]
       },
-      "card_hash": "0d17c2ad59ac5b6b"
+      "card_hash": "3355f971b7867ec6"
     },
     "alpha-innovations": {
       "developments": [
@@ -475094,6 +475217,834 @@
         ]
       },
       "card_hash": "d4d0b9b68573d159"
+    },
+    "navaleva-s-l": {
+      "developments": [
+        {
+          "date": "08 Dec 2023",
+          "title": "Contract award by Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/745857-2023"
+        }
+      ],
+      "country": "ES",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L4 · verified · relevant competence, no military sale on record"
+        ]
+      ],
+      "about": {
+        "workspace": "NAVALEVA SL is a Spanish company registered in 2020, with its seat in Quintanar De La Orden. EU procurement records (TED) list a contract award by Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada (08 Dec 2023).",
+        "overview": "NAVALEVA SL is a Spanish company registered in 2020, with its seat in Quintanar De La Orden. EU procurement records (TED) list a contract award by Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada (08 Dec 2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2020",
+            "Registered"
+          ],
+          [
+            "Quintanar De La Orden, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500ACAU75Q2SZ2I78",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2020",
+            "Registered"
+          ],
+          [
+            "Quintanar De La Orden, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500ACAU75Q2SZ2I78",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L4"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "Contract award · Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+            "sub": "TED notice 745857-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "08 Dec 2023",
+            "desc": "TED notice 745857-2023",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+            "sub": "TED notice 745857-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "08 Dec 2023",
+            "desc": "TED notice 745857-2023",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NAVALEVA SL, LEI 894500ACAU75Q2SZ2I78",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/894500ACAU75Q2SZ2I78"
+        },
+        {
+          "claim": "Contract award by Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada (TED 745857-2023)",
+          "sources": 1,
+          "date": "08 Dec 2023",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/745857-2023"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Quintanar De La Orden",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NAVALEVA SL is a Spanish company registered in 2020, with its seat in Quintanar De La Orden. EU procurement records (TED) list a contract award by Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada (08 Dec 2023).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "1",
+            "label": "contract awards on record",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2020",
+            "Registered",
+            null
+          ],
+          [
+            "Quintanar De La Orden, Spain",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 894500ACAU75Q2SZ2I78",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+            "sub": "TED notice 745857-2023",
+            "status": "Contract award",
+            "date": "08 Dec 2023",
+            "iso": "2023-12-08",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 894500ACAU75Q2SZ2I78",
+            "url": "https://api.gleif.org/api/v1/lei-records/894500ACAU75Q2SZ2I78"
+          },
+          {
+            "title": "TED notice 745857-2023",
+            "url": "https://ted.europa.eu/en/notice/-/detail/745857-2023"
+          }
+        ]
+      },
+      "card_hash": "728d5ec22d896e13"
+    },
+    "satlink": {
+      "developments": [
+        {
+          "date": "13 Dec 2023",
+          "title": "Contract award by Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/754617-2023"
+        }
+      ],
+      "country": "ES",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L4 · verified · relevant competence, no military sale on record"
+        ]
+      ],
+      "about": {
+        "workspace": "SATLINK, S.L. is a Spanish company registered in 1992, with its seat in Alcobendas. EU procurement records (TED) list a contract award by Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica (13 Dec 2023).",
+        "overview": "SATLINK, S.L. is a Spanish company registered in 1992, with its seat in Alcobendas. EU procurement records (TED) list a contract award by Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica (13 Dec 2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1992",
+            "Registered"
+          ],
+          [
+            "Alcobendas, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 959800QS6TJBYZEA7059",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1992",
+            "Registered"
+          ],
+          [
+            "Alcobendas, Spain",
+            "Headquarters"
+          ],
+          [
+            "LEI 959800QS6TJBYZEA7059",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L4"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "Contract award · Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica",
+            "sub": "TED notice 754617-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "13 Dec 2023",
+            "desc": "TED notice 754617-2023",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica",
+            "sub": "TED notice 754617-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "13 Dec 2023",
+            "desc": "TED notice 754617-2023",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SATLINK, S.L., LEI 959800QS6TJBYZEA7059",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/959800QS6TJBYZEA7059"
+        },
+        {
+          "claim": "Contract award by Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica (TED 754617-2023)",
+          "sources": 1,
+          "date": "13 Dec 2023",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/754617-2023"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Alcobendas",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SATLINK, S.L. is a Spanish company registered in 1992, with its seat in Alcobendas. EU procurement records (TED) list a contract award by Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica (13 Dec 2023).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "1",
+            "label": "contract awards on record",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1992",
+            "Registered",
+            null
+          ],
+          [
+            "Alcobendas, Spain",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 959800QS6TJBYZEA7059",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica",
+            "sub": "TED notice 754617-2023",
+            "status": "Contract award",
+            "date": "13 Dec 2023",
+            "iso": "2023-12-13",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 959800QS6TJBYZEA7059",
+            "url": "https://api.gleif.org/api/v1/lei-records/959800QS6TJBYZEA7059"
+          },
+          {
+            "title": "TED notice 754617-2023",
+            "url": "https://ted.europa.eu/en/notice/-/detail/754617-2023"
+          }
+        ]
+      },
+      "card_hash": "62bb7a4c7a52b374"
+    },
+    "dustin-finland-oy": {
+      "developments": [
+        {
+          "date": "26 Dec 2023",
+          "title": "Contract award by Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/788886-2023"
+        }
+      ],
+      "country": "FI",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L4 · verified · relevant competence, no military sale on record"
+        ]
+      ],
+      "about": {
+        "workspace": "Dustin Finland Oy is a Finnish company registered in 1993, with its seat in Espoo. EU procurement records (TED) list a contract award by Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli (26 Dec 2023).",
+        "overview": "Dustin Finland Oy is a Finnish company registered in 1993, with its seat in Espoo. EU procurement records (TED) list a contract award by Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli (26 Dec 2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1993",
+            "Registered"
+          ],
+          [
+            "Espoo, Finland",
+            "Headquarters"
+          ],
+          [
+            "Y-tunnus 0935141-3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1993",
+            "Registered"
+          ],
+          [
+            "Espoo, Finland",
+            "Headquarters"
+          ],
+          [
+            "Y-tunnus 0935141-3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L4"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "Contract award · Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli",
+            "sub": "TED notice 788886-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "26 Dec 2023",
+            "desc": "TED notice 788886-2023",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli",
+            "sub": "TED notice 788886-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "26 Dec 2023",
+            "desc": "TED notice 788886-2023",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Dustin Finland Oy, Y-tunnus 0935141-3",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "Company register",
+          "href": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0935141-3"
+        },
+        {
+          "claim": "Contract award by Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli (TED 788886-2023)",
+          "sources": 1,
+          "date": "26 Dec 2023",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/788886-2023"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Espoo",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Dustin Finland Oy is a Finnish company registered in 1993, with its seat in Espoo. EU procurement records (TED) list a contract award by Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli (26 Dec 2023).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "1",
+            "label": "contract awards on record",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1993",
+            "Registered",
+            null
+          ],
+          [
+            "Espoo, Finland",
+            "Headquarters",
+            null
+          ],
+          [
+            "Y-tunnus 0935141-3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · Poliisihallitus; Ålands polismyndighet / Ahvenanmaan poliisiviranomainen; Tulli",
+            "sub": "TED notice 788886-2023",
+            "status": "Contract award",
+            "date": "26 Dec 2023",
+            "iso": "2023-12-26",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Company register · Y-tunnus 0935141-3",
+            "url": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0935141-3"
+          },
+          {
+            "title": "TED notice 788886-2023",
+            "url": "https://ted.europa.eu/en/notice/-/detail/788886-2023"
+          }
+        ]
+      },
+      "card_hash": "79cf30310f9855c8"
+    },
+    "mediatek-informatikai-es-szolgaltato-korlatolt-felelossegu-tarsasag": {
+      "developments": [
+        {
+          "date": "04 Dec 2023",
+          "title": "Contract award by NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/733912-2023"
+        }
+      ],
+      "country": "HU",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L4 · verified · relevant competence, no military sale on record"
+        ]
+      ],
+      "about": {
+        "workspace": "MEDIATEK Informatikai és Szolgáltató Korlátolt Felelősségű Társaság is a company registered in 2006, with its seat in Túrkeve. EU procurement records (TED) list a contract award by NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum (04 Dec 2023).",
+        "overview": "MEDIATEK Informatikai és Szolgáltató Korlátolt Felelősségű Társaság is a company registered in 2006, with its seat in Túrkeve. EU procurement records (TED) list a contract award by NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum (04 Dec 2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2006",
+            "Registered"
+          ],
+          [
+            "Túrkeve, HU",
+            "Headquarters"
+          ],
+          [
+            "LEI 9845008BBES2A01D2R58",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2006",
+            "Registered"
+          ],
+          [
+            "Túrkeve, HU",
+            "Headquarters"
+          ],
+          [
+            "LEI 9845008BBES2A01D2R58",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L4"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "Contract award · NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum",
+            "sub": "TED notice 733912-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "04 Dec 2023",
+            "desc": "TED notice 733912-2023",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum",
+            "sub": "TED notice 733912-2023",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "04 Dec 2023",
+            "desc": "TED notice 733912-2023",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MEDIATEK Informatikai és Szolgáltató Korlátolt Felelősségű Társaság, LEI 9845008BBES2A01D2R58",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/9845008BBES2A01D2R58"
+        },
+        {
+          "claim": "Contract award by NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum (TED 733912-2023)",
+          "sources": 1,
+          "date": "04 Dec 2023",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/733912-2023"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Túrkeve",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MEDIATEK Informatikai és Szolgáltató Korlátolt Felelősségű Társaság is a company registered in 2006, with its seat in Túrkeve. EU procurement records (TED) list a contract award by NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum (04 Dec 2023).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "1",
+            "label": "contract awards on record",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2006",
+            "Registered",
+            null
+          ],
+          [
+            "Túrkeve, HU",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 9845008BBES2A01D2R58",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · NÖF Nemzeti Örökségvédelmi Fejlesztési Nonprofit Korlátolt Felelősségű Társaság; Magyar Nemzeti Múzeum",
+            "sub": "TED notice 733912-2023",
+            "status": "Contract award",
+            "date": "04 Dec 2023",
+            "iso": "2023-12-04",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 9845008BBES2A01D2R58",
+            "url": "https://api.gleif.org/api/v1/lei-records/9845008BBES2A01D2R58"
+          },
+          {
+            "title": "TED notice 733912-2023",
+            "url": "https://ted.europa.eu/en/notice/-/detail/733912-2023"
+          }
+        ]
+      },
+      "card_hash": "6ed8077c720ca7ac"
     }
   }
 }
