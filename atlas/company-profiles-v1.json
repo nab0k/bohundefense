@@ -457404,6 +457404,200 @@
         ]
       },
       "card_hash": "5e747a7262aa9b21"
+    },
+    "rym-datavagen-ab": {
+      "developments": [
+        {
+          "date": "18 Sep 2024",
+          "title": "Contract award by Kungsbacka kommun",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/560692-2024"
+        }
+      ],
+      "country": "SE",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L4 · verified · relevant competence, no military sale on record"
+        ]
+      ],
+      "about": {
+        "workspace": "RYM Datavägen AB is a Swedish company, with its seat in Gothenburg. EU procurement records (TED) list a contract award by Kungsbacka kommun (18 Sep 2024).",
+        "overview": "RYM Datavägen AB is a Swedish company, with its seat in Gothenburg. EU procurement records (TED) list a contract award by Kungsbacka kommun (18 Sep 2024)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Gothenburg, Sweden",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300STK5SL6KYBVB06",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Gothenburg, Sweden",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300STK5SL6KYBVB06",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L4"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "Contract award · Kungsbacka kommun",
+            "sub": "TED notice 560692-2024",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "18 Sep 2024",
+            "desc": "TED notice 560692-2024",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · Kungsbacka kommun",
+            "sub": "TED notice 560692-2024",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "18 Sep 2024",
+            "desc": "TED notice 560692-2024",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "Kungsbacka kommun",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "Kungsbacka kommun",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity RYM Datavägen AB, LEI 549300STK5SL6KYBVB06",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300STK5SL6KYBVB06"
+        },
+        {
+          "claim": "Contract award by Kungsbacka kommun (TED 560692-2024)",
+          "sources": 1,
+          "date": "18 Sep 2024",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/560692-2024"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Gothenburg",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "RYM Datavägen AB is a Swedish company, with its seat in Gothenburg. EU procurement records (TED) list a contract award by Kungsbacka kommun (18 Sep 2024).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "1",
+            "label": "contract awards on record",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Gothenburg, Sweden",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300STK5SL6KYBVB06",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · Kungsbacka kommun",
+            "sub": "TED notice 560692-2024",
+            "status": "Contract award",
+            "date": "18 Sep 2024",
+            "iso": "2024-09-18",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300STK5SL6KYBVB06",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300STK5SL6KYBVB06"
+          },
+          {
+            "title": "TED notice 560692-2024",
+            "url": "https://ted.europa.eu/en/notice/-/detail/560692-2024"
+          }
+        ]
+      },
+      "card_hash": "2dcd1814525bc85c"
     }
   }
 }
