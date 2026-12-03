@@ -88,15 +88,20 @@ def apply(companies, root, news=(), withdrawn=()):
         name = by_key.get((catalogue_norm(co['name']), co['country']))
         if not name:
             city = next((c['value'] for c in claims if c['ref'] == 'b4:city'), None)
-            if not city or co['country'] not in by_country:
-                skipped.append((co['name'], 'no catalogue page and no city or country group to add one'))
+            # 03.12.2026 (EXP-036): a card needs a country, not a city or a map group. About 100 cards of EE, PT, CY,
+            # LT, BG... never reached the site, and Ukrainian cards keep no city at all (Ukraine rule, brand cards
+            # D-20261203-UA-BRAND-CARD). Such a record is in the catalogue and has its profile, without a map count.
+            if not co.get('country'):
+                skipped.append((co['name'], 'no catalogue page and no country to add one'))
                 continue
-            rec = {'name': co['name'], 'country': co['country'], 'city': city.title(), 'website': None, 'category': None,
-                   'about': None, 'status': 'research_publishable'}
+            if co['country'] == 'UA':
+                city = None
+            rec = {'name': co['name'], 'country': co['country'], 'city': city.title() if city else None, 'website': None,
+                   'category': None, 'about': None, 'status': 'research_publishable'}
             i = next((n for n, r in enumerate(rows) if completeness(r) < completeness(rec)), len(rows))
             rows.insert(i, rec)
             by_key[(catalogue_norm(rec['name']), rec['country'])] = name = rec['name']
-            if (catalogue_norm(rec['name']), rec['country']) not in point_keys:
+            if (catalogue_norm(rec['name']), rec['country']) not in point_keys and rec['country'] in by_country:
                 by_country[rec['country']]['properties']['count'] += 1
             catalogue.append(name)
         k = slug(name)
