@@ -161651,8 +161651,8 @@
     "the-boeing-company": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-01",
-      "status_label": "Reviewed card · 01 Dec 2026",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -161662,8 +161662,8 @@
         ]
       ],
       "about": {
-        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -161672,7 +161672,7 @@
             "Headquarters"
           ],
           [
-            "LEI RVHJWBXLJ1RFUBSY1F30",
+            "UEI MF2LE5RK6L84",
             "Register"
           ]
         ],
@@ -161682,7 +161682,7 @@
             "Headquarters"
           ],
           [
-            "LEI RVHJWBXLJ1RFUBSY1F30",
+            "UEI MF2LE5RK6L84",
             "Register"
           ]
         ]
@@ -161710,17 +161710,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity THE BOEING COMPANY, LEI RVHJWBXLJ1RFUBSY1F30",
+          "claim": "Legal entity THE BOEING COMPANY, UEI MF2LE5RK6L84",
           "sources": 1,
-          "date": "01 Dec 2026",
+          "date": "03 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://search.gleif.org/#/record/RVHJWBXLJ1RFUBSY1F30"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 1 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
           "sources": 1,
-          "date": "01 Dec 2026",
+          "date": "03 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
@@ -161728,7 +161728,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "01 Dec 2026",
+          "date": "03 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -161742,30 +161742,30 @@
       ],
       "page": {
         "v": 2,
-        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$20.4B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 1 Dec 2026",
+            "value": "US$13.8B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
-            "value": "3,734",
-            "label": "contracts with activity, FY2026–27, to 1 Dec 2026",
+            "value": "3,904",
+            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
-            "value": "US$11.4B",
+            "value": "US$5.7B",
             "label": "largest customer: Department of the Air Force",
             "src": [
-              10
+              1
             ]
           }
         ],
@@ -161776,7 +161776,7 @@
             null
           ],
           [
-            "LEI RVHJWBXLJ1RFUBSY1F30",
+            "UEI MF2LE5RK6L84",
             "Register",
             1
           ]
@@ -161784,7 +161784,7 @@
         "activity": [
           {
             "title": "KC-X modernization program",
-            "sub": "Department of the Air Force · US$32.0B · 2011–2027",
+            "sub": "Department of the Air Force · US$31.7B · 2011–2028",
             "status": "Contract",
             "date": "24 Feb 2011",
             "iso": "2011-02-24",
@@ -161801,40 +161801,22 @@
             "src": 3
           },
           {
-            "title": "RSAF F-15 fleet modernization program",
-            "sub": "Department of the Air Force · US$11.2B · 2012–2023",
-            "status": "Contract",
-            "date": "08 Mar 2012",
-            "iso": "2012-03-08",
-            "ongoing": false,
-            "src": 4
-          },
-          {
             "title": "Contract N0001904C3146",
             "sub": "Department of the Navy · US$7.6B · 2004–2028",
             "status": "Contract",
             "date": "29 Jun 2004",
             "iso": "2004-06-29",
             "ongoing": true,
-            "src": 5
-          },
-          {
-            "title": "F-15, FMS, F-15QA AIR vehicle development",
-            "sub": "Department of the Air Force · US$7.0B · 2017–2028",
-            "status": "Contract",
-            "date": "22 Dec 2017",
-            "iso": "2017-12-22",
-            "ongoing": true,
-            "src": 6
+            "src": 4
           },
           {
             "title": "Canada and germany lot 13 P-8A aircraft",
-            "sub": "Defense Contract Management Agency · US$5.8B · 2024–2030",
+            "sub": "Defense Contract Management Agency · US$5.8B · 2024–2031",
             "status": "Contract",
             "date": "29 Feb 2024",
             "iso": "2024-02-29",
             "ongoing": true,
-            "src": 7
+            "src": 5
           },
           {
             "title": "P-8A FRP lot I long lead material",
@@ -161843,14 +161825,32 @@
             "date": "31 Aug 2012",
             "iso": "2012-08-31",
             "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "CH-47F chinook HELICOPTER, multiyear II CONTRACT. 121 renew helicopters and 34 new build helicopters",
+            "sub": "Defense Contract Management Agency · US$4.9B · 2013–2022",
+            "status": "Contract",
+            "date": "10 Jun 2013",
+            "iso": "2013-06-10",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "ACAT I, AFLCMC/WLJK, presidential aircraft recapitalization",
+            "sub": "Defense Contract Management Agency · US$4.1B · 2016–2025",
+            "status": "Contract",
+            "date": "04 Jan 2016",
+            "iso": "2016-01-04",
+            "ongoing": false,
             "src": 8
           },
           {
-            "title": "F/A-18E aircraft",
-            "sub": "Department of the Navy · US$5.5B · 2018–2028",
+            "title": "E-7A rapid prototyping",
+            "sub": "Department of the Air Force · US$2.8B · 2023–2031",
             "status": "Contract",
-            "date": "08 May 2018",
-            "iso": "2018-05-08",
+            "date": "28 Feb 2023",
+            "iso": "2023-02-28",
             "ongoing": true,
             "src": 9
           }
@@ -161859,68 +161859,61 @@
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$61.6B · 3 contracts",
+            "sub": "Customer · US$40.2B · 2 contracts",
             "status": "verified",
             "src": [
+              1,
               2,
-              4,
-              6,
-              12
-            ],
-            "quote": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s."
+              9
+            ]
           },
           {
             "type": "customer",
             "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$29.5B · 3 contracts",
+            "sub": "Customer · US$38.5B · 5 contracts",
             "status": "verified",
             "src": [
+              1,
               3,
-              7,
-              8
+              5
             ]
           },
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$17.8B · 2 contracts",
+            "sub": "Customer · US$11.4B · 1 contract",
             "status": "verified",
             "src": [
-              5,
-              9,
-              10,
-              14
-            ],
-            "quote": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones"
+              1,
+              4
+            ]
           },
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$3.2B",
+            "sub": "Customer · US$3.1B",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$600.6M",
+            "sub": "Customer · US$613.5M",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
             "type": "customer",
             "name": "U.S. Special Operations Command",
-            "sub": "Customer · US$496.7M",
+            "sub": "Customer · US$549.6M",
             "status": "verified",
             "src": [
-              10,
-              13
-            ],
-            "quote": "U.S. Special Operations Command has obligated $197.3 million in fiscal 2027 funds for Boeing MH-47G Chinook procurement at Ridley Park, with work running to September 2031."
+              1
+            ]
           },
           {
             "type": "supplier",
@@ -161929,7 +161922,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -161939,7 +161932,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -161949,7 +161942,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -161959,7 +161952,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -161969,7 +161962,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -161979,7 +161972,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -161989,150 +161982,16 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           }
         ],
-        "products": [
-          {
-            "name": "MQ-25A Stingray",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The first painted MQ‑25A Stingray sits on the ramp outside Boeing’s dedicated MQ‑25 production facility in Mascoutah, Illinois.",
-            "src": [
-              16
-            ]
-          },
-          {
-            "name": "F/A-XX",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Boeing won the Navy’s next-generation fighter competition to develop the F/A-XX in September",
-            "src": [
-              14,
-              17
-            ]
-          },
-          {
-            "name": "B-17 Flying Fortress",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The film traces why Consolidated's boxy, Davis-wing bomber beat Boeing's B-17 Flying Fortress in sheer numbers despite losing almost every popularity contest.",
-            "src": [
-              18
-            ]
-          },
-          {
-            "name": "B-52 Stratofortress",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Fabriqué par Boeing, le B-52 Stratofortress vole depuis plus de 70 ans.",
-            "src": [
-              19
-            ]
-          },
-          {
-            "name": "F-15EX Eagle II",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Boeing spokesman Josh Roth told Air & Space Forces Magazine that the company is working closely with USAF and the Pentagon to “ramp up F-15EX production.”",
-            "src": [
-              20,
-              21
-            ]
-          },
-          {
-            "name": "F-15EX Eagle II aircraft",
-            "role": "makes",
-            "status": "verified",
-            "quote": "More recently, the Air Force awarded Boeing a $2.38 billion contract to produce 22 F-15EX Eagle II aircraft, bringing the total number of aircraft to be manufactured by the defense company to 120 under Lots 1 through 7.",
-            "src": [
-              22
-            ]
-          },
-          {
-            "name": "AH-64E",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "Boeing’s services will include engineering support for further development of the AH-64E.",
-            "src": [
-              23
-            ]
-          },
-          {
-            "name": "F-47",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s.",
-            "src": [
-              12,
-              21
-            ]
-          },
-          {
-            "name": "E-4B Nightwatch",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "September 11th, 2001 – Boeing E-4B NAOC callsign ADDIS77 scrambled from Andrews AFB.",
-            "src": [
-              24
-            ]
-          },
-          {
-            "name": "MQ-28A Ghost Bat",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "Boeing ha annunciato di aver eseguito con successo un test di attacco aria-superficie usando il drone MQ-28A Ghost Bat",
-            "src": [
-              25
-            ]
-          },
-          {
-            "name": "MQ-28 Ghost Bat",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "la construcción de la planta de producción del Ghost Bat en Toowoomba (Queensland) concluirá este año",
-            "src": [
-              26
-            ]
-          },
-          {
-            "name": "V-22 Osprey",
-            "role": "makes",
-            "status": "candidate",
-            "quote": "The V-22 is a twin-engine tiltrotor built by Bell and Boeing.",
-            "src": [
-              27
-            ]
-          }
-        ],
-        "news": [
-          {
-            "iso": "2027-01-01",
-            "kind": "Customer",
-            "title": "Customer: U.S. Special Operations Command",
-            "line": "U.S. Special Operations Command has obligated $197.3 million in fiscal 2027 funds for Boeing MH-47G Chinook procurement at Ridley Park, with work running to September 2031.",
-            "src": 13
-          },
-          {
-            "iso": "2025-03-01",
-            "kind": "Customer",
-            "title": "Customer: U.S. Air Force",
-            "line": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s.",
-            "src": 12
-          },
-          {
-            "iso": "2025-01-01",
-            "kind": "Customer",
-            "title": "Customer: U.S. Navy",
-            "line": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones",
-            "src": 14
-          }
-        ],
+        "products": [],
+        "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI RVHJWBXLJ1RFUBSY1F30",
-            "url": "https://search.gleif.org/#/record/RVHJWBXLJ1RFUBSY1F30"
+            "title": "Register · UEI MF2LE5RK6L84",
+            "url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
           },
           {
             "title": "USAspending.gov · FA862511C6600",
@@ -162143,16 +162002,8 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001914C0067_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · FA863412C2651",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA863412C2651_9700_-NONE-_-NONE-"
-          },
-          {
             "title": "USAspending.gov · N0001904C3146",
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001904C3146_9700_-NONE-_-NONE-"
-          },
-          {
-            "title": "USAspending.gov · FA863418C2701",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA863418C2701_9700_-NONE-_-NONE-"
           },
           {
             "title": "USAspending.gov · N0001924C0025",
@@ -162163,84 +162014,24 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001912C0112_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · N0001918C1046",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001918C1046_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · W58RGZ13C0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ13C0002_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 1 Dec 2026",
-            "url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
+            "title": "USAspending.gov · FA862516C6599",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA862516C6599_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA873023C0025",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA873023C0025_9700_-NONE-_-NONE-"
           },
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/u-s-air-force-plans-1-billion-campus-at-nellis-to-test-f-47-sixth-generation-fighter/"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/11/24/ussocom-boeing-mh-47g-chinook-order/"
-          },
-          {
-            "title": "militarywatchmagazine.com",
-            "url": "https://militarywatchmagazine.com/article/us-navy-carrier-based-unmanned-fighter"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/11/24/boeing-vc-25b-contract-unique-parts-repair/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026"
-          },
-          {
-            "title": "defenseone.com",
-            "url": "https://www.defenseone.com/defense-systems/2026/11/navy-will-likely-fly-ccas-sooner-f-xx-white-house-nom-says/417365/"
-          },
-          {
-            "title": "youtube.com",
-            "url": "https://www.youtube.com/watch?v=7oTe4fWho8k"
-          },
-          {
-            "title": "armees.com",
-            "url": "https://armees.com/ces-bombardiers-b-52-ont-70-ans-et-larmee-americaine-les-envoie-encore-au-combat-rien-ne-peut-les-remplacer-affirment-les-pilotes/"
-          },
-          {
-            "title": "airandspaceforces.com",
-            "url": "https://www.airandspaceforces.com/first-f-15ex-kadena-end-in-sight-fighter-rotations/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/air/new-facilities-to-pump-out-upgraded-f-a-18e-f-super-hornets-eyed-by-navy"
-          },
-          {
-            "title": "defensenews.com",
-            "url": "https://www.defensenews.com/air/2026/11/16/first-permanently-assigned-f-15exs-touch-down-at-kadena-air-base/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/boeing-signs-framework-agreement-worth-up-to-500-million-for-apache-attack-helicopter-support/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/news-features/why-the-e-4b-doomsday-plane-always-shadows-air-force-one-when-the-president-travels-abroad"
-          },
-          {
-            "title": "aresdifesa.it",
-            "url": "https://aresdifesa.it/il-drone-mq-28a-ghost-bat-esegue-con-successo-una-prova-di-attacco-aria-superficie/"
-          },
-          {
-            "title": "infodefensa.com",
-            "url": "https://www.infodefensa.com/texto-diario/mostrar/6116014/dron-combate-colaborativo-mq-28-ghost-bat-boeing-completa-primer-ataque-aire-suelo-bomba-gbu-39"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/rolls-royce-gets-88m-us-navy-option-to-keep-sustaining-v-22-osprey-engines/"
           }
         ]
       },
-      "card_hash": "576a4e2da5a175d8"
+      "card_hash": "09e0cb913e402065"
     },
     "media-broadcast-satellite-gmbh": {
       "developments": [
