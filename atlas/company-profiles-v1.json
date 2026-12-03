@@ -81043,8 +81043,8 @@
     "lockheed-martin-corporation": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-03",
-      "status_label": "Reviewed card · 03 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -81054,8 +81054,8 @@
         ]
       ],
       "about": {
-        "workspace": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$40.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 1,381 contracts; the largest customer is the Department of the Navy.",
-        "overview": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$40.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 1,381 contracts; the largest customer is the Department of the Navy."
+        "workspace": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$40.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 1,271 contracts; the largest customer is the Department of the Navy.",
+        "overview": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$40.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 1,271 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -81093,8 +81093,49 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "U-Hawk",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Air-Launched Rapid Response Weapon (ARRW)",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Next Generation Glide Body (NxGB)",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "U-Hawk",
+              "The S-70UAS U-Hawk is a fully autonomous helicopter that trades a cockpit for 25 percent more cabin space and transformational new capabilit",
+              "grey"
+            ],
+            [
+              "Air-Launched Rapid Response Weapon (ARRW)",
+              "The Air-launched Rapid Response Weapon (ARRW) program combines critical high-speed flight technologies and accelerates the weaponization of ",
+              "grey"
+            ],
+            [
+              "Next Generation Glide Body (NxGB)",
+              "Next Generation Glide Body (NxGB) will be built to support the nation's growing need for scaled production to enable long-range strike optio",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -81104,15 +81145,15 @@
         {
           "claim": "Legal entity LOCKHEED MARTIN CORPORATION, UEI KDT2YLB34NT6",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest"
@@ -81120,7 +81161,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "03 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -81134,27 +81175,27 @@
       ],
       "page": {
         "v": 2,
-        "lead": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$40.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 1,381 contracts; the largest customer is the Department of the Navy.",
+        "lead": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$40.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 1,271 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$40.4B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026",
+            "value": "US$40.1B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Nov 2026",
             "src": [
               1
             ]
           },
           {
-            "value": "1,381",
-            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "value": "1,271",
+            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
             "src": [
               1
             ]
           },
           {
-            "value": "US$17.4B",
+            "value": "US$17.0B",
             "label": "largest customer: Department of the Navy",
             "src": [
               1
@@ -81176,7 +81217,7 @@
         "activity": [
           {
             "title": "LRIP lot 12 advance acquisition contract",
-            "sub": "Defense Contract Management Agency · US$35.1B · 2017–2031",
+            "sub": "Department of the Navy · US$35.1B · 2017–2031",
             "status": "Contract",
             "date": "17 Nov 2017",
             "iso": "2017-11-17",
@@ -81211,22 +81252,13 @@
             "src": 5
           },
           {
-            "title": "LRIP 10 AAC",
-            "sub": "Department of the Navy · US$10.6B · 2015–2032",
-            "status": "Contract",
-            "date": "26 May 2015",
-            "iso": "2015-05-26",
-            "ongoing": true,
-            "src": 6
-          },
-          {
             "title": "The contract award is for the FY21/FY22/FY23 base and option pricing for phase array tracking radar to intercept on targ",
             "sub": "Department of the Army · US$10.5B · 2020–2033",
             "status": "Contract",
             "date": "30 Apr 2020",
             "iso": "2020-04-30",
             "ongoing": true,
-            "src": 7
+            "src": 6
           },
           {
             "title": "HQ0147-17-C-0032 undefinitized contract action (UCA) for thaad interceptor lot 9 production - QTY of 23",
@@ -81235,7 +81267,7 @@
             "date": "27 Mar 2017",
             "iso": "2017-03-27",
             "ongoing": true,
-            "src": 8
+            "src": 7
           },
           {
             "title": "Execute phased array tracking radar to intercept on target (PATRIOT) advanced CAPABILITY-3 (PAC-3) missile production by",
@@ -81244,6 +81276,15 @@
             "date": "28 Jun 2024",
             "iso": "2024-06-28",
             "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "FY21-23 global F-35 AIR system sustainment",
+            "sub": "Department of the Navy · US$7.9B · 2020–2027",
+            "status": "Contract",
+            "date": "31 Dec 2020",
+            "iso": "2020-12-31",
+            "ongoing": true,
             "src": 9
           }
         ],
@@ -81251,23 +81292,15 @@
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$82.7B · 3 contracts",
+            "sub": "Customer · US$114.8B · 4 contracts",
             "status": "verified",
             "src": [
               1,
-              3,
-              4
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$47.4B · 2 contracts",
-            "status": "verified",
-            "src": [
               2,
-              5
-            ]
+              3,
+              13
+            ],
+            "quote": "The US Navy has awarded Lockheed Martin a letter contract modification with a not-to-exceed amount of $1,533,124,563 for Trident II D5 missile production and deployed systems support, the Department of War announced on Nov. 20 ."
           },
           {
             "type": "customer",
@@ -81276,8 +81309,8 @@
             "status": "verified",
             "src": [
               1,
-              7,
-              9
+              6,
+              8
             ]
           },
           {
@@ -81287,7 +81320,16 @@
             "status": "verified",
             "src": [
               1,
-              8
+              7
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$12.3B · 1 contract",
+            "status": "verified",
+            "src": [
+              5
             ]
           },
           {
@@ -81296,13 +81338,15 @@
             "sub": "Customer · US$3.4B",
             "status": "verified",
             "src": [
-              1
-            ]
+              1,
+              17
+            ],
+            "quote": "The U.S. Air Force awarded Lockheed Martin a $1.6 billion contract for more spare parts in July."
           },
           {
             "type": "customer",
-            "name": "Defense Logistics Agency",
-            "sub": "Customer · US$252.9M",
+            "name": "Defense Advanced Research Projects Agency",
+            "sub": "Customer · US$245.9M",
             "status": "verified",
             "src": [
               1
@@ -81317,10 +81361,322 @@
             "src": [
               10
             ]
+          },
+          {
+            "type": "supplier",
+            "name": "BAE Systems",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Supplier",
+            "status": "verified",
+            "quote": "BAE works with Lockheed Martin and the F-35 Joint Program Office.",
+            "src": [
+              11,
+              12
+            ]
+          },
+          {
+            "type": "competitor",
+            "name": "Anduril",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Competitor",
+            "status": "verified",
+            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": [
+              15
+            ]
+          },
+          {
+            "type": "competitor",
+            "name": "Castelion",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Competitor",
+            "status": "verified",
+            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": [
+              15
+            ]
+          },
+          {
+            "type": "competitor",
+            "name": "Mach Industries",
+            "country": "IN",
+            "in_catalogue": true,
+            "sub": "Competitor",
+            "status": "verified",
+            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": [
+              15
+            ]
+          },
+          {
+            "type": "competitor",
+            "name": "RTX",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Competitor",
+            "status": "verified",
+            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": [
+              15
+            ]
+          },
+          {
+            "type": "funder",
+            "name": "NASA",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Funder · US$9.1M",
+            "status": "verified",
+            "quote": "Lockheed Martin is carrying out JOINS under a $9.1 million NASA Tipping Point award, with additional company investment.",
+            "src": [
+              16
+            ]
+          },
+          {
+            "type": "subsidiary",
+            "name": "Sikorsky",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Subsidiary",
+            "status": "verified",
+            "quote": "Sikorsky is a Lockheed Martin company.",
+            "src": [
+              18
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Poland",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "Lockheed Martin has delivered four full mission simulators, which are installed in Poland.",
+            "src": [
+              19
+            ]
+          },
+          {
+            "type": "owner",
+            "name": "ABL Alliance",
+            "country": null,
+            "in_catalogue": true,
+            "sub": "Owner",
+            "status": "verified",
+            "quote": "Around 70 Unite members at the Royal Naval Armaments Depot, employed by AWE plc, Babcock Marine and Lockheed Martin",
+            "src": [
+              20
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "DSV A/S",
+            "country": "DK",
+            "in_catalogue": true,
+            "sub": "Supplier",
+            "status": "verified",
+            "quote": "la société de transport DSV A/S, mandatée par Lockheed Martin",
+            "src": [
+              21
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Space Systems Command",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "SSC has since awarded contracts to Rocket Lab, York Space Systems, Northrop Grumman, Lockheed Martin, and Amazon LEO for Government.",
+            "src": [
+              22
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "Machina",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Supplier",
+            "status": "verified",
+            "quote": "In July, Machina was issued a qualification contract by Lockheed Martin to produce fuel tanks for AGM-158 Joint Air-To-Surface Standoff Missiles (JASSM).",
+            "src": [
+              23
+            ]
+          },
+          {
+            "type": "funded",
+            "name": "PV Labs Ltd",
+            "country": null,
+            "in_catalogue": true,
+            "sub": "Funded by the company",
+            "status": "verified",
+            "quote": "Lockheed Martin to invest in Canada’s PV Labs to develop next-generation AH-64E Apache pilot night-vision sensor",
+            "src": [
+              24
+            ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "JOINS",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Lockheed Martin says its robotic welding payload, Joining Demonstrations In-Space, or JOINS, launched inside Northrop Grumman's Cygnus XL spacecraft on a Falcon 9 rocket.",
+            "src": [
+              25
+            ]
+          },
+          {
+            "name": "ExLS launcher",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Lockheed Martin to add ExLS launcher production in Ottawa with $2 million investment, supporting exports to Poland",
+            "src": [
+              26
+            ]
+          },
+          {
+            "name": "F-16",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Lockheed Martin opens 28,000-square-foot welcome center at its main F-16 production site in Greenville, South Carolina",
+            "src": [
+              27,
+              28
+            ]
+          },
+          {
+            "name": "GMLRS",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Lockheed Martin has delivered its 100,000th GMLRS rocket and is now producing nearly 14,000 a year, a rate reached ahead of schedule, according to the company .",
+            "src": [
+              29,
+              30
+            ]
+          },
+          {
+            "name": "Javelin",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Javelin, built by a joint venture of Lockheed Martin and RTX, is a fire-and-forget missile...",
+            "src": [
+              31
+            ]
+          },
+          {
+            "name": "Precision Strike Missile",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Lockheed Martin says foreign requests for Precision Strike Missile are rising as it plans higher output",
+            "src": [
+              32
+            ]
+          },
+          {
+            "name": "F-35",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Lockheed Martin for the airframe",
+            "src": [
+              17,
+              33
+            ]
+          },
+          {
+            "name": "PAC-3 MSE",
+            "role": "makes",
+            "status": "verified",
+            "quote": "This year, the U.S. government awarded Lockheed Martin $58.62 billion to continue accelerating PAC-3 MSE production, ensuring U.S. allies have the advanced air and missile defense capabilities they need to defend what matters most.",
+            "src": [
+              34
+            ]
+          },
+          {
+            "name": "Patriot Advanced Capability-3 (PAC-3)",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Patriot Advanced Capability-3 (PAC-3) interceptors, produced by Lockheed Martin",
+            "src": [
+              35
+            ]
+          },
+          {
+            "name": "PAC-3 Edge",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "Lockheed Martin said PAC-3 Edge would incorporate advanced capabilities alongside its PAC-3 MSE technology foundation.",
+            "src": [
+              36
+            ]
+          },
+          {
+            "name": "F-22",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "One is modernizing the F-22, especially with sensors, distributed aperture system, data links, and beyond line of sight capabilities that the original F-22 did not have",
+            "src": [
+              37
+            ]
+          },
+          {
+            "name": "Vectis",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "The other elements of the company’s air combat strategy are further F-35 development and Vectis, an autonomous aircraft being funded internally ahead of formal customer requirements.",
+            "src": [
+              37
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2026-11-30",
+            "kind": "Funder",
+            "title": "Funder: NASA",
+            "line": "Lockheed Martin is carrying out JOINS under a $9.1 million NASA Tipping Point award, with additional company investment.",
+            "src": 16
+          },
+          {
+            "iso": "2026-11-20",
+            "kind": "Customer",
+            "title": "Customer: US Navy",
+            "line": "The US Navy has awarded Lockheed Martin a letter contract modification with a not-to-exceed amount of $1,533,124,563 for Trident II D5 missile production and deployed systems support, the Department of War announced on Nov. 20 .",
+            "src": 13
+          },
+          {
+            "iso": "2026-10-27",
+            "kind": "Competitor",
+            "title": "Competitor: Anduril",
+            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": 15
+          },
+          {
+            "iso": "2026-10-27",
+            "kind": "Competitor",
+            "title": "Competitor: Castelion",
+            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": 15
+          },
+          {
+            "iso": "2026-10-27",
+            "kind": "Competitor",
+            "title": "Competitor: Mach Industries",
+            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": 15
+          },
+          {
+            "iso": "2026-10-27",
+            "kind": "Competitor",
+            "title": "Competitor: RTX",
+            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
+            "src": 15
+          }
+        ],
         "sources": [
           {
             "title": "Register · UEI KDT2YLB34NT6",
@@ -81343,10 +81699,6 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001916C0033_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · N0001915C0003",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001915C0003_9700_-NONE-_-NONE-"
-          },
-          {
             "title": "USAspending.gov · W31P4Q20C0023",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q20C0023_9700_-NONE-_-NONE-"
           },
@@ -81359,12 +81711,124 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q24C0022_9700_-NONE-_-NONE-"
           },
           {
+            "title": "USAspending.gov · N0001921C0020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001921C0020_9700_-NONE-_-NONE-"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/bae-systems-says-f-35-electronic-warfare-deliveries-top-1500-with-block-4-deliveries-underway/"
+          },
+          {
+            "title": "naval-technology.com",
+            "url": "https://www.naval-technology.com/news/bae-systems-lrasm-lockheed-martin/"
+          },
+          {
+            "title": "defensebook.com",
+            "url": "https://defensebook.com/lockheed-martin-gets-up-to-1-53b-from-us-navy-for-trident-ii-d5-missile-production/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/11/20/navy-sewip-contract-electronic-warfare/"
+          },
+          {
+            "title": "navalnews.com",
+            "url": "https://www.navalnews.com/naval-news/2026/10/lockheed-martin-showcases-1000-km-prsm-inc-4-prototype/"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/lockheed-martin-space-welding-joins/"
+          },
+          {
+            "title": "defensenews.com",
+            "url": "https://www.defensenews.com/pentagon/2026/11/10/pentagon-cant-track-millions-of-f-35-spare-parts-watchdog-finds/"
+          },
+          {
+            "title": "defensebook.com",
+            "url": "https://defensebook.com/coast-guard-mh60r-sikorsky/"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/poland-f-35a-deliveries-italian-built-husarz/"
+          },
+          {
+            "title": "ukdefencejournal.org.uk",
+            "url": "https://ukdefencejournal.org.uk/coulport-nuclear-base-strike-suspended-after-new-pay-offer/"
+          },
+          {
+            "title": "opex360.com",
+            "url": "https://www.opex360.com/2026/11/10/plus-de-17-000-pieces-detachees-de-f-35-dune-valeur-totale-de-13-milliard-de-dollars-manquent-a-lappel/"
+          },
+          {
+            "title": "airandspaceforces.com",
+            "url": "https://www.airandspaceforces.com/space-force-viasat-450m-ops-center-data-network/"
+          },
+          {
+            "title": "twz.com",
+            "url": "https://www.twz.com/news-features/lucas-drones-to-be-built-in-containerized-robotic-micro-factories-designed-to-be-forward-deployed"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/lockheed-martin-to-invest-in-canadas-pv-labs-to-develop-next-generation-ah-64e-apache-pilot-night-vision-sensor/"
+          },
+          {
+            "title": "youtube.com",
+            "url": "https://www.youtube.com/watch?v=XscQfTE6IqY"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/lockheed-martin-to-add-exls-launcher-production-in-ottawa-with-2-million-investment-supporting-exports-to-poland/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/lockheed-martin-opens-28000-square-foot-welcome-center-at-its-main-f-16-production-site-in-greenville-south-carolina/"
+          },
+          {
+            "title": "airandspaceforces.com",
+            "url": "https://www.airandspaceforces.com/ukrainie-f-16-super-effective-downing-russia-drones/"
+          },
+          {
+            "title": "ukdefencejournal.org.uk",
+            "url": "https://ukdefencejournal.org.uk/lockheed-delivers-one-hundred-thousandth-gmlrs-rocket/"
+          },
+          {
+            "title": "asiapacificdefencereporter.com",
+            "url": "https://asiapacificdefencereporter.com/lockheed-martin-reaches-gmlrs-production-milestone/"
+          },
+          {
+            "title": "ukdefencejournal.org.uk",
+            "url": "https://ukdefencejournal.org.uk/british-troops-fire-off-javelin-missiles/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/lockheed-martin-says-foreign-requests-for-precision-strike-missile-are-rising-as-it-plans-higher-output/"
+          },
+          {
+            "title": "airandspaceforces.com",
+            "url": "https://www.airandspaceforces.com/new-report-1-million-f-35-spare-parts-remain-missing/"
+          },
+          {
+            "title": "asiapacificdefencereporter.com",
+            "url": "https://asiapacificdefencereporter.com/lockheed-martin-to-create-new-pac-3-missile-maintenance-facility/"
+          },
+          {
+            "title": "defensenews.com",
+            "url": "https://www.defensenews.com/global/europe/2026/10/27/us-taps-poland-to-host-european-pac-3-missile-maintenance-facility/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/u-s-army-selects-lockheed-martin-to-develop-future-interceptor-for-air-and-missile-defense/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/lockheed-martin-ceo-says-f-22-upgrades-will-deliver-fifth-generation-plus-capability/"
           }
         ]
       },
-      "card_hash": "8d885462f9b40830"
+      "card_hash": "2e544fe173549174"
     },
     "echodyne-corp": {
       "developments": [],
@@ -159325,8 +159789,8 @@
     "the-boeing-company": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-03",
-      "status_label": "Reviewed card · 03 Dec 2026",
+      "reviewed": "2026-12-01",
+      "status_label": "Reviewed card · 01 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -159336,8 +159800,8 @@
         ]
       ],
       "about": {
-        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -159346,7 +159810,7 @@
             "Headquarters"
           ],
           [
-            "UEI MF2LE5RK6L84",
+            "LEI RVHJWBXLJ1RFUBSY1F30",
             "Register"
           ]
         ],
@@ -159356,7 +159820,7 @@
             "Headquarters"
           ],
           [
-            "UEI MF2LE5RK6L84",
+            "LEI RVHJWBXLJ1RFUBSY1F30",
             "Register"
           ]
         ]
@@ -159384,17 +159848,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity THE BOEING COMPANY, UEI MF2LE5RK6L84",
+          "claim": "Legal entity THE BOEING COMPANY, LEI RVHJWBXLJ1RFUBSY1F30",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "01 Dec 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/RVHJWBXLJ1RFUBSY1F30"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 1 Dec 2026",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "01 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
@@ -159402,7 +159866,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "03 Dec 2026",
+          "date": "01 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -159416,30 +159880,30 @@
       ],
       "page": {
         "v": 2,
-        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$13.8B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 3,904 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$20.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3,734 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$13.8B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026",
+            "value": "US$20.4B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 1 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "3,904",
-            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "value": "3,734",
+            "label": "contracts with activity, FY2026–27, to 1 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "US$5.7B",
+            "value": "US$11.4B",
             "label": "largest customer: Department of the Air Force",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -159450,7 +159914,7 @@
             null
           ],
           [
-            "UEI MF2LE5RK6L84",
+            "LEI RVHJWBXLJ1RFUBSY1F30",
             "Register",
             1
           ]
@@ -159458,7 +159922,7 @@
         "activity": [
           {
             "title": "KC-X modernization program",
-            "sub": "Department of the Air Force · US$31.7B · 2011–2028",
+            "sub": "Department of the Air Force · US$32.0B · 2011–2027",
             "status": "Contract",
             "date": "24 Feb 2011",
             "iso": "2011-02-24",
@@ -159475,22 +159939,40 @@
             "src": 3
           },
           {
+            "title": "RSAF F-15 fleet modernization program",
+            "sub": "Department of the Air Force · US$11.2B · 2012–2023",
+            "status": "Contract",
+            "date": "08 Mar 2012",
+            "iso": "2012-03-08",
+            "ongoing": false,
+            "src": 4
+          },
+          {
             "title": "Contract N0001904C3146",
             "sub": "Department of the Navy · US$7.6B · 2004–2028",
             "status": "Contract",
             "date": "29 Jun 2004",
             "iso": "2004-06-29",
             "ongoing": true,
-            "src": 4
+            "src": 5
+          },
+          {
+            "title": "F-15, FMS, F-15QA AIR vehicle development",
+            "sub": "Department of the Air Force · US$7.0B · 2017–2028",
+            "status": "Contract",
+            "date": "22 Dec 2017",
+            "iso": "2017-12-22",
+            "ongoing": true,
+            "src": 6
           },
           {
             "title": "Canada and germany lot 13 P-8A aircraft",
-            "sub": "Defense Contract Management Agency · US$5.8B · 2024–2031",
+            "sub": "Defense Contract Management Agency · US$5.8B · 2024–2030",
             "status": "Contract",
             "date": "29 Feb 2024",
             "iso": "2024-02-29",
             "ongoing": true,
-            "src": 5
+            "src": 7
           },
           {
             "title": "P-8A FRP lot I long lead material",
@@ -159499,32 +159981,14 @@
             "date": "31 Aug 2012",
             "iso": "2012-08-31",
             "ongoing": false,
-            "src": 6
-          },
-          {
-            "title": "CH-47F chinook HELICOPTER, multiyear II CONTRACT. 121 renew helicopters and 34 new build helicopters",
-            "sub": "Defense Contract Management Agency · US$4.9B · 2013–2022",
-            "status": "Contract",
-            "date": "10 Jun 2013",
-            "iso": "2013-06-10",
-            "ongoing": false,
-            "src": 7
-          },
-          {
-            "title": "ACAT I, AFLCMC/WLJK, presidential aircraft recapitalization",
-            "sub": "Defense Contract Management Agency · US$4.1B · 2016–2025",
-            "status": "Contract",
-            "date": "04 Jan 2016",
-            "iso": "2016-01-04",
-            "ongoing": false,
             "src": 8
           },
           {
-            "title": "E-7A rapid prototyping",
-            "sub": "Department of the Air Force · US$2.8B · 2023–2031",
+            "title": "F/A-18E aircraft",
+            "sub": "Department of the Navy · US$5.5B · 2018–2028",
             "status": "Contract",
-            "date": "28 Feb 2023",
-            "iso": "2023-02-28",
+            "date": "08 May 2018",
+            "iso": "2018-05-08",
             "ongoing": true,
             "src": 9
           }
@@ -159533,61 +159997,68 @@
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$40.2B · 2 contracts",
+            "sub": "Customer · US$61.6B · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              9
-            ]
+              4,
+              6,
+              12
+            ],
+            "quote": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s."
           },
           {
             "type": "customer",
             "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$38.5B · 5 contracts",
+            "sub": "Customer · US$29.5B · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               3,
-              5
+              7,
+              8
             ]
           },
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$11.4B · 1 contract",
+            "sub": "Customer · US$17.8B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
-              4
-            ]
+              5,
+              9,
+              10,
+              14
+            ],
+            "quote": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones"
           },
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$3.1B",
+            "sub": "Customer · US$3.2B",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$613.5M",
+            "sub": "Customer · US$600.6M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
             "type": "customer",
             "name": "U.S. Special Operations Command",
-            "sub": "Customer · US$549.6M",
+            "sub": "Customer · US$496.7M",
             "status": "verified",
             "src": [
-              1
-            ]
+              10,
+              13
+            ],
+            "quote": "U.S. Special Operations Command has obligated $197.3 million in fiscal 2027 funds for Boeing MH-47G Chinook procurement at Ridley Park, with work running to September 2031."
           },
           {
             "type": "supplier",
@@ -159596,7 +160067,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -159606,7 +160077,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -159616,7 +160087,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -159626,7 +160097,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -159636,7 +160107,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -159646,7 +160117,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -159656,16 +160127,151 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "MQ-25A Stingray",
+            "role": "makes",
+            "status": "verified",
+            "quote": "The first painted MQ‑25A Stingray sits on the ramp outside Boeing’s dedicated MQ‑25 production facility in Mascoutah, Illinois.",
+            "src": [
+              16
+            ]
+          },
+          {
+            "name": "F/A-XX",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Boeing won the Navy’s next-generation fighter competition to develop the F/A-XX in September",
+            "src": [
+              14,
+              17
+            ]
+          },
+          {
+            "name": "B-17 Flying Fortress",
+            "role": "makes",
+            "status": "verified",
+            "quote": "The film traces why Consolidated's boxy, Davis-wing bomber beat Boeing's B-17 Flying Fortress in sheer numbers despite losing almost every popularity contest.",
+            "src": [
+              18
+            ]
+          },
+          {
+            "name": "B-52 Stratofortress",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Fabriqué par Boeing, le B-52 Stratofortress vole depuis plus de 70 ans.",
+            "src": [
+              19
+            ]
+          },
+          {
+            "name": "F-15EX Eagle II",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Boeing spokesman Josh Roth told Air & Space Forces Magazine that the company is working closely with USAF and the Pentagon to “ramp up F-15EX production.”",
+            "src": [
+              20,
+              21
+            ]
+          },
+          {
+            "name": "F-15EX Eagle II aircraft",
+            "role": "makes",
+            "status": "verified",
+            "quote": "More recently, the Air Force awarded Boeing a $2.38 billion contract to produce 22 F-15EX Eagle II aircraft, bringing the total number of aircraft to be manufactured by the defense company to 120 under Lots 1 through 7.",
+            "src": [
+              22
+            ]
+          },
+          {
+            "name": "AH-64E",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "Boeing’s services will include engineering support for further development of the AH-64E.",
+            "src": [
+              23
+            ]
+          },
+          {
+            "name": "F-47",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s.",
+            "src": [
+              12,
+              21
+            ]
+          },
+          {
+            "name": "E-4B Nightwatch",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "September 11th, 2001 – Boeing E-4B NAOC callsign ADDIS77 scrambled from Andrews AFB.",
+            "src": [
+              24
+            ]
+          },
+          {
+            "name": "MQ-28 Ghost Bat",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "la construcción de la planta de producción del Ghost Bat en Toowoomba (Queensland) concluirá este año",
+            "src": [
+              25
+            ]
+          },
+          {
+            "name": "V-22 Osprey",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "The V-22 is a twin-engine tiltrotor built by Bell and Boeing.",
+            "src": [
+              26
+            ]
+          },
+          {
+            "name": "VC-25B",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "Boeing has won an $11.7 million cost-type modification to repair unique parts on the two VC-25B jets",
+            "src": [
+              15,
+              27
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2027-01-01",
+            "kind": "Customer",
+            "title": "Customer: U.S. Special Operations Command",
+            "line": "U.S. Special Operations Command has obligated $197.3 million in fiscal 2027 funds for Boeing MH-47G Chinook procurement at Ridley Park, with work running to September 2031.",
+            "src": 13
+          },
+          {
+            "iso": "2025-03-01",
+            "kind": "Customer",
+            "title": "Customer: U.S. Air Force",
+            "line": "The Air Force selected Boeing to develop the F-47 in March 2025, with the aircraft intended to replace the F-22 in the 2030s.",
+            "src": 12
+          },
+          {
+            "iso": "2025-01-01",
+            "kind": "Customer",
+            "title": "Customer: U.S. Navy",
+            "line": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones",
+            "src": 14
+          }
+        ],
         "sources": [
           {
-            "title": "Register · UEI MF2LE5RK6L84",
-            "url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
+            "title": "GLEIF · LEI RVHJWBXLJ1RFUBSY1F30",
+            "url": "https://search.gleif.org/#/record/RVHJWBXLJ1RFUBSY1F30"
           },
           {
             "title": "USAspending.gov · FA862511C6600",
@@ -159676,8 +160282,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001914C0067_9700_-NONE-_-NONE-"
           },
           {
+            "title": "USAspending.gov · FA863412C2651",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA863412C2651_9700_-NONE-_-NONE-"
+          },
+          {
             "title": "USAspending.gov · N0001904C3146",
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001904C3146_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA863418C2701",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA863418C2701_9700_-NONE-_-NONE-"
           },
           {
             "title": "USAspending.gov · N0001924C0025",
@@ -159688,24 +160302,84 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_N0001912C0112_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · W58RGZ13C0002",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ13C0002_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · N0001918C1046",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001918C1046_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · FA862516C6599",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA862516C6599_9700_-NONE-_-NONE-"
-          },
-          {
-            "title": "USAspending.gov · FA873023C0025",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA873023C0025_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 1 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest"
           },
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/u-s-air-force-plans-1-billion-campus-at-nellis-to-test-f-47-sixth-generation-fighter/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/11/24/ussocom-boeing-mh-47g-chinook-order/"
+          },
+          {
+            "title": "militarywatchmagazine.com",
+            "url": "https://militarywatchmagazine.com/article/us-navy-carrier-based-unmanned-fighter"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/11/24/boeing-vc-25b-contract-unique-parts-repair/"
+          },
+          {
+            "title": "twz.com",
+            "url": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026"
+          },
+          {
+            "title": "defenseone.com",
+            "url": "https://www.defenseone.com/defense-systems/2026/11/navy-will-likely-fly-ccas-sooner-f-xx-white-house-nom-says/417365/"
+          },
+          {
+            "title": "youtube.com",
+            "url": "https://www.youtube.com/watch?v=7oTe4fWho8k"
+          },
+          {
+            "title": "armees.com",
+            "url": "https://armees.com/ces-bombardiers-b-52-ont-70-ans-et-larmee-americaine-les-envoie-encore-au-combat-rien-ne-peut-les-remplacer-affirment-les-pilotes/"
+          },
+          {
+            "title": "airandspaceforces.com",
+            "url": "https://www.airandspaceforces.com/first-f-15ex-kadena-end-in-sight-fighter-rotations/"
+          },
+          {
+            "title": "twz.com",
+            "url": "https://www.twz.com/air/new-facilities-to-pump-out-upgraded-f-a-18e-f-super-hornets-eyed-by-navy"
+          },
+          {
+            "title": "defensenews.com",
+            "url": "https://www.defensenews.com/air/2026/11/16/first-permanently-assigned-f-15exs-touch-down-at-kadena-air-base/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/boeing-signs-framework-agreement-worth-up-to-500-million-for-apache-attack-helicopter-support/"
+          },
+          {
+            "title": "twz.com",
+            "url": "https://www.twz.com/news-features/why-the-e-4b-doomsday-plane-always-shadows-air-force-one-when-the-president-travels-abroad"
+          },
+          {
+            "title": "infodefensa.com",
+            "url": "https://www.infodefensa.com/texto-diario/mostrar/6116014/dron-combate-colaborativo-mq-28-ghost-bat-boeing-completa-primer-ataque-aire-suelo-bomba-gbu-39"
+          },
+          {
+            "title": "defensebook.com",
+            "url": "https://defensebook.com/rolls-royce-gets-88m-us-navy-option-to-keep-sustaining-v-22-osprey-engines/"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/air-force-one-record-flight-vc-25b/"
           }
         ]
       },
-      "card_hash": "09e0cb913e402065"
+      "card_hash": "6d0b310a5a4a6c71"
     },
     "media-broadcast-satellite-gmbh": {
       "developments": [
@@ -392864,6 +393538,570 @@
         ]
       },
       "card_hash": "b19044597b48edb4"
+    },
+    "rocket-factory-augsburg-ag": {
+      "developments": [
+        {
+          "date": "27 Nov 2023",
+          "title": "European Defence Fund project 101121212",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+        },
+        {
+          "date": "27 Nov 2023",
+          "title": "European Defence Fund project 101121212",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+        }
+      ],
+      "country": "DE",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "ROCKET FACTORY AUGSBURG AG is a German company, with its seat in Augsburg. It takes part in 2 European Defence Fund projects (2023).",
+        "overview": "ROCKET FACTORY AUGSBURG AG is a German company, with its seat in Augsburg. It takes part in 2 European Defence Fund projects (2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Augsburg, Germany",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 890607247",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Augsburg, Germany",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 890607247",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "27 Nov 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "RFA ONE",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Helix staged combustion engine",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Redshift OTV",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "RFA ONE",
+              "We build the best rocket for the lowest costs – our RFA ONE.",
+              "grey"
+            ],
+            [
+              "Helix staged combustion engine",
+              "Our Helix staged combustion engine is revolutionary.",
+              "grey"
+            ],
+            [
+              "Redshift OTV",
+              "Our Redshift OTV helps you achieve your business and scientific ambitions.",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ROCKET FACTORY AUGSBURG AG, EU_PIC 890607247",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121212",
+          "sources": 1,
+          "date": "27 Nov 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121212",
+          "sources": 1,
+          "date": "27 Nov 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Augsburg",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ROCKET FACTORY AUGSBURG AG is a German company, with its seat in Augsburg. It takes part in 2 European Defence Fund projects (2023).",
+        "lead_src": [
+          1,
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Augsburg, Germany",
+            "Headquarters",
+            null
+          ],
+          [
+            "EU_PIC 890607247",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "27 Nov 2023",
+            "iso": "2023-11-27",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101121212",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "27 Nov 2023",
+            "iso": "2023-11-27",
+            "ongoing": false,
+            "src": 1
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "2 grants",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "European Commission funding portal · EU_PIC 890607247",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121212/EDF"
+          }
+        ]
+      },
+      "card_hash": "fbabf1dc7d0a1e44"
+    },
+    "luxtrust-sa": {
+      "developments": [
+        {
+          "date": "13 Dec 2023",
+          "title": "European Defence Fund project 101121440",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+        },
+        {
+          "date": "13 Dec 2023",
+          "title": "European Defence Fund project 101121440",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+        }
+      ],
+      "country": "LU",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · European Defence Fund projects"
+        ]
+      ],
+      "about": {
+        "workspace": "LUXTRUST SA is a company, with its seat in Capellen. It takes part in 2 European Defence Fund projects (2023).",
+        "overview": "LUXTRUST SA is a company, with its seat in Capellen. It takes part in 2 European Defence Fund projects (2023)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Capellen, LU",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 883848190",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Capellen, LU",
+            "Headquarters"
+          ],
+          [
+            "EU_PIC 883848190",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101121440",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "13 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121440",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "13 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101121440",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "13 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121440",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "13 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "SmartCard",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Scan",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "LuxTrust Middleware",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "SmartCard",
+              "SmartCard A chip-based card to connect to your computer or via a SmartCard reader",
+              "grey"
+            ],
+            [
+              "Scan",
+              "Scan A physical device with a LCD display and camera",
+              "grey"
+            ],
+            [
+              "LuxTrust Middleware",
+              "In order to use the SmartCard, you have to install the LuxTrust Middleware and purchase a compatible card reader.",
+              "grey"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 2 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LUXTRUST SA, EU_PIC 883848190",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121440",
+          "sources": 1,
+          "date": "13 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121440",
+          "sources": 1,
+          "date": "13 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Capellen",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LUXTRUST SA is a company, with its seat in Capellen. It takes part in 2 European Defence Fund projects (2023).",
+        "lead_src": [
+          1,
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Capellen, LU",
+            "Headquarters",
+            null
+          ],
+          [
+            "EU_PIC 883848190",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101121440",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "13 Dec 2023",
+            "iso": "2023-12-13",
+            "ongoing": false,
+            "src": 1
+          },
+          {
+            "title": "European Defence Fund project 101121440",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "13 Dec 2023",
+            "iso": "2023-12-13",
+            "ongoing": false,
+            "src": 1
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "2 grants",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "European Commission funding portal · EU_PIC 883848190",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121440/EDF"
+          }
+        ]
+      },
+      "card_hash": "e98c6b6dbf40386f"
     }
   }
 }
