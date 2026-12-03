@@ -460397,6 +460397,200 @@
         ]
       },
       "card_hash": "c52b8b84825edfee"
+    },
+    "wew-westerwalder-eisenwerk-gmbh": {
+      "developments": [
+        {
+          "date": "01 Oct 2026",
+          "title": "Contract award by Ministerie van Defensie",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/677096-2026"
+        }
+      ],
+      "country": "DE",
+      "reviewed": "2026-12-03",
+      "status_label": "Reviewed card · 03 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "WEW Westerwälder Eisenwerk GmbH is a German company, with its seat in Weitefeld. EU procurement records (TED) list a contract award by Ministerie van Defensie (01 Oct 2026).",
+        "overview": "WEW Westerwälder Eisenwerk GmbH is a German company, with its seat in Weitefeld. EU procurement records (TED) list a contract award by Ministerie van Defensie (01 Oct 2026)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Weitefeld, Germany",
+            "Headquarters"
+          ],
+          [
+            "LEI 39120001SO7MPM6OV925",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Weitefeld, Germany",
+            "Headquarters"
+          ],
+          [
+            "LEI 39120001SO7MPM6OV925",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "Contract award · Ministerie van Defensie",
+            "sub": "TED notice 677096-2026",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "01 Oct 2026",
+            "desc": "TED notice 677096-2026",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · Ministerie van Defensie",
+            "sub": "TED notice 677096-2026",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "01 Oct 2026",
+            "desc": "TED notice 677096-2026",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "Ministerie van Defensie",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "Ministerie van Defensie",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity WEW Westerwälder Eisenwerk GmbH, LEI 39120001SO7MPM6OV925",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/39120001SO7MPM6OV925"
+        },
+        {
+          "claim": "Contract award by Ministerie van Defensie (TED 677096-2026)",
+          "sources": 1,
+          "date": "01 Oct 2026",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/677096-2026"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "03 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Weitefeld",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "WEW Westerwälder Eisenwerk GmbH is a German company, with its seat in Weitefeld. EU procurement records (TED) list a contract award by Ministerie van Defensie (01 Oct 2026).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "1",
+            "label": "contract awards on record",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Weitefeld, Germany",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 39120001SO7MPM6OV925",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract award · Ministerie van Defensie",
+            "sub": "TED notice 677096-2026",
+            "status": "Contract award",
+            "date": "01 Oct 2026",
+            "iso": "2026-10-01",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 39120001SO7MPM6OV925",
+            "url": "https://api.gleif.org/api/v1/lei-records/39120001SO7MPM6OV925"
+          },
+          {
+            "title": "TED notice 677096-2026",
+            "url": "https://ted.europa.eu/en/notice/-/detail/677096-2026"
+          }
+        ]
+      },
+      "card_hash": "6647cd733deec06b"
     }
   }
 }
