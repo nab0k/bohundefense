@@ -608540,35 +608540,27 @@
         ]
       ],
       "about": {
-        "workspace": "THE ENTWISTLE COMPANY LLC is a US company registered in 2020, with its seat in Wilmington. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
-        "overview": "THE ENTWISTLE COMPANY LLC is a US company registered in 2020, with its seat in Wilmington. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency."
+        "workspace": "THE ENTWISTLE COMPANY LLC is a US company, with its seat in Hudson. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "THE ENTWISTLE COMPANY LLC is a US company, with its seat in Hudson. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
           [
-            "2020",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Hudson, United States",
             "Headquarters"
           ],
           [
-            "LEI 549300DSXVFSKWRPJW35",
+            "UEI JRUCKDSNXKD5",
             "Register"
           ]
         ],
         "overview": [
           [
-            "2020",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Hudson, United States",
             "Headquarters"
           ],
           [
-            "LEI 549300DSXVFSKWRPJW35",
+            "UEI JRUCKDSNXKD5",
             "Register"
           ]
         ]
@@ -608584,75 +608576,29 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ],
-        "overview": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ],
-        "overview": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "evidence": [
         {
-          "claim": "Legal entity THE ENTWISTLE COMPANY LLC, LEI 549300DSXVFSKWRPJW35",
+          "claim": "Legal entity THE ENTWISTLE COMPANY LLC, UEI JRUCKDSNXKD5",
           "sources": 1,
           "date": "04 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://api.gleif.org/api/v1/lei-records/549300DSXVFSKWRPJW35"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
           "sources": 1,
           "date": "04 Dec 2026",
-          "status": "Verified",
-          "source": "USAspending.gov",
-          "href": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
-        },
-        {
-          "claim": "Recipient of US Department of Defense contracts",
-          "sources": 1,
-          "date": "",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
@@ -608668,13 +608614,13 @@
       ],
       "footprint": [
         [
-          "Wilmington",
+          "Hudson",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "THE ENTWISTLE COMPANY LLC is a US company registered in 2020, with its seat in Wilmington. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead": "THE ENTWISTLE COMPANY LLC is a US company, with its seat in Hudson. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
@@ -608683,37 +608629,32 @@
             "value": "US$11.8M",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026",
             "src": [
-              2
+              1
             ]
           },
           {
             "value": "70",
             "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
             "src": [
-              2
+              1
             ]
           },
           {
             "value": "US$7.5M",
             "label": "largest customer: Defense Logistics Agency",
             "src": [
-              2
+              1
             ]
           }
         ],
         "facts": [
           [
-            "2020",
-            "Registered",
-            null
-          ],
-          [
-            "Wilmington, United States",
+            "Hudson, United States",
             "Headquarters",
             null
           ],
           [
-            "LEI 549300DSXVFSKWRPJW35",
+            "UEI JRUCKDSNXKD5",
             "Register",
             1
           ]
@@ -608726,7 +608667,7 @@
             "date": "29 Sep 2025",
             "iso": "2025-09-29",
             "ongoing": true,
-            "src": 3
+            "src": 2
           },
           {
             "title": "Contract N0010423CK016",
@@ -608735,7 +608676,7 @@
             "date": "09 Jan 2023",
             "iso": "2023-01-09",
             "ongoing": true,
-            "src": 4
+            "src": 3
           },
           {
             "title": "Inert warhead for multiple launch rocket SYSTEM, reduced range practice ROCKETS.",
@@ -608744,7 +608685,7 @@
             "date": "05 Jan 2024",
             "iso": "2024-01-05",
             "ongoing": false,
-            "src": 5
+            "src": 4
           },
           {
             "title": "Shuttle assembly",
@@ -608753,7 +608694,7 @@
             "date": "22 Jun 2020",
             "iso": "2020-06-22",
             "ongoing": false,
-            "src": 6
+            "src": 5
           },
           {
             "title": "Award FFP for 17 EA exhaust VALVE,BUTTE",
@@ -608762,7 +608703,7 @@
             "date": "08 Sep 2022",
             "iso": "2022-09-08",
             "ongoing": false,
-            "src": 7
+            "src": 6
           },
           {
             "title": "CWRT - dispenser ASSEMBLY, WIRE COIL",
@@ -608771,7 +608712,7 @@
             "date": "28 Aug 2023",
             "iso": "2023-08-28",
             "ongoing": false,
-            "src": 8
+            "src": 7
           },
           {
             "title": "Contract SPE7M126F5363",
@@ -608780,7 +608721,7 @@
             "date": "26 Aug 2026",
             "iso": "2026-08-26",
             "ongoing": true,
-            "src": 9
+            "src": 8
           },
           {
             "title": "Contract SPE7M218C0044",
@@ -608789,16 +608730,7 @@
             "date": "01 Aug 2018",
             "iso": "2018-08-01",
             "ongoing": false,
-            "src": 10
-          },
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "date": "",
-            "iso": "",
-            "ongoing": false,
-            "src": 2
+            "src": 9
           }
         ],
         "network": [
@@ -608808,9 +608740,9 @@
             "sub": "Customer · US$44.0M · 4 contracts",
             "status": "verified",
             "src": [
+              1,
               2,
-              3,
-              4
+              3
             ]
           },
           {
@@ -608819,9 +608751,9 @@
             "sub": "Customer · US$22.9M · 3 contracts",
             "status": "verified",
             "src": [
-              2,
-              6,
-              9
+              1,
+              5,
+              8
             ]
           },
           {
@@ -608830,7 +608762,7 @@
             "sub": "Customer · US$9.0M · 1 contract",
             "status": "verified",
             "src": [
-              5
+              4
             ]
           }
         ],
@@ -608838,11 +608770,7 @@
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 549300DSXVFSKWRPJW35",
-            "url": "https://api.gleif.org/api/v1/lei-records/549300DSXVFSKWRPJW35"
-          },
-          {
-            "title": "USAspending.gov recipient profile",
+            "title": "Register · UEI JRUCKDSNXKD5",
             "url": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
           },
           {
@@ -608879,7 +608807,7 @@
           }
         ]
       },
-      "card_hash": "0ee3818b100b6305"
+      "card_hash": "5d715b488f18d155"
     },
     "hanwha-defense-usa": {
       "developments": [],
