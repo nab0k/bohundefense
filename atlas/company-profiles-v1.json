@@ -608601,35 +608601,27 @@
         ]
       ],
       "about": {
-        "workspace": "THE ENTWISTLE COMPANY LLC is a US company registered in 2020, with its seat in Wilmington. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
-        "overview": "THE ENTWISTLE COMPANY LLC is a US company registered in 2020, with its seat in Wilmington. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency."
+        "workspace": "THE ENTWISTLE COMPANY LLC is a US company, with its seat in Hudson. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "THE ENTWISTLE COMPANY LLC is a US company, with its seat in Hudson. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
           [
-            "2020",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Hudson, United States",
             "Headquarters"
           ],
           [
-            "LEI 549300DSXVFSKWRPJW35",
+            "UEI JRUCKDSNXKD5",
             "Register"
           ]
         ],
         "overview": [
           [
-            "2020",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Hudson, United States",
             "Headquarters"
           ],
           [
-            "LEI 549300DSXVFSKWRPJW35",
+            "UEI JRUCKDSNXKD5",
             "Register"
           ]
         ]
@@ -608645,75 +608637,29 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ],
-        "overview": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ],
-        "overview": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "evidence": [
         {
-          "claim": "Legal entity THE ENTWISTLE COMPANY LLC, LEI 549300DSXVFSKWRPJW35",
+          "claim": "Legal entity THE ENTWISTLE COMPANY LLC, UEI JRUCKDSNXKD5",
           "sources": 1,
           "date": "04 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://api.gleif.org/api/v1/lei-records/549300DSXVFSKWRPJW35"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
           "sources": 1,
           "date": "04 Dec 2026",
-          "status": "Verified",
-          "source": "USAspending.gov",
-          "href": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
-        },
-        {
-          "claim": "Recipient of US Department of Defense contracts",
-          "sources": 1,
-          "date": "",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
@@ -608729,13 +608675,13 @@
       ],
       "footprint": [
         [
-          "Wilmington",
+          "Hudson",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "THE ENTWISTLE COMPANY LLC is a US company registered in 2020, with its seat in Wilmington. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead": "THE ENTWISTLE COMPANY LLC is a US company, with its seat in Hudson. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 70 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
@@ -608744,37 +608690,32 @@
             "value": "US$11.8M",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026",
             "src": [
-              2
+              1
             ]
           },
           {
             "value": "70",
             "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
             "src": [
-              2
+              1
             ]
           },
           {
             "value": "US$7.5M",
             "label": "largest customer: Defense Logistics Agency",
             "src": [
-              2
+              1
             ]
           }
         ],
         "facts": [
           [
-            "2020",
-            "Registered",
-            null
-          ],
-          [
-            "Wilmington, United States",
+            "Hudson, United States",
             "Headquarters",
             null
           ],
           [
-            "LEI 549300DSXVFSKWRPJW35",
+            "UEI JRUCKDSNXKD5",
             "Register",
             1
           ]
@@ -608787,7 +608728,7 @@
             "date": "29 Sep 2025",
             "iso": "2025-09-29",
             "ongoing": true,
-            "src": 3
+            "src": 2
           },
           {
             "title": "Contract N0010423CK016",
@@ -608796,7 +608737,7 @@
             "date": "09 Jan 2023",
             "iso": "2023-01-09",
             "ongoing": true,
-            "src": 4
+            "src": 3
           },
           {
             "title": "Inert warhead for multiple launch rocket SYSTEM, reduced range practice ROCKETS.",
@@ -608805,7 +608746,7 @@
             "date": "05 Jan 2024",
             "iso": "2024-01-05",
             "ongoing": false,
-            "src": 5
+            "src": 4
           },
           {
             "title": "Shuttle assembly",
@@ -608814,7 +608755,7 @@
             "date": "22 Jun 2020",
             "iso": "2020-06-22",
             "ongoing": false,
-            "src": 6
+            "src": 5
           },
           {
             "title": "Award FFP for 17 EA exhaust VALVE,BUTTE",
@@ -608823,7 +608764,7 @@
             "date": "08 Sep 2022",
             "iso": "2022-09-08",
             "ongoing": false,
-            "src": 7
+            "src": 6
           },
           {
             "title": "CWRT - dispenser ASSEMBLY, WIRE COIL",
@@ -608832,7 +608773,7 @@
             "date": "28 Aug 2023",
             "iso": "2023-08-28",
             "ongoing": false,
-            "src": 8
+            "src": 7
           },
           {
             "title": "Contract SPE7M126F5363",
@@ -608841,7 +608782,7 @@
             "date": "26 Aug 2026",
             "iso": "2026-08-26",
             "ongoing": true,
-            "src": 9
+            "src": 8
           },
           {
             "title": "Contract SPE7M218C0044",
@@ -608850,16 +608791,7 @@
             "date": "01 Aug 2018",
             "iso": "2018-08-01",
             "ongoing": false,
-            "src": 10
-          },
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "date": "",
-            "iso": "",
-            "ongoing": false,
-            "src": 2
+            "src": 9
           }
         ],
         "network": [
@@ -608869,9 +608801,9 @@
             "sub": "Customer · US$44.0M · 4 contracts",
             "status": "verified",
             "src": [
+              1,
               2,
-              3,
-              4
+              3
             ]
           },
           {
@@ -608880,9 +608812,9 @@
             "sub": "Customer · US$22.9M · 3 contracts",
             "status": "verified",
             "src": [
-              2,
-              6,
-              9
+              1,
+              5,
+              8
             ]
           },
           {
@@ -608891,7 +608823,7 @@
             "sub": "Customer · US$9.0M · 1 contract",
             "status": "verified",
             "src": [
-              5
+              4
             ]
           }
         ],
@@ -608899,11 +608831,7 @@
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 549300DSXVFSKWRPJW35",
-            "url": "https://api.gleif.org/api/v1/lei-records/549300DSXVFSKWRPJW35"
-          },
-          {
-            "title": "USAspending.gov recipient profile",
+            "title": "Register · UEI JRUCKDSNXKD5",
             "url": "https://www.usaspending.gov/recipient/df60411d-6aff-cd62-3a5d-43815f01ec1d-C/latest"
           },
           {
@@ -608940,7 +608868,7 @@
           }
         ]
       },
-      "card_hash": "0ee3818b100b6305"
+      "card_hash": "5d715b488f18d155"
     },
     "hanwha-defense-usa": {
       "developments": [],
@@ -653402,6 +653330,290 @@
         ]
       },
       "card_hash": "ab5f48804aec8cb3"
+    },
+    "breeze-eastern-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-04",
+      "status_label": "Reviewed card · 04 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BREEZE-EASTERN LLC is a US company, with its seat in Whippany. US federal spending records show US$2.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 10 contracts; the largest customer is the Department of the Navy.",
+        "overview": "BREEZE-EASTERN LLC is a US company, with its seat in Whippany. US federal spending records show US$2.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 10 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Whippany, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI U1NDNFGSBWD8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Whippany, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI U1NDNFGSBWD8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BREEZE-EASTERN LLC, UEI U1NDNFGSBWD8",
+          "sources": 1,
+          "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/12999f4f-9dbb-c45e-792b-7c96920d3b02-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
+          "sources": 1,
+          "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/12999f4f-9dbb-c45e-792b-7c96920d3b02-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "04 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Whippany",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BREEZE-EASTERN LLC is a US company, with its seat in Whippany. US federal spending records show US$2.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 10 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "10",
+            "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$2.0M",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Whippany, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI U1NDNFGSBWD8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Overhaul of the WINCH, aircraft mounted for the UH-60 blackhawk (BE)",
+            "sub": "Department of the Army · US$5.2M · 2024–2026",
+            "status": "Contract",
+            "date": "22 Apr 2024",
+            "iso": "2024-04-22",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "DODIC: MJ20",
+            "sub": "Department of the Navy · US$2.1M · 2024–2027",
+            "status": "Contract",
+            "date": "26 Sep 2024",
+            "iso": "2024-09-26",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "WINCH,CARGO P47",
+            "sub": "Department of the Navy · US$1.5M · 2026–2027",
+            "status": "Contract",
+            "date": "17 Jun 2026",
+            "iso": "2026-06-17",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Dodic MJ20",
+            "sub": "Department of the Navy · US$1.2M · 2021–2025",
+            "status": "Contract",
+            "date": "18 Oct 2021",
+            "iso": "2021-10-18",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "DODIC: MJ20",
+            "sub": "Department of the Navy · US$1.0M · 2022–2025",
+            "status": "Contract",
+            "date": "29 Sep 2022",
+            "iso": "2022-09-29",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "NOMENCLATURE: WINCH,CARGO P/N: BL-33000-1-R",
+            "sub": "Department of the Navy · US$349K · 2025–2027",
+            "status": "Contract",
+            "date": "30 Dec 2025",
+            "iso": "2025-12-30",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "PAV MAINTENANCE/OVERHAUL for controller aircraft",
+            "sub": "Department of the Army · US$254K · 2026–2028",
+            "status": "Contract",
+            "date": "31 Mar 2026",
+            "iso": "2026-03-31",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "HOIST,MAIN probe",
+            "sub": "Defense Logistics Agency · US$143K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Dec 2025",
+            "iso": "2025-12-23",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$8.2M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$6.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              8
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$285K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              9
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI U1NDNFGSBWD8",
+            "url": "https://www.usaspending.gov/recipient/12999f4f-9dbb-c45e-792b-7c96920d3b02-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W58RGZ24F0278",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ24F0278_9700_W58RGZ20D0096_9700"
+          },
+          {
+            "title": "USAspending.gov · N0010424CK066",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010424CK066_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038326CFA04",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326CFA04_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010422CK007",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010422CK007_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010422CK074",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010422CK074_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038326P0034",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326P0034_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W58RGZ26F0150",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0150_9700_W58RGZ26D0035_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRPA126PZA10",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRPA126PZA10_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "fb8dd5a1dd802d19"
     }
   }
 }
