@@ -478110,8 +478110,89 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Meteorological Software",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "735C",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "1700C",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "60DX – mobile",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "LLWAS",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Rainbow",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Smart Weather",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Meteorological Software",
+              "We have designed our meteorological software packages to cover a wide range of tasks to suit different users.",
+              "grey"
+            ],
+            [
+              "735C",
+              "735C",
+              "grey"
+            ],
+            [
+              "1700C",
+              "1700C",
+              "grey"
+            ],
+            [
+              "60DX – mobile",
+              "60DX – mobile",
+              "grey"
+            ],
+            [
+              "LLWAS",
+              "LLWAS",
+              "grey"
+            ],
+            [
+              "Rainbow",
+              "Rainbow",
+              "grey"
+            ],
+            [
+              "Smart Weather",
+              "Smart Weather",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -478224,7 +478305,7 @@
           }
         ]
       },
-      "card_hash": "c75f4e0bdcb3c0c9"
+      "card_hash": "6a848d93344ca09a"
     },
     "turbo-technik-gmbh-co-kg": {
       "developments": [
