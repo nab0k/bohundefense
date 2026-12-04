@@ -39581,7 +39581,16 @@
       "developments": [
         {
           "date": "10 Feb 2026",
-          "title": "ABBOT — Disruptive structural radar ABsorBing and EMI shielding cOmposite Technologies",
+          "title": "European Defence Fund project 101224587",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224587/EDF"
+        },
+        {
+          "date": "10 Feb 2026",
+          "title": "European Defence Fund project 101224587",
           "tags": [
             "EDF"
           ],
@@ -39601,8 +39610,8 @@
         ]
       ],
       "about": {
-        "workspace": "FIBROLINE is a French company registered in 2013, with its seat in Limonest. It takes part in 1 European Defence Fund project (2026). Of these, 1 ongoing, EU funding to the company €475K.",
-        "overview": "FIBROLINE is a French company registered in 2013, with its seat in Limonest. It takes part in 1 European Defence Fund project (2026). Of these, 1 ongoing, EU funding to the company €475K."
+        "workspace": "FIBROLINE is a French company registered in 2013, with its seat in Limonest. It takes part in 2 European Defence Fund projects (2026).",
+        "overview": "FIBROLINE is a French company registered in 2013, with its seat in Limonest. It takes part in 2 European Defence Fund projects (2026)."
       },
       "facts": {
         "workspace": [
@@ -39647,37 +39656,88 @@
       "programmes": {
         "workspace": [
           {
-            "title": "ABBOT — Disruptive structural radar ABsorBing and EMI shielding cOmposite Technologies",
-            "sub": "Participant · EU funding €475K of €3.9M · 7 partners · 2026–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224587",
+            "sub": "EU defence research and development · call EDF-2024-LS-RA-DIS",
+            "status": "Grant",
             "icon": "coins",
             "date": "10 Feb 2026",
-            "desc": "EDF EDF-2024-LS-RA-DIS-NT",
+            "desc": "Call EDF-2024-LS-RA-DIS",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224587/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224587",
+            "sub": "EU defence research and development · call EDF-2024-LS-RA-DIS",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "10 Feb 2026",
+            "desc": "Call EDF-2024-LS-RA-DIS",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224587/EDF"
           }
         ],
         "overview": [
           {
-            "title": "ABBOT — Disruptive structural radar ABsorBing and EMI shielding cOmposite Technologies",
-            "sub": "Participant · EU funding €475K of €3.9M · 7 partners · 2026–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224587",
+            "sub": "EU defence research and development · call EDF-2024-LS-RA-DIS",
+            "status": "Grant",
             "icon": "coins",
             "date": "10 Feb 2026",
-            "desc": "EDF EDF-2024-LS-RA-DIS-NT",
+            "desc": "Call EDF-2024-LS-RA-DIS",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224587/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224587",
+            "sub": "EU defence research and development · call EDF-2024-LS-RA-DIS",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "10 Feb 2026",
+            "desc": "Call EDF-2024-LS-RA-DIS",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224587/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "D-Preg",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "S-Preg",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "D-Preg",
+              "The D-Preg process of Fibroline is an industrial, in-line process that has been proven to be reproducible, controllable and homogeneous.",
+              "grey"
+            ],
+            [
+              "S-Preg",
+              "Fibroline also extended its range of innovative solutions to applications requiring low powder content and extremely accurate powder distrib",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -39687,7 +39747,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -39703,6 +39763,14 @@
           "status": "Verified",
           "source": "Company register",
           "href": "https://recherche-entreprises.api.gouv.fr/search?q=798780557"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101224587",
+          "sources": 1,
+          "date": "10 Feb 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224587/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101224587",
@@ -39729,41 +39797,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "FIBROLINE is a French company registered in 2013, with its seat in Limonest. It takes part in 1 European Defence Fund project (2026). Of these, 1 ongoing, EU funding to the company €475K.",
+        "lead": "FIBROLINE is a French company registered in 2013, with its seat in Limonest. It takes part in 2 European Defence Fund projects (2026).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€475K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "6",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2013",
@@ -39783,12 +39822,21 @@
         ],
         "activity": [
           {
-            "title": "ABBOT — Disruptive structural radar ABsorBing and EMI shielding cOmposite Technologies",
-            "sub": "Participant · EU funding €475K of €3.9M · 7 partners · 2026–2029",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101224587",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "10 Feb 2026",
             "iso": "2026-02-10",
-            "ongoing": true,
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101224587",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "10 Feb 2026",
+            "iso": "2026-02-10",
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -39796,67 +39844,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €475K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ADDCOMPOSITES OY",
-            "country": "FI",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "FRAUNHOFER GESELLSCHAFT ZUR FORDERUNG DER ANGEWANDTEN FORSCHUNG EV",
-            "country": "DE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "PANEPISTIMIO IOANNINON",
-            "country": "EL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "THALES",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "UNIVERSITAT DE VALENCIA",
-            "country": "ES",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "UNIVERSITAT POLITECNICA DE VALENCIA",
-            "country": "ES",
-            "sub": "1 joint EDF project",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -39864,18 +39852,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 798780557",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=798780557"
           },
           {
-            "title": "EU Funding & Tenders portal · ABBOT",
+            "title": "EU Funding & Tenders portal · 101224587",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224587/EDF"
           }
         ]
       },
-      "card_hash": "30591aaffc03aed9"
+      "card_hash": "7a800c6636bb0773"
     },
     "fosina": {
       "developments": [
@@ -51181,7 +51170,16 @@
       "developments": [
         {
           "date": "05 Dec 2024",
-          "title": "IMMUNE — Advanced EU-made mineral-based materials for a new generation of ultralight, more resistant, eco-designed, morpho- and REACH-compliant Personal Protection Equipment's hard-components for EU Military",
+          "title": "European Defence Fund project 101167902",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167902/EDF"
+        },
+        {
+          "date": "05 Dec 2024",
+          "title": "European Defence Fund project 101167902",
           "tags": [
             "EDF"
           ],
@@ -51201,8 +51199,8 @@
         ]
       ],
       "about": {
-        "workspace": "PAUL BOYE TECHNOLOGIES is a French company registered in 1988, with its seat in Labarthe-Sur-Leze. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €554K.",
-        "overview": "PAUL BOYE TECHNOLOGIES is a French company registered in 1988, with its seat in Labarthe-Sur-Leze. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €554K."
+        "workspace": "PAUL BOYE TECHNOLOGIES is a French company registered in 1988, with its seat in Labarthe-Sur-Leze. It takes part in 2 European Defence Fund projects (2024).",
+        "overview": "PAUL BOYE TECHNOLOGIES is a French company registered in 1988, with its seat in Labarthe-Sur-Leze. It takes part in 2 European Defence Fund projects (2024)."
       },
       "facts": {
         "workspace": [
@@ -51247,37 +51245,78 @@
       "programmes": {
         "workspace": [
           {
-            "title": "IMMUNE — Advanced EU-made mineral-based materials for a new generation of ultralight, more resistant, eco-designed, morpho- and REACH-compliant Personal Protection Equipment's hard-components for EU Military",
-            "sub": "Participant · EU funding €554K of €3.8M · 6 partners · 2024–2027",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167902",
+            "sub": "EU defence research and development · call EDF-2023-RA-SI",
+            "status": "Grant",
             "icon": "coins",
             "date": "05 Dec 2024",
-            "desc": "EDF EDF-2023-RA-SI-MATCOMP-HPM",
+            "desc": "Call EDF-2023-RA-SI",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167902/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101167902",
+            "sub": "EU defence research and development · call EDF-2023-RA-SI",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "05 Dec 2024",
+            "desc": "Call EDF-2023-RA-SI",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167902/EDF"
           }
         ],
         "overview": [
           {
-            "title": "IMMUNE — Advanced EU-made mineral-based materials for a new generation of ultralight, more resistant, eco-designed, morpho- and REACH-compliant Personal Protection Equipment's hard-components for EU Military",
-            "sub": "Participant · EU funding €554K of €3.8M · 6 partners · 2024–2027",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167902",
+            "sub": "EU defence research and development · call EDF-2023-RA-SI",
+            "status": "Grant",
             "icon": "coins",
             "date": "05 Dec 2024",
-            "desc": "EDF EDF-2023-RA-SI-MATCOMP-HPM",
+            "desc": "Call EDF-2023-RA-SI",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167902/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101167902",
+            "sub": "EU defence research and development · call EDF-2023-RA-SI",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "05 Dec 2024",
+            "desc": "Call EDF-2023-RA-SI",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167902/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Uniformes de service et de prestige",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Uniformes de service et de prestige",
+              "Paul Boyé conçoit et fabrique une gamme complète d’uniformes de service et de prestige pour le Ministère de l'intérieur.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -51287,7 +51326,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -51303,6 +51342,14 @@
           "status": "Verified",
           "source": "Company register",
           "href": "https://recherche-entreprises.api.gouv.fr/search?q=349760918"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101167902",
+          "sources": 1,
+          "date": "05 Dec 2024",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167902/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101167902",
@@ -51329,41 +51376,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "PAUL BOYE TECHNOLOGIES is a French company registered in 1988, with its seat in Labarthe-Sur-Leze. It takes part in 1 European Defence Fund project (2024). Of these, 1 ongoing, EU funding to the company €554K.",
+        "lead": "PAUL BOYE TECHNOLOGIES is a French company registered in 1988, with its seat in Labarthe-Sur-Leze. It takes part in 2 European Defence Fund projects (2024).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€554K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "5",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "1988",
@@ -51383,12 +51401,21 @@
         ],
         "activity": [
           {
-            "title": "IMMUNE — Advanced EU-made mineral-based materials for a new generation of ultralight, more resistant, eco-designed, morpho- and REACH-compliant Personal Protection Equipment's hard-components for EU Military",
-            "sub": "Participant · EU funding €554K of €3.8M · 6 partners · 2024–2027",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101167902",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "05 Dec 2024",
             "iso": "2024-12-05",
-            "ongoing": true,
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101167902",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "05 Dec 2024",
+            "iso": "2024-12-05",
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -51396,57 +51423,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €554K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "C&V DEFENCE",
-            "country": "BE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "INSTYTUT TECHNOLOGII BEZPIECZENSTWA MORATEX",
-            "country": "PL",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "RISE RESEARCH INSTITUTES OF SWEDEN AB",
-            "country": "SE",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "SAERTEX FRANCE",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "SEGULA ENGINEERING",
-            "country": "FR",
-            "sub": "1 joint EDF project",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -51454,18 +51431,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · SIREN 349760918",
             "url": "https://recherche-entreprises.api.gouv.fr/search?q=349760918"
           },
           {
-            "title": "EU Funding & Tenders portal · IMMUNE",
+            "title": "EU Funding & Tenders portal · 101167902",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167902/EDF"
           }
         ]
       },
-      "card_hash": "ca56d5360e8591d4"
+      "card_hash": "482e3063cb7ac2e6"
     },
     "portyq": {
       "developments": [
@@ -76332,7 +76310,16 @@
       "developments": [
         {
           "date": "19 Dec 2022",
-          "title": "EuroHAPS — High altitude platform systems demonstration",
+          "title": "European Defence Fund project 101103150",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103150/EDF"
+        },
+        {
+          "date": "19 Dec 2022",
+          "title": "European Defence Fund project 101103150",
           "tags": [
             "EDF"
           ],
@@ -76352,8 +76339,8 @@
         ]
       ],
       "about": {
-        "workspace": "STRATOSYST s.r.o. is a Czech company registered in 2019, with its seat in Praha. It takes part in 1 European Defence Fund project (2022). Of these, 1 ongoing, EU funding to the company €600K.",
-        "overview": "STRATOSYST s.r.o. is a Czech company registered in 2019, with its seat in Praha. It takes part in 1 European Defence Fund project (2022). Of these, 1 ongoing, EU funding to the company €600K."
+        "workspace": "STRATOSYST s.r.o. is a Czech company registered in 2019, with its seat in Praha. It takes part in 2 European Defence Fund projects (2022).",
+        "overview": "STRATOSYST s.r.o. is a Czech company registered in 2019, with its seat in Praha. It takes part in 2 European Defence Fund projects (2022)."
       },
       "facts": {
         "workspace": [
@@ -76398,37 +76385,78 @@
       "programmes": {
         "workspace": [
           {
-            "title": "EuroHAPS — High altitude platform systems demonstration",
-            "sub": "Participant · EU funding €600K of €43.0M · 22 partners · 2022–2026",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101103150",
+            "sub": "EU defence research and development · call EDF-2021-C4ISR-D-2",
+            "status": "Grant",
             "icon": "coins",
             "date": "19 Dec 2022",
-            "desc": "EDF EDF-2021-C4ISR-D-HAPS-2",
+            "desc": "Call EDF-2021-C4ISR-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103150/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103150",
+            "sub": "EU defence research and development · call EDF-2021-C4ISR-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "19 Dec 2022",
+            "desc": "Call EDF-2021-C4ISR-D-2",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103150/EDF"
           }
         ],
         "overview": [
           {
-            "title": "EuroHAPS — High altitude platform systems demonstration",
-            "sub": "Participant · EU funding €600K of €43.0M · 22 partners · 2022–2026",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101103150",
+            "sub": "EU defence research and development · call EDF-2021-C4ISR-D-2",
+            "status": "Grant",
             "icon": "coins",
             "date": "19 Dec 2022",
-            "desc": "EDF EDF-2021-C4ISR-D-HAPS-2",
+            "desc": "Call EDF-2021-C4ISR-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103150/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103150",
+            "sub": "EU defence research and development · call EDF-2021-C4ISR-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "19 Dec 2022",
+            "desc": "Call EDF-2021-C4ISR-D-2",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103150/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Skyrider",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Skyrider",
+              "Technology & environment Skyrider Payload – 30 kg Power Supply up to 5kW Station keeping up to 12 m/s Mission duration – weeks to months Zer",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -76438,7 +76466,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -76454,6 +76482,14 @@
           "status": "Verified",
           "source": "Company register",
           "href": "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/08135738"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101103150",
+          "sources": 1,
+          "date": "19 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103150/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101103150",
@@ -76480,41 +76516,12 @@
       ],
       "page": {
         "v": 2,
-        "lead": "STRATOSYST s.r.o. is a Czech company registered in 2019, with its seat in Praha. It takes part in 1 European Defence Fund project (2022). Of these, 1 ongoing, EU funding to the company €600K.",
+        "lead": "STRATOSYST s.r.o. is a Czech company registered in 2019, with its seat in Praha. It takes part in 2 European Defence Fund projects (2022).",
         "lead_src": [
           1,
           2
         ],
-        "figures": [
-          {
-            "value": "€600K",
-            "label": "EU defence funding to the company",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "European Defence Fund projects",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "1",
-            "label": "ongoing now",
-            "src": [
-              2
-            ]
-          },
-          {
-            "value": "21",
-            "label": "organisations it shares EDF projects with",
-            "src": [
-              2
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
             "2019",
@@ -76534,12 +76541,21 @@
         ],
         "activity": [
           {
-            "title": "EuroHAPS — High altitude platform systems demonstration",
-            "sub": "Participant · EU funding €600K of €43.0M · 22 partners · 2022–2026",
-            "status": "Grant · Ongoing",
+            "title": "European Defence Fund project 101103150",
+            "sub": "EU defence research and development",
+            "status": "Grant",
             "date": "19 Dec 2022",
             "iso": "2022-12-19",
-            "ongoing": true,
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101103150",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "19 Dec 2022",
+            "iso": "2022-12-19",
+            "ongoing": false,
             "src": 2
           }
         ],
@@ -76547,87 +76563,7 @@
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant · €600K",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "2CA - CONCEPT COMPOSITES AUVERGNE",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ARGOTEC SRL",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "C.I.R.A. CENTRO ITALIANO RICERCHE AEROSPAZIALI SCPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "C3S ELEKTRONIKAI FEJLESZTO KFT.",
-            "country": "HU",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
-            "country": "FR",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "research",
-            "name": "CONSORZIO DI RICERCA HYPATIA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ELETTRONICA SPA",
-            "country": "IT",
-            "sub": "1 joint EDF project",
-            "status": "verified",
-            "src": [
-              2
-            ]
-          },
-          {
-            "type": "partner",
-            "name": "ESG Elektroniksystem- und Logistik-Gesellschaft mit beschrankter Haftung",
-            "country": "DE",
-            "sub": "1 joint EDF project",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -76635,18 +76571,19 @@
           }
         ],
         "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Company register · IČO 08135738",
             "url": "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/08135738"
           },
           {
-            "title": "EU Funding & Tenders portal · EuroHAPS",
+            "title": "EU Funding & Tenders portal · 101103150",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103150/EDF"
           }
         ]
       },
-      "card_hash": "0d77df7925629907"
+      "card_hash": "30ae0ca9900f1de1"
     },
     "sig-sauer-inc": {
       "developments": [],
@@ -136577,6 +136514,15 @@
           ],
           "color": "blue",
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101302983/EDF"
+        },
+        {
+          "date": "26 Oct 2026",
+          "title": "European Defence Fund project 101302983",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101302983/EDF"
         }
       ],
       "country": "IT",
@@ -136591,8 +136537,8 @@
         ]
       ],
       "about": {
-        "workspace": "MONOZUKURI - SOCIETA' PER AZIONI is a Italian company registered in 2014, with its seat in Roma. It takes part in 1 European Defence Fund project (2026).",
-        "overview": "MONOZUKURI - SOCIETA' PER AZIONI is a Italian company registered in 2014, with its seat in Roma. It takes part in 1 European Defence Fund project (2026)."
+        "workspace": "MONOZUKURI - SOCIETA' PER AZIONI is a Italian company registered in 2014, with its seat in Roma. It takes part in 2 European Defence Fund projects (2026).",
+        "overview": "MONOZUKURI - SOCIETA' PER AZIONI is a Italian company registered in 2014, with its seat in Roma. It takes part in 2 European Defence Fund projects (2026)."
       },
       "facts": {
         "workspace": [
@@ -136645,6 +136591,16 @@
             "desc": "Call EDF-2025-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101302983/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101302983",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "26 Oct 2026",
+            "desc": "Call EDF-2025-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101302983/EDF"
           }
         ],
         "overview": [
@@ -136657,17 +136613,48 @@
             "desc": "Call EDF-2025-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101302983/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101302983",
+            "sub": "EU defence research and development · call EDF-2025-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "26 Oct 2026",
+            "desc": "Call EDF-2025-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101302983/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "GENIO EVO",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "GENIO EVO",
+              "GENIO EVO is a cross-fabric platform for system design providing chiplets/die, silicon interposer, package, and surrounding PCB co-design fe",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -136677,7 +136664,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -136693,6 +136680,14 @@
           "status": "Verified",
           "source": "GLEIF",
           "href": "https://api.gleif.org/api/v1/lei-records/894500I62L23Y0O2H874"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101302983",
+          "sources": 1,
+          "date": "26 Oct 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101302983/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101302983",
@@ -136719,7 +136714,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "MONOZUKURI - SOCIETA' PER AZIONI is a Italian company registered in 2014, with its seat in Roma. It takes part in 1 European Defence Fund project (2026).",
+        "lead": "MONOZUKURI - SOCIETA' PER AZIONI is a Italian company registered in 2014, with its seat in Roma. It takes part in 2 European Defence Fund projects (2026).",
         "lead_src": [
           1,
           2
@@ -136751,13 +136746,22 @@
             "iso": "2026-10-26",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101302983",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "26 Oct 2026",
+            "iso": "2026-10-26",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -136777,7 +136781,7 @@
           }
         ]
       },
-      "card_hash": "acf9cbd2d13845f7"
+      "card_hash": "471c3850b6759e0b"
     },
     "sci-technology-inc": {
       "developments": [],
@@ -137992,6 +137996,15 @@
           ],
           "color": "blue",
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101172097/EDF"
+        },
+        {
+          "date": "16 Jul 2024",
+          "title": "European Defence Fund project 101172097",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101172097/EDF"
         }
       ],
       "country": "DE",
@@ -138006,8 +138019,8 @@
         ]
       ],
       "about": {
-        "workspace": "NITROCHEMIE ASCHAU GMBH is a German company, with its seat in Aschau A. Inn. It takes part in 1 European Defence Fund project (2024).",
-        "overview": "NITROCHEMIE ASCHAU GMBH is a German company, with its seat in Aschau A. Inn. It takes part in 1 European Defence Fund project (2024)."
+        "workspace": "NITROCHEMIE ASCHAU GMBH is a German company, with its seat in Aschau A. Inn. It takes part in 2 European Defence Fund projects (2024).",
+        "overview": "NITROCHEMIE ASCHAU GMBH is a German company, with its seat in Aschau A. Inn. It takes part in 2 European Defence Fund projects (2024)."
       },
       "facts": {
         "workspace": [
@@ -138052,6 +138065,16 @@
             "desc": "Call EDF-ASAP-2023-LS-POW",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101172097/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101172097",
+            "sub": "EU defence research and development · call EDF-ASAP-2023-LS-POW",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "16 Jul 2024",
+            "desc": "Call EDF-ASAP-2023-LS-POW",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101172097/EDF"
           }
         ],
         "overview": [
@@ -138064,17 +138087,138 @@
             "desc": "Call EDF-ASAP-2023-LS-POW",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101172097/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101172097",
+            "sub": "EU defence research and development · call EDF-ASAP-2023-LS-POW",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "16 Jul 2024",
+            "desc": "Call EDF-ASAP-2023-LS-POW",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101172097/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Treibladungspulver",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Treibladungssysteme",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "verbrennbare Formteile",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Chemische Zwischenprodukte und Additive für Silikondichtstoffe",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Reload Swiss RS®",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "modulare Antriebssysteme",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Silane",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Säurechloride",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Epoxide",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Peroxide",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Treibladungspulver",
+              "Weltweit führend bei Antrieben, vom Treibladungspulver bis hin zu Treibladungssystemen sowie Antriebskomponenten wie z. B. verbrennbare Form",
+              "grey"
+            ],
+            [
+              "Treibladungssysteme",
+              "Weltweit führend bei Antrieben, vom Treibladungspulver bis hin zu Treibladungssystemen sowie Antriebskomponenten wie z. B. verbrennbare Form",
+              "grey"
+            ],
+            [
+              "verbrennbare Formteile",
+              "Weltweit führend bei Antrieben, vom Treibladungspulver bis hin zu Treibladungssystemen sowie Antriebskomponenten wie z. B. verbrennbare Form",
+              "grey"
+            ],
+            [
+              "Chemische Zwischenprodukte und Additive für Silikondichtstoffe",
+              "Chemische Zwischenprodukte und Additive für Silikondichtstoffe werden für die zivile und pharmazeutische Industrie entwickelt und gefertigt.",
+              "grey"
+            ],
+            [
+              "Reload Swiss RS®",
+              "Reload Swiss RS®, die neue Marke der Nitrochemie, bietet das perfekte Pulver für perfekte Treffer.",
+              "grey"
+            ],
+            [
+              "modulare Antriebssysteme",
+              "Unser Produktportfolio umfasst modulare Antriebssysteme, Treibladungspulver und verbrennbare Formteile für unterschiedliche Anwendungen.",
+              "grey"
+            ],
+            [
+              "Silane",
+              "Das Kerngeschäft der Nitrochemie im Bereich Chemie besteht in der Entwicklung und Fertigung von Silanen, Säurechloriden, Epoxiden, Peroxiden",
+              "grey"
+            ],
+            [
+              "Säurechloride",
+              "Das Kerngeschäft der Nitrochemie im Bereich Chemie besteht in der Entwicklung und Fertigung von Silanen, Säurechloriden, Epoxiden, Peroxiden",
+              "grey"
+            ],
+            [
+              "Epoxide",
+              "Das Kerngeschäft der Nitrochemie im Bereich Chemie besteht in der Entwicklung und Fertigung von Silanen, Säurechloriden, Epoxiden, Peroxiden",
+              "grey"
+            ],
+            [
+              "Peroxide",
+              "Das Kerngeschäft der Nitrochemie im Bereich Chemie besteht in der Entwicklung und Fertigung von Silanen, Säurechloriden, Epoxiden, Peroxiden",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -138084,7 +138228,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -138100,6 +138244,14 @@
           "status": "Verified",
           "source": "GLEIF",
           "href": "https://api.gleif.org/api/v1/lei-records/529900QUH1OXK35G6U24"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101172097",
+          "sources": 1,
+          "date": "16 Jul 2024",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101172097/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101172097",
@@ -138126,7 +138278,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "NITROCHEMIE ASCHAU GMBH is a German company, with its seat in Aschau A. Inn. It takes part in 1 European Defence Fund project (2024).",
+        "lead": "NITROCHEMIE ASCHAU GMBH is a German company, with its seat in Aschau A. Inn. It takes part in 2 European Defence Fund projects (2024).",
         "lead_src": [
           1,
           2
@@ -138153,13 +138305,22 @@
             "iso": "2024-07-16",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101172097",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "16 Jul 2024",
+            "iso": "2024-07-16",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -138179,7 +138340,7 @@
           }
         ]
       },
-      "card_hash": "4176d5c958109421"
+      "card_hash": "b5db43ce92a3bfc3"
     },
     "newco-safety-technologies-gmbh": {
       "developments": [
@@ -138661,6 +138822,15 @@
           ],
           "color": "blue",
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
+        },
+        {
+          "date": "06 Sep 2024",
+          "title": "European Defence Fund project 101171613",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
         }
       ],
       "country": "SE",
@@ -138671,12 +138841,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L3 · verified · European Defence Fund projects"
+          "Defence participation L2 · supported · specialised components for defence systems"
         ]
       ],
       "about": {
-        "workspace": "Nammo Sweden Aktiebolag is a Swedish company registered in 1984, with its seat in Karlsborg. It takes part in 1 European Defence Fund project (2024).",
-        "overview": "Nammo Sweden Aktiebolag is a Swedish company registered in 1984, with its seat in Karlsborg. It takes part in 1 European Defence Fund project (2024)."
+        "workspace": "Nammo Sweden Aktiebolag is a Swedish company registered in 1984, with its seat in Karlsborg. It takes part in 2 European Defence Fund projects (2024). Its website presents military products including SMAW Ammunition, Fragmentation Hand Grenade HGF165‑3.5.",
+        "overview": "Nammo Sweden Aktiebolag is a Swedish company registered in 1984, with its seat in Karlsborg. It takes part in 2 European Defence Fund projects (2024). Its website presents military products including SMAW Ammunition, Fragmentation Hand Grenade HGF165‑3.5."
       },
       "facts": {
         "workspace": [
@@ -138709,7 +138879,7 @@
         ]
       },
       "attributes": [
-        "Defence L3"
+        "Defence L2"
       ],
       "taxonomy": {
         "domains": [],
@@ -138729,6 +138899,16 @@
             "desc": "Call EDF-ASAP-2023-LS-SHL",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101171613",
+            "sub": "EU defence research and development · call EDF-ASAP-2023-LS-SHL",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Sep 2024",
+            "desc": "Call EDF-ASAP-2023-LS-SHL",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
           }
         ],
         "overview": [
@@ -138741,17 +138921,88 @@
             "desc": "Call EDF-ASAP-2023-LS-SHL",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101171613",
+            "sub": "EU defence research and development · call EDF-ASAP-2023-LS-SHL",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Sep 2024",
+            "desc": "Call EDF-ASAP-2023-LS-SHL",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Solid Rocket Motors",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "SMAW Ammunition",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "Fragmentation Hand Grenade HGF165‑3.5",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "Composite Solutions",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Space Propulsion, Thrusters and Engines",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Solid Rocket Motors",
+              "With experience dating back to the late 1940s, Nammo is today one of the leading companies within design, development and production of soli",
+              "grey"
+            ],
+            [
+              "SMAW Ammunition",
+              "Nammo SMAW ammunition has combat proven performance, providing accuracy and reliability to demolish bunkers, breach fortifications and defea",
+              "green"
+            ],
+            [
+              "Fragmentation Hand Grenade HGF165‑3.5",
+              "Fragmentation Hand Grenade HGF165‑3.5",
+              "green"
+            ],
+            [
+              "Composite Solutions",
+              "We also provide: Composite Solutions",
+              "grey"
+            ],
+            [
+              "Space Propulsion, Thrusters and Engines",
+              "Space Propulsion, Thrusters and Engines",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -138761,7 +139012,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -138787,6 +139038,30 @@
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
         },
         {
+          "claim": "Participant in European Defence Fund project 101171613",
+          "sources": 1,
+          "date": "06 Sep 2024",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
+        },
+        {
+          "claim": "SMAW Ammunition: “Nammo SMAW ammunition has combat proven performance, providing accuracy and reliability to demolish bunkers, breach fortifications and defeat armored vehicles.”",
+          "sources": 1,
+          "date": "26 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.nammo.com/products/shoulder-fired-systems/"
+        },
+        {
+          "claim": "Fragmentation Hand Grenade HGF165‑3.5: “Fragmentation Hand Grenade HGF165‑3.5”",
+          "sources": 1,
+          "date": "26 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.nammo.com/products/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "26 Nov 2026",
@@ -138803,7 +139078,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Nammo Sweden Aktiebolag is a Swedish company registered in 1984, with its seat in Karlsborg. It takes part in 1 European Defence Fund project (2024).",
+        "lead": "Nammo Sweden Aktiebolag is a Swedish company registered in 1984, with its seat in Karlsborg. It takes part in 2 European Defence Fund projects (2024). Its website presents military products including SMAW Ammunition, Fragmentation Hand Grenade HGF165‑3.5.",
         "lead_src": [
           1,
           2
@@ -138835,20 +139110,48 @@
             "iso": "2024-09-06",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101171613",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "06 Sep 2024",
+            "iso": "2024-09-06",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
             ]
           }
         ],
-        "products": [],
+        "products": [
+          {
+            "name": "SMAW Ammunition",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Nammo SMAW ammunition has combat proven performance, providing accuracy and reliability to demolish bunkers, breach fortifications and defeat armored vehicles.",
+            "src": [
+              3
+            ]
+          },
+          {
+            "name": "Fragmentation Hand Grenade HGF165‑3.5",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Fragmentation Hand Grenade HGF165‑3.5",
+            "src": [
+              4
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -138858,10 +139161,18 @@
           {
             "title": "EU Funding & Tenders portal · 101171613",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101171613/EDF"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.nammo.com/products/shoulder-fired-systems/"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.nammo.com/products/"
           }
         ]
       },
-      "card_hash": "bf373669703a5df5"
+      "card_hash": "5e9f6a00b878425a"
     },
     "anixter-inc": {
       "developments": [],
@@ -139317,6 +139628,15 @@
           ],
           "color": "blue",
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121421/EDF"
+        },
+        {
+          "date": "01 Dec 2023",
+          "title": "European Defence Fund project 101121421",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121421/EDF"
         }
       ],
       "country": "DE",
@@ -139331,8 +139651,8 @@
         ]
       ],
       "about": {
-        "workspace": "PHILIPS GMBH is a German company registered in 1985, with its seat in Hamburg. It takes part in 1 European Defence Fund project (2023).",
-        "overview": "PHILIPS GMBH is a German company registered in 1985, with its seat in Hamburg. It takes part in 1 European Defence Fund project (2023)."
+        "workspace": "PHILIPS GMBH is a German company registered in 1985, with its seat in Hamburg. It takes part in 2 European Defence Fund projects (2023).",
+        "overview": "PHILIPS GMBH is a German company registered in 1985, with its seat in Hamburg. It takes part in 2 European Defence Fund projects (2023)."
       },
       "facts": {
         "workspace": [
@@ -139385,6 +139705,16 @@
             "desc": "Call EDF-2022-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121421/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121421",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "01 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121421/EDF"
           }
         ],
         "overview": [
@@ -139397,17 +139727,138 @@
             "desc": "Call EDF-2022-RA",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121421/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121421",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "01 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121421/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Sonicare Electric Toothbrushes",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "OneBlade 360",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Lumea IPL 9900 Pro",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Airfryer",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Smart Baby Monitors",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Breast Pumps",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Baby Bottles and Nipples",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Bottle Warmers & Sterilizers",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Pacifiers",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "mechanical ventilator devices",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Sonicare Electric Toothbrushes",
+              "Sonicare Electric Toothbrushes",
+              "grey"
+            ],
+            [
+              "OneBlade 360",
+              "OneBlade 360 with connectivity",
+              "grey"
+            ],
+            [
+              "Lumea IPL 9900 Pro",
+              "Lumea IPL 9900 Pro IPL Hair removal device with SenseIQ Pro",
+              "grey"
+            ],
+            [
+              "Airfryer",
+              "Kitchen Appliances Food Preparation Cooking Airfryer",
+              "grey"
+            ],
+            [
+              "Smart Baby Monitors",
+              "Smart Baby Monitors",
+              "grey"
+            ],
+            [
+              "Breast Pumps",
+              "Breast Pumps",
+              "grey"
+            ],
+            [
+              "Baby Bottles and Nipples",
+              "Baby Bottles and Nipples",
+              "grey"
+            ],
+            [
+              "Bottle Warmers & Sterilizers",
+              "Bottle Warmers & Sterilizers",
+              "grey"
+            ],
+            [
+              "Pacifiers",
+              "Pacifiers",
+              "grey"
+            ],
+            [
+              "mechanical ventilator devices",
+              "In June 2021, following the discovery of a potential health risk related to a part in some of our CPAP, BiPAP and mechanical ventilator devi",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -139417,7 +139868,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -139433,6 +139884,14 @@
           "status": "Verified",
           "source": "GLEIF",
           "href": "https://api.gleif.org/api/v1/lei-records/549300248MLTYR8U3N92"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121421",
+          "sources": 1,
+          "date": "01 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121421/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101121421",
@@ -139459,7 +139918,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "PHILIPS GMBH is a German company registered in 1985, with its seat in Hamburg. It takes part in 1 European Defence Fund project (2023).",
+        "lead": "PHILIPS GMBH is a German company registered in 1985, with its seat in Hamburg. It takes part in 2 European Defence Fund projects (2023).",
         "lead_src": [
           1,
           2
@@ -139491,13 +139950,22 @@
             "iso": "2023-12-01",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101121421",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "01 Dec 2023",
+            "iso": "2023-12-01",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -139517,7 +139985,7 @@
           }
         ]
       },
-      "card_hash": "0703f12d6112dfc8"
+      "card_hash": "370c5b6d3bd8032f"
     },
     "griffon-aerospace": {
       "developments": [],
@@ -140865,6 +141333,15 @@
           ],
           "color": "blue",
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167770/EDF"
+        },
+        {
+          "date": "18 Nov 2024",
+          "title": "European Defence Fund project 101167770",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167770/EDF"
         }
       ],
       "country": "AT",
@@ -140879,8 +141356,8 @@
         ]
       ],
       "about": {
-        "workspace": "READ-COOP SCE mit beschränkter Haftung is a Austrian company registered in 2019, with its seat in Innsbruck. It takes part in 1 European Defence Fund project (2024).",
-        "overview": "READ-COOP SCE mit beschränkter Haftung is a Austrian company registered in 2019, with its seat in Innsbruck. It takes part in 1 European Defence Fund project (2024)."
+        "workspace": "READ-COOP SCE mit beschränkter Haftung is a Austrian company registered in 2019, with its seat in Innsbruck. It takes part in 2 European Defence Fund projects (2024).",
+        "overview": "READ-COOP SCE mit beschränkter Haftung is a Austrian company registered in 2019, with its seat in Innsbruck. It takes part in 2 European Defence Fund projects (2024)."
       },
       "facts": {
         "workspace": [
@@ -140933,6 +141410,16 @@
             "desc": "Call EDF-2023-LS-RA-CHALLENGE",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167770/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101167770",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-CHALLENGE",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "18 Nov 2024",
+            "desc": "Call EDF-2023-LS-RA-CHALLENGE",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167770/EDF"
           }
         ],
         "overview": [
@@ -140945,17 +141432,48 @@
             "desc": "Call EDF-2023-LS-RA-CHALLENGE",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167770/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101167770",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-CHALLENGE",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "18 Nov 2024",
+            "desc": "Call EDF-2023-LS-RA-CHALLENGE",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167770/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Transkribus",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Transkribus",
+              "Transkribus is currently offline Transkribus is currently offline We have taken Transkribus offline as a precaution while we investigate a s",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -140965,7 +141483,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -140981,6 +141499,14 @@
           "status": "Verified",
           "source": "GLEIF",
           "href": "https://api.gleif.org/api/v1/lei-records/984500CD8D1C7C9EFF20"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101167770",
+          "sources": 1,
+          "date": "18 Nov 2024",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167770/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101167770",
@@ -141007,7 +141533,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "READ-COOP SCE mit beschränkter Haftung is a Austrian company registered in 2019, with its seat in Innsbruck. It takes part in 1 European Defence Fund project (2024).",
+        "lead": "READ-COOP SCE mit beschränkter Haftung is a Austrian company registered in 2019, with its seat in Innsbruck. It takes part in 2 European Defence Fund projects (2024).",
         "lead_src": [
           1,
           2
@@ -141039,13 +141565,22 @@
             "iso": "2024-11-18",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101167770",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "18 Nov 2024",
+            "iso": "2024-11-18",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -141065,7 +141600,7 @@
           }
         ]
       },
-      "card_hash": "05e611d7c21b51b9"
+      "card_hash": "a1c62965669b10f7"
     },
     "qrelation-management-team-gmbh": {
       "developments": [
