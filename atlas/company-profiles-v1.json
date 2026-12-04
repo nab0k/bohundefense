@@ -527343,8 +527343,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Dekkhotell",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Verksted",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Hjulskift",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Dekkhotell",
+              "Bestill hjulskift her - med eller uten dekkhotell fra 699 kr",
+              "grey"
+            ],
+            [
+              "Verksted",
+              "Verksted Service, EU‑kontroll, reparasjoner, glass og mye mer.",
+              "grey"
+            ],
+            [
+              "Hjulskift",
+              "Bestill hjulskift her - med eller uten dekkhotell fra 699 kr",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -527457,7 +527498,7 @@
           }
         ]
       },
-      "card_hash": "fb8d052907640844"
+      "card_hash": "135a84e02300182b"
     },
     "lafinto-as": {
       "developments": [
