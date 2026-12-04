@@ -132327,6 +132327,15 @@
           ],
           "color": "blue",
           "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168201/EDF"
+        },
+        {
+          "date": "05 Dec 2024",
+          "title": "European Defence Fund project 101168201",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168201/EDF"
         }
       ],
       "country": "IT",
@@ -132341,8 +132350,8 @@
         ]
       ],
       "about": {
-        "workspace": "EXPERT.AI S.P.A. is a Italian company registered in 1999, with its seat in Rovereto. It takes part in 1 European Defence Fund project (2024).",
-        "overview": "EXPERT.AI S.P.A. is a Italian company registered in 1999, with its seat in Rovereto. It takes part in 1 European Defence Fund project (2024)."
+        "workspace": "EXPERT.AI S.P.A. is a Italian company registered in 1999, with its seat in Rovereto. It takes part in 2 European Defence Fund projects (2024).",
+        "overview": "EXPERT.AI S.P.A. is a Italian company registered in 1999, with its seat in Rovereto. It takes part in 2 European Defence Fund projects (2024)."
       },
       "facts": {
         "workspace": [
@@ -132395,6 +132404,16 @@
             "desc": "Call EDF-2023-LS-RA-CHALLENGE",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168201/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101168201",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-CHALLENGE",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "05 Dec 2024",
+            "desc": "Call EDF-2023-LS-RA-CHALLENGE",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168201/EDF"
           }
         ],
         "overview": [
@@ -132407,17 +132426,58 @@
             "desc": "Call EDF-2023-LS-RA-CHALLENGE",
             "color": "orange",
             "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168201/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101168201",
+            "sub": "EU defence research and development · call EDF-2023-LS-RA-CHALLENGE",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "05 Dec 2024",
+            "desc": "Call EDF-2023-LS-RA-CHALLENGE",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168201/EDF"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Expert.ai Suite",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Enterprise AI Platform for Regulated Industries",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Expert.ai Suite",
+              "Expert.ai Suite combines neural flexibility and symbolic precision in one governed architecture.",
+              "grey"
+            ],
+            [
+              "Enterprise AI Platform for Regulated Industries",
+              "Enterprise AI Platform for Regulated Industries | Expert.ai",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -132427,7 +132487,7 @@
         "overview": [
           {
             "name": "European Commission (EDF)",
-            "role": "Funder · 1 project",
+            "role": "Funder · 2 projects",
             "x": 0.28,
             "y": 0.12,
             "icon": "coins",
@@ -132443,6 +132503,14 @@
           "status": "Verified",
           "source": "GLEIF",
           "href": "https://api.gleif.org/api/v1/lei-records/815600FD1E3D444B2019"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101168201",
+          "sources": 1,
+          "date": "05 Dec 2024",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101168201/EDF"
         },
         {
           "claim": "Participant in European Defence Fund project 101168201",
@@ -132469,7 +132537,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "EXPERT.AI S.P.A. is a Italian company registered in 1999, with its seat in Rovereto. It takes part in 1 European Defence Fund project (2024).",
+        "lead": "EXPERT.AI S.P.A. is a Italian company registered in 1999, with its seat in Rovereto. It takes part in 2 European Defence Fund projects (2024).",
         "lead_src": [
           1,
           2
@@ -132501,13 +132569,22 @@
             "iso": "2024-12-05",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "European Defence Fund project 101168201",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "05 Dec 2024",
+            "iso": "2024-12-05",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "funder",
             "name": "European Commission · European Defence Fund",
-            "sub": "1 grant",
+            "sub": "2 grants",
             "status": "verified",
             "src": [
               2
@@ -132527,7 +132604,7 @@
           }
         ]
       },
-      "card_hash": "d5b53e2632fe8fb1"
+      "card_hash": "e5e8a265e00be8cb"
     },
     "ensign-bickford-aerospace-defense-company": {
       "developments": [
@@ -140582,8 +140659,8 @@
     "northrop-grumman-systems-corporation": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-03",
-      "status_label": "Reviewed card · 03 Dec 2026",
+      "reviewed": "2026-12-04",
+      "status_label": "Reviewed card · 04 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -140593,8 +140670,8 @@
         ]
       ],
       "about": {
-        "workspace": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 1,414 contracts; the largest customer is the Department of the Navy.",
-        "overview": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 1,414 contracts; the largest customer is the Department of the Navy."
+        "workspace": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 1,414 contracts; the largest customer is the Department of the Navy.",
+        "overview": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 1,414 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -140643,15 +140720,15 @@
         {
           "claim": "Legal entity NORTHROP GRUMMAN SYSTEMS CORPORATION, UEI T9XKQSKMW4J1",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "04 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/a398e5f8-3381-5983-2fb6-c60a3f701eb4-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "04 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/a398e5f8-3381-5983-2fb6-c60a3f701eb4-C/latest"
@@ -140659,7 +140736,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "03 Dec 2026",
+          "date": "04 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -140673,21 +140750,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 1,414 contracts; the largest customer is the Department of the Navy.",
+        "lead": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 1,414 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$4.0B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026",
             "src": [
               1
             ]
           },
           {
             "value": "1,414",
-            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
             "src": [
               1
             ]
@@ -141011,7 +141088,7 @@
           }
         ]
       },
-      "card_hash": "527f7a1e7193818e"
+      "card_hash": "958432d14daedeae"
     },
     "sitime": {
       "developments": [],
@@ -613846,6 +613923,262 @@
         ]
       },
       "card_hash": "5728563b969d0923"
+    },
+    "stealth-supply-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-04",
+      "status_label": "Reviewed card · 04 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "STEALTH SUPPLY, INC. is a US company, with its seat in Delray Beach. US federal spending records show US$1.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 85 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "STEALTH SUPPLY, INC. is a US company, with its seat in Delray Beach. US federal spending records show US$1.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 85 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Delray Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI M71PS7LDL4D7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Delray Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI M71PS7LDL4D7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity STEALTH SUPPLY, INC., UEI M71PS7LDL4D7",
+          "sources": 1,
+          "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/814878e8-78f7-2f87-241d-f2f661afb428-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
+          "sources": 1,
+          "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/814878e8-78f7-2f87-241d-f2f661afb428-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "04 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Delray Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "STEALTH SUPPLY, INC. is a US company, with its seat in Delray Beach. US federal spending records show US$1.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 85 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "85",
+            "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Delray Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI M71PS7LDL4D7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P0632",
+            "sub": "Defense Logistics Agency · US$575K · 2026–2027",
+            "status": "Contract",
+            "date": "03 Feb 2026",
+            "iso": "2026-02-03",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126V3668",
+            "sub": "Defense Logistics Agency · US$205K · 2025–2027",
+            "status": "Contract",
+            "date": "11 Dec 2025",
+            "iso": "2025-12-11",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526F1512",
+            "sub": "Defense Logistics Agency · US$66K · 2026–2027",
+            "status": "Contract",
+            "date": "06 Jul 2026",
+            "iso": "2026-07-06",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526P0811",
+            "sub": "Defense Logistics Agency · US$61K · 2025–2026",
+            "status": "Contract",
+            "date": "18 Nov 2025",
+            "iso": "2025-11-18",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L125F8943",
+            "sub": "Defense Logistics Agency · US$61K · 2025–2026",
+            "status": "Contract",
+            "date": "21 Aug 2025",
+            "iso": "2025-08-21",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L326V3612",
+            "sub": "Defense Logistics Agency · US$50K · 2026",
+            "status": "Contract",
+            "date": "01 Jun 2026",
+            "iso": "2026-06-01",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M526V0545",
+            "sub": "Defense Logistics Agency · US$43K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Oct 2025",
+            "iso": "2025-10-20",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE7L126V3722",
+            "sub": "Defense Logistics Agency · US$43K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Dec 2025",
+            "iso": "2025-12-22",
+            "ongoing": true,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$2.2M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI M71PS7LDL4D7",
+            "url": "https://www.usaspending.gov/recipient/814878e8-78f7-2f87-241d-f2f661afb428-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P0632",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P0632_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V3668",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V3668_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526F1512",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526F1512_9700_SPE7M526D60NB_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P0811",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P0811_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L125F8943",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L125F8943_9700_SPE7L325D60PX_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326V3612",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326V3612_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V3722",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V3722_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V0545",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V0545_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3907dcad571871c9"
     }
   }
 }
