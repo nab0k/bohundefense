@@ -577526,8 +577526,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Prover Studio",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Prover PSL",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Prover SDA Software Suite",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Prover Studio",
+              "Prover Studio® helps you develop, manage and maintain formal specifications.",
+              "grey"
+            ],
+            [
+              "Prover PSL",
+              "Prover PSL is a model checker capable of formally verifying big industrial systems. It supports HLL and sHLL.",
+              "grey"
+            ],
+            [
+              "Prover SDA Software Suite",
+              "Prover SDA Software Suite is a complete process and tool suite that reduces engineering efforts and life cycle costs, provide prompt time-to",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -577640,7 +577681,7 @@
           }
         ]
       },
-      "card_hash": "017bf3ba4c96a17c"
+      "card_hash": "15e14432e9b2d068"
     },
     "dynamix-manufacturing-llc": {
       "developments": [],
