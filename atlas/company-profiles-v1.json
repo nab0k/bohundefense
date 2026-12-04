@@ -598288,8 +598288,8 @@
         ]
       ],
       "about": {
-        "workspace": "HONEYCOMB COMPANY OF AMERICA, INC. is a US company registered in 1955, with its seat in Sarasota. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
-        "overview": "HONEYCOMB COMPANY OF AMERICA, INC. is a US company registered in 1955, with its seat in Sarasota. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+        "workspace": "HONEYCOMB COMPANY OF AMERICA, INC. is a US company registered in 1955, with its seat in Sarasota. US federal spending records show US$438K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 414 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "HONEYCOMB COMPANY OF AMERICA, INC. is a US company registered in 1955, with its seat in Sarasota. US federal spending records show US$438K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 414 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -598390,6 +598390,14 @@
           "href": "https://api.gleif.org/api/v1/lei-records/2549007V9PBAXYOT5E84"
         },
         {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
+          "sources": 1,
+          "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/68c45d36-6736-64a3-6b23-257aa2cd27f5-C/latest"
+        },
+        {
           "claim": "Recipient of US Department of Defense contracts",
           "sources": 1,
           "date": "",
@@ -598414,11 +598422,26 @@
       ],
       "page": {
         "v": 2,
-        "lead": "HONEYCOMB COMPANY OF AMERICA, INC. is a US company registered in 1955, with its seat in Sarasota. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead": "HONEYCOMB COMPANY OF AMERICA, INC. is a US company registered in 1955, with its seat in Sarasota. US federal spending records show US$438K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 414 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
-        "figures": [],
+        "figures": [
+          {
+            "value": "US$438K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "414",
+            "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
         "facts": [
           [
             "1955",
@@ -598438,6 +598461,78 @@
         ],
         "activity": [
           {
+            "title": "To provide requirements for producing FIFTY-TWO (52) KITS for WING station (WS) 120 HUMP panel modification on FIFTY-TWO",
+            "sub": "Department of the Air Force · US$827K · 2025–2027",
+            "status": "Contract",
+            "date": "22 Apr 2025",
+            "iso": "2025-04-22",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A721C0049",
+            "sub": "Defense Logistics Agency · US$784K · 2021–2028",
+            "status": "Contract",
+            "date": "21 Apr 2021",
+            "iso": "2021-04-21",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A725P3182",
+            "sub": "Defense Logistics Agency · US$621K · 2024–2027",
+            "status": "Contract",
+            "date": "12 Dec 2024",
+            "iso": "2024-12-12",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A726P0657",
+            "sub": "Defense Logistics Agency · US$384K · 2025–2026",
+            "status": "Contract",
+            "date": "10 Oct 2025",
+            "iso": "2025-10-10",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A722P2966",
+            "sub": "Defense Logistics Agency · US$371K · 2021–2027",
+            "status": "Contract",
+            "date": "14 Dec 2021",
+            "iso": "2021-12-14",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A714C0363",
+            "sub": "Defense Logistics Agency · US$282K · 2014–2019",
+            "status": "Contract",
+            "date": "14 Mar 2014",
+            "iso": "2014-03-14",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A726F7504",
+            "sub": "Defense Logistics Agency · US$265K · 2026–2027",
+            "status": "Contract",
+            "date": "01 Jun 2026",
+            "iso": "2026-06-01",
+            "ongoing": true,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE4A722P5463",
+            "sub": "Defense Logistics Agency · US$238K · 2022",
+            "status": "Contract",
+            "date": "11 Feb 2022",
+            "iso": "2022-02-11",
+            "ongoing": false,
+            "src": 10
+          },
+          {
             "title": "US Department of Defense contracts",
             "sub": "Recipient profile on USAspending.gov",
             "status": "Contracts",
@@ -598447,7 +598542,38 @@
             "src": 2
           }
         ],
-        "network": [],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$2.9M · 7 contracts",
+            "status": "verified",
+            "src": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$32K",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
         "products": [],
         "news": [],
         "sources": [
@@ -598458,10 +598584,42 @@
           {
             "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/68c45d36-6736-64a3-6b23-257aa2cd27f5-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA852525PB001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA852525PB001_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A721C0049",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A721C0049_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A725P3182",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A725P3182_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P0657",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P0657_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A722P2966",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A722P2966_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A714C0363",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A714C0363_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F7504",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F7504_9700_SPE4A726D0344_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A722P5463",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A722P5463_9700_-NONE-_-NONE-"
           }
         ]
       },
-      "card_hash": "db293b03f1b03478"
+      "card_hash": "c8c731562de1e5ad"
     },
     "marotta-controls-inc": {
       "developments": [],
@@ -600104,8 +600262,8 @@
         ]
       ],
       "about": {
-        "workspace": "TRIJICON, INC. is a US company registered in 1971, with its seat in Troy. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
-        "overview": "TRIJICON, INC. is a US company registered in 1971, with its seat in Troy. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+        "workspace": "TRIJICON, INC. is a US company registered in 1971, with its seat in Troy. US federal spending records show US$5.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "TRIJICON, INC. is a US company registered in 1971, with its seat in Troy. US federal spending records show US$5.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -600206,6 +600364,14 @@
           "href": "https://api.gleif.org/api/v1/lei-records/5493000FBR65716JHD60"
         },
         {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
+          "sources": 1,
+          "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/03f9e5a8-cfd4-153f-8fe0-afbf992d4399-C/latest"
+        },
+        {
           "claim": "Recipient of US Department of Defense contracts",
           "sources": 1,
           "date": "",
@@ -600230,11 +600396,26 @@
       ],
       "page": {
         "v": 2,
-        "lead": "TRIJICON, INC. is a US company registered in 1971, with its seat in Troy. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead": "TRIJICON, INC. is a US company registered in 1971, with its seat in Troy. US federal spending records show US$5.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
-        "figures": [],
+        "figures": [
+          {
+            "value": "US$5.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
         "facts": [
           [
             "1971",
@@ -600254,6 +600435,33 @@
         ],
         "activity": [
           {
+            "title": "Replacement to M6700426F0010 is replacing cancelled to M6700426F0008. original funds WILL be obligated to this TO.",
+            "sub": "Department of the Navy · US$4.5M · 2026–2027",
+            "status": "Contract",
+            "date": "03 Jun 2026",
+            "iso": "2026-06-03",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Remanufacture & conversion of RCOS A4/M4/M7",
+            "sub": "Department of the Navy · US$4.2M · 2025–2026",
+            "status": "Contract",
+            "date": "16 Jun 2025",
+            "iso": "2025-06-16",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "(26-LXN-0277) purchase of SU-291 HRS systems and RMR/SRO 45 degree offset QR mount",
+            "sub": "Department of the Navy · US$1.0M · 2026",
+            "status": "Contract",
+            "date": "16 Apr 2026",
+            "iso": "2026-04-16",
+            "ongoing": false,
+            "src": 5
+          },
+          {
             "title": "US Department of Defense contracts",
             "sub": "Recipient profile on USAspending.gov",
             "status": "Contracts",
@@ -600261,9 +600469,30 @@
             "iso": "",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "TASK order # 2, reman and CONV. of RCOS",
+            "sub": "Department of the Navy · 2026–2027",
+            "status": "Contract",
+            "date": "01 May 2026",
+            "iso": "2026-05-01",
+            "ongoing": true,
+            "src": 6
           }
         ],
-        "network": [],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$15.3M · 4 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
         "products": [],
         "news": [],
         "sources": [
@@ -600274,10 +600503,26 @@
           {
             "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/03f9e5a8-cfd4-153f-8fe0-afbf992d4399-C/latest"
+          },
+          {
+            "title": "USAspending.gov · M6700426F0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_M6700426F0010_9700_M6700425D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · M6700425F5065",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_M6700425F5065_9700_M6700425D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · N0016426FL077",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FL077_9700_N0016424DS003_9700"
+          },
+          {
+            "title": "USAspending.gov · M6700426F0008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_M6700426F0008_9700_M6700425D0002_9700"
           }
         ]
       },
-      "card_hash": "7a88204f2c1263bd"
+      "card_hash": "793c4820b10a3410"
     },
     "unmanned-systems-incorporated": {
       "developments": [],
@@ -601033,6 +601278,182 @@
         ]
       },
       "card_hash": "3c0ccfa16cf2bc15"
+    },
+    "major-tool-machine-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-04",
+      "status_label": "Reviewed card · 04 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MAJOR TOOL AND MACHINE INC is a US company, with its seat in Indianapolis. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "MAJOR TOOL AND MACHINE INC is a US company, with its seat in Indianapolis. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Indianapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300T0D2DELJFZBM56",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Indianapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300T0D2DELJFZBM56",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MAJOR TOOL AND MACHINE INC, LEI 549300T0D2DELJFZBM56",
+          "sources": 1,
+          "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300T0D2DELJFZBM56"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/fdbaf4bb-22d8-9da0-95d4-cb10295cdb12-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "04 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Indianapolis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MAJOR TOOL AND MACHINE INC is a US company, with its seat in Indianapolis. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Indianapolis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300T0D2DELJFZBM56",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300T0D2DELJFZBM56",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300T0D2DELJFZBM56"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/fdbaf4bb-22d8-9da0-95d4-cb10295cdb12-C/latest"
+          }
+        ]
+      },
+      "card_hash": "2d08979dd57ccc3a"
     }
   }
 }
