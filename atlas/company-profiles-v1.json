@@ -504351,8 +504351,69 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Pórticos",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Puertas",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Válvulas",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "HPU",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "RAS/FAS",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Pórticos",
+              "Pórticos de popa, de costado y configuraciones A-Frame, L-Frame o T-Frame a medida para lanzar, recuperar y manipular cargas con seguridad e",
+              "grey"
+            ],
+            [
+              "Puertas",
+              "Nuestras puertas de costado y de hangar aportan seguridad, fiabilidad y operatividad en el acceso a espacios clave de la embarcación.",
+              "grey"
+            ],
+            [
+              "Válvulas",
+              "Las válvulas de ventilación de tanques fabricadas por FERRI son sinónimo de eficiencia, seguridad y durabilidad.",
+              "grey"
+            ],
+            [
+              "HPU",
+              "Una HPU (unidad de potencia hidráulica) es el equipo que genera la energía hidráulica de la maquinaria de cubierta.",
+              "grey"
+            ],
+            [
+              "RAS/FAS",
+              "El sistema de reabastecimiento en alta mar de FERRI (RAS/FAS: Replenishment / Fueling at Sea) está diseñado para la transferencia segura de ",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -504465,7 +504526,7 @@
           }
         ]
       },
-      "card_hash": "d301c5a804cca6ac"
+      "card_hash": "aaab652fc55415b4"
     },
     "novelad": {
       "developments": [
