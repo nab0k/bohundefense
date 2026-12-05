@@ -694194,6 +694194,425 @@
         ]
       },
       "card_hash": "fd6214a52d8b2294"
+    },
+    "floats-fuel-cells-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FLOATS & FUEL CELLS, INC is a US company, with its seat in Memphis. US federal spending records show US$976K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FLOATS & FUEL CELLS, INC is a US company, with its seat in Memphis. US federal spending records show US$976K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Memphis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D4T4Z9NA3HX8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Memphis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D4T4Z9NA3HX8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FLOATS & FUEL CELLS, INC, UEI D4T4Z9NA3HX8",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/612af1aa-87ca-a160-de0e-58a27b7279ef-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/612af1aa-87ca-a160-de0e-58a27b7279ef-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Memphis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FLOATS & FUEL CELLS, INC is a US company, with its seat in Memphis. US federal spending records show US$976K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$976K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Memphis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI D4T4Z9NA3HX8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "C-130 FUEL bladders",
+            "sub": "Defense Logistics Agency · US$6.0M · 2021–2026",
+            "status": "Contract",
+            "date": "29 Sep 2021",
+            "iso": "2021-09-29",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "C-130 FUEL bladders",
+            "sub": "Defense Logistics Agency · US$776K · 2025–2026",
+            "status": "Contract",
+            "date": "14 Nov 2025",
+            "iso": "2025-11-14",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "F-16 FUEL CELL",
+            "sub": "Defense Logistics Agency · US$563K · 2025–2026",
+            "status": "Contract",
+            "date": "15 Apr 2025",
+            "iso": "2025-04-15",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "C-130 FUEL bladders",
+            "sub": "Defense Logistics Agency · US$503K · 2024–2026",
+            "status": "Contract",
+            "date": "17 Jul 2024",
+            "iso": "2024-07-17",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "C-130 FUEL bladders",
+            "sub": "Defense Logistics Agency · US$200K · 2026–2027",
+            "status": "Contract",
+            "date": "24 Aug 2026",
+            "iso": "2026-08-24",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "C-130 FUEL bladders",
+            "sub": "Defense Logistics Agency · US$127K · 2024–2026",
+            "status": "Contract",
+            "date": "27 Dec 2024",
+            "iso": "2024-12-27",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$9.1M · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI D4T4Z9NA3HX8",
+            "url": "https://www.usaspending.gov/recipient/612af1aa-87ca-a160-de0e-58a27b7279ef-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRWA121F0113",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA121F0113_9700_SPRWA121D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRWA126F0001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA126F0001_9700_SPRWA121D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRHA425C0012",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRHA425C0012_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRWA124F0028",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA124F0028_9700_SPRWA121D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRWA126F0038",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA126F0038_9700_SPRWA121D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRWA125F0009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA125F0009_9700_SPRWA121D0013_9700"
+          }
+        ]
+      },
+      "card_hash": "5564933a7f45c506"
+    },
+    "vantage-robotics-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "VANTAGE ROBOTICS, INC. is a US company registered in 2013, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "VANTAGE ROBOTICS, INC. is a US company registered in 2013, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2013",
+            "Registered"
+          ],
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900YLK8UZV7GMAJ84",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2013",
+            "Registered"
+          ],
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900YLK8UZV7GMAJ84",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity VANTAGE ROBOTICS, INC., LEI 254900YLK8UZV7GMAJ84",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900YLK8UZV7GMAJ84"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ee6a90d6-618e-36fb-2f04-f5fc366f61fe-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dover",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "VANTAGE ROBOTICS, INC. is a US company registered in 2013, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2013",
+            "Registered",
+            null
+          ],
+          [
+            "Dover, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900YLK8UZV7GMAJ84",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900YLK8UZV7GMAJ84",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900YLK8UZV7GMAJ84"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/ee6a90d6-618e-36fb-2f04-f5fc366f61fe-C/latest"
+          }
+        ]
+      },
+      "card_hash": "c48dca820de64365"
     }
   }
 }
