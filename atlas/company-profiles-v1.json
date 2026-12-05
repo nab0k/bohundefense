@@ -683238,6 +683238,492 @@
         ]
       },
       "card_hash": "dc5939de7f4ab0e5"
+    },
+    "tuck-supply-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TUCK SUPPLY LLC is a US company, with its seat in Twinsburg. US federal spending records show US$165K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "TUCK SUPPLY LLC is a US company, with its seat in Twinsburg. US federal spending records show US$165K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Twinsburg, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XSQ9FRYAGBY1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Twinsburg, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XSQ9FRYAGBY1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TUCK SUPPLY LLC, UEI XSQ9FRYAGBY1",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/86709a7f-f954-2daf-62e5-12bc26b2d97c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/86709a7f-f954-2daf-62e5-12bc26b2d97c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Twinsburg",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TUCK SUPPLY LLC is a US company, with its seat in Twinsburg. US federal spending records show US$165K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$165K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Twinsburg, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI XSQ9FRYAGBY1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L124P5056",
+            "sub": "Defense Logistics Agency · US$223K · 2024–2027",
+            "status": "Contract",
+            "date": "18 Apr 2024",
+            "iso": "2024-04-18",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7L124P0635",
+            "sub": "Defense Logistics Agency · US$220K · 2023–2028",
+            "status": "Contract",
+            "date": "27 Oct 2023",
+            "iso": "2023-10-27",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526P4407",
+            "sub": "Defense Logistics Agency · US$59K · 2026–2028",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526V0377",
+            "sub": "Defense Logistics Agency · US$48K · 2025–2026",
+            "status": "Contract",
+            "date": "16 Oct 2025",
+            "iso": "2025-10-16",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526P1277",
+            "sub": "Defense Logistics Agency · US$33K · 2025–2027",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M526V6866",
+            "sub": "Defense Logistics Agency · US$24K · 2026",
+            "status": "Contract",
+            "date": "20 Aug 2026",
+            "iso": "2026-08-20",
+            "ongoing": true,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$772K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI XSQ9FRYAGBY1",
+            "url": "https://www.usaspending.gov/recipient/86709a7f-f954-2daf-62e5-12bc26b2d97c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L124P5056",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L124P5056_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L124P0635",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L124P0635_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P4407",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P4407_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V0377",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V0377_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1277",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1277_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V6866",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V6866_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "264425dba22dba8c"
+    },
+    "w-p-e-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "W. P. E., INC is a US company, with its seat in Canoga Park. US federal spending records show US$294K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 35 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "W. P. E., INC is a US company, with its seat in Canoga Park. US federal spending records show US$294K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 35 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Canoga Park, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI WHB7EYBNHK17",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Canoga Park, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI WHB7EYBNHK17",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity W. P. E., INC, UEI WHB7EYBNHK17",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/884c5e27-db14-1c29-c1b7-bdf1fdd21b20-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/884c5e27-db14-1c29-c1b7-bdf1fdd21b20-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Canoga Park",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "W. P. E., INC is a US company, with its seat in Canoga Park. US federal spending records show US$294K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 35 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$294K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "35",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Canoga Park, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI WHB7EYBNHK17",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726F3237",
+            "sub": "Defense Logistics Agency · US$31K · 2026",
+            "status": "Contract",
+            "date": "19 Feb 2026",
+            "iso": "2026-02-19",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A726F1723",
+            "sub": "Defense Logistics Agency · US$28K · 2025–2026",
+            "status": "Contract",
+            "date": "10 Dec 2025",
+            "iso": "2025-12-10",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726F3431",
+            "sub": "Defense Logistics Agency · US$25K · 2026–2027",
+            "status": "Contract",
+            "date": "19 Feb 2026",
+            "iso": "2026-02-19",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A726F9272",
+            "sub": "Defense Logistics Agency · US$24K · 2026–2027",
+            "status": "Contract",
+            "date": "06 Aug 2026",
+            "iso": "2026-08-06",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A626V6994",
+            "sub": "Defense Logistics Agency · US$18K · 2026",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A726F7036",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "19 May 2026",
+            "iso": "2026-05-19",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A726F6904",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "19 May 2026",
+            "iso": "2026-05-19",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A726V2813",
+            "sub": "Defense Logistics Agency · US$13K · 2026",
+            "status": "Contract",
+            "date": "19 Mar 2026",
+            "iso": "2026-03-19",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$461K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI WHB7EYBNHK17",
+            "url": "https://www.usaspending.gov/recipient/884c5e27-db14-1c29-c1b7-bdf1fdd21b20-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F3237",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F3237_9700_SPE4A724D5577_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F1723",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F1723_9700_SPE4A726D5139_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F3431",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F3431_9700_SPE4A723D5387_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F9272",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F9272_9700_SPE4A726D5674_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626V6994",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626V6994_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F7036",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F7036_9700_SPE4A724D5577_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F6904",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F6904_9700_SPE4A726D5139_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726V2813",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726V2813_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "6736a5d67a065286"
     }
   }
 }
