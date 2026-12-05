@@ -683007,6 +683007,237 @@
         ]
       },
       "card_hash": "5b362ffcc5f89646"
+    },
+    "purple-rhombus-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PURPLE RHOMBUS, INC. is a US company, with its seat in Austin. US federal spending records show US$2.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "PURPLE RHOMBUS, INC. is a US company, with its seat in Austin. US federal spending records show US$2.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Austin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI UMZAU6EM34T4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Austin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI UMZAU6EM34T4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PURPLE RHOMBUS, INC., UEI UMZAU6EM34T4",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/6da1df2e-7f88-52d9-a0f0-7d72cfb978ad-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6da1df2e-7f88-52d9-a0f0-7d72cfb978ad-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Austin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PURPLE RHOMBUS, INC. is a US company, with its seat in Austin. US federal spending records show US$2.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$1.9M",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Austin, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI UMZAU6EM34T4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "MASS production of unmanned aircraft systems (UAS)",
+            "sub": "Department of the Air Force · US$1.9M · 2025–2026",
+            "status": "Contract",
+            "date": "18 Dec 2025",
+            "iso": "2025-12-18",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Affordable autonomous MASS",
+            "sub": "Department of the Air Force · US$1.2M · 2024–2026",
+            "status": "Contract",
+            "date": "11 Jun 2024",
+            "iso": "2024-06-11",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "I corps requires a PRODUCTION-READY, national defense authorization ACT (NDAA)-COMPLIANT group 2 UAS capability for gove",
+            "sub": "Department of the Army · US$311K · 2026–2027",
+            "status": "Contract",
+            "date": "25 Sep 2026",
+            "iso": "2026-09-25",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$5.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$623K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI UMZAU6EM34T4",
+            "url": "https://www.usaspending.gov/recipient/6da1df2e-7f88-52d9-a0f0-7d72cfb978ad-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA228026P0001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA228026P0001_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P0444",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0444_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W9115126PA038",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W9115126PA038_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE797",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE797_9700_HQ085926DF829_9700"
+          }
+        ]
+      },
+      "card_hash": "dc5939de7f4ab0e5"
     }
   }
 }
