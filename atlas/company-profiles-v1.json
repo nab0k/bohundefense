@@ -262878,8 +262878,8 @@
     "kihomac-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-02",
-      "status_label": "Reviewed card · 02 Dec 2026",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -262889,27 +262889,27 @@
         ]
       ],
       "about": {
-        "workspace": "KIHOMAC, INC. is a US company, with its seat in Layton. US federal spending records show US$8K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
-        "overview": "KIHOMAC, INC. is a US company, with its seat in Layton. US federal spending records show US$8K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+        "workspace": "KIHOMAC INC is a US company, with its seat in Reston. US federal spending records show US$101.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 32 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "KIHOMAC INC is a US company, with its seat in Reston. US federal spending records show US$101.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 32 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
           [
-            "Layton, United States",
+            "Reston, United States",
             "Headquarters"
           ],
           [
-            "UEI QGQ1PMLTGFQ8",
+            "UEI U61MKRKMVQN3",
             "Register"
           ]
         ],
         "overview": [
           [
-            "Layton, United States",
+            "Reston, United States",
             "Headquarters"
           ],
           [
-            "UEI QGQ1PMLTGFQ8",
+            "UEI U61MKRKMVQN3",
             "Register"
           ]
         ]
@@ -262937,25 +262937,25 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity KIHOMAC, INC., UEI QGQ1PMLTGFQ8",
+          "claim": "Legal entity KIHOMAC INC, UEI U61MKRKMVQN3",
           "sources": 1,
-          "date": "02 Dec 2026",
+          "date": "05 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/8177354c-55e3-8790-753e-467748449cf2-C/latest"
+          "href": "https://www.usaspending.gov/recipient/b599a4f1-7c23-a997-3c94-d2dda5bd4c84-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 2 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
           "sources": 1,
-          "date": "02 Dec 2026",
+          "date": "05 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
-          "href": "https://www.usaspending.gov/recipient/8177354c-55e3-8790-753e-467748449cf2-C/latest"
+          "href": "https://www.usaspending.gov/recipient/b599a4f1-7c23-a997-3c94-d2dda5bd4c84-C/latest"
         },
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "02 Dec 2026",
+          "date": "05 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -262963,27 +262963,34 @@
       ],
       "footprint": [
         [
-          "Layton",
+          "Reston",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "KIHOMAC, INC. is a US company, with its seat in Layton. US federal spending records show US$8K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 2 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead": "KIHOMAC INC is a US company, with its seat in Reston. US federal spending records show US$101.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 32 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$8K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 2 Dec 2026, almost all Department of the Navy",
+            "value": "US$101.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026",
             "src": [
               1
             ]
           },
           {
-            "value": "1",
-            "label": "contracts with activity, FY2026–27, to 2 Dec 2026",
+            "value": "32",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$69.2M",
+            "label": "largest customer: Department of the Air Force",
             "src": [
               1
             ]
@@ -262991,36 +262998,139 @@
         ],
         "facts": [
           [
-            "Layton, United States",
+            "Reston, United States",
             "Headquarters",
             null
           ],
           [
-            "UEI QGQ1PMLTGFQ8",
+            "UEI U61MKRKMVQN3",
             "Register",
             1
           ]
         ],
         "activity": [
           {
-            "title": "Spacer UNIT",
-            "sub": "Department of the Navy · US$8K · 2026–2027",
+            "title": "Carriage equipment production delivery order",
+            "sub": "Department of the Air Force · US$69.2M · 2026–2032",
             "status": "Contract",
-            "date": "30 Jun 2026",
-            "iso": "2026-06-30",
+            "date": "09 Jul 2026",
+            "iso": "2026-07-09",
             "ongoing": true,
             "src": 2
+          },
+          {
+            "title": "SEE attachment (1) for performance WORK statement (PWS).",
+            "sub": "Department of the Navy · US$18.4M · 2026–2027",
+            "status": "Contract",
+            "date": "30 Jul 2026",
+            "iso": "2026-07-30",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "A-10 DOOR",
+            "sub": "Defense Logistics Agency · US$10.6M · 2023–2028",
+            "status": "Contract",
+            "date": "28 Aug 2023",
+            "iso": "2023-08-28",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Observer SEAT KIT fabrication",
+            "sub": "Department of the Navy · US$10.4M · 2023–2027",
+            "status": "Contract",
+            "date": "20 Sep 2023",
+            "iso": "2023-09-20",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "AN/ASK-7 DATA transfer system",
+            "sub": "Defense Logistics Agency · US$8.5M · 2021–2027",
+            "status": "Contract",
+            "date": "22 Sep 2021",
+            "iso": "2021-09-22",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "T-45C a KIT",
+            "sub": "Department of the Navy · US$4.7M · 2026–2027",
+            "status": "Contract",
+            "date": "13 Jan 2026",
+            "iso": "2026-01-13",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "SEAT,GUNNER,ASSEMBL",
+            "sub": "Department of the Navy · US$4.6M · 2026–2028",
+            "status": "Contract",
+            "date": "22 May 2026",
+            "iso": "2026-05-22",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "FY21 JABS KIT fabrication & installation",
+            "sub": "Department of the Navy · US$3.5M · 2021–2026",
+            "status": "Contract",
+            "date": "30 Sep 2021",
+            "iso": "2021-09-30",
+            "ongoing": true,
+            "src": 9
           }
         ],
         "network": [
           {
             "type": "customer",
-            "name": "Department of the Navy",
-            "sub": "Customer · US$16K · 1 contract",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$138.5M · 1 contract",
             "status": "verified",
             "src": [
               1,
               2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$69.4M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$23.3M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              4,
+              6
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$240K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
             ]
           }
         ],
@@ -263028,16 +263138,44 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI QGQ1PMLTGFQ8",
-            "url": "https://www.usaspending.gov/recipient/8177354c-55e3-8790-753e-467748449cf2-C/latest"
+            "title": "Register · UEI U61MKRKMVQN3",
+            "url": "https://www.usaspending.gov/recipient/b599a4f1-7c23-a997-3c94-d2dda5bd4c84-C/latest"
           },
           {
-            "title": "USAspending.gov · N0038326PFA24",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326PFA24_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · FA210326FB004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA210326FB004_9700_FA865621DA019_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042126F1184",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F1184_9700_N0042120D0109_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRHA423F0016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRHA423F0016_9700_SPRHA423D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042123F0951",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042123F0951_9700_N0042120D0109_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRWA121F0062",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA121F0062_9700_SPRWA121D0015_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042126F0408",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F0408_9700_N0042120D0109_9700"
+          },
+          {
+            "title": "USAspending.gov · N0038326CFA11",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326CFA11_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0042121F0037",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042121F0037_9700_N0042120D0109_9700"
           }
         ]
       },
-      "card_hash": "96f37be02991cf40"
+      "card_hash": "bdcc872a1773a991"
     },
     "rheinmetall-man-military-vehicles": {
       "developments": [
@@ -662647,6 +662785,665 @@
         ]
       },
       "card_hash": "ebaf0026530868a2"
+    },
+    "adirondack-electronics-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ADIRONDACK ELECTRONICS INC is a US company, with its seat in Round Lake. US federal spending records show US$3.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 197 contracts; the largest customer is the Department of the Navy.",
+        "overview": "ADIRONDACK ELECTRONICS INC is a US company, with its seat in Round Lake. US federal spending records show US$3.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 197 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Round Lake, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NRQBG34NBBN5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Round Lake, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NRQBG34NBBN5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ADIRONDACK ELECTRONICS INC, UEI NRQBG34NBBN5",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d32be8b7-0a80-5dfa-b5d5-186164cb0697-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d32be8b7-0a80-5dfa-b5d5-186164cb0697-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Round Lake",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ADIRONDACK ELECTRONICS INC is a US company, with its seat in Round Lake. US federal spending records show US$3.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 197 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "197",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$2.3M",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Round Lake, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NRQBG34NBBN5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "CAPACITOR,FIXED,PLA",
+            "sub": "Department of the Navy · US$752K · 2026–2027",
+            "status": "Contract",
+            "date": "14 Aug 2026",
+            "iso": "2026-08-14",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "FUSE holder CAP",
+            "sub": "Department of the Navy · US$540K · 2026–2027",
+            "status": "Contract",
+            "date": "11 Aug 2026",
+            "iso": "2026-08-11",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "XG75 radio repairs",
+            "sub": "Department of the Navy · US$315K · 2026",
+            "status": "Contract",
+            "date": "14 May 2026",
+            "iso": "2026-05-14",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A726P1170",
+            "sub": "Defense Logistics Agency · US$175K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Oct 2025",
+            "iso": "2025-10-22",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526P1779",
+            "sub": "Defense Logistics Agency · US$175K · 2026–2027",
+            "status": "Contract",
+            "date": "06 Feb 2026",
+            "iso": "2026-02-06",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A726F5873",
+            "sub": "Defense Logistics Agency · US$93K · 2026–2027",
+            "status": "Contract",
+            "date": "11 May 2026",
+            "iso": "2026-05-11",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A726PA406",
+            "sub": "Defense Logistics Agency · US$84K · 2026",
+            "status": "Contract",
+            "date": "24 Jun 2026",
+            "iso": "2026-06-24",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Impact limiter ASSY",
+            "sub": "Department of the Navy · US$76K · 2026",
+            "status": "Contract",
+            "date": "29 Apr 2026",
+            "iso": "2026-04-29",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$4.0M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1.8M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              5,
+              6
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NRQBG34NBBN5",
+            "url": "https://www.usaspending.gov/recipient/d32be8b7-0a80-5dfa-b5d5-186164cb0697-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0010426PEB93",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PEB93_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PEA94",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PEA94_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6523626PE024",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6523626PE024_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P1170",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P1170_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1779",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1779_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F5873",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F5873_9700_SPE4A726D0231_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726PA406",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726PA406_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PBS05",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PBS05_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b09f42b264040ad0"
+    },
+    "viasat": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$219.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$219.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Carlsbad, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L9Z1ASN3B8E7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Carlsbad, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L9Z1ASN3B8E7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity VIASAT INC, UEI L9Z1ASN3B8E7",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/3e01e0d6-80fd-1df8-fd7c-08efc2828a82-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3e01e0d6-80fd-1df8-fd7c-08efc2828a82-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Carlsbad",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$219.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$219.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "47",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$193.9M",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Carlsbad, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI L9Z1ASN3B8E7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "PTS-G swarm 1 DESIGN, DEVELOP, TEST, and produce global variants of the protected tactical satcom space VEHICLES, associ",
+            "sub": "Department of the Air Force · US$75.0M · 2026–2029",
+            "status": "Contract",
+            "date": "22 May 2026",
+            "iso": "2026-05-22",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Aerospace vehicle equipment and ground operating equipment development",
+            "sub": "Department of the Air Force · US$55.3M · 2023–2029",
+            "status": "Contract",
+            "date": "23 Oct 2023",
+            "iso": "2023-10-23",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Resilient AESA for MULTI-BAND MULTI-ORBIT satcom (RAMMS)",
+            "sub": "Department of the Air Force · US$32.2M · 2024–2028",
+            "status": "Contract",
+            "date": "23 Sep 2024",
+            "iso": "2024-09-23",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Space DATA network backbone (SDN-B) mission operations center (MOC) minimum viable capability release (MVCR) phase 1A",
+            "sub": "Department of the Air Force · US$25.0M · 2026–2027",
+            "status": "Contract",
+            "date": "29 Jul 2026",
+            "iso": "2026-07-29",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Production and repair communication security (COMSEC) equipment",
+            "sub": "Department of the Air Force · US$22.9M · 2025–2029",
+            "status": "Contract",
+            "date": "30 Dec 2025",
+            "iso": "2025-12-30",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Software license",
+            "sub": "U.S. Special Operations Command · US$15.4M · 2026–2027",
+            "status": "Contract",
+            "date": "01 Mar 2026",
+            "iso": "2026-03-01",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "VAST to 04 SAND^2",
+            "sub": "Department of the Air Force · US$14.8M · 2023–2027",
+            "status": "Contract",
+            "date": "28 Sep 2023",
+            "iso": "2023-09-28",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Production and repair communication security (COMSEC) equipment",
+            "sub": "Department of the Air Force · US$14.8M · 2024–2029",
+            "status": "Contract",
+            "date": "08 Aug 2024",
+            "iso": "2024-08-08",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$433.8M · 7 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "U.S. Special Operations Command",
+            "sub": "Customer · US$39.1M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              7
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$2.0M",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$75K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$55K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "ANSYS GOVERNMENT INITIATIVES, LLC",
+            "country": "US",
+            "status": "verified",
+            "sub": "Sub-contractor · 2025",
+            "src": [
+              10
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Space Systems Command",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "In August, Viasat won a separate SSC contract to develop a dual-band X/Ka-band, mini-geosynchronous maneuverable satellite for the Protected Tactical SATCOM-Global program.",
+            "src": [
+              11
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "Rocket Lab",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Supplier",
+            "status": "verified",
+            "quote": "The company picked Rocket Lab to build the spacecraft for the mission.",
+            "src": [
+              11
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "U.S. Space Force",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$115.0M",
+            "status": "verified",
+            "quote": "The command awarded Viasat an initial $115 million task order to design, deploy and expand the center.",
+            "src": [
+              12
+            ]
+          }
+        ],
+        "products": [
+          {
+            "name": "dual-band X/Ka-band mini-geosynchronous maneuverable satellite",
+            "role": "makes",
+            "status": "verified",
+            "quote": "In August, Viasat won a separate SSC contract to develop a dual-band X/Ka-band, mini-geosynchronous maneuverable satellite for the Protected Tactical SATCOM-Global program.",
+            "src": [
+              11
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2026-08-01",
+            "kind": "Customer",
+            "title": "Customer: Space Systems Command",
+            "line": "In August, Viasat won a separate SSC contract to develop a dual-band X/Ka-band, mini-geosynchronous maneuverable satellite for the Protected Tactical SATCOM-Global program.",
+            "src": 11
+          }
+        ],
+        "sources": [
+          {
+            "title": "Register · UEI L9Z1ASN3B8E7",
+            "url": "https://www.usaspending.gov/recipient/3e01e0d6-80fd-1df8-fd7c-08efc2828a82-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA880726FB004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA880726FB004_9700_FA880725DB002_9700"
+          },
+          {
+            "title": "USAspending.gov · FA830724FB006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA830724FB006_9700_FA830717D0012_9700"
+          },
+          {
+            "title": "USAspending.gov · FA238524CB038",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238524CB038_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA881926FB025",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA881926FB025_9700_FA881926DB017_9700"
+          },
+          {
+            "title": "USAspending.gov · FA830726FB017",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA830726FB017_9700_FA830724DB004_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240126FE026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240126FE026_9700_H9240123D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA945323F0013",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945323F0013_9700_FA945321D0029_9700"
+          },
+          {
+            "title": "USAspending.gov · FA830724FB111",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA830724FB111_9700_FA830724DB004_9700"
+          },
+          {
+            "title": "USAspending.gov · sub-award",
+            "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "airandspaceforces.com",
+            "url": "https://www.airandspaceforces.com/space-force-viasat-450m-ops-center-data-network/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/u-s-space-force-says-it-will-work-with-golden-dome-to-integrate-satellite-networks-at-a-new-operations-center/"
+          }
+        ]
+      },
+      "card_hash": "b117f42eba5aae46"
     }
   }
 }
