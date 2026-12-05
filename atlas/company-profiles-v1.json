@@ -688173,6 +688173,236 @@
         ]
       },
       "card_hash": "62265bde2c66cbc4"
+    },
+    "aereos-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AEREOS, LLC is a US company, with its seat in Euless. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "AEREOS, LLC is a US company, with its seat in Euless. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Euless, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LM4KN8LUGTM4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Euless, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LM4KN8LUGTM4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AEREOS, LLC, UEI LM4KN8LUGTM4",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5958e9b3-8e66-56c7-46e6-eabf9a2861b1-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5958e9b3-8e66-56c7-46e6-eabf9a2861b1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Euless",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AEREOS, LLC is a US company, with its seat in Euless. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$14K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Euless, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LM4KN8LUGTM4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A624P6738",
+            "sub": "Defense Logistics Agency · US$620K · 2023–2027",
+            "status": "Contract",
+            "date": "27 Nov 2023",
+            "iso": "2023-11-27",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A725PE062",
+            "sub": "Defense Logistics Agency · US$145K · 2025–2026",
+            "status": "Contract",
+            "date": "11 Aug 2025",
+            "iso": "2025-08-11",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A725P2349",
+            "sub": "Defense Logistics Agency · US$129K · 2024–2027",
+            "status": "Contract",
+            "date": "26 Nov 2024",
+            "iso": "2024-11-26",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A726P5451",
+            "sub": "Defense Logistics Agency · US$91K · 2026",
+            "status": "Contract",
+            "date": "20 Jan 2026",
+            "iso": "2026-01-20",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A718P0611",
+            "sub": "Defense Logistics Agency · 2017–2019",
+            "status": "Contract",
+            "date": "12 Oct 2017",
+            "iso": "2017-10-12",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A625PU803",
+            "sub": "Defense Logistics Agency · 2025–2026",
+            "status": "Contract",
+            "date": "11 Aug 2025",
+            "iso": "2025-08-11",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$998K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LM4KN8LUGTM4",
+            "url": "https://www.usaspending.gov/recipient/5958e9b3-8e66-56c7-46e6-eabf9a2861b1-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A624P6738",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A624P6738_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A725PE062",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A725PE062_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A725P2349",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A725P2349_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P5451",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P5451_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A718P0611",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A718P0611_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A625PU803",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A625PU803_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "20a527fa7e5ae9f4"
     }
   }
 }
