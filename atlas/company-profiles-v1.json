@@ -682626,6 +682626,387 @@
         ]
       },
       "card_hash": "5f210f08ed3a952e"
+    },
+    "dieform-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DIEFORM LLC is a US company, with its seat in Jurupa Valley. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "DIEFORM LLC is a US company, with its seat in Jurupa Valley. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Jurupa Valley, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JEJZGHUWQ788",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Jurupa Valley, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JEJZGHUWQ788",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DIEFORM LLC, UEI JEJZGHUWQ788",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/61086250-b24d-8188-6d27-de50fb6246a3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/61086250-b24d-8188-6d27-de50fb6246a3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Jurupa Valley",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DIEFORM LLC is a US company, with its seat in Jurupa Valley. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$34K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Jurupa Valley, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JEJZGHUWQ788",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726P5474",
+            "sub": "Defense Logistics Agency · US$12K · 2026",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A726V1412",
+            "sub": "Defense Logistics Agency · US$11K · 2025–2026",
+            "status": "Contract",
+            "date": "12 Dec 2025",
+            "iso": "2025-12-12",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A626V4938",
+            "sub": "Defense Logistics Agency · US$8K · 2025–2026",
+            "status": "Contract",
+            "date": "09 Dec 2025",
+            "iso": "2025-12-09",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126P2004",
+            "sub": "Defense Logistics Agency · US$3K · 2025–2026",
+            "status": "Contract",
+            "date": "25 Nov 2025",
+            "iso": "2025-11-25",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L426P0723",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "06 Feb 2026",
+            "iso": "2026-02-06",
+            "ongoing": false,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$67K · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JEJZGHUWQ788",
+            "url": "https://www.usaspending.gov/recipient/61086250-b24d-8188-6d27-de50fb6246a3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P5474",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P5474_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726V1412",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726V1412_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626V4938",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626V4938_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P2004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P2004_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L426P0723",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L426P0723_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "7afb80baf322ff64"
+    },
+    "general-dynamics-ots-dri-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GENERAL DYNAMICS OTS (DRI), INC. is a US company, with its seat in Anniston. US federal spending records show US$41.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "GENERAL DYNAMICS OTS (DRI), INC. is a US company, with its seat in Anniston. US federal spending records show US$41.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Anniston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L2C6U4RAY734",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Anniston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L2C6U4RAY734",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GENERAL DYNAMICS OTS (DRI), INC., UEI L2C6U4RAY734",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c80dfd00-42cb-8a42-b4b3-bcf5a5fd31b0-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c80dfd00-42cb-8a42-b4b3-bcf5a5fd31b0-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Anniston",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GENERAL DYNAMICS OTS (DRI), INC. is a US company, with its seat in Anniston. US federal spending records show US$41.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$41.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Anniston, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI L2C6U4RAY734",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Forging SETS and warhead housings",
+            "sub": "Department of the Navy · US$77.5M · 2019–2028",
+            "status": "Contract",
+            "date": "20 Sep 2019",
+            "iso": "2019-09-20",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$119.1M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI L2C6U4RAY734",
+            "url": "https://www.usaspending.gov/recipient/c80dfd00-42cb-8a42-b4b3-bcf5a5fd31b0-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6893619C0039",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893619C0039_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5b362ffcc5f89646"
     }
   }
 }
