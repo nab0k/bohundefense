@@ -704636,6 +704636,207 @@
         ]
       },
       "card_hash": "b05bbede5287d296"
+    },
+    "avstar-fuel-systems-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-05",
+      "status_label": "Reviewed card · 05 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AVSTAR FUEL SYSTEMS INC is a US company, with its seat in Jupiter. US federal spending records show US$205K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "AVSTAR FUEL SYSTEMS INC is a US company, with its seat in Jupiter. US federal spending records show US$205K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Jupiter, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PDYCBUWXDZL8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Jupiter, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PDYCBUWXDZL8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AVSTAR FUEL SYSTEMS INC, UEI PDYCBUWXDZL8",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cbf31920-7e04-9c8d-0346-c3f98361f928-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "sources": 1,
+          "date": "05 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cbf31920-7e04-9c8d-0346-c3f98361f928-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "05 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Jupiter",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AVSTAR FUEL SYSTEMS INC is a US company, with its seat in Jupiter. US federal spending records show US$205K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$205K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Jupiter, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PDYCBUWXDZL8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "TOOL KIT,EXPLOSIVE",
+            "sub": "Department of the Navy · US$174K · 2025–2026",
+            "status": "Contract",
+            "date": "05 Dec 2025",
+            "iso": "2025-12-05",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "JAW ASSEMBLY,ADJUST",
+            "sub": "Department of the Navy · US$19K · 2025–2026",
+            "status": "Contract",
+            "date": "05 Dec 2025",
+            "iso": "2025-12-05",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726V0558",
+            "sub": "Defense Logistics Agency · US$12K · 2025–2026",
+            "status": "Contract",
+            "date": "31 Oct 2025",
+            "iso": "2025-10-31",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$387K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$24K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PDYCBUWXDZL8",
+            "url": "https://www.usaspending.gov/recipient/cbf31920-7e04-9c8d-0346-c3f98361f928-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0010426PXA50",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PXA50_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PXA34",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PXA34_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726V0558",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726V0558_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "42062f7550042924"
     }
   }
 }
