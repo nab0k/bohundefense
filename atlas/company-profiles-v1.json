@@ -730504,7 +730504,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ],
@@ -730514,7 +730514,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ]
@@ -730542,12 +730542,12 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity GENERAL ELECTRIC COMPANY, UEI E3HYKKLT5ZT1",
+          "claim": "Legal entity GENERAL ELECTRIC COMPANY, LEI 3C7474T6CDKPR9K6YT90",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
@@ -730583,21 +730583,21 @@
             "value": "US$2.5B",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "936",
             "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "US$1.2B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -730608,7 +730608,7 @@
             null
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register",
             1
           ]
@@ -730694,9 +730694,9 @@
             "sub": "Customer · US$4.2B · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              9
             ]
           },
           {
@@ -730705,9 +730705,9 @@
             "sub": "Customer · US$2.7B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
               5,
-              7
+              7,
+              10
             ]
           },
           {
@@ -730726,8 +730726,8 @@
             "sub": "Customer · US$1.3B · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              4
+              4,
+              10
             ]
           },
           {
@@ -730736,7 +730736,7 @@
             "sub": "Customer · US$499.2M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730745,7 +730745,7 @@
             "sub": "Customer · US$3.3M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730755,7 +730755,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -730765,7 +730765,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           }
         ],
@@ -730773,8 +730773,8 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI E3HYKKLT5ZT1",
-            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+            "title": "GLEIF · LEI 3C7474T6CDKPR9K6YT90",
+            "url": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
           },
           {
             "title": "USAspending.gov · FA862616C2138",
@@ -730809,12 +730809,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA862620F0029_9700_FA862618D0029_9700"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 6 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
           }
         ]
       },
-      "card_hash": "175b5ae659fadbed"
+      "card_hash": "85f0a9f414d50ff0"
     },
     "gk-mechanical-systems-llc": {
       "developments": [],
@@ -762443,6 +762447,563 @@
         ]
       },
       "card_hash": "948c92882a34461d"
+    },
+    "dcs-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DCS CORPORATION is a US company, with its seat in Alexandria. US federal spending records show US$136.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 33 contracts; the largest customer is the Department of the Army.",
+        "overview": "DCS CORPORATION is a US company, with its seat in Alexandria. US federal spending records show US$136.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 33 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Alexandria, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FJS8P9C6B368",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Alexandria, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FJS8P9C6B368",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DCS CORPORATION, UEI FJS8P9C6B368",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/6eb1a41a-0f06-b7ec-39f3-5c94f8248a6a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6eb1a41a-0f06-b7ec-39f3-5c94f8248a6a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Alexandria",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DCS CORPORATION is a US company, with its seat in Alexandria. US federal spending records show US$136.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 33 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$136.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "33",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$91.1M",
+            "label": "largest customer: Department of the Army",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Alexandria, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FJS8P9C6B368",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Technical and engineering services (TES) support for the combat capabilities development command ground vehicle systems ",
+            "sub": "Department of the Army · US$117.8M · 2023–2027",
+            "status": "Contract",
+            "date": "21 Dec 2023",
+            "iso": "2023-12-21",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Mission effects analysis using MULTI-DOMAIN sensing",
+            "sub": "Department of the Air Force · US$103.8M · 2018–2026",
+            "status": "Contract",
+            "date": "24 Aug 2018",
+            "iso": "2018-08-24",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "SEEK eagle modeling and analysis tools support (SEMATS) 3",
+            "sub": "Department of the Air Force · US$68.6M · 2022–2026",
+            "status": "Contract",
+            "date": "01 Oct 2022",
+            "iso": "2022-10-01",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Technical and engineering services (TES) support for the combat capabilities development command ground vehicle systems ",
+            "sub": "Department of the Army · US$61.1M · 2023–2027",
+            "status": "Contract",
+            "date": "21 Dec 2023",
+            "iso": "2023-12-21",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Technical and engineering services (TES) support for the combat capabilities development command ground vehicle systems ",
+            "sub": "Department of the Army · US$57.2M · 2023–2027",
+            "status": "Contract",
+            "date": "21 Dec 2023",
+            "iso": "2023-12-21",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Technical and engineering services (TES) support for the combat capabilities development command ground vehicle systems ",
+            "sub": "Department of the Army · US$46.5M · 2023–2027",
+            "status": "Contract",
+            "date": "11 Dec 2023",
+            "iso": "2023-12-11",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "IGF::OT::IGF",
+            "sub": "Department of the Navy · US$43.2M · 2017–2023",
+            "status": "Contract",
+            "date": "24 Jan 2017",
+            "iso": "2017-01-24",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Technical and engineering services (TES) support for the ground vehicle survivability and protection (GVSP) directorate ",
+            "sub": "Department of the Army · US$40.0M · 2024–2027",
+            "status": "Contract",
+            "date": "05 Apr 2024",
+            "iso": "2024-04-05",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$413.7M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$206.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$55.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              8
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "UNIFIED BUSINESS TECHNOLOGIES, INC.",
+            "country": "US",
+            "status": "verified",
+            "sub": "Sub-contractor · 2025",
+            "src": [
+              10
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FJS8P9C6B368",
+            "url": "https://www.usaspending.gov/recipient/6eb1a41a-0f06-b7ec-39f3-5c94f8248a6a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W56HZV24F0027",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV24F0027_9700_W56HZV23D0017_9700"
+          },
+          {
+            "title": "USAspending.gov · FA865018C1669",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865018C1669_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA248623FA003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA248623FA003_9700_GS00Q14OADS708_4732"
+          },
+          {
+            "title": "USAspending.gov · W56HZV24F0025",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV24F0025_9700_W56HZV23D0017_9700"
+          },
+          {
+            "title": "USAspending.gov · W56HZV24F0024",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV24F0024_9700_W56HZV23D0017_9700"
+          },
+          {
+            "title": "USAspending.gov · W56HZV24F0028",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV24F0028_9700_W56HZV23D0017_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042117C0043",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042117C0043_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W56HZV24F0051",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV24F0051_9700_W56HZV23D0017_9700"
+          },
+          {
+            "title": "USAspending.gov · sub-award",
+            "url": "https://www.usaspending.gov/search"
+          }
+        ]
+      },
+      "card_hash": "aee5fb690e7e9adc"
+    },
+    "design-west-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DESIGN WEST TECHNOLOGIES INC is a US company, with its seat in Tustin. US federal spending records show US$48.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Department of the Navy.",
+        "overview": "DESIGN WEST TECHNOLOGIES INC is a US company, with its seat in Tustin. US federal spending records show US$48.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tustin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZF7LGVS1XZX9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tustin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZF7LGVS1XZX9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DESIGN WEST TECHNOLOGIES INC, UEI ZF7LGVS1XZX9",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/13d86d3b-7429-dd2e-bece-a0ad488910fd-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/13d86d3b-7429-dd2e-bece-a0ad488910fd-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tustin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DESIGN WEST TECHNOLOGIES INC is a US company, with its seat in Tustin. US federal spending records show US$48.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$48.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tustin, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ZF7LGVS1XZX9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "VLS supplies",
+            "sub": "Department of the Navy · US$127.6M · 2021–2030",
+            "status": "Contract",
+            "date": "27 Sep 2021",
+            "iso": "2021-09-27",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "The government requires MANUFACTURE, ASSEMBLY, TEST and delivery of VLS MCP, status PANEL, associated MAM KIT, OBRP KIT,",
+            "sub": "Department of the Navy · US$116.6M · 2022–2029",
+            "status": "Contract",
+            "date": "30 Sep 2022",
+            "iso": "2022-09-30",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "81MM GAS adsorbent module",
+            "sub": "Department of the Army · US$1.7M · 2020–2025",
+            "status": "Contract",
+            "date": "18 Feb 2020",
+            "iso": "2020-02-18",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "MK 437 MOD 4 GUN mount control panel MANUFACTURE, assembly and testing",
+            "sub": "Department of the Navy · US$1.0M · 2023–2026",
+            "status": "Contract",
+            "date": "30 Sep 2023",
+            "iso": "2023-09-30",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contact ASSEMBLY,EL",
+            "sub": "Defense Logistics Agency · US$110K · 2026–2027",
+            "status": "Contract",
+            "date": "14 Jul 2026",
+            "iso": "2026-07-14",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "ANTI-ICING module",
+            "sub": "Defense Logistics Agency · US$42K · 2026–2027",
+            "status": "Contract",
+            "date": "23 Jun 2026",
+            "iso": "2026-06-23",
+            "ongoing": true,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$293.3M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$1.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$305K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              6,
+              7
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ZF7LGVS1XZX9",
+            "url": "https://www.usaspending.gov/recipient/13d86d3b-7429-dd2e-bece-a0ad488910fd-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6339421C0011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6339421C0011_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6339422C0008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6339422C0008_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W15QKN20C0006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN20C0006_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6339423C0007",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6339423C0007_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRMM126PMC54",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRMM126PMC54_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRMM126CKA05",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRMM126CKA05_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d6d715cf996f36a6"
     }
   }
 }
