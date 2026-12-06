@@ -730579,7 +730579,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ],
@@ -730589,7 +730589,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ]
@@ -730617,12 +730617,12 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity GENERAL ELECTRIC COMPANY, UEI E3HYKKLT5ZT1",
+          "claim": "Legal entity GENERAL ELECTRIC COMPANY, LEI 3C7474T6CDKPR9K6YT90",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
@@ -730658,21 +730658,21 @@
             "value": "US$2.5B",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "936",
             "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "US$1.2B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -730683,7 +730683,7 @@
             null
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register",
             1
           ]
@@ -730769,9 +730769,9 @@
             "sub": "Customer · US$4.2B · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              9
             ]
           },
           {
@@ -730780,9 +730780,9 @@
             "sub": "Customer · US$2.7B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
               5,
-              7
+              7,
+              10
             ]
           },
           {
@@ -730801,8 +730801,8 @@
             "sub": "Customer · US$1.3B · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              4
+              4,
+              10
             ]
           },
           {
@@ -730811,7 +730811,7 @@
             "sub": "Customer · US$499.2M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730820,7 +730820,7 @@
             "sub": "Customer · US$3.3M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730830,7 +730830,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -730840,7 +730840,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           }
         ],
@@ -730848,8 +730848,8 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI E3HYKKLT5ZT1",
-            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+            "title": "GLEIF · LEI 3C7474T6CDKPR9K6YT90",
+            "url": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
           },
           {
             "title": "USAspending.gov · FA862616C2138",
@@ -730884,12 +730884,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA862620F0029_9700_FA862618D0029_9700"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 6 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
           }
         ]
       },
-      "card_hash": "175b5ae659fadbed"
+      "card_hash": "85f0a9f414d50ff0"
     },
     "gk-mechanical-systems-llc": {
       "developments": [],
@@ -749351,6 +749355,197 @@
         ]
       },
       "card_hash": "f80d370e811d51db"
+    },
+    "alexis-aerospace-industries-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ALEXIS AEROSPACE INDUSTRIES LLC is a US company, with its seat in Canton. US federal spending records show US$317K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "ALEXIS AEROSPACE INDUSTRIES LLC is a US company, with its seat in Canton. US federal spending records show US$317K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Canton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MZBLL4D2F6R1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Canton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MZBLL4D2F6R1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ALEXIS AEROSPACE INDUSTRIES LLC, UEI MZBLL4D2F6R1",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/46c07318-a89b-d1d7-99a6-bae8f9e3cba9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/46c07318-a89b-d1d7-99a6-bae8f9e3cba9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Canton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ALEXIS AEROSPACE INDUSTRIES LLC is a US company, with its seat in Canton. US federal spending records show US$317K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$317K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Canton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MZBLL4D2F6R1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A718PE347",
+            "sub": "Defense Logistics Agency · US$354K · 2018–2027",
+            "status": "Contract",
+            "date": "27 Aug 2018",
+            "iso": "2018-08-27",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A721P0431",
+            "sub": "Defense Logistics Agency · US$81K · 2020–2027",
+            "status": "Contract",
+            "date": "26 Oct 2020",
+            "iso": "2020-10-26",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A721P6103",
+            "sub": "Defense Logistics Agency · US$79K · 2021–2027",
+            "status": "Contract",
+            "date": "08 Mar 2021",
+            "iso": "2021-03-08",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$831K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MZBLL4D2F6R1",
+            "url": "https://www.usaspending.gov/recipient/46c07318-a89b-d1d7-99a6-bae8f9e3cba9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A718PE347",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A718PE347_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A721P0431",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A721P0431_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A721P6103",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A721P6103_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "0ee11b7291492567"
     }
   }
 }
