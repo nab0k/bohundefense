@@ -730579,7 +730579,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ],
@@ -730589,7 +730589,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ]
@@ -730617,12 +730617,12 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity GENERAL ELECTRIC COMPANY, UEI E3HYKKLT5ZT1",
+          "claim": "Legal entity GENERAL ELECTRIC COMPANY, LEI 3C7474T6CDKPR9K6YT90",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
@@ -730658,21 +730658,21 @@
             "value": "US$2.5B",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "936",
             "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "US$1.2B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -730683,7 +730683,7 @@
             null
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register",
             1
           ]
@@ -730769,9 +730769,9 @@
             "sub": "Customer · US$4.2B · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              9
             ]
           },
           {
@@ -730780,9 +730780,9 @@
             "sub": "Customer · US$2.7B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
               5,
-              7
+              7,
+              10
             ]
           },
           {
@@ -730801,8 +730801,8 @@
             "sub": "Customer · US$1.3B · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              4
+              4,
+              10
             ]
           },
           {
@@ -730811,7 +730811,7 @@
             "sub": "Customer · US$499.2M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730820,7 +730820,7 @@
             "sub": "Customer · US$3.3M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730830,7 +730830,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -730840,7 +730840,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           }
         ],
@@ -730848,8 +730848,8 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI E3HYKKLT5ZT1",
-            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+            "title": "GLEIF · LEI 3C7474T6CDKPR9K6YT90",
+            "url": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
           },
           {
             "title": "USAspending.gov · FA862616C2138",
@@ -730884,12 +730884,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA862620F0029_9700_FA862618D0029_9700"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 6 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
           }
         ]
       },
-      "card_hash": "175b5ae659fadbed"
+      "card_hash": "85f0a9f414d50ff0"
     },
     "gk-mechanical-systems-llc": {
       "developments": [],
@@ -746974,6 +746978,519 @@
         ]
       },
       "card_hash": "de528e10b4a681ba"
+    },
+    "barfield-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BARFIELD INC is a US company, with its seat in Miami. US federal spending records show US$204K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "BARFIELD INC is a US company, with its seat in Miami. US federal spending records show US$204K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Miami, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LBE3RN13N3B6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Miami, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LBE3RN13N3B6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BARFIELD INC, UEI LBE3RN13N3B6",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c36bd4e1-14ea-09a0-19d2-ca330bea79fa-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c36bd4e1-14ea-09a0-19d2-ca330bea79fa-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Miami",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BARFIELD INC is a US company, with its seat in Miami. US federal spending records show US$204K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$204K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$133K",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Miami, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LBE3RN13N3B6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Parrot anafi UKR",
+            "sub": "Department of the Air Force · US$67K · 2026",
+            "status": "Contract",
+            "date": "21 Aug 2026",
+            "iso": "2026-08-21",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "2 - BIC-PPT-122 - parrot anafi UKR XLR extended KIT, items included in continuation of INFORMATION. 2 - FOX-PT-110 - par",
+            "sub": "Department of the Army · US$53K · 2026",
+            "status": "Contract",
+            "date": "25 Mar 2026",
+            "iso": "2026-03-25",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Unmanned aircraft",
+            "sub": "Department of the Air Force · US$24K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Unmanned aircraft",
+            "sub": "Department of the Air Force · US$22K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract FA910126FG004",
+            "sub": "Department of the Air Force · US$20K · 2026",
+            "status": "Contract",
+            "date": "27 Jul 2026",
+            "iso": "2026-07-27",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Parrot anafi drone",
+            "sub": "Department of the Navy · US$18K · 2026",
+            "status": "Contract",
+            "date": "26 Aug 2026",
+            "iso": "2026-08-26",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$265K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$106K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$36K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              7
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LBE3RN13N3B6",
+            "url": "https://www.usaspending.gov/recipient/c36bd4e1-14ea-09a0-19d2-ca330bea79fa-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA527026FA042",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA527026FA042_9700_47QSMS25D00B2_4732"
+          },
+          {
+            "title": "USAspending.gov · W519TC26FA222",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC26FA222_9700_47QSMS25D00B2_4732"
+          },
+          {
+            "title": "USAspending.gov · FA252126FG056",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA252126FG056_9700_47QSMS25D00B2_4732"
+          },
+          {
+            "title": "USAspending.gov · FA485526FG002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA485526FG002_9700_47QSMS25D00B2_4732"
+          },
+          {
+            "title": "USAspending.gov · FA910126FG004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA910126FG004_9700_47QSMS25D00B2_4732"
+          },
+          {
+            "title": "USAspending.gov · N6227126F0586",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6227126F0586_9700_47QSMS25D00B2_4732"
+          }
+        ]
+      },
+      "card_hash": "387dc2c92863f83c"
+    },
+    "pines-quality-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PINES QUALITY INC. is a US company, with its seat in Fort Lauderdale. US federal spending records show US$4.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 173 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "PINES QUALITY INC. is a US company, with its seat in Fort Lauderdale. US federal spending records show US$4.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 173 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fort Lauderdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LHX1KXLE42E7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fort Lauderdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LHX1KXLE42E7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PINES QUALITY INC., UEI LHX1KXLE42E7",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/bfd126f1-5752-8841-85ca-981245f2e531-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/bfd126f1-5752-8841-85ca-981245f2e531-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fort Lauderdale",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PINES QUALITY INC. is a US company, with its seat in Fort Lauderdale. US federal spending records show US$4.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 173 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$4.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "173",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fort Lauderdale, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LHX1KXLE42E7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L126F3733",
+            "sub": "Defense Logistics Agency · US$350K · 2026",
+            "status": "Contract",
+            "date": "09 Feb 2026",
+            "iso": "2026-02-09",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7L126F3736",
+            "sub": "Defense Logistics Agency · US$349K · 2026",
+            "status": "Contract",
+            "date": "09 Feb 2026",
+            "iso": "2026-02-09",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7L126C0078",
+            "sub": "Defense Logistics Agency · US$319K · 2026",
+            "status": "Contract",
+            "date": "10 Jun 2026",
+            "iso": "2026-06-10",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7L326P3638",
+            "sub": "Defense Logistics Agency · US$283K · 2026",
+            "status": "Contract",
+            "date": "04 May 2026",
+            "iso": "2026-05-04",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7LX24F90X7",
+            "sub": "Defense Logistics Agency · US$187K · 2024",
+            "status": "Contract",
+            "date": "16 Jul 2024",
+            "iso": "2024-07-16",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7LX26F3223",
+            "sub": "Defense Logistics Agency · US$166K · 2025–2026",
+            "status": "Contract",
+            "date": "24 Oct 2025",
+            "iso": "2025-10-24",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L126F082D",
+            "sub": "Defense Logistics Agency · US$155K · 2026–2027",
+            "status": "Contract",
+            "date": "29 Jul 2026",
+            "iso": "2026-07-29",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7LX26F23B7",
+            "sub": "Defense Logistics Agency · US$138K · 2026",
+            "status": "Contract",
+            "date": "12 May 2026",
+            "iso": "2026-05-12",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$6.7M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LHX1KXLE42E7",
+            "url": "https://www.usaspending.gov/recipient/bfd126f1-5752-8841-85ca-981245f2e531-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126F3733",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126F3733_9700_SPE7L126D60NK_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126F3736",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126F3736_9700_SPE7L126D60MW_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126C0078",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126C0078_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326P3638",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326P3638_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7LX24F90X7",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24F90X7_9700_SPE7LX22D0108_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7LX26F3223",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX26F3223_9700_SPE7LX22D0079_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126F082D",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126F082D_9700_SPE7L326D60JY_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7LX26F23B7",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX26F23B7_9700_SPE7LX22D0108_9700"
+          }
+        ]
+      },
+      "card_hash": "714334d3c4324e58"
     }
   }
 }
