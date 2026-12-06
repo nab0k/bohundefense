@@ -730579,7 +730579,7 @@
             "Headquarters"
           ],
           [
-            "LEI 3C7474T6CDKPR9K6YT90",
+            "UEI E3HYKKLT5ZT1",
             "Register"
           ]
         ],
@@ -730589,7 +730589,7 @@
             "Headquarters"
           ],
           [
-            "LEI 3C7474T6CDKPR9K6YT90",
+            "UEI E3HYKKLT5ZT1",
             "Register"
           ]
         ]
@@ -730617,12 +730617,12 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity GENERAL ELECTRIC COMPANY, LEI 3C7474T6CDKPR9K6YT90",
+          "claim": "Legal entity GENERAL ELECTRIC COMPANY, UEI E3HYKKLT5ZT1",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
@@ -730658,21 +730658,21 @@
             "value": "US$2.5B",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
             "value": "936",
             "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
             "value": "US$1.2B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              10
+              1
             ]
           }
         ],
@@ -730683,7 +730683,7 @@
             null
           ],
           [
-            "LEI 3C7474T6CDKPR9K6YT90",
+            "UEI E3HYKKLT5ZT1",
             "Register",
             1
           ]
@@ -730769,9 +730769,9 @@
             "sub": "Customer · US$4.2B · 3 contracts",
             "status": "verified",
             "src": [
+              1,
               2,
-              3,
-              9
+              3
             ]
           },
           {
@@ -730780,9 +730780,9 @@
             "sub": "Customer · US$2.7B · 2 contracts",
             "status": "verified",
             "src": [
+              1,
               5,
-              7,
-              10
+              7
             ]
           },
           {
@@ -730801,8 +730801,8 @@
             "sub": "Customer · US$1.3B · 1 contract",
             "status": "verified",
             "src": [
-              4,
-              10
+              1,
+              4
             ]
           },
           {
@@ -730811,7 +730811,7 @@
             "sub": "Customer · US$499.2M",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
@@ -730820,7 +730820,7 @@
             "sub": "Customer · US$3.3M",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
@@ -730830,7 +730830,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -730840,7 +730840,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           }
         ],
@@ -730848,8 +730848,8 @@
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 3C7474T6CDKPR9K6YT90",
-            "url": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
+            "title": "Register · UEI E3HYKKLT5ZT1",
+            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
           },
           {
             "title": "USAspending.gov · FA862616C2138",
@@ -730884,16 +730884,12 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA862620F0029_9700_FA862618D0029_9700"
           },
           {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 6 Dec 2026",
-            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
-          },
-          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
           }
         ]
       },
-      "card_hash": "85f0a9f414d50ff0"
+      "card_hash": "175b5ae659fadbed"
     },
     "gk-mechanical-systems-llc": {
       "developments": [],
@@ -744374,6 +744370,528 @@
         ]
       },
       "card_hash": "7767fcc79f490d65"
+    },
+    "arkwin-industries-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ARKWIN INDUSTRIES, INC. is a US company, with its seat in Bethpage. US federal spending records show US$9.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 82 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "ARKWIN INDUSTRIES, INC. is a US company, with its seat in Bethpage. US federal spending records show US$9.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 82 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Bethpage, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FZY7VTQEZ4G4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Bethpage, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FZY7VTQEZ4G4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ARKWIN INDUSTRIES, INC., UEI FZY7VTQEZ4G4",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/bf165940-fedf-451d-6601-337db93479be-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/bf165940-fedf-451d-6601-337db93479be-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Bethpage",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ARKWIN INDUSTRIES, INC. is a US company, with its seat in Bethpage. US federal spending records show US$9.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 82 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$9.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "82",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Bethpage, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FZY7VTQEZ4G4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Cylinder ASSEMBLY,A",
+            "sub": "Defense Logistics Agency · US$4.3M · 2025–2027",
+            "status": "Contract",
+            "date": "29 Sep 2025",
+            "iso": "2025-09-29",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Cylinder assembly",
+            "sub": "Defense Logistics Agency · US$1.9M · 2025–2026",
+            "status": "Contract",
+            "date": "16 Apr 2025",
+            "iso": "2025-04-16",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Cylinder ASSEMBLY,A supporting the F-16 AIRCRAFT.",
+            "sub": "Defense Logistics Agency · US$1.6M · 2026–2027",
+            "status": "Contract",
+            "date": "08 Jun 2026",
+            "iso": "2026-06-08",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Valve ASSEMBLY,HYDR",
+            "sub": "Department of the Navy · US$1.3M · 2025–2026",
+            "status": "Contract",
+            "date": "13 Aug 2025",
+            "iso": "2025-08-13",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "F-16 cylinder",
+            "sub": "Defense Logistics Agency · US$971K · 2025–2026",
+            "status": "Contract",
+            "date": "07 Aug 2025",
+            "iso": "2025-08-07",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A726PE378",
+            "sub": "Defense Logistics Agency · US$908K · 2026–2027",
+            "status": "Contract",
+            "date": "27 Jul 2026",
+            "iso": "2026-07-27",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "BUY spares for the cylinder assembly in support of the F16 weapon system",
+            "sub": "Defense Logistics Agency · US$831K · 2025–2027",
+            "status": "Contract",
+            "date": "24 Sep 2025",
+            "iso": "2025-09-24",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A726P1545",
+            "sub": "Defense Logistics Agency · US$817K · 2025–2026",
+            "status": "Contract",
+            "date": "29 Oct 2025",
+            "iso": "2025-10-29",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$20.1M · 7 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.6M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FZY7VTQEZ4G4",
+            "url": "https://www.usaspending.gov/recipient/bf165940-fedf-451d-6601-337db93479be-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRHA125C0020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRHA125C0020_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA125C0047",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA125C0047_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA126C0100",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA126C0100_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038325CB040",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038325CB040_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRHA425C0032",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRHA425C0032_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726PE378",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726PE378_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRHA425C0047",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRHA425C0047_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P1545",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P1545_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "6010dea1ffeaac96"
+    },
+    "chrisbarry-aircraft-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CHRISBARRY AIRCRAFT CORP is a US company, with its seat in North Hollywood. US federal spending records show US$259K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CHRISBARRY AIRCRAFT CORP is a US company, with its seat in North Hollywood. US federal spending records show US$259K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "North Hollywood, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QKMQJZSD1A99",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "North Hollywood, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QKMQJZSD1A99",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CHRISBARRY AIRCRAFT CORP, UEI QKMQJZSD1A99",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/229a2dd4-216a-6e8a-0967-5cdd5169b31b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/229a2dd4-216a-6e8a-0967-5cdd5169b31b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "North Hollywood",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CHRISBARRY AIRCRAFT CORP is a US company, with its seat in North Hollywood. US federal spending records show US$259K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$259K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "14",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "North Hollywood, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI QKMQJZSD1A99",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Electro mechanicul acutator surplus",
+            "sub": "Defense Logistics Agency · US$165K · 2026",
+            "status": "Contract",
+            "date": "02 Apr 2026",
+            "iso": "2026-04-02",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A525P8578",
+            "sub": "Defense Logistics Agency · US$18K · 2025–2026",
+            "status": "Contract",
+            "date": "24 Sep 2025",
+            "iso": "2025-09-24",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A526P1733",
+            "sub": "Defense Logistics Agency · US$18K · 2025",
+            "status": "Contract",
+            "date": "08 Dec 2025",
+            "iso": "2025-12-08",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A026P1887",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "10 Jun 2026",
+            "iso": "2026-06-10",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A026P0519",
+            "sub": "Defense Logistics Agency · US$10K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Dec 2025",
+            "iso": "2025-12-17",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPEWA626P0129",
+            "sub": "Defense Logistics Agency · US$10K · 2026",
+            "status": "Contract",
+            "date": "04 Mar 2026",
+            "iso": "2026-03-04",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE7M126P6356",
+            "sub": "Defense Logistics Agency · US$10K · 2026",
+            "status": "Contract",
+            "date": "07 May 2026",
+            "iso": "2026-05-07",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPEHA626P0278",
+            "sub": "Defense Logistics Agency · US$10K · 2026",
+            "status": "Contract",
+            "date": "09 Jun 2026",
+            "iso": "2026-06-09",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$515K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI QKMQJZSD1A99",
+            "url": "https://www.usaspending.gov/recipient/229a2dd4-216a-6e8a-0967-5cdd5169b31b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRWA126P0003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA126P0003_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A526P1733",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A526P1733_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A525P8578",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525P8578_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A026P1887",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A026P1887_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A026P0519",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A026P0519_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPEHA626P0278",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPEHA626P0278_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P6356",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P6356_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPEWA626P0129",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPEWA626P0129_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "6ffe293b11efb993"
     }
   }
 }
