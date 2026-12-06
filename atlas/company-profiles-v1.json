@@ -730580,7 +730580,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ],
@@ -730590,7 +730590,7 @@
             "Headquarters"
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register"
           ]
         ]
@@ -730618,12 +730618,12 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity GENERAL ELECTRIC COMPANY, UEI E3HYKKLT5ZT1",
+          "claim": "Legal entity GENERAL ELECTRIC COMPANY, LEI 3C7474T6CDKPR9K6YT90",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
@@ -730659,21 +730659,21 @@
             "value": "US$2.5B",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "936",
             "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "US$1.2B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -730684,7 +730684,7 @@
             null
           ],
           [
-            "UEI E3HYKKLT5ZT1",
+            "LEI 3C7474T6CDKPR9K6YT90",
             "Register",
             1
           ]
@@ -730770,9 +730770,9 @@
             "sub": "Customer · US$4.2B · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              9
             ]
           },
           {
@@ -730781,9 +730781,9 @@
             "sub": "Customer · US$2.7B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
               5,
-              7
+              7,
+              10
             ]
           },
           {
@@ -730802,8 +730802,8 @@
             "sub": "Customer · US$1.3B · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              4
+              4,
+              10
             ]
           },
           {
@@ -730812,7 +730812,7 @@
             "sub": "Customer · US$499.2M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730821,7 +730821,7 @@
             "sub": "Customer · US$3.3M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -730831,7 +730831,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -730841,7 +730841,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           }
         ],
@@ -730849,8 +730849,8 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI E3HYKKLT5ZT1",
-            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+            "title": "GLEIF · LEI 3C7474T6CDKPR9K6YT90",
+            "url": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
           },
           {
             "title": "USAspending.gov · FA862616C2138",
@@ -730885,12 +730885,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA862620F0029_9700_FA862618D0029_9700"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 6 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
           }
         ]
       },
-      "card_hash": "175b5ae659fadbed"
+      "card_hash": "85f0a9f414d50ff0"
     },
     "gk-mechanical-systems-llc": {
       "developments": [],
@@ -758046,6 +758050,604 @@
         ]
       },
       "card_hash": "ef270953f3a603a4"
+    },
+    "ideal-products-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "IDEAL PRODUCTS INC. is a US company, with its seat in Nicholasville. US federal spending records show US$17K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "IDEAL PRODUCTS INC. is a US company, with its seat in Nicholasville. US federal spending records show US$17K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Nicholasville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JLXJJ1KVH4J4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Nicholasville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JLXJJ1KVH4J4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity IDEAL PRODUCTS INC., UEI JLXJJ1KVH4J4",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f3141192-0f34-a160-3a7d-c9d8f8fe28e8-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f3141192-0f34-a160-3a7d-c9d8f8fe28e8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Nicholasville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "IDEAL PRODUCTS INC. is a US company, with its seat in Nicholasville. US federal spending records show US$17K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$17K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Nicholasville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JLXJJ1KVH4J4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "EOD tools recoilless disruptors PAN",
+            "sub": "Department of the Navy · US$14K · 2026",
+            "status": "Contract",
+            "date": "18 Jun 2026",
+            "iso": "2026-06-18",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "KIT,REVJET",
+            "sub": "Department of the Navy · US$4K · 2026",
+            "status": "Contract",
+            "date": "31 Jul 2026",
+            "iso": "2026-07-31",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$35K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JLXJJ1KVH4J4",
+            "url": "https://www.usaspending.gov/recipient/f3141192-0f34-a160-3a7d-c9d8f8fe28e8-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0017426P1021",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017426P1021_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PXB63",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PXB63_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8c5e5265d27aa8ce"
+    },
+    "nmh-tech-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NMH TECH, INC. is a US company, with its seat in Alexandria. US federal spending records show US$160K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "NMH TECH, INC. is a US company, with its seat in Alexandria. US federal spending records show US$160K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Alexandria, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G9YHNUY9PZH5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Alexandria, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G9YHNUY9PZH5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NMH TECH, INC., UEI G9YHNUY9PZH5",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cf921aa2-26b2-8ec9-b078-9764cff6ed50-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cf921aa2-26b2-8ec9-b078-9764cff6ed50-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Alexandria",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NMH TECH, INC. is a US company, with its seat in Alexandria. US federal spending records show US$160K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$160K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$87K",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Alexandria, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI G9YHNUY9PZH5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "BEAM clamps",
+            "sub": "Defense Logistics Agency · US$87K · 2026",
+            "status": "Contract",
+            "date": "09 Feb 2026",
+            "iso": "2026-02-09",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Ubiquiti NETWORKS, INC. WI-FI equipment",
+            "sub": "Department of the Army · US$39K · 2025–2026",
+            "status": "Contract",
+            "date": "26 Sep 2025",
+            "iso": "2025-09-26",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Surveillance EAR pieces",
+            "sub": "Department of the Navy · US$26K · 2026",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Titan disruption system - electrical breech for organization",
+            "sub": "Department of the Navy · US$17K · 2026",
+            "status": "Contract",
+            "date": "29 Jul 2026",
+            "iso": "2026-07-29",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "0427-08 - glenair connectors",
+            "sub": "Department of the Navy · US$16K · 2026",
+            "status": "Contract",
+            "date": "31 Jul 2026",
+            "iso": "2026-07-31",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "The KPPA-900-120-11.5 horizontal polarized antenna with cables",
+            "sub": "Department of the Navy · US$14K · 2026",
+            "status": "Contract",
+            "date": "29 Apr 2026",
+            "iso": "2026-04-29",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$174K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$146K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$39K · 1 contract",
+            "status": "verified",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI G9YHNUY9PZH5",
+            "url": "https://www.usaspending.gov/recipient/cf921aa2-26b2-8ec9-b078-9764cff6ed50-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPMYM226P5183",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPMYM226P5183_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W50S8825PA008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W50S8825PA008_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6328526PS030",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6328526PS030_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017426P1162",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017426P1162_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017826P6770",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017826P6770_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017326P1325",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017326P1325_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d80ba75c626bbb43"
+    },
+    "sandem-industries-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SANDEM INDUSTRIES INC is a US company, with its seat in Butler. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SANDEM INDUSTRIES INC is a US company, with its seat in Butler. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Butler, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D189PZN8WH25",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Butler, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D189PZN8WH25",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SANDEM INDUSTRIES INC, UEI D189PZN8WH25",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/25775882-3d44-e32f-ff9a-024c4f09d592-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/25775882-3d44-e32f-ff9a-024c4f09d592-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Butler",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SANDEM INDUSTRIES INC is a US company, with its seat in Butler. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$16K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Butler, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI D189PZN8WH25",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "7226FR954",
+            "sub": "Department of the Navy · US$16K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Dec 2025",
+            "iso": "2025-12-22",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$33K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI D189PZN8WH25",
+            "url": "https://www.usaspending.gov/recipient/25775882-3d44-e32f-ff9a-024c4f09d592-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0017426P1026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017426P1026_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3afc3568ac084b34"
     }
   }
 }
