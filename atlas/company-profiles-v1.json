@@ -730579,7 +730579,7 @@
             "Headquarters"
           ],
           [
-            "LEI 3C7474T6CDKPR9K6YT90",
+            "UEI E3HYKKLT5ZT1",
             "Register"
           ]
         ],
@@ -730589,7 +730589,7 @@
             "Headquarters"
           ],
           [
-            "LEI 3C7474T6CDKPR9K6YT90",
+            "UEI E3HYKKLT5ZT1",
             "Register"
           ]
         ]
@@ -730617,12 +730617,12 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity GENERAL ELECTRIC COMPANY, LEI 3C7474T6CDKPR9K6YT90",
+          "claim": "Legal entity GENERAL ELECTRIC COMPANY, UEI E3HYKKLT5ZT1",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
@@ -730658,21 +730658,21 @@
             "value": "US$2.5B",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
             "value": "936",
             "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
             "src": [
-              10
+              1
             ]
           },
           {
             "value": "US$1.2B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              10
+              1
             ]
           }
         ],
@@ -730683,7 +730683,7 @@
             null
           ],
           [
-            "LEI 3C7474T6CDKPR9K6YT90",
+            "UEI E3HYKKLT5ZT1",
             "Register",
             1
           ]
@@ -730769,9 +730769,9 @@
             "sub": "Customer · US$4.2B · 3 contracts",
             "status": "verified",
             "src": [
+              1,
               2,
-              3,
-              9
+              3
             ]
           },
           {
@@ -730780,9 +730780,9 @@
             "sub": "Customer · US$2.7B · 2 contracts",
             "status": "verified",
             "src": [
+              1,
               5,
-              7,
-              10
+              7
             ]
           },
           {
@@ -730801,8 +730801,8 @@
             "sub": "Customer · US$1.3B · 1 contract",
             "status": "verified",
             "src": [
-              4,
-              10
+              1,
+              4
             ]
           },
           {
@@ -730811,7 +730811,7 @@
             "sub": "Customer · US$499.2M",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
@@ -730820,7 +730820,7 @@
             "sub": "Customer · US$3.3M",
             "status": "verified",
             "src": [
-              10
+              1
             ]
           },
           {
@@ -730830,7 +730830,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           },
           {
@@ -730840,7 +730840,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              11
+              10
             ]
           }
         ],
@@ -730848,8 +730848,8 @@
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 3C7474T6CDKPR9K6YT90",
-            "url": "https://search.gleif.org/#/record/3C7474T6CDKPR9K6YT90"
+            "title": "Register · UEI E3HYKKLT5ZT1",
+            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
           },
           {
             "title": "USAspending.gov · FA862616C2138",
@@ -730884,16 +730884,12 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA862620F0029_9700_FA862618D0029_9700"
           },
           {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 6 Dec 2026",
-            "url": "https://www.usaspending.gov/recipient/61dfb4da-ba2f-398f-13e9-5792607bf051-C/latest"
-          },
-          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
           }
         ]
       },
-      "card_hash": "85f0a9f414d50ff0"
+      "card_hash": "175b5ae659fadbed"
     },
     "gk-mechanical-systems-llc": {
       "developments": [],
@@ -748039,6 +748035,259 @@
         ]
       },
       "card_hash": "77d1003b8b158ff2"
+    },
+    "johnson-manufacturing-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "JOHNSON MANUFACTURING, INC. is a US company, with its seat in Huntington Beach. US federal spending records show US$3.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "JOHNSON MANUFACTURING, INC. is a US company, with its seat in Huntington Beach. US federal spending records show US$3.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Huntington Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L3PZSNTL9U74",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Huntington Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L3PZSNTL9U74",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity JOHNSON MANUFACTURING, INC., UEI L3PZSNTL9U74",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/fa37598b-d463-4198-c9de-d8271b6297ef-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/fa37598b-d463-4198-c9de-d8271b6297ef-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Huntington Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "JOHNSON MANUFACTURING, INC. is a US company, with its seat in Huntington Beach. US federal spending records show US$3.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "7",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Huntington Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI L3PZSNTL9U74",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726C0032",
+            "sub": "Defense Logistics Agency · US$3.7M · 2025–2027",
+            "status": "Contract",
+            "date": "19 Nov 2025",
+            "iso": "2025-11-19",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "NSN: 1680016780514LE NOUN: FLANGE,COMPANION,AI",
+            "sub": "Department of the Air Force · US$803K · 2025–2027",
+            "status": "Contract",
+            "date": "30 Apr 2025",
+            "iso": "2025-04-30",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A725P7660",
+            "sub": "Defense Logistics Agency · US$160K · 2025–2027",
+            "status": "Contract",
+            "date": "07 Apr 2025",
+            "iso": "2025-04-07",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A724F8488",
+            "sub": "Defense Logistics Agency · US$65K · 2024–2026",
+            "status": "Contract",
+            "date": "07 Jun 2024",
+            "iso": "2024-06-07",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A725F8502",
+            "sub": "Defense Logistics Agency · US$65K · 2025–2026",
+            "status": "Contract",
+            "date": "14 Aug 2025",
+            "iso": "2025-08-14",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A725F5622",
+            "sub": "Defense Logistics Agency · US$46K · 2025–2026",
+            "status": "Contract",
+            "date": "24 Apr 2025",
+            "iso": "2025-04-24",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "FLANGE, COMPANION, C-130, NSN 1680-01-678-0514 LE",
+            "sub": "Department of the Air Force · US$43K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Sep 2025",
+            "iso": "2025-09-03",
+            "ongoing": false,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$7.8M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$846K · 2 contracts",
+            "status": "verified",
+            "src": [
+              3,
+              8
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI L3PZSNTL9U74",
+            "url": "https://www.usaspending.gov/recipient/fa37598b-d463-4198-c9de-d8271b6297ef-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726C0032",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726C0032_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA820325C0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA820325C0005_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A725P7660",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A725P7660_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A724F8488",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A724F8488_9700_SPE4A724D5229_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A725F8502",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A725F8502_9700_SPE4A724D5229_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A725F5622",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A725F5622_9700_SPE4A724D5229_9700"
+          },
+          {
+            "title": "USAspending.gov · FA820325P0004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA820325P0004_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "48e15152743f899f"
     }
   }
 }
