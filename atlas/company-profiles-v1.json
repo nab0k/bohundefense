@@ -713161,8 +713161,8 @@
         ]
       ],
       "about": {
-        "workspace": "SIMMONDS PRECISION PRODUCTS INC is a US company, with its seat in Vergennes. US federal spending records show US$22.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 96 contracts; the largest customer is the Department of the Navy.",
-        "overview": "SIMMONDS PRECISION PRODUCTS INC is a US company, with its seat in Vergennes. US federal spending records show US$22.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 96 contracts; the largest customer is the Department of the Navy."
+        "workspace": "SIMMONDS PRECISION PRODUCTS INC is a US company, with its seat in Vergennes. US federal spending records show US$20.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 96 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SIMMONDS PRECISION PRODUCTS INC is a US company, with its seat in Vergennes. US federal spending records show US$20.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 96 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -713241,13 +713241,13 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SIMMONDS PRECISION PRODUCTS INC is a US company, with its seat in Vergennes. US federal spending records show US$22.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 96 contracts; the largest customer is the Department of the Navy.",
+        "lead": "SIMMONDS PRECISION PRODUCTS INC is a US company, with its seat in Vergennes. US federal spending records show US$20.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 96 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$22.1M",
+            "value": "US$20.2M",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
             "src": [
               1
@@ -713379,7 +713379,7 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$12.6M · 3 contracts",
+            "sub": "Customer · US$10.8M · 3 contracts",
             "status": "verified",
             "src": [
               1,
@@ -713438,7 +713438,7 @@
           }
         ]
       },
-      "card_hash": "3c010a1e85f484f8"
+      "card_hash": "c598eebed07003e8"
     },
     "malones-cnc-machining-inc": {
       "developments": [],
@@ -759174,6 +759174,409 @@
         ]
       },
       "card_hash": "43be0f5e90182699"
+    },
+    "cpmg-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CPMG, INC. is a US company registered in 2003, with its seat in Dallas. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "CPMG, INC. is a US company registered in 2003, with its seat in Dallas. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2003",
+            "Registered"
+          ],
+          [
+            "Dallas, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI FJGXH83P6BIM3DIKIU26",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2003",
+            "Registered"
+          ],
+          [
+            "Dallas, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI FJGXH83P6BIM3DIKIU26",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CPMG, INC., LEI FJGXH83P6BIM3DIKIU26",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/FJGXH83P6BIM3DIKIU26"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/81264419-7f66-5921-a774-28acec6214d2-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dallas",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CPMG, INC. is a US company registered in 2003, with its seat in Dallas. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2003",
+            "Registered",
+            null
+          ],
+          [
+            "Dallas, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI FJGXH83P6BIM3DIKIU26",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI FJGXH83P6BIM3DIKIU26",
+            "url": "https://api.gleif.org/api/v1/lei-records/FJGXH83P6BIM3DIKIU26"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/81264419-7f66-5921-a774-28acec6214d2-C/latest"
+          }
+        ]
+      },
+      "card_hash": "40c3b42153ce707e"
+    },
+    "crestview-aerospace-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-06",
+      "status_label": "Reviewed card · 06 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CRESTVIEW AEROSPACE LLC is a US company, with its seat in Crestview. US federal spending records show US$4.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "CRESTVIEW AEROSPACE LLC is a US company, with its seat in Crestview. US federal spending records show US$4.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Crestview, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VLZKM3W5CAC8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Crestview, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VLZKM3W5CAC8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CRESTVIEW AEROSPACE LLC, UEI VLZKM3W5CAC8",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d3481034-06fd-e4cd-cfc1-5ecc340f2ea3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "sources": 1,
+          "date": "06 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d3481034-06fd-e4cd-cfc1-5ecc340f2ea3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "06 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Crestview",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CRESTVIEW AEROSPACE LLC is a US company, with its seat in Crestview. US federal spending records show US$4.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$4.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Crestview, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI VLZKM3W5CAC8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "AFC-511 BU 7.0/8.1 install - AC #1",
+            "sub": "Department of the Navy · US$10.1M · 2022–2029",
+            "status": "Contract",
+            "date": "22 Sep 2022",
+            "iso": "2022-09-22",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "This is a delivery order for the installation of KC-130J laircm systems INTO fourteen (14) DON AIRCRAFT.",
+            "sub": "Department of the Navy · US$4.2M · 2026–2028",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A723P9118",
+            "sub": "Defense Logistics Agency · 2023–2025",
+            "status": "Contract",
+            "date": "15 May 2023",
+            "iso": "2023-05-15",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A724P0997",
+            "sub": "Defense Logistics Agency · 2023–2025",
+            "status": "Contract",
+            "date": "24 Oct 2023",
+            "iso": "2023-10-24",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$18.5M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · 2 contracts",
+            "status": "verified",
+            "src": [
+              4,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI VLZKM3W5CAC8",
+            "url": "https://www.usaspending.gov/recipient/d3481034-06fd-e4cd-cfc1-5ecc340f2ea3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0042122F1050",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042122F1050_9700_N0042120D0098_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042126F0404",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F0404_9700_N0042120D0098_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A724P0997",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A724P0997_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A723P9118",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A723P9118_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "643eb16cd245ee51"
     }
   }
 }
