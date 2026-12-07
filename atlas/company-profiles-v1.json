@@ -797717,6 +797717,184 @@
         ]
       },
       "card_hash": "cb6937ec29309421"
+    },
+    "cribprocure-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-07",
+      "status_label": "Reviewed card · 07 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CRIBPROCURE INC. is a US company, with its seat in Lago Vista. US federal spending records show US$227K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 7 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CRIBPROCURE INC. is a US company, with its seat in Lago Vista. US federal spending records show US$227K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 7 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lago Vista, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VM97Z8MU4Z11",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lago Vista, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VM97Z8MU4Z11",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CRIBPROCURE INC., UEI VM97Z8MU4Z11",
+          "sources": 1,
+          "date": "07 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/259d5eab-72de-4211-f8cf-f26b540b4542-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 7 Dec 2026",
+          "sources": 1,
+          "date": "07 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/259d5eab-72de-4211-f8cf-f26b540b4542-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "07 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lago Vista",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CRIBPROCURE INC. is a US company, with its seat in Lago Vista. US federal spending records show US$227K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 7 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$227K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 7 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 7 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lago Vista, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI VM97Z8MU4Z11",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A725PD176",
+            "sub": "Defense Logistics Agency · US$560K · 2025–2026",
+            "status": "Contract",
+            "date": "30 Jul 2025",
+            "iso": "2025-07-30",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M026V1394",
+            "sub": "Defense Logistics Agency · 2025–2026",
+            "status": "Contract",
+            "date": "11 Dec 2025",
+            "iso": "2025-12-11",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$787K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI VM97Z8MU4Z11",
+            "url": "https://www.usaspending.gov/recipient/259d5eab-72de-4211-f8cf-f26b540b4542-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A725PD176",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A725PD176_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026V1394",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026V1394_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "19493e92c230f0b5"
     }
   }
 }
