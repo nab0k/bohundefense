@@ -800662,6 +800662,184 @@
         ]
       },
       "card_hash": "f89f5c37d1aea000"
+    },
+    "performance-designs-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-07",
+      "status_label": "Reviewed card · 07 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PERFORMANCE DESIGNS INC is a US company, with its seat in Deland. US federal spending records show US$292K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 7 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "overview": "PERFORMANCE DESIGNS INC is a US company, with its seat in Deland. US federal spending records show US$292K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 7 Dec 2026 across 2 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Deland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ECK5LJ47MJJ3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Deland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ECK5LJ47MJJ3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PERFORMANCE DESIGNS INC, UEI ECK5LJ47MJJ3",
+          "sources": 1,
+          "date": "07 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/df478d93-ed18-bca1-e885-59b0560de217-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 7 Dec 2026",
+          "sources": 1,
+          "date": "07 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/df478d93-ed18-bca1-e885-59b0560de217-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "07 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Deland",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PERFORMANCE DESIGNS INC is a US company, with its seat in Deland. US federal spending records show US$292K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 7 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$292K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 7 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 7 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Deland, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ECK5LJ47MJJ3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Military freefall equipment",
+            "sub": "Department of the Army · US$292K · 2026–2027",
+            "status": "Contract",
+            "date": "24 Jul 2026",
+            "iso": "2026-07-24",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "REQUIREMENT: LIFE cycle replacement of parachute equipment for the US ARMY golden knights parachute demonstration TEAM.",
+            "sub": "Department of the Army · US$218K · 2025–2026",
+            "status": "Contract",
+            "date": "28 Aug 2025",
+            "iso": "2025-08-28",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$802K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ECK5LJ47MJJ3",
+            "url": "https://www.usaspending.gov/recipient/df478d93-ed18-bca1-e885-59b0560de217-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911QY26PA040",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911QY26PA040_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W9124D25PA210",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W9124D25PA210_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3b237b9b33b4fa53"
     }
   }
 }
