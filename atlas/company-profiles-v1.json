@@ -820894,6 +820894,309 @@
         ]
       },
       "card_hash": "8c34c72845398e95"
+    },
+    "telephonics-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TELEPHONICS CORP is a US company, with its seat in Farmingdale. US federal spending records show US$49.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 58 contracts; the largest customer is the Department of the Navy.",
+        "overview": "TELEPHONICS CORP is a US company, with its seat in Farmingdale. US federal spending records show US$49.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 58 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Farmingdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NEKSUF388F83",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Farmingdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NEKSUF388F83",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TELEPHONICS CORP, UEI NEKSUF388F83",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c92e89d8-b05b-b3c8-a18c-ceb8db7f4aec-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c92e89d8-b05b-b3c8-a18c-ceb8db7f4aec-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Farmingdale",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TELEPHONICS CORP is a US company, with its seat in Farmingdale. US federal spending records show US$49.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 58 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$49.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "58",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$19.1M",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Farmingdale, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NEKSUF388F83",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "PDRS-PIFF system PRODUCTION.",
+            "sub": "Department of the Army · US$27.7M · 2023–2028",
+            "status": "Contract",
+            "date": "23 Jun 2023",
+            "iso": "2023-06-23",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Passive detection & reporting system identification friend or FOE (PDRS/PIFF).",
+            "sub": "Department of the Army · US$27.5M · 2025–2028",
+            "status": "Contract",
+            "date": "03 Jul 2025",
+            "iso": "2025-07-03",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Award clins 0007 and 0009 to allow WORK on passive MODE S/ADS-B",
+            "sub": "Department of the Navy · US$22.5M · 2025–2028",
+            "status": "Contract",
+            "date": "25 Aug 2025",
+            "iso": "2025-08-25",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Interface UNIT, communication",
+            "sub": "Defense Logistics Agency · US$8.0M · 2024–2026",
+            "status": "Contract",
+            "date": "27 Feb 2024",
+            "iso": "2024-02-27",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "170 EACH CONTROL, interface NSN: 5895-01-652-2181 P/N: 899-3100-117",
+            "sub": "Defense Logistics Agency · US$6.7M · 2026–2029",
+            "status": "Contract",
+            "date": "01 May 2026",
+            "iso": "2026-05-01",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Interrogator identi",
+            "sub": "Defense Logistics Agency · US$4.6M · 2026–2028",
+            "status": "Contract",
+            "date": "26 Mar 2026",
+            "iso": "2026-03-26",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Audio computer",
+            "sub": "Department of the Navy · US$4.4M · 2024–2027",
+            "status": "Contract",
+            "date": "25 Nov 2024",
+            "iso": "2024-11-25",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Spares",
+            "sub": "Defense Logistics Agency · US$4.1M · 2024–2027",
+            "status": "Contract",
+            "date": "27 Aug 2024",
+            "iso": "2024-08-27",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$71.9M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$46.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$36.8M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$155K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NEKSUF388F83",
+            "url": "https://www.usaspending.gov/recipient/c92e89d8-b05b-b3c8-a18c-ceb8db7f4aec-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W31P4Q23F0205",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q23F0205_9700_W31P4Q23D0011_9700"
+          },
+          {
+            "title": "USAspending.gov · W31P4Q25F0040",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q25F0040_9700_W31P4Q23D0011_9700"
+          },
+          {
+            "title": "USAspending.gov · N0001925C0115",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001925C0115_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRRA124F0078",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRRA124F0078_9700_SPRRA120D0060_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRRA126F0034",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRRA126F0034_9700_SPRRA126D0006_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRPA126CWA08",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRPA126CWA08_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038325CB009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038325CB009_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRRA124F0161",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRRA124F0161_9700_SPRRA120D0060_9700"
+          }
+        ]
+      },
+      "card_hash": "7b33135d588eb1fa"
     }
   }
 }
