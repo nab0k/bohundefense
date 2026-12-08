@@ -809990,6 +809990,683 @@
         ]
       },
       "card_hash": "dcd99315c4637121"
+    },
+    "drake-air-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DRAKE AIR, INC is a US company, with its seat in Tulsa. US federal spending records show US$261K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "DRAKE AIR, INC is a US company, with its seat in Tulsa. US federal spending records show US$261K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tulsa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI X8GXTFPKANF2",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tulsa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI X8GXTFPKANF2",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DRAKE AIR, INC, UEI X8GXTFPKANF2",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/28fded88-060b-0b1c-3a12-d5203f818a3c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/28fded88-060b-0b1c-3a12-d5203f818a3c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tulsa",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DRAKE AIR, INC is a US company, with its seat in Tulsa. US federal spending records show US$261K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$261K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$230K",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tulsa, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI X8GXTFPKANF2",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "NSN: 1615012903175 P/N: 11669-000RMC: 3C NOM: RADIATORPLATFORM: H-60 FMS CASE: TW-P-MCQSHIP TO: PTW004 MARK FOR: PTWB00S",
+            "sub": "Department of the Navy · US$173K · 2026–2027",
+            "status": "Contract",
+            "date": "28 Jan 2026",
+            "iso": "2026-01-28",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "HEAT SINK assembly",
+            "sub": "Department of the Navy · US$52K · 2026–2027",
+            "status": "Contract",
+            "date": "17 Jun 2026",
+            "iso": "2026-06-17",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Remanufacture of E-3 primary secondary HEAT exchanger",
+            "sub": "Department of the Air Force · US$31K · 2026",
+            "status": "Contract",
+            "date": "08 Jun 2026",
+            "iso": "2026-06-08",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract N0038326C0007",
+            "sub": "Department of the Navy · US$4K · 2025",
+            "status": "Contract",
+            "date": "27 Oct 2025",
+            "iso": "2025-10-27",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$460K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$62K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI X8GXTFPKANF2",
+            "url": "https://www.usaspending.gov/recipient/28fded88-060b-0b1c-3a12-d5203f818a3c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0038326PF051",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326PF051_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038326PBA29",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326PBA29_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA811826F0149",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA811826F0149_9700_FA811826D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · N0038326C0007",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326C0007_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b7b2eaaddd24f6bf"
+    },
+    "servo-instrument-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SERVO INSTRUMENT CORPORATION is a US company, with its seat in Baraboo. US federal spending records show US$248K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SERVO INSTRUMENT CORPORATION is a US company, with its seat in Baraboo. US federal spending records show US$248K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Baraboo, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DBKEUDWDNHD9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Baraboo, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DBKEUDWDNHD9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SERVO INSTRUMENT CORPORATION, UEI DBKEUDWDNHD9",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/654e5a37-f7a3-25ae-a7cf-69fb2ad7290c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/654e5a37-f7a3-25ae-a7cf-69fb2ad7290c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Baraboo",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SERVO INSTRUMENT CORPORATION is a US company, with its seat in Baraboo. US federal spending records show US$248K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$248K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "13",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Baraboo, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DBKEUDWDNHD9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P4354",
+            "sub": "Defense Logistics Agency · US$103K · 2026–2027",
+            "status": "Contract",
+            "date": "30 Jul 2026",
+            "iso": "2026-07-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126V5967",
+            "sub": "Defense Logistics Agency · US$26K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Feb 2026",
+            "iso": "2026-02-09",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726F7290",
+            "sub": "Defense Logistics Agency · US$18K · 2026–2027",
+            "status": "Contract",
+            "date": "27 May 2026",
+            "iso": "2026-05-27",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126V1004",
+            "sub": "Defense Logistics Agency · US$18K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Oct 2025",
+            "iso": "2025-10-20",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126V4240",
+            "sub": "Defense Logistics Agency · US$13K · 2025–2026",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A726F3534",
+            "sub": "Defense Logistics Agency · US$12K · 2026",
+            "status": "Contract",
+            "date": "20 Feb 2026",
+            "iso": "2026-02-20",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M126F1714",
+            "sub": "Defense Logistics Agency · US$12K · 2026–2027",
+            "status": "Contract",
+            "date": "05 Feb 2026",
+            "iso": "2026-02-05",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M126V9811",
+            "sub": "Defense Logistics Agency · US$11K · 2026–2027",
+            "status": "Contract",
+            "date": "25 Jun 2026",
+            "iso": "2026-06-25",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$463K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DBKEUDWDNHD9",
+            "url": "https://www.usaspending.gov/recipient/654e5a37-f7a3-25ae-a7cf-69fb2ad7290c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P4354",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P4354_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V5967",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V5967_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F7290",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F7290_9700_SPE4A725D5141_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V1004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V1004_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V4240",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V4240_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F3534",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F3534_9700_SPE4A725D5141_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F1714",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F1714_9700_SPE7M526D60GJ_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V9811",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V9811_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3134fab2e30ef386"
+    },
+    "zaden-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ZADEN TECHNOLOGIES, INC. is a US company, with its seat in Huntsville. US federal spending records show US$179K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 3 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "ZADEN TECHNOLOGIES, INC. is a US company, with its seat in Huntsville. US federal spending records show US$179K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 3 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Huntsville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NZURD3WJR541",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Huntsville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NZURD3WJR541",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ZADEN TECHNOLOGIES, INC., UEI NZURD3WJR541",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/998b2dd7-b7e3-74a4-9859-490c9e0a587d-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/998b2dd7-b7e3-74a4-9859-490c9e0a587d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Huntsville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ZADEN TECHNOLOGIES, INC. is a US company, with its seat in Huntsville. US federal spending records show US$179K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 3 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$179K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Huntsville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NZURD3WJR541",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "F2D-11951 zaden technologies - collaborate with AFRL/RVES, with the support of AFLCMC/WNS, to define specific applicatio",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2027",
+            "status": "Contract",
+            "date": "18 Jun 2025",
+            "iso": "2025-06-18",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "An AI/ML approach to ADA-TO-C++ conversion and software containerization for thaad modernization",
+            "sub": "Missile Defense Agency · US$179K · 2025–2026",
+            "status": "Contract",
+            "date": "05 Dec 2025",
+            "iso": "2025-12-05",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.8M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$358K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NZURD3WJR541",
+            "url": "https://www.usaspending.gov/recipient/998b2dd7-b7e3-74a4-9859-490c9e0a587d-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA254125CB056",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA254125CB056_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ086026CE026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ086026CE026_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG288",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG288_9700_HQ085926DG440_9700"
+          }
+        ]
+      },
+      "card_hash": "25ca69585e4ca1ee"
     }
   }
 }
