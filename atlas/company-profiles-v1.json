@@ -819123,6 +819123,220 @@
         ]
       },
       "card_hash": "4fbc9b895f4ec58e"
+    },
+    "kinnami-software-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "KINNAMI SOFTWARE CORPORATION is a US company, with its seat in Braintree. US federal spending records show US$110K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "KINNAMI SOFTWARE CORPORATION is a US company, with its seat in Braintree. US federal spending records show US$110K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Braintree, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HGM7T5MWRT37",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Braintree, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HGM7T5MWRT37",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity KINNAMI SOFTWARE CORPORATION, UEI HGM7T5MWRT37",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cbeb24e1-36cf-16dd-fcf8-efa1da3f8033-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cbeb24e1-36cf-16dd-fcf8-efa1da3f8033-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Braintree",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "KINNAMI SOFTWARE CORPORATION is a US company, with its seat in Braintree. US federal spending records show US$110K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$110K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Braintree, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI HGM7T5MWRT37",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "DATA management and MULTI-LEVEL security for the compass CALL program",
+            "sub": "Department of the Air Force · US$2.7M · 2022–2027",
+            "status": "Contract",
+            "date": "25 Jul 2022",
+            "iso": "2022-07-25",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "BIG safari",
+            "sub": "Department of the Air Force · US$2.0M · 2024–2026",
+            "status": "Contract",
+            "date": "26 Nov 2024",
+            "iso": "2024-11-26",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Resilient space DATA operations through dynamic network reconfiguration and secure relay management",
+            "sub": "Department of the Air Force · US$110K · 2026",
+            "status": "Contract",
+            "date": "17 Jun 2026",
+            "iso": "2026-06-17",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$5.0M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI HGM7T5MWRT37",
+            "url": "https://www.usaspending.gov/recipient/cbeb24e1-36cf-16dd-fcf8-efa1da3f8033-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864922P1106",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864922P1106_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA862025CB008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA862025CB008_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0333",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0333_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG456",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG456_9700_HQ085926DF326_9700"
+          }
+        ]
+      },
+      "card_hash": "7aeb14b335af80dc"
     }
   }
 }
