@@ -833639,6 +833639,599 @@
         ]
       },
       "card_hash": "1ba0f5cc1146e92a"
+    },
+    "brig-u-s-a-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Brig U.S.A., LLC is a US company registered in 2015, with its seat in Lutherville. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "Brig U.S.A., LLC is a US company registered in 2015, with its seat in Lutherville. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2015",
+            "Registered"
+          ],
+          [
+            "Lutherville, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900Z5O1T860EEH261",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2015",
+            "Registered"
+          ],
+          [
+            "Lutherville, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900Z5O1T860EEH261",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Brig U.S.A., LLC, LEI 254900Z5O1T860EEH261",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900Z5O1T860EEH261"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/788d4940-bb04-2d03-5d78-d85de36d2936-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/788d4940-bb04-2d03-5d78-d85de36d2936-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lutherville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Brig U.S.A., LLC is a US company registered in 2015, with its seat in Lutherville. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2015",
+            "Registered",
+            null
+          ],
+          [
+            "Lutherville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900Z5O1T860EEH261",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "POST award conference",
+            "sub": "Department of the Navy · US$1K · 2026",
+            "status": "Contract",
+            "date": "11 May 2026",
+            "iso": "2026-05-11",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900Z5O1T860EEH261",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900Z5O1T860EEH261"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/788d4940-bb04-2d03-5d78-d85de36d2936-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0002426F22B1",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F22B1_9700_N0002426D2211_9700"
+          }
+        ]
+      },
+      "card_hash": "20ec15a72190787b"
+    },
+    "cummins-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CUMMINS INC. is a US company registered in 1919, with its seat in Indianapolis. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4,911 contracts; the largest customer is the Department of the Army.",
+        "overview": "CUMMINS INC. is a US company registered in 1919, with its seat in Indianapolis. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4,911 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1919",
+            "Registered"
+          ],
+          [
+            "Indianapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI ZUNI8PYC725B6H8JU438",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1919",
+            "Registered"
+          ],
+          [
+            "Indianapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI ZUNI8PYC725B6H8JU438",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CUMMINS INC., LEI ZUNI8PYC725B6H8JU438",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/ZUNI8PYC725B6H8JU438"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/bd24e068-bcad-bd3f-24c2-233dee816bd1-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7c28fef0-3401-2b48-10df-34933d8ff53e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Indianapolis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CUMMINS INC. is a US company registered in 1919, with its seat in Indianapolis. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 4,911 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$64.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026",
+            "src": [
+              11
+            ]
+          },
+          {
+            "value": "4,911",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              11
+            ]
+          },
+          {
+            "value": "US$54.3M",
+            "label": "largest customer: Department of the Army",
+            "src": [
+              11
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1919",
+            "Registered",
+            null
+          ],
+          [
+            "Indianapolis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI ZUNI8PYC725B6H8JU438",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Delivery order for a quantity of 232 EACH, V903 675 HP BFVS new on skids and 5 EACH, V903 675 HP common spare new in con",
+            "sub": "Department of the Army · US$39.4M · 2025–2027",
+            "status": "Contract",
+            "date": "11 Mar 2025",
+            "iso": "2025-03-11",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Delivery order W912CH-24-F-0136 to contract W56HZV-23-D-0048 authorizing a quantity of 200 AMPV 675 HP NEW, and 1 M109 6",
+            "sub": "Department of the Army · US$34.8M · 2024–2026",
+            "status": "Contract",
+            "date": "24 Jul 2024",
+            "iso": "2024-07-24",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Delivery order for a quantity of 120 EACH, V903 600 HP RWS reman in container engines and a quantity of 80 EACH, V903 60",
+            "sub": "Department of the Army · US$30.8M · 2026–2027",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Delivery order for a quantity of 40 EACH, V903 675 HP common spare new in CONTAINER, and 130 EACH, V903 600 HP reman RWS",
+            "sub": "Department of the Army · US$23.5M · 2025–2026",
+            "status": "Contract",
+            "date": "30 Apr 2025",
+            "iso": "2025-04-30",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Delivery order for a quantity of 80 EACH, V903 M109 675 HP NEW, and 26 MLRS 600 HP new centry V903 ENGINES.",
+            "sub": "Department of the Army · US$18.2M · 2025–2026",
+            "status": "Contract",
+            "date": "24 Apr 2025",
+            "iso": "2025-04-24",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Delivery order for V903 ENGINES.",
+            "sub": "Department of the Army · US$13.6M · 2026–2029",
+            "status": "Contract",
+            "date": "16 Jul 2026",
+            "iso": "2026-07-16",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Delivery order for a quantity of 50 EACH, V903 600 HP RWS new in container EGINES.",
+            "sub": "Department of the Army · US$9.9M · 2025–2027",
+            "status": "Contract",
+            "date": "18 Dec 2025",
+            "iso": "2025-12-18",
+            "ongoing": true,
+            "src": 9
+          },
+          {
+            "title": "Delivery order W912CH-24-F-0127 to contract W56HZV-23-D-0048 authorizing a quantity of 40 AMPV 675 HP new V903 engines a",
+            "sub": "Department of the Army · US$6.9M · 2024–2026",
+            "status": "Contract",
+            "date": "18 Sep 2024",
+            "iso": "2024-09-18",
+            "ongoing": true,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$231.5M · 8 contracts",
+            "status": "verified",
+            "src": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$10.2M",
+            "status": "verified",
+            "src": [
+              11
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$159K",
+            "status": "verified",
+            "src": [
+              11
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI ZUNI8PYC725B6H8JU438",
+            "url": "https://api.gleif.org/api/v1/lei-records/ZUNI8PYC725B6H8JU438"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/7c28fef0-3401-2b48-10df-34933d8ff53e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W912CH25F0205",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0205_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · W912CH24F0136",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH24F0136_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · W912CH26F0198",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0198_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · W912CH25F0193",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0193_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · W912CH25F0206",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0206_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · W912CH26F0379",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0379_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · W912CH26F0039",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0039_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · W912CH24F0127",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH24F0127_9700_W56HZV23D0048_9700"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 8 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/bd24e068-bcad-bd3f-24c2-233dee816bd1-C/latest"
+          }
+        ]
+      },
+      "card_hash": "6b993bd55c32e127"
     }
   }
 }
