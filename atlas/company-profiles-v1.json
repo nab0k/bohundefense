@@ -823576,6 +823576,206 @@
         ]
       },
       "card_hash": "4f62356894edacff"
+    },
+    "perform-air-international-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PERFORM AIR INTERNATIONAL INC is a US company, with its seat in Gilbert. US federal spending records show US$510K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "PERFORM AIR INTERNATIONAL INC is a US company, with its seat in Gilbert. US federal spending records show US$510K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Gilbert, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI J4SJJR87LE25",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Gilbert, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI J4SJJR87LE25",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PERFORM AIR INTERNATIONAL INC, UEI J4SJJR87LE25",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/7eaa5f37-dd23-54bb-06fd-39d3230a2de9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7eaa5f37-dd23-54bb-06fd-39d3230a2de9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Gilbert",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PERFORM AIR INTERNATIONAL INC is a US company, with its seat in Gilbert. US federal spending records show US$510K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$510K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Gilbert, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI J4SJJR87LE25",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Remanufacture of KC-135 FLAP drive ballscrew assembly",
+            "sub": "Department of the Air Force · US$344K · 2026",
+            "status": "Contract",
+            "date": "27 Apr 2026",
+            "iso": "2026-04-27",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Remanufacture of KC-135 FLAP gearbox assembly",
+            "sub": "Department of the Air Force · US$166K · 2026",
+            "status": "Contract",
+            "date": "21 Apr 2026",
+            "iso": "2026-04-21",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Remanufacture of KC135 mechanical transmission W/OUT ballscrew replacement",
+            "sub": "Defense Contract Management Agency · US$12K · 2025",
+            "status": "Contract",
+            "date": "29 Sep 2025",
+            "iso": "2025-09-29",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$12K · 1 contract",
+            "status": "verified",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI J4SJJR87LE25",
+            "url": "https://www.usaspending.gov/recipient/7eaa5f37-dd23-54bb-06fd-39d3230a2de9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA811826F0120",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA811826F0120_9700_FA811825D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · FA811826F0115",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA811826F0115_9700_FA811825D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA811825F0196",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA811825F0196_9700_FA811825D0002_9700"
+          }
+        ]
+      },
+      "card_hash": "ddb1513955720821"
     }
   }
 }
