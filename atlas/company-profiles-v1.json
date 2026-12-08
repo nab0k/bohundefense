@@ -835681,6 +835681,195 @@
         ]
       },
       "card_hash": "554782e0c1b03abb"
+    },
+    "superior-marine-ways-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SUPERIOR MARINE WAYS, INC. is a US company registered in 1979, with its seat in Proctorville. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "SUPERIOR MARINE WAYS, INC. is a US company registered in 1979, with its seat in Proctorville. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1979",
+            "Registered"
+          ],
+          [
+            "Proctorville, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300PN2P1XYKVP7M22",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1979",
+            "Registered"
+          ],
+          [
+            "Proctorville, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300PN2P1XYKVP7M22",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SUPERIOR MARINE WAYS, INC., LEI 549300PN2P1XYKVP7M22",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300PN2P1XYKVP7M22"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ebfc1d6b-9f56-3304-a5da-6a82aec7db79-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Proctorville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SUPERIOR MARINE WAYS, INC. is a US company registered in 1979, with its seat in Proctorville. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1979",
+            "Registered",
+            null
+          ],
+          [
+            "Proctorville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300PN2P1XYKVP7M22",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300PN2P1XYKVP7M22",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300PN2P1XYKVP7M22"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/ebfc1d6b-9f56-3304-a5da-6a82aec7db79-C/latest"
+          }
+        ]
+      },
+      "card_hash": "2699e3e68f73ccba"
     }
   }
 }
