@@ -834436,8 +834436,8 @@
         ]
       ],
       "about": {
-        "workspace": "ST. JOHNS SHIP BUILDING, INC. is a US company registered in 2006, with its seat in Tallahassee. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
-        "overview": "ST. JOHNS SHIP BUILDING, INC. is a US company registered in 2006, with its seat in Tallahassee. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+        "workspace": "ST. JOHNS SHIP BUILDING, INC. is a US company registered in 2006, with its seat in Tallahassee. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "ST. JOHNS SHIP BUILDING, INC. is a US company registered in 2006, with its seat in Tallahassee. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -834538,6 +834538,14 @@
           "href": "https://api.gleif.org/api/v1/lei-records/254900NOXU8ZBFP6ZH93"
         },
         {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d1f3aaba-8f81-d088-2a78-413950fe7e7c-C/latest"
+        },
+        {
           "claim": "Recipient of US Department of Defense contracts",
           "sources": 1,
           "date": "",
@@ -834562,11 +834570,26 @@
       ],
       "page": {
         "v": 2,
-        "lead": "ST. JOHNS SHIP BUILDING, INC. is a US company registered in 2006, with its seat in Tallahassee. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead": "ST. JOHNS SHIP BUILDING, INC. is a US company registered in 2006, with its seat in Tallahassee. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
-        "figures": [],
+        "figures": [
+          {
+            "value": "US$1K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
         "facts": [
           [
             "2006",
@@ -834586,6 +834609,15 @@
         ],
         "activity": [
           {
+            "title": "POST award conference",
+            "sub": "Department of the Navy · US$1K · 2026",
+            "status": "Contract",
+            "date": "11 May 2026",
+            "iso": "2026-05-11",
+            "ongoing": false,
+            "src": 3
+          },
+          {
             "title": "US Department of Defense contracts",
             "sub": "Recipient profile on USAspending.gov",
             "status": "Contracts",
@@ -834595,7 +834627,18 @@
             "src": 2
           }
         ],
-        "network": [],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
         "products": [],
         "news": [],
         "sources": [
@@ -834606,10 +834649,14 @@
           {
             "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/d1f3aaba-8f81-d088-2a78-413950fe7e7c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0002426F22B5",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426F22B5_9700_N0002426D2214_9700"
           }
         ]
       },
-      "card_hash": "482ec2db32518ba9"
+      "card_hash": "7984da91179454d4"
     }
   }
 }
