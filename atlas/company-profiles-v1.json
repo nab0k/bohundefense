@@ -825396,6 +825396,518 @@
         ]
       },
       "card_hash": "6edfde8d02e43b86"
+    },
+    "jsn-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "JSN INC is a US company, with its seat in Maywood. US federal spending records show US$205K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "JSN INC is a US company, with its seat in Maywood. US federal spending records show US$205K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Maywood, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ENMTXE7EM8H9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Maywood, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ENMTXE7EM8H9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity JSN INC, UEI ENMTXE7EM8H9",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/82761d6e-480e-7836-b50f-2bb3fa351633-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/82761d6e-480e-7836-b50f-2bb3fa351633-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Maywood",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "JSN INC is a US company, with its seat in Maywood. US federal spending records show US$205K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$205K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "15",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Maywood, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ENMTXE7EM8H9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L126P1016",
+            "sub": "Defense Logistics Agency · US$29K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Oct 2025",
+            "iso": "2025-10-23",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A726F4013",
+            "sub": "Defense Logistics Agency · US$20K · 2026",
+            "status": "Contract",
+            "date": "17 Mar 2026",
+            "iso": "2026-03-17",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726F1210",
+            "sub": "Defense Logistics Agency · US$20K · 2025–2026",
+            "status": "Contract",
+            "date": "13 Nov 2025",
+            "iso": "2025-11-13",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7L126P6012",
+            "sub": "Defense Logistics Agency · US$18K · 2026",
+            "status": "Contract",
+            "date": "13 May 2026",
+            "iso": "2026-05-13",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L326V0891",
+            "sub": "Defense Logistics Agency · US$17K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Nov 2025",
+            "iso": "2025-11-17",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L026V1150",
+            "sub": "Defense Logistics Agency · US$17K · 2026",
+            "status": "Contract",
+            "date": "20 May 2026",
+            "iso": "2026-05-20",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L126V119N",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "22 Jul 2026",
+            "iso": "2026-07-22",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A726F6812",
+            "sub": "Defense Logistics Agency · US$12K · 2026",
+            "status": "Contract",
+            "date": "19 May 2026",
+            "iso": "2026-05-19",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$353K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ENMTXE7EM8H9",
+            "url": "https://www.usaspending.gov/recipient/82761d6e-480e-7836-b50f-2bb3fa351633-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P1016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P1016_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F4013",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F4013_9700_SPE4A723D5437_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F1210",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F1210_9700_SPE4A722D0061_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P6012",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P6012_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326V0891",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326V0891_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L026V1150",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L026V1150_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V119N",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V119N_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F6812",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F6812_9700_SPE4A726D5532_9700"
+          }
+        ]
+      },
+      "card_hash": "17ee6622f0aa0a12"
+    },
+    "next-level-aviation-holdings-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NEXT LEVEL AVIATION HOLDINGS, LLC is a US company, with its seat in Dania Beach. US federal spending records show US$394K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 19 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "NEXT LEVEL AVIATION HOLDINGS, LLC is a US company, with its seat in Dania Beach. US federal spending records show US$394K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 19 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Dania Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CFX5Y5283EL5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Dania Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CFX5Y5283EL5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NEXT LEVEL AVIATION HOLDINGS, LLC, UEI CFX5Y5283EL5",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cf501cce-0c61-672e-3d10-952184dd2b52-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cf501cce-0c61-672e-3d10-952184dd2b52-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dania Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NEXT LEVEL AVIATION HOLDINGS, LLC is a US company, with its seat in Dania Beach. US federal spending records show US$394K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 19 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$394K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "19",
+            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Dania Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CFX5Y5283EL5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126F1411",
+            "sub": "Defense Logistics Agency · US$85K · 2026",
+            "status": "Contract",
+            "date": "08 Jan 2026",
+            "iso": "2026-01-08",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A125P2428",
+            "sub": "Defense Logistics Agency · US$59K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Aug 2025",
+            "iso": "2025-08-20",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126F3855",
+            "sub": "Defense Logistics Agency · US$57K · 2026–2027",
+            "status": "Contract",
+            "date": "08 Jun 2026",
+            "iso": "2026-06-08",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126F0761",
+            "sub": "Defense Logistics Agency · US$50K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Nov 2025",
+            "iso": "2025-11-20",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE8ED25P1149",
+            "sub": "Defense Logistics Agency · US$41K · 2025",
+            "status": "Contract",
+            "date": "23 May 2025",
+            "iso": "2025-05-23",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126F0478",
+            "sub": "Defense Logistics Agency · US$38K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Oct 2025",
+            "iso": "2025-10-23",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L326P3813",
+            "sub": "Defense Logistics Agency · US$33K · 2026",
+            "status": "Contract",
+            "date": "11 May 2026",
+            "iso": "2026-05-11",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M826P2229",
+            "sub": "Defense Logistics Agency · US$30K · 2026–2027",
+            "status": "Contract",
+            "date": "28 Jul 2026",
+            "iso": "2026-07-28",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$787K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CFX5Y5283EL5",
+            "url": "https://www.usaspending.gov/recipient/cf501cce-0c61-672e-3d10-952184dd2b52-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F1411",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F1411_9700_SPE7M525D60HH_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A125P2428",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A125P2428_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F3855",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F3855_9700_SPE7M525D60HH_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F0761",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F0761_9700_SPE7M525D60HH_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE8ED25P1149",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8ED25P1149_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F0478",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F0478_9700_SPE7M525D60HH_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326P3813",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326P3813_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P2229",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P2229_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b3d13308d49a963a"
     }
   }
 }
