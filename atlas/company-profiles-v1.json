@@ -823776,6 +823776,195 @@
         ]
       },
       "card_hash": "ddb1513955720821"
+    },
+    "neway-packaging-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-08",
+      "status_label": "Reviewed card · 08 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NEWAY PACKAGING CORP. is a US company registered in 1977, with its seat in Rancho Dominguez. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "NEWAY PACKAGING CORP. is a US company registered in 1977, with its seat in Rancho Dominguez. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1977",
+            "Registered"
+          ],
+          [
+            "Rancho Dominguez, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493003K6XP25KQJGW04",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1977",
+            "Registered"
+          ],
+          [
+            "Rancho Dominguez, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493003K6XP25KQJGW04",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NEWAY PACKAGING CORP., LEI 5493003K6XP25KQJGW04",
+          "sources": 1,
+          "date": "08 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493003K6XP25KQJGW04"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4aa9437d-0e56-53d9-c49d-eeaf8e69d2a3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "08 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rancho Dominguez",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NEWAY PACKAGING CORP. is a US company registered in 1977, with its seat in Rancho Dominguez. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1977",
+            "Registered",
+            null
+          ],
+          [
+            "Rancho Dominguez, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493003K6XP25KQJGW04",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493003K6XP25KQJGW04",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493003K6XP25KQJGW04"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/4aa9437d-0e56-53d9-c49d-eeaf8e69d2a3-C/latest"
+          }
+        ]
+      },
+      "card_hash": "a59fbf18ec36a55c"
     }
   }
 }
