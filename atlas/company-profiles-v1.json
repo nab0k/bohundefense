@@ -869840,6 +869840,243 @@
         ]
       },
       "card_hash": "6c4574d030371fa0"
+    },
+    "agc-acquisition-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AGC ACQUISITION, LLC is a US company, with its seat in Jupiter. US federal spending records show US$28K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "AGC ACQUISITION, LLC is a US company, with its seat in Jupiter. US federal spending records show US$28K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Jupiter, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300U677L2ATXEHA07",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Jupiter, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300U677L2ATXEHA07",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AGC ACQUISITION, LLC, LEI 549300U677L2ATXEHA07",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300U677L2ATXEHA07"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4cbdd230-1d41-8167-25cc-d34f654c7d6d-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4cbdd230-1d41-8167-25cc-d34f654c7d6d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Jupiter",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AGC ACQUISITION, LLC is a US company, with its seat in Jupiter. US federal spending records show US$28K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$28K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Jupiter, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300U677L2ATXEHA07",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726F7281",
+            "sub": "Defense Logistics Agency · US$15K · 2026",
+            "status": "Contract",
+            "date": "27 May 2026",
+            "iso": "2026-05-27",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726F1388",
+            "sub": "Defense Logistics Agency · US$13K · 2025–2026",
+            "status": "Contract",
+            "date": "18 Nov 2025",
+            "iso": "2025-11-18",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$56K · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300U677L2ATXEHA07",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300U677L2ATXEHA07"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/4cbdd230-1d41-8167-25cc-d34f654c7d6d-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F7281",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F7281_9700_SPE4A722D5227_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F1388",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F1388_9700_SPE4A722D5227_9700"
+          }
+        ]
+      },
+      "card_hash": "a4b6fce2694f2d6a"
     }
   }
 }
