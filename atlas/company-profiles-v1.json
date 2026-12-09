@@ -840768,6 +840768,195 @@
         ]
       },
       "card_hash": "61370564375b4a49"
+    },
+    "altec-industries-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Altec Industries, Inc. is a US company registered in 1956, with its seat in Birmingham. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Altec Industries, Inc. is a US company registered in 1956, with its seat in Birmingham. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1956",
+            "Registered"
+          ],
+          [
+            "Birmingham, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300KF0JYQA9DLQK04",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1956",
+            "Registered"
+          ],
+          [
+            "Birmingham, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300KF0JYQA9DLQK04",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Altec Industries, Inc., LEI 549300KF0JYQA9DLQK04",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300KF0JYQA9DLQK04"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/46611405-acc9-4d9a-aa46-d771da3e2ec2-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Birmingham",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Altec Industries, Inc. is a US company registered in 1956, with its seat in Birmingham. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1956",
+            "Registered",
+            null
+          ],
+          [
+            "Birmingham, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300KF0JYQA9DLQK04",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300KF0JYQA9DLQK04",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300KF0JYQA9DLQK04"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/46611405-acc9-4d9a-aa46-d771da3e2ec2-C/latest"
+          }
+        ]
+      },
+      "card_hash": "26fae7a0dd8ee27a"
     }
   }
 }
