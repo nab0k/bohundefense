@@ -869564,6 +869564,282 @@
         ]
       },
       "card_hash": "206a412f0e54b31e"
+    },
+    "engine-power-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ENGINE POWER, INC. is a US company registered in 1981, with its seat in Oconomowoc. US federal spending records show US$81K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "ENGINE POWER, INC. is a US company registered in 1981, with its seat in Oconomowoc. US federal spending records show US$81K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1981",
+            "Registered"
+          ],
+          [
+            "Oconomowoc, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900576BBUHFWCMJ21",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1981",
+            "Registered"
+          ],
+          [
+            "Oconomowoc, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900576BBUHFWCMJ21",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ENGINE POWER, INC., LEI 254900576BBUHFWCMJ21",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900576BBUHFWCMJ21"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/76dfd1d3-11c3-de1e-fa8d-4920578b7209-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/76dfd1d3-11c3-de1e-fa8d-4920578b7209-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Oconomowoc",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ENGINE POWER, INC. is a US company registered in 1981, with its seat in Oconomowoc. US federal spending records show US$81K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$81K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1981",
+            "Registered",
+            null
+          ],
+          [
+            "Oconomowoc, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900576BBUHFWCMJ21",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L026F5330",
+            "sub": "Defense Logistics Agency · US$34K · 2026",
+            "status": "Contract",
+            "date": "06 Jul 2026",
+            "iso": "2026-07-06",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7L326F1799",
+            "sub": "Defense Logistics Agency · US$32K · 2026–2027",
+            "status": "Contract",
+            "date": "30 Jul 2026",
+            "iso": "2026-07-30",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7L525P1703",
+            "sub": "Defense Logistics Agency · US$32K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Jul 2025",
+            "iso": "2025-07-01",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L026F0223",
+            "sub": "Defense Logistics Agency · US$15K · 2025–2026",
+            "status": "Contract",
+            "date": "09 Oct 2025",
+            "iso": "2025-10-09",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$193K · 4 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900576BBUHFWCMJ21",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900576BBUHFWCMJ21"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/76dfd1d3-11c3-de1e-fa8d-4920578b7209-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L026F5330",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L026F5330_9700_SPE7L126D61MU_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326F1799",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326F1799_9700_SPE7L326D61MK_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L525P1703",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L525P1703_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L026F0223",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L026F0223_9700_SPE7L125D60MZ_9700"
+          }
+        ]
+      },
+      "card_hash": "6c4574d030371fa0"
     }
   }
 }
