@@ -627117,8 +627117,39 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Class 1 explosive cargo vessels",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "BUNKER FACILITY",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Class 1 explosive cargo vessels",
+              "PARAMOUNT ® operates Class 1 explosive cargo vessels which regularly sail between Europe, North America and points beyond, allowing commerci",
+              "grey"
+            ],
+            [
+              "BUNKER FACILITY",
+              "BUNKER FACILITY Loading, cross-docking and storage (temporary and long-term) for large quantities of Class 1 HazMat cargo at our bunker faci",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -627209,9 +627240,30 @@
             "src": 2
           }
         ],
-        "network": [],
+        "network": [
+          {
+            "type": "supplier",
+            "name": "Nitro-Chem",
+            "country": "PL",
+            "in_catalogue": true,
+            "sub": "Supplier · reported, not confirmed",
+            "status": "candidate",
+            "quote": "For example, in 2025, Nitro-Chem signed a contract with Paramount Enterprises International to supply 18,000 tonnes of TNT for US military programmes between 2027 and 2029.",
+            "src": [
+              3
+            ]
+          }
+        ],
         "products": [],
-        "news": [],
+        "news": [
+          {
+            "iso": "2027-01-01",
+            "kind": "Supplier",
+            "title": "Supplier: Nitro-Chem",
+            "line": "For example, in 2025, Nitro-Chem signed a contract with Paramount Enterprises International to supply 18,000 tonnes of TNT for US military programmes between 2027 and 2029.",
+            "src": 3
+          }
+        ],
         "sources": [
           {
             "title": "GLEIF · LEI 549300B2UCH0R0GO3X51",
@@ -627220,10 +627272,14 @@
           {
             "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/b76ee995-e293-3027-72b0-d72e3ce8d289-C/latest"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/rebuilding-europes-tnt-industry-procurement-challenges-and-long-term-prospects/"
           }
         ]
       },
-      "card_hash": "b3f0606da70ac238"
+      "card_hash": "8fb6a7d0c4e9bc87"
     },
     "teamvantage-molding-llc": {
       "developments": [],
@@ -753558,8 +753614,8 @@
         ]
       ],
       "about": {
-        "workspace": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
-        "overview": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+        "workspace": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -753606,7 +753662,7 @@
           "href": "https://www.usaspending.gov/search"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
@@ -753625,21 +753681,21 @@
       "footprint": [],
       "page": {
         "v": 2,
-        "lead": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$26K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Department of the Army",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Department of the Army",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
             "src": [
               1
             ]
@@ -753688,7 +753744,7 @@
           }
         ]
       },
-      "card_hash": "2aa493b0aff418de"
+      "card_hash": "d2d76a74f23d98ab"
     },
     "rcs-rocket-motor-components-inc": {
       "developments": [],
@@ -776651,8 +776707,8 @@
         ]
       ],
       "about": {
-        "workspace": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
-        "overview": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+        "workspace": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
@@ -776699,7 +776755,7 @@
           "href": "https://www.usaspending.gov/search"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
           "sources": 1,
           "date": "07 Dec 2026",
           "status": "Verified",
@@ -776718,21 +776774,21 @@
       "footprint": [],
       "page": {
         "v": 2,
-        "lead": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$461K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Defense Logistics Agency",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Defense Logistics Agency",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
             "src": [
               1
             ]
@@ -776781,7 +776837,7 @@
           }
         ]
       },
-      "card_hash": "10444f0495ac65cd"
+      "card_hash": "465091abbb25c702"
     },
     "rolls-royce-solutions-america-inc": {
       "developments": [],
@@ -814526,8 +814582,8 @@
         ]
       ],
       "about": {
-        "workspace": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
-        "overview": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+        "workspace": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -814574,7 +814630,7 @@
           "href": "https://www.usaspending.gov/search"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 8 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
           "sources": 1,
           "date": "08 Dec 2026",
           "status": "Verified",
@@ -814593,21 +814649,21 @@
       "footprint": [],
       "page": {
         "v": 2,
-        "lead": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 8 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$21K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 8 Dec 2026, almost all Department of the Navy",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Department of the Navy",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 8 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
             "src": [
               1
             ]
@@ -814656,7 +814712,7 @@
           }
         ]
       },
-      "card_hash": "d9c48f6d12edcfaf"
+      "card_hash": "ebe1e5bb0300dc7e"
     },
     "aeroforge-inc": {
       "developments": [],
@@ -837277,6 +837333,397 @@
         ]
       },
       "card_hash": "9d532d0a9601b148"
+    },
+    "cbk-aviation-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CBK AVIATION, INC. is a US company, with its seat in Santa Clarita. US federal spending records show US$76K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CBK AVIATION, INC. is a US company, with its seat in Santa Clarita. US federal spending records show US$76K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Santa Clarita, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PD9KBWQZXBA8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Santa Clarita, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PD9KBWQZXBA8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CBK AVIATION, INC., UEI PD9KBWQZXBA8",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/181b509e-d236-c0d8-1e05-882e3b4a6f6b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/181b509e-d236-c0d8-1e05-882e3b4a6f6b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Santa Clarita",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CBK AVIATION, INC. is a US company, with its seat in Santa Clarita. US federal spending records show US$76K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$76K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Santa Clarita, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PD9KBWQZXBA8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A126P0856",
+            "sub": "Defense Logistics Agency · US$75K · 2026",
+            "status": "Contract",
+            "date": "13 May 2026",
+            "iso": "2026-05-13",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A526P3282",
+            "sub": "Defense Logistics Agency · US$2K · 2026",
+            "status": "Contract",
+            "date": "28 Feb 2026",
+            "iso": "2026-02-28",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$153K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PD9KBWQZXBA8",
+            "url": "https://www.usaspending.gov/recipient/181b509e-d236-c0d8-1e05-882e3b4a6f6b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A126P0856",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A126P0856_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A526P3282",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A526P3282_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a990c845f344d4f4"
+    },
+    "patten-co-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PATTEN CO., INC. is a US company, with its seat in Jacksonville. US federal spending records show US$739K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "PATTEN CO., INC. is a US company, with its seat in Jacksonville. US federal spending records show US$739K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Jacksonville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C13AYKBB3AN5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Jacksonville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C13AYKBB3AN5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PATTEN CO., INC., UEI C13AYKBB3AN5",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/83080359-96c6-d3ea-a5f2-9fd1c4f270e7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/83080359-96c6-d3ea-a5f2-9fd1c4f270e7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Jacksonville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PATTEN CO., INC. is a US company, with its seat in Jacksonville. US federal spending records show US$739K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$739K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Jacksonville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI C13AYKBB3AN5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "This delivery order is for the procurement of 43 LRU-31 B/A LIFE rafts for PMA-290/P-8.",
+            "sub": "Department of the Navy · US$488K · 2026–2028",
+            "status": "Contract",
+            "date": "30 Jul 2026",
+            "iso": "2026-07-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "USMC LRU-33/A",
+            "sub": "Department of the Navy · US$252K · 2025–2026",
+            "status": "Contract",
+            "date": "31 Jul 2025",
+            "iso": "2025-07-31",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M425P6075",
+            "sub": "Defense Logistics Agency · US$75K · 2025–2026",
+            "status": "Contract",
+            "date": "27 Aug 2025",
+            "iso": "2025-08-27",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Inspect and repack LRU-31B/A",
+            "sub": "Department of the Navy · US$4K · 2025–2026",
+            "status": "Contract",
+            "date": "30 Sep 2025",
+            "iso": "2025-09-30",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.5M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$75K · 1 contract",
+            "status": "verified",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI C13AYKBB3AN5",
+            "url": "https://www.usaspending.gov/recipient/83080359-96c6-d3ea-a5f2-9fd1c4f270e7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0042126F1215",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F1215_9700_N0042123D0009_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042126F0371",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F0371_9700_N0042123D0009_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M425P6075",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M425P6075_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0042125P0158",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125P0158_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "0aa62314bb6e25c8"
     }
   }
 }
