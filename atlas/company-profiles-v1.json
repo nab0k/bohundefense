@@ -849695,6 +849695,599 @@
         ]
       },
       "card_hash": "7478d8505af50a55"
+    },
+    "acmt-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ACMT, INC. is a US company registered in 1986, with its seat in Manchester. US federal spending records show US$21.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "ACMT, INC. is a US company registered in 1986, with its seat in Manchester. US federal spending records show US$21.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1986",
+            "Registered"
+          ],
+          [
+            "Manchester, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493008TXETNK07Y2236",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1986",
+            "Registered"
+          ],
+          [
+            "Manchester, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493008TXETNK07Y2236",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ACMT, INC., LEI 5493008TXETNK07Y2236",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493008TXETNK07Y2236"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a05e32a8-a199-36f9-1197-c7b4f2c8225f-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a05e32a8-a199-36f9-1197-c7b4f2c8225f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Manchester",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ACMT, INC. is a US company registered in 1986, with its seat in Manchester. US federal spending records show US$21.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$21.9M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "14",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1986",
+            "Registered",
+            null
+          ],
+          [
+            "Manchester, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493008TXETNK07Y2236",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Augmentor LINER, COM",
+            "sub": "Defense Logistics Agency · US$27.0M · 2025–2026",
+            "status": "Contract",
+            "date": "25 Sep 2025",
+            "iso": "2025-09-25",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "LINER, augmentor for the F100",
+            "sub": "Defense Logistics Agency · US$8.9M · 2026–2028",
+            "status": "Contract",
+            "date": "03 Jun 2026",
+            "iso": "2026-06-03",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "LINER, augmentor for the F100",
+            "sub": "Defense Logistics Agency · US$7.6M · 2026–2028",
+            "status": "Contract",
+            "date": "09 Jul 2026",
+            "iso": "2026-07-09",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Augmentor LINER, COM",
+            "sub": "Defense Logistics Agency · US$3.4M · 2025–2027",
+            "status": "Contract",
+            "date": "24 Sep 2025",
+            "iso": "2025-09-24",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "LINER, augmentor COM",
+            "sub": "Defense Logistics Agency · US$2.9M · 2025–2027",
+            "status": "Contract",
+            "date": "16 Dec 2025",
+            "iso": "2025-12-16",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Augmentor liner",
+            "sub": "Defense Logistics Agency · US$2.3M · 2025–2027",
+            "status": "Contract",
+            "date": "04 Nov 2025",
+            "iso": "2025-11-04",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Linear augmenter COM NSN: 2840-01-308-4467 P/N: 4070107 475 EACH",
+            "sub": "Defense Logistics Agency · US$1.4M · 2024–2026",
+            "status": "Contract",
+            "date": "25 Jun 2024",
+            "iso": "2024-06-25",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "LINER, augmentor COM in support of the F100 ENGINE.",
+            "sub": "Defense Logistics Agency · US$1.1M · 2024–2027",
+            "status": "Contract",
+            "date": "12 Apr 2024",
+            "iso": "2024-04-12",
+            "ongoing": true,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$76.6M · 8 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$26K",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493008TXETNK07Y2236",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493008TXETNK07Y2236"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/a05e32a8-a199-36f9-1197-c7b4f2c8225f-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRTA125C0198",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA125C0198_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA126C0012",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA126C0012_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA126C0080",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA126C0080_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA125C1623",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA125C1623_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA126C0630",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA126C0630_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA126C0652",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA126C0652_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA124C0059",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA124C0059_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRTA124C0038",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRTA124C0038_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "7fcfa6212d7ea64f"
+    },
+    "iron-dome-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "IRON DOME INC is a US company, with its seat in Hewlett. US federal spending records show US$173K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 39 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "IRON DOME INC is a US company, with its seat in Hewlett. US federal spending records show US$173K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 39 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Hewlett, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI STEHTHGN2WS8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Hewlett, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI STEHTHGN2WS8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity IRON DOME INC, UEI STEHTHGN2WS8",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/21f055eb-d7e4-88b6-cc68-ec69d07e709e-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/21f055eb-d7e4-88b6-cc68-ec69d07e709e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Hewlett",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "IRON DOME INC is a US company, with its seat in Hewlett. US federal spending records show US$173K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 39 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$173K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "39",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Hewlett, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI STEHTHGN2WS8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P0064",
+            "sub": "Defense Logistics Agency · US$46K · 2025–2026",
+            "status": "Contract",
+            "date": "06 Oct 2025",
+            "iso": "2025-10-06",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A126P0402",
+            "sub": "Defense Logistics Agency · US$38K · 2025–2026",
+            "status": "Contract",
+            "date": "30 Dec 2025",
+            "iso": "2025-12-30",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M826P1153",
+            "sub": "Defense Logistics Agency · US$31K · 2026",
+            "status": "Contract",
+            "date": "26 Mar 2026",
+            "iso": "2026-03-26",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A726P4305",
+            "sub": "Defense Logistics Agency · US$30K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Dec 2025",
+            "iso": "2025-12-22",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A726P8837",
+            "sub": "Defense Logistics Agency · US$30K · 2026",
+            "status": "Contract",
+            "date": "18 May 2026",
+            "iso": "2026-05-18",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M224P3470",
+            "sub": "Defense Logistics Agency · US$25K · 2024",
+            "status": "Contract",
+            "date": "24 May 2024",
+            "iso": "2024-05-24",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M826P1407",
+            "sub": "Defense Logistics Agency · US$25K · 2026",
+            "status": "Contract",
+            "date": "28 Apr 2026",
+            "iso": "2026-04-28",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M126P0664",
+            "sub": "Defense Logistics Agency · US$23K · 2025–2026",
+            "status": "Contract",
+            "date": "14 Oct 2025",
+            "iso": "2025-10-14",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$420K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI STEHTHGN2WS8",
+            "url": "https://www.usaspending.gov/recipient/21f055eb-d7e4-88b6-cc68-ec69d07e709e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P0064",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P0064_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A126P0402",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A126P0402_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1153",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1153_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P8837",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P8837_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P4305",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P4305_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M224P3470",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M224P3470_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1407",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1407_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P0664",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P0664_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "6d03e1563b55ab90"
     }
   }
 }
