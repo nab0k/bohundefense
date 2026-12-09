@@ -843410,6 +843410,585 @@
         ]
       },
       "card_hash": "b042967e6ec38c14"
+    },
+    "bridon-american-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BRIDON-AMERICAN CORP is a US company, with its seat in Oakland City. US federal spending records show US$1.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "BRIDON-AMERICAN CORP is a US company, with its seat in Oakland City. US federal spending records show US$1.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Oakland City, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KGFNSLF859R7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Oakland City, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KGFNSLF859R7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BRIDON-AMERICAN CORP, UEI KGFNSLF859R7",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2b33af02-aa4e-02e7-3413-fa20c9e70375-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2b33af02-aa4e-02e7-3413-fa20c9e70375-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Oakland City",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BRIDON-AMERICAN CORP is a US company, with its seat in Oakland City. US federal spending records show US$1.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Oakland City, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KGFNSLF859R7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M223C0010",
+            "sub": "Defense Logistics Agency · US$7.1M · 2022–2027",
+            "status": "Contract",
+            "date": "06 Dec 2022",
+            "iso": "2022-12-06",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M223C0027",
+            "sub": "Defense Logistics Agency · US$3.2M · 2023–2027",
+            "status": "Contract",
+            "date": "25 Sep 2023",
+            "iso": "2023-09-25",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M226C0008",
+            "sub": "Defense Logistics Agency · US$1.6M · 2026–2027",
+            "status": "Contract",
+            "date": "26 Jan 2026",
+            "iso": "2026-01-26",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Purchase CABLE/REEL",
+            "sub": "Department of the Navy · US$1.6M · 2022–2024",
+            "status": "Contract",
+            "date": "19 May 2022",
+            "iso": "2022-05-19",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M225P2412",
+            "sub": "Defense Logistics Agency · US$779K · 2025–2027",
+            "status": "Contract",
+            "date": "15 Apr 2025",
+            "iso": "2025-04-15",
+            "ongoing": true,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$14.3M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.6M · 1 contract",
+            "status": "verified",
+            "src": [
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KGFNSLF859R7",
+            "url": "https://www.usaspending.gov/recipient/2b33af02-aa4e-02e7-3413-fa20c9e70375-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M223C0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M223C0010_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M223C0027",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M223C0027_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226C0008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226C0008_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038322CS009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038322CS009_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M225P2412",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M225P2412_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a4b09b8c4305bd50"
+    },
+    "drone-nerds-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DRONE NERDS LLC is a US company, with its seat in Fort Lauderdale. US federal spending records show US$17K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "DRONE NERDS LLC is a US company, with its seat in Fort Lauderdale. US federal spending records show US$17K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fort Lauderdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YY9CNSAKZSC6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fort Lauderdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YY9CNSAKZSC6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DRONE NERDS LLC, UEI YY9CNSAKZSC6",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/32c28cb4-8b1f-5d47-16fd-3ab3624e2ed6-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/32c28cb4-8b1f-5d47-16fd-3ab3624e2ed6-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fort Lauderdale",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DRONE NERDS LLC is a US company, with its seat in Fort Lauderdale. US federal spending records show US$17K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$17K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fort Lauderdale, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI YY9CNSAKZSC6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "FY26 F30B1 2X13TB 27SOSS FM9 - small unmanned aircraft system (SUAS)",
+            "sub": "Department of the Air Force · US$17K · 2026",
+            "status": "Contract",
+            "date": "20 Aug 2026",
+            "iso": "2026-08-20",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$34K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI YY9CNSAKZSC6",
+            "url": "https://www.usaspending.gov/recipient/32c28cb4-8b1f-5d47-16fd-3ab3624e2ed6-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA485526P0044",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA485526P0044_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3530b5c4df1db97b"
+    },
+    "williams-scotsman-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-09",
+      "status_label": "Reviewed card · 09 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Williams Scotsman, Inc. is a US company registered in 1955, with its seat in Lutherville Timonium. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Williams Scotsman, Inc. is a US company registered in 1955, with its seat in Lutherville Timonium. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1955",
+            "Registered"
+          ],
+          [
+            "Lutherville Timonium, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300DAKDS8SCO1OT57",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1955",
+            "Registered"
+          ],
+          [
+            "Lutherville Timonium, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300DAKDS8SCO1OT57",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Williams Scotsman, Inc., LEI 549300DAKDS8SCO1OT57",
+          "sources": 1,
+          "date": "09 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300DAKDS8SCO1OT57"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9a7ec19a-f2c3-e757-c667-5ded62764471-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "09 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lutherville Timonium",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Williams Scotsman, Inc. is a US company registered in 1955, with its seat in Lutherville Timonium. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1955",
+            "Registered",
+            null
+          ],
+          [
+            "Lutherville Timonium, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300DAKDS8SCO1OT57",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300DAKDS8SCO1OT57",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300DAKDS8SCO1OT57"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/9a7ec19a-f2c3-e757-c667-5ded62764471-C/latest"
+          }
+        ]
+      },
+      "card_hash": "1e2a79c2e0960cb8"
     }
   }
 }
