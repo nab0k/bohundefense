@@ -129773,20 +129773,10 @@
       "card_hash": "efe9b44251426433"
     },
     "bluehalo-llc": {
-      "developments": [
-        {
-          "date": "11 Apr 2024",
-          "title": "Contract award by Ministerie van Defensie",
-          "tags": [
-            "TED"
-          ],
-          "color": "blue",
-          "href": "https://ted.europa.eu/en/notice/-/detail/213411-2024"
-        }
-      ],
+      "developments": [],
       "country": "US",
-      "reviewed": "2026-11-25",
-      "status_label": "Reviewed card · 25 Nov 2026",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -129796,35 +129786,27 @@
         ]
       ],
       "about": {
-        "workspace": "BLUEHALO, LLC is a US company registered in 2023, with its seat in Wilmington. EU procurement records (TED) list a contract award by Ministerie van Defensie (11 Apr 2024). US federal spending records show US$16.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 20 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "BLUEHALO, LLC is a US company registered in 2023, with its seat in Wilmington. EU procurement records (TED) list a contract award by Ministerie van Defensie (11 Apr 2024). US federal spending records show US$16.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 20 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "BLUEHALO LLC is a US company, with its seat in Huntsville. US federal spending records show US$86.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 21 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "BLUEHALO LLC is a US company, with its seat in Huntsville. US federal spending records show US$86.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 21 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
           [
-            "2023",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Huntsville, United States",
             "Headquarters"
           ],
           [
-            "LEI 984500F913A87AE6FB40",
+            "UEI HE86H1JJJTK5",
             "Register"
           ]
         ],
         "overview": [
           [
-            "2023",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Huntsville, United States",
             "Headquarters"
           ],
           [
-            "LEI 984500F913A87AE6FB40",
+            "UEI HE86H1JJJTK5",
             "Register"
           ]
         ]
@@ -129840,83 +129822,37 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [
-          {
-            "title": "Contract award · Ministerie van Defensie",
-            "sub": "TED notice 213411-2024",
-            "status": "Contract award",
-            "icon": "landmark",
-            "date": "11 Apr 2024",
-            "desc": "TED notice 213411-2024",
-            "color": "orange"
-          }
-        ],
-        "overview": [
-          {
-            "title": "Contract award · Ministerie van Defensie",
-            "sub": "TED notice 213411-2024",
-            "status": "Contract award",
-            "icon": "landmark",
-            "date": "11 Apr 2024",
-            "desc": "TED notice 213411-2024",
-            "color": "orange"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [
-          {
-            "name": "Ministerie van Defensie",
-            "role": "Customer · TED award",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ],
-        "overview": [
-          {
-            "name": "Ministerie van Defensie",
-            "role": "Customer · TED award",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "evidence": [
         {
-          "claim": "Legal entity BLUEHALO, LLC, LEI 984500F913A87AE6FB40",
+          "claim": "Legal entity BLUEHALO LLC, UEI HE86H1JJJTK5",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "10 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://api.gleif.org/api/v1/lei-records/984500F913A87AE6FB40"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e310e27b-a2d9-ade6-1fca-6fb9ab25ecfd-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "10 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
-          "href": "https://www.usaspending.gov/recipient/7c85f29e-c034-3a2f-18f5-9072f876a712-C/latest"
-        },
-        {
-          "claim": "Contract award by Ministerie van Defensie (TED 213411-2024)",
-          "sources": 1,
-          "date": "11 Apr 2024",
-          "status": "Verified",
-          "source": "TED (EU procurement journal)",
-          "href": "https://ted.europa.eu/en/notice/-/detail/213411-2024"
+          "href": "https://www.usaspending.gov/recipient/e310e27b-a2d9-ade6-1fca-6fb9ab25ecfd-C/latest"
         },
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "25 Nov 2026",
+          "date": "10 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -129924,152 +129860,147 @@
       ],
       "footprint": [
         [
-          "Wilmington",
+          "Huntsville",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "BLUEHALO, LLC is a US company registered in 2023, with its seat in Wilmington. EU procurement records (TED) list a contract award by Ministerie van Defensie (11 Apr 2024). US federal spending records show US$16.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 20 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "BLUEHALO LLC is a US company, with its seat in Huntsville. US federal spending records show US$86.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 21 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$16.9M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Nov 2026, almost all Department of the Air Force",
+            "value": "US$86.9M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Air Force",
             "src": [
-              11
+              1
             ]
           },
           {
-            "value": "20",
-            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
+            "value": "21",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
             "src": [
-              11
+              1
             ]
           }
         ],
         "facts": [
           [
-            "2023",
-            "Registered",
-            null
-          ],
-          [
-            "Wilmington, United States",
+            "Huntsville, United States",
             "Headquarters",
             null
           ],
           [
-            "LEI 984500F913A87AE6FB40",
+            "UEI HE86H1JJJTK5",
             "Register",
             1
           ]
         ],
         "activity": [
           {
-            "title": "Airmen improved readiness",
-            "sub": "Department of the Air Force · US$29.6M · 2023–2027",
+            "title": "Polymers and responsive materials R&D and exploration",
+            "sub": "Department of the Air Force · US$36.2M · 2022–2028",
             "status": "Contract",
-            "date": "13 Sep 2023",
-            "iso": "2023-09-13",
+            "date": "15 Jun 2022",
+            "iso": "2022-06-15",
             "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "SURVIVABILITY, ATTRIBUTION, and SELF-SENSING integrated experiment (SASSIE)",
+            "sub": "Department of the Air Force · US$35.4M · 2020–2026",
+            "status": "Contract",
+            "date": "04 Dec 2020",
+            "iso": "2020-12-04",
+            "ongoing": false,
             "src": 3
           },
           {
-            "title": "Petic ANALYSIS, integration and visionary systems scientific research program",
-            "sub": "Department of the Air Force · US$28.3M · 2019–2027",
+            "title": "Space logistics assembly disassembly experiment with swarms (SLADES)",
+            "sub": "Department of the Air Force · US$30.4M · 2020–2028",
             "status": "Contract",
-            "date": "13 May 2019",
-            "iso": "2019-05-13",
+            "date": "24 Sep 2020",
+            "iso": "2020-09-24",
             "ongoing": true,
             "src": 4
           },
           {
-            "title": "Molecular and environmental exposure threat assessment technologies to sustain and optimize airman readiness",
-            "sub": "Defense Contract Management Agency · US$26.0M · 2021–2025",
+            "title": "Biotechnology and biomaterials R&D and exploration",
+            "sub": "Department of the Air Force · US$29.7M · 2022–2027",
             "status": "Contract",
-            "date": "05 May 2021",
-            "iso": "2021-05-05",
-            "ongoing": false,
+            "date": "15 Jun 2022",
+            "iso": "2022-06-15",
+            "ongoing": true,
             "src": 5
           },
           {
-            "title": "Advanced characterization of materials",
-            "sub": "Defense Contract Management Agency · US$20.7M · 2018–2023",
+            "title": "Flash and laser airborne protection system (FLAPS) TASK order 0005",
+            "sub": "Department of the Air Force · US$28.0M · 2024–2027",
             "status": "Contract",
-            "date": "03 Jan 2018",
-            "iso": "2018-01-03",
-            "ongoing": false,
+            "date": "22 Jul 2024",
+            "iso": "2024-07-22",
+            "ongoing": true,
             "src": 6
           },
           {
-            "title": "Biotechnology for human health and performance",
-            "sub": "Department of the Air Force · US$15.0M · 2023–2027",
+            "title": "HIGH-PERFORMANCE electromagnetic spectrum survivable materials advancement (HELMSSMAN) TASK order (TO) 2, advanced devel",
+            "sub": "Department of the Air Force · US$27.4M · 2025–2026",
             "status": "Contract",
-            "date": "20 Sep 2023",
-            "iso": "2023-09-20",
-            "ongoing": true,
+            "date": "10 Sep 2025",
+            "iso": "2025-09-10",
+            "ongoing": false,
             "src": 7
           },
           {
-            "title": "Molecular mechanisms of physiological and cognitive performance",
-            "sub": "Department of the Air Force · US$11.2M · 2024–2027",
+            "title": "EO14042 development of COMMAND, ACQUIRE, TRACK, ASSESS, ENGAGE, and analyze (CATANA) cloud focused on RESEARCH, developm",
+            "sub": "Missile Defense Agency · US$25.6M · 2021–2027",
             "status": "Contract",
-            "date": "26 Aug 2024",
-            "iso": "2024-08-26",
+            "date": "24 Nov 2021",
+            "iso": "2021-11-24",
             "ongoing": true,
             "src": 8
           },
           {
-            "title": "Biosensor technology for human performance and protection - MAST TO7",
-            "sub": "Department of the Air Force · US$7.2M · 2024–2027",
+            "title": "Technical operations VI",
+            "sub": "Department of the Air Force · US$17.2M · 2022–2028",
             "status": "Contract",
-            "date": "22 Mar 2024",
-            "iso": "2024-03-22",
+            "date": "22 Aug 2022",
+            "iso": "2022-08-22",
             "ongoing": true,
             "src": 9
-          },
-          {
-            "title": "Operational sensing and performance monitoring - new TASK order",
-            "sub": "Department of the Air Force · US$6.7M · 2022–2027",
-            "status": "Contract",
-            "date": "01 Dec 2022",
-            "iso": "2022-12-01",
-            "ongoing": true,
-            "src": 10
-          },
-          {
-            "title": "Contract award · Ministerie van Defensie",
-            "sub": "TED notice 213411-2024",
-            "status": "Contract award",
-            "date": "11 Apr 2024",
-            "iso": "2024-04-11",
-            "ongoing": false,
-            "src": 2
           }
         ],
         "network": [
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$114.9M · 6 contracts",
+            "sub": "Customer · US$289.8M · 7 contracts",
             "status": "verified",
             "src": [
-              3,
-              4,
-              7
+              1,
+              2,
+              3
             ]
           },
           {
             "type": "customer",
-            "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$46.7M · 2 contracts",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$26.1M · 1 contract",
             "status": "verified",
             "src": [
-              5,
-              6
+              1,
+              8
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$750K",
+            "status": "verified",
+            "src": [
+              1
             ]
           }
         ],
@@ -130077,52 +130008,44 @@
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 984500F913A87AE6FB40",
-            "url": "https://api.gleif.org/api/v1/lei-records/984500F913A87AE6FB40"
+            "title": "Register · UEI HE86H1JJJTK5",
+            "url": "https://www.usaspending.gov/recipient/e310e27b-a2d9-ade6-1fca-6fb9ab25ecfd-C/latest"
           },
           {
-            "title": "TED notice 213411-2024",
-            "url": "https://ted.europa.eu/en/notice/-/detail/213411-2024"
+            "title": "USAspending.gov · FA865022F5402",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865022F5402_9700_FA865022D5400_9700"
           },
           {
-            "title": "USAspending.gov · FA238423C0006",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238423C0006_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · FA945321C0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945321C0002_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · FA865019F2906",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865019F2906_9700_FA865019D2904_9700"
+            "title": "USAspending.gov · FA945320C0031",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945320C0031_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · FA865021C6252",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865021C6252_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · FA865022F5401",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865022F5401_9700_FA865022D5400_9700"
           },
           {
-            "title": "USAspending.gov · FA865018C5291",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865018C5291_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · FA239424FB009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA239424FB009_9700_FA865018D5424_9700"
           },
           {
-            "title": "USAspending.gov · FA238423FB001",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238423FB001_9700_FA865019D6109_9700"
+            "title": "USAspending.gov · FA239425FB011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA239425FB011_9700_FA239425DB001_9700"
           },
           {
-            "title": "USAspending.gov · FA238424FB005",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238424FB005_9700_FA865019D6109_9700"
+            "title": "USAspending.gov · HQ085222C0001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085222C0001_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · FA238424FB004",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238424FB004_9700_FA865019D6109_9700"
-          },
-          {
-            "title": "USAspending.gov · FA865023F6444",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865023F6444_9700_FA865019D6109_9700"
-          },
-          {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 25 Nov 2026",
-            "url": "https://www.usaspending.gov/recipient/7c85f29e-c034-3a2f-18f5-9072f876a712-C/latest"
+            "title": "USAspending.gov · FA865022F5815",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865022F5815_9700_FA865022D5814_9700"
           }
         ]
       },
-      "card_hash": "1c4ea3dd138a988e"
+      "card_hash": "7883d39d0aa38cce"
     },
     "exail-robotics-belgium": {
       "developments": [
@@ -145782,8 +145705,8 @@
     "zone-5-technologies": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-11-26",
-      "status_label": "Reviewed card · 26 Nov 2026",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -145793,8 +145716,8 @@
         ]
       ],
       "about": {
-        "workspace": "ZONE 5 TECHNOLOGIES, LLC is a US company, with its seat in San Luis Obispo. US federal spending records show US$13.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Nov 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "ZONE 5 TECHNOLOGIES, LLC is a US company, with its seat in San Luis Obispo. US federal spending records show US$13.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Nov 2026 across 4 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "ZONE 5 TECHNOLOGIES, LLC is a US company, with its seat in San Luis Obispo. US federal spending records show US$13.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "ZONE 5 TECHNOLOGIES, LLC is a US company, with its seat in San Luis Obispo. US federal spending records show US$13.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -145843,15 +145766,15 @@
         {
           "claim": "Legal entity ZONE 5 TECHNOLOGIES, LLC, UEI FKA7P3EC8GV3",
           "sources": 1,
-          "date": "26 Nov 2026",
+          "date": "10 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/e10c2534-dd2d-698d-7801-fa0cf2900ee7-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 26 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
           "sources": 1,
-          "date": "26 Nov 2026",
+          "date": "10 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/e10c2534-dd2d-698d-7801-fa0cf2900ee7-C/latest"
@@ -145859,7 +145782,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "26 Nov 2026",
+          "date": "10 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -145873,21 +145796,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "ZONE 5 TECHNOLOGIES, LLC is a US company, with its seat in San Luis Obispo. US federal spending records show US$13.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Nov 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "ZONE 5 TECHNOLOGIES, LLC is a US company, with its seat in San Luis Obispo. US federal spending records show US$13.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$13.0M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 26 Nov 2026, almost all Department of the Air Force",
+            "value": "US$13.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Air Force",
             "src": [
               1
             ]
           },
           {
-            "value": "4",
-            "label": "contracts with activity, FY2026–27, to 26 Nov 2026",
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
             "src": [
               1
             ]
@@ -145917,7 +145840,7 @@
           },
           {
             "title": "Vehicle and payload design and TEST",
-            "sub": "Department of the Air Force · US$5.3M · 2026–2027",
+            "sub": "Department of the Air Force · US$5.5M · 2026–2027",
             "status": "Contract",
             "date": "21 Jan 2026",
             "iso": "2026-01-21",
@@ -145926,12 +145849,21 @@
           },
           {
             "title": "Avionics and S/W integration INTO CMID HWIL/SWIL ecosystem",
-            "sub": "Department of the Air Force · US$750K · 2024–2026",
+            "sub": "Department of the Air Force · US$614K · 2024–2027",
             "status": "Contract",
             "date": "18 Sep 2024",
             "iso": "2024-09-18",
-            "ongoing": false,
+            "ongoing": true,
             "src": 4
+          },
+          {
+            "title": "Development and demonstration of OVER the AIR updates for networked collaborative entities",
+            "sub": "Department of the Air Force · US$270K · 2024–2025",
+            "status": "Contract",
+            "date": "11 Dec 2024",
+            "iso": "2024-12-11",
+            "ongoing": false,
+            "src": 5
           },
           {
             "title": "Airframe trade studies for design supporting CMID operational capability demonstration",
@@ -145940,14 +145872,14 @@
             "date": "24 Mar 2025",
             "iso": "2025-03-24",
             "ongoing": false,
-            "src": 5
+            "src": 6
           }
         ],
         "network": [
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$26.7M · 4 contracts",
+            "sub": "Customer · US$27.2M · 5 contracts",
             "status": "verified",
             "src": [
               1,
@@ -145956,17 +145888,7 @@
             ]
           }
         ],
-        "products": [
-          {
-            "name": "air-launched cruise missiles",
-            "role": "makes",
-            "status": "verified",
-            "quote": "air-launched cruise missiles worth $825 million made by Zone 5 Technologies and CoAspire.",
-            "src": [
-              6
-            ]
-          }
-        ],
+        "products": [],
         "news": [],
         "sources": [
           {
@@ -145986,16 +145908,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA865124FB062_9700_FA865124DB016_9700"
           },
           {
-            "title": "USAspending.gov · FA865125FB038",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865125FB038_9700_FA865124DB016_9700"
+            "title": "USAspending.gov · FA865125FB022",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865125FB022_9700_FA865124DB016_9700"
           },
           {
-            "title": "defensenews.com",
-            "url": "https://www.defensenews.com/global/europe/2026/11/02/us-approves-2-1-billion-patriot-missile-sale-to-ukraine/"
+            "title": "USAspending.gov · FA865125FB038",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865125FB038_9700_FA865124DB016_9700"
           }
         ]
       },
-      "card_hash": "b15b012c3f9ae9a9"
+      "card_hash": "58423f3dbefc3e91"
     },
     "bae-systems-land-armaments-l-p": {
       "developments": [],
@@ -892825,6 +892747,170 @@
         ]
       },
       "card_hash": "4716903b201be854"
+    },
+    "davico-l-l-c": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DAVICO, L.L.C. is a US company, with its seat in Ponte Vedra. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "DAVICO, L.L.C. is a US company, with its seat in Ponte Vedra. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ponte Vedra, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MNL9A3XR46A6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ponte Vedra, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MNL9A3XR46A6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DAVICO, L.L.C., UEI MNL9A3XR46A6",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e41d6fa7-5990-7ab6-ae89-80e4ccd23279-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e41d6fa7-5990-7ab6-ae89-80e4ccd23279-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ponte Vedra",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DAVICO, L.L.C. is a US company, with its seat in Ponte Vedra. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Ponte Vedra, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MNL9A3XR46A6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MNL9A3XR46A6",
+            "url": "https://www.usaspending.gov/recipient/e41d6fa7-5990-7ab6-ae89-80e4ccd23279-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE406",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE406_9700_HQ085926DF134_9700"
+          }
+        ]
+      },
+      "card_hash": "8c9fe9f0868d3e0c"
     }
   }
 }
