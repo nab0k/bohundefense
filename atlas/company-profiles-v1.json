@@ -872186,6 +872186,321 @@
         ]
       },
       "card_hash": "08f1fa3e61c99515"
+    },
+    "consolidated-inventory-supply-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Consolidated Inventory Supply, Inc. is a US company, with its seat in Alcoa. US federal spending records show US$448K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 93 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "Consolidated Inventory Supply, Inc. is a US company, with its seat in Alcoa. US federal spending records show US$448K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 93 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Alcoa, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493003G7EV504LZKA76",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Alcoa, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493003G7EV504LZKA76",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Consolidated Inventory Supply, Inc., LEI 5493003G7EV504LZKA76",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493003G7EV504LZKA76"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/fa163b4d-08cc-5ccc-7b48-fe818aa894b5-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/fa163b4d-08cc-5ccc-7b48-fe818aa894b5-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Alcoa",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Consolidated Inventory Supply, Inc. is a US company, with its seat in Alcoa. US federal spending records show US$448K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 93 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$448K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "93",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Alcoa, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493003G7EV504LZKA76",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L326P1709",
+            "sub": "Defense Logistics Agency · US$316K · 2026",
+            "status": "Contract",
+            "date": "05 Jan 2026",
+            "iso": "2026-01-05",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7L526V0154",
+            "sub": "Defense Logistics Agency · US$18K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Oct 2025",
+            "iso": "2025-10-20",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7L526P0189",
+            "sub": "Defense Logistics Agency · US$11K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Oct 2025",
+            "iso": "2025-10-20",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L326V1070",
+            "sub": "Defense Logistics Agency · US$10K · 2025",
+            "status": "Contract",
+            "date": "26 Nov 2025",
+            "iso": "2025-11-26",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126P7256",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "09 Jun 2026",
+            "iso": "2026-06-09",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L126P1156",
+            "sub": "Defense Logistics Agency · US$6K · 2025",
+            "status": "Contract",
+            "date": "28 Oct 2025",
+            "iso": "2025-10-28",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7L126V2182",
+            "sub": "Defense Logistics Agency · US$6K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Nov 2025",
+            "iso": "2025-11-17",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE7L526V0129",
+            "sub": "Defense Logistics Agency · US$6K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Oct 2025",
+            "iso": "2025-10-20",
+            "ongoing": false,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$828K · 8 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493003G7EV504LZKA76",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493003G7EV504LZKA76"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/fa163b4d-08cc-5ccc-7b48-fe818aa894b5-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326P1709",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326P1709_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526V0154",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526V0154_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P0189",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P0189_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L326V1070",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326V1070_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P7256",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P7256_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P1156",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P1156_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V2182",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V2182_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526V0129",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526V0129_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "636db88e72726fb1"
     }
   }
 }
