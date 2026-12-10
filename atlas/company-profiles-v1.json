@@ -877357,6 +877357,639 @@
         ]
       },
       "card_hash": "752db38045f49579"
+    },
+    "hok-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "HOK, INC. is a US company, with its seat in Oklahoma City. US federal spending records show US$779K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "HOK, INC. is a US company, with its seat in Oklahoma City. US federal spending records show US$779K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Oklahoma City, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SY28NF7JUSJ5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Oklahoma City, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SY28NF7JUSJ5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity HOK, INC., UEI SY28NF7JUSJ5",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/0800e5a2-90fb-de07-d18a-614e99841e98-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/0800e5a2-90fb-de07-d18a-614e99841e98-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Oklahoma City",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "HOK, INC. is a US company, with its seat in Oklahoma City. US federal spending records show US$779K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$779K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Oklahoma City, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SY28NF7JUSJ5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "GAS-POWERED CART BPA program",
+            "sub": "Department of the Air Force · US$458K · 2026–2027",
+            "status": "Contract",
+            "date": "28 Aug 2026",
+            "iso": "2026-08-28",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "GAS-POWERED CART BPA program",
+            "sub": "Department of the Air Force · US$140K · 2026",
+            "status": "Contract",
+            "date": "20 Feb 2026",
+            "iso": "2026-02-20",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "GAS-POWERED CART BPA program",
+            "sub": "Department of the Air Force · US$96K · 2026",
+            "status": "Contract",
+            "date": "23 Mar 2026",
+            "iso": "2026-03-23",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Kawasaki ridge CREW UTV",
+            "sub": "Department of the Air Force · US$32K · 2026",
+            "status": "Contract",
+            "date": "24 Jun 2026",
+            "iso": "2026-06-24",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "FY26-F6416-300000-49CES-FM9-UH polaris ranger UTV or equal",
+            "sub": "Department of the Air Force · US$29K · 2026",
+            "status": "Contract",
+            "date": "07 Aug 2026",
+            "iso": "2026-08-07",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "B. everett jordan utility terrain vehicle",
+            "sub": "Department of the Army · US$23K · 2026",
+            "status": "Contract",
+            "date": "10 Mar 2026",
+            "iso": "2026-03-10",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.5M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$45K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              7
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SY28NF7JUSJ5",
+            "url": "https://www.usaspending.gov/recipient/0800e5a2-90fb-de07-d18a-614e99841e98-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA813226F0093",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA813226F0093_9700_FA813221A0013_9700"
+          },
+          {
+            "title": "USAspending.gov · FA813226F0032",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA813226F0032_9700_FA813221A0013_9700"
+          },
+          {
+            "title": "USAspending.gov · FA813226F0046",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA813226F0046_9700_FA813221A0013_9700"
+          },
+          {
+            "title": "USAspending.gov · FA251726FX062",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA251726FX062_9700_GS03F001GA_4732"
+          },
+          {
+            "title": "USAspending.gov · FA480126F0086",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA480126F0086_9700_GS03F001GA_4732"
+          },
+          {
+            "title": "USAspending.gov · W912PM26FA003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912PM26FA003_9700_GS03F001GA_4732"
+          }
+        ]
+      },
+      "card_hash": "f9247bb91383b57f"
+    },
+    "oil-states-industries-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "OIL STATES INDUSTRIES, INC. is a US company registered in 1983, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "OIL STATES INDUSTRIES, INC. is a US company registered in 1983, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1983",
+            "Registered"
+          ],
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI YAFLS2FMPI6FNB72N836",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1983",
+            "Registered"
+          ],
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI YAFLS2FMPI6FNB72N836",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity OIL STATES INDUSTRIES, INC., LEI YAFLS2FMPI6FNB72N836",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/YAFLS2FMPI6FNB72N836"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3e031e67-4fe9-0e9b-96f7-10497e14850d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dover",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "OIL STATES INDUSTRIES, INC. is a US company registered in 1983, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1983",
+            "Registered",
+            null
+          ],
+          [
+            "Dover, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI YAFLS2FMPI6FNB72N836",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI YAFLS2FMPI6FNB72N836",
+            "url": "https://api.gleif.org/api/v1/lei-records/YAFLS2FMPI6FNB72N836"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/3e031e67-4fe9-0e9b-96f7-10497e14850d-C/latest"
+          }
+        ]
+      },
+      "card_hash": "13895f60a668c413"
+    },
+    "tanana-adventure-sports-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TANANA ADVENTURE SPORTS, LLC is a US company, with its seat in Delta Junction. US federal spending records show US$126K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "TANANA ADVENTURE SPORTS, LLC is a US company, with its seat in Delta Junction. US federal spending records show US$126K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Delta Junction, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JGGNLNNKH7K9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Delta Junction, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JGGNLNNKH7K9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TANANA ADVENTURE SPORTS, LLC, UEI JGGNLNNKH7K9",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/6d9fd0ac-76f3-bc0e-23b8-0040ee94c405-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6d9fd0ac-76f3-bc0e-23b8-0040ee94c405-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Delta Junction",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TANANA ADVENTURE SPORTS, LLC is a US company, with its seat in Delta Junction. US federal spending records show US$126K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$126K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Delta Junction, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JGGNLNNKH7K9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Passenger motor vehicles UTV",
+            "sub": "Department of the Air Force · US$35K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "MOTORCYCLES, motor SCOOTERS, and bicycles",
+            "sub": "Department of the Air Force · US$33K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "The acquisition of MEDIUM-SIZED, UTILITY-FOCUSED SNOW MACHINES.",
+            "sub": "Department of the Air Force · US$30K · 2026",
+            "status": "Contract",
+            "date": "08 Jul 2026",
+            "iso": "2026-07-08",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Passenger motor vehicles",
+            "sub": "Department of the Air Force · US$28K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$251K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JGGNLNNKH7K9",
+            "url": "https://www.usaspending.gov/recipient/6d9fd0ac-76f3-bc0e-23b8-0040ee94c405-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA500426FG003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA500426FG003_9700_47QSMA18D08NK_4732"
+          },
+          {
+            "title": "USAspending.gov · FA500426FG026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA500426FG026_9700_47QSMA18D08NK_4732"
+          },
+          {
+            "title": "USAspending.gov · FA500426P0020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA500426P0020_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA500426FG033",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA500426FG033_9700_47QSMA18D08NK_4732"
+          }
+        ]
+      },
+      "card_hash": "001bf26ca03097c4"
     }
   }
 }
