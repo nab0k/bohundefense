@@ -876799,6 +876799,564 @@
         ]
       },
       "card_hash": "fe9f8a53d788c710"
+    },
+    "everllence-usa-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EVERLLENCE USA INC. is a US company registered in 1980, with its seat in New York. US federal spending records show US$288K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "EVERLLENCE USA INC. is a US company registered in 1980, with its seat in New York. US federal spending records show US$288K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1980",
+            "Registered"
+          ],
+          [
+            "New York, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 529900F66A3JN8EKXL08",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1980",
+            "Registered"
+          ],
+          [
+            "New York, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 529900F66A3JN8EKXL08",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EVERLLENCE USA INC., LEI 529900F66A3JN8EKXL08",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/529900F66A3JN8EKXL08"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/519e18db-b652-1efe-1c92-8da0aff02605-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/519e18db-b652-1efe-1c92-8da0aff02605-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "New York",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EVERLLENCE USA INC. is a US company registered in 1980, with its seat in New York. US federal spending records show US$288K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$288K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1980",
+            "Registered",
+            null
+          ],
+          [
+            "New York, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 529900F66A3JN8EKXL08",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L526P0437",
+            "sub": "Defense Logistics Agency · US$261K · 2025–2026",
+            "status": "Contract",
+            "date": "31 Dec 2025",
+            "iso": "2025-12-31",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A626P2050",
+            "sub": "Defense Logistics Agency · US$17K · 2025–2026",
+            "status": "Contract",
+            "date": "21 Oct 2025",
+            "iso": "2025-10-21",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7L126V094P",
+            "sub": "Defense Logistics Agency · US$6K · 2026",
+            "status": "Contract",
+            "date": "02 Jul 2026",
+            "iso": "2026-07-02",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M226V1882",
+            "sub": "Defense Logistics Agency · US$3K · 2026",
+            "status": "Contract",
+            "date": "10 Feb 2026",
+            "iso": "2026-02-10",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L126P9282",
+            "sub": "Defense Logistics Agency · US$0K · 2026",
+            "status": "Contract",
+            "date": "22 Jul 2026",
+            "iso": "2026-07-22",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526P4347",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "24 Jul 2026",
+            "iso": "2026-07-24",
+            "ongoing": false,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$575K · 6 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 529900F66A3JN8EKXL08",
+            "url": "https://api.gleif.org/api/v1/lei-records/529900F66A3JN8EKXL08"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/519e18db-b652-1efe-1c92-8da0aff02605-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P0437",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P0437_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626P2050",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626P2050_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V094P",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V094P_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V1882",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V1882_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P9282",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P9282_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P4347",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P4347_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "554205129cbd21ed"
+    },
+    "new-dawn-solutions-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NEW DAWN SOLUTIONS LLC is a US company, with its seat in Ypsilanti. US federal spending records show US$22K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 22 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "NEW DAWN SOLUTIONS LLC is a US company, with its seat in Ypsilanti. US federal spending records show US$22K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 22 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ypsilanti, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LD6PSKGM56R6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ypsilanti, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LD6PSKGM56R6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NEW DAWN SOLUTIONS LLC, UEI LD6PSKGM56R6",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4a256302-d715-4ccb-0b69-76f094bc017c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4a256302-d715-4ccb-0b69-76f094bc017c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ypsilanti",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NEW DAWN SOLUTIONS LLC is a US company, with its seat in Ypsilanti. US federal spending records show US$22K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 22 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$22K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "22",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Ypsilanti, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LD6PSKGM56R6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126P5005",
+            "sub": "Defense Logistics Agency · US$19K · 2026",
+            "status": "Contract",
+            "date": "18 Mar 2026",
+            "iso": "2026-03-18",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M826P0983",
+            "sub": "Defense Logistics Agency · US$13K · 2026",
+            "status": "Contract",
+            "date": "05 Mar 2026",
+            "iso": "2026-03-05",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M825P2037",
+            "sub": "Defense Logistics Agency · US$1K · 2025",
+            "status": "Contract",
+            "date": "18 Jul 2025",
+            "iso": "2025-07-18",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526V2438",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A726P5803",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "23 Jan 2026",
+            "iso": "2026-01-23",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M525V8421",
+            "sub": "Defense Logistics Agency · US$1K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Sep 2025",
+            "iso": "2025-09-22",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L126V3742",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "06 Jan 2026",
+            "iso": "2026-01-06",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7L126V3729",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "06 Jan 2026",
+            "iso": "2026-01-06",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$60K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LD6PSKGM56R6",
+            "url": "https://www.usaspending.gov/recipient/4a256302-d715-4ccb-0b69-76f094bc017c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P5005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P5005_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P0983",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P0983_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M825P2037",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M825P2037_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V2438",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V2438_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P5803",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P5803_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525V8421",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525V8421_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V3742",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V3742_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V3729",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V3729_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "752db38045f49579"
     }
   }
 }
