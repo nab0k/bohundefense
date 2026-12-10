@@ -582680,8 +582680,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "prototyp radaru typu C-band",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "software AINES1",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "prototyp radaru MASEC Radar Crate",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "prototyp radaru typu C-band",
+              "Výstupem projektu bude prototyp radaru typu C-band a software AINES1.",
+              "grey"
+            ],
+            [
+              "software AINES1",
+              "Výstupem projektu bude prototyp radaru typu C-band a software AINES1.",
+              "grey"
+            ],
+            [
+              "prototyp radaru MASEC Radar Crate",
+              "předmětem předkládaného projektu společnosti METEOPRESS, spol. s r.o. v účinné spolupráci s Univerzitou Jana Evangelisty Purkyně v Ústí nad ",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -582794,7 +582835,7 @@
           }
         ]
       },
-      "card_hash": "c37ebadafb6ccc09"
+      "card_hash": "e46153e973cdddb0"
     },
     "notes-cs-a-s": {
       "developments": [
@@ -874961,6 +875002,762 @@
         ]
       },
       "card_hash": "606468895a012507"
+    },
+    "gator-moto-utility-vehicles-and-more-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GATOR MOTO UTILITY VEHICLES AND MORE, LLC is a US company, with its seat in Atlantic Beach. US federal spending records show US$323K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 8 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "GATOR MOTO UTILITY VEHICLES AND MORE, LLC is a US company, with its seat in Atlantic Beach. US federal spending records show US$323K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 8 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Atlantic Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VQRUMLM1H958",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Atlantic Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VQRUMLM1H958",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GATOR MOTO UTILITY VEHICLES AND MORE, LLC, UEI VQRUMLM1H958",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/3ae47fe7-20fa-4c63-abaf-9509475e31fe-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3ae47fe7-20fa-4c63-abaf-9509475e31fe-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Atlantic Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GATOR MOTO UTILITY VEHICLES AND MORE, LLC is a US company, with its seat in Atlantic Beach. US federal spending records show US$323K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 8 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$323K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "8",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$266K",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Atlantic Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI VQRUMLM1H958",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "AMU6 GOLF carts",
+            "sub": "Department of the Air Force · US$116K · 2026",
+            "status": "Contract",
+            "date": "11 Feb 2026",
+            "iso": "2026-02-11",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "23 person electric TRAM CART",
+            "sub": "Department of the Air Force · US$67K · 2026",
+            "status": "Contract",
+            "date": "27 Jul 2026",
+            "iso": "2026-07-27",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "All terran vehicle model ENB-4PFFU-DLXGCAC upgraded motor SOFT ENCLOSURE-HEAVY DUTY enclosure lead ACID barreries",
+            "sub": "Department of the Army · US$42K · 2026–2027",
+            "status": "Contract",
+            "date": "30 Sep 2026",
+            "iso": "2026-09-30",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "OG FM9 GOLF carts",
+            "sub": "Department of the Air Force · US$32K · 2026",
+            "status": "Contract",
+            "date": "31 Jul 2026",
+            "iso": "2026-07-31",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Purchase (2) GOLF carts for 638TH SCMG personnel to HAVE transportation within robins AFB.",
+            "sub": "Department of the Air Force · US$32K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Dec 2025",
+            "iso": "2025-12-22",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Passenger motor vehicles",
+            "sub": "Department of the Air Force · US$17K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "S2P2: GOLF CART: W911S226U2295",
+            "sub": "Department of the Army · US$15K · 2026",
+            "status": "Contract",
+            "date": "08 Jan 2026",
+            "iso": "2026-01-08",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "ITEM description GOLD GOLF CART for comlcsron twosee DOR for salient CHARACTERISTICS. contractor QUOTE/BID ID: GSA RFQ17",
+            "sub": "Department of the Navy · US$12K · 2025",
+            "status": "Contract",
+            "date": "03 Sep 2025",
+            "iso": "2025-09-03",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$531K · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$115K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              4,
+              8
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$12K · 1 contract",
+            "status": "verified",
+            "src": [
+              9
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI VQRUMLM1H958",
+            "url": "https://www.usaspending.gov/recipient/3ae47fe7-20fa-4c63-abaf-9509475e31fe-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA488726F0015",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA488726F0015_9700_GS03F038CA_4732"
+          },
+          {
+            "title": "USAspending.gov · FA813226P0056",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA813226P0056_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W91QF026FA019",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W91QF026FA019_9700_GS03F038CA_4732"
+          },
+          {
+            "title": "USAspending.gov · FA488726F0078",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA488726F0078_9700_GS03F038CA_4732"
+          },
+          {
+            "title": "USAspending.gov · FA850126F0019",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA850126F0019_9700_GS03F038CA_4732"
+          },
+          {
+            "title": "USAspending.gov · FA282326FG058",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA282326FG058_9700_GS03F038CA_4732"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA104",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA104_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6883625FS172",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6883625FS172_9700_GS03F038CA_4732"
+          }
+        ]
+      },
+      "card_hash": "677da5445e92f883"
+    },
+    "global-enterprise-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GLOBAL ENTERPRISE, INC is a US company, with its seat in Appomattox. US federal spending records show US$79K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "GLOBAL ENTERPRISE, INC is a US company, with its seat in Appomattox. US federal spending records show US$79K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Appomattox, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L3P3MXXX2W59",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Appomattox, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L3P3MXXX2W59",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GLOBAL ENTERPRISE, INC, UEI L3P3MXXX2W59",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/ba534416-6291-55ee-06b2-b05eff8455b5-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ba534416-6291-55ee-06b2-b05eff8455b5-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Appomattox",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GLOBAL ENTERPRISE, INC is a US company, with its seat in Appomattox. US federal spending records show US$79K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$79K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Appomattox, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI L3P3MXXX2W59",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Delivery of street flusher truck with joystick controlled water cannon and 750 (MINIMUM) GALLON/MINUTE PUMP designed to ",
+            "sub": "Department of the Army · US$216K · 2025–2026",
+            "status": "Contract",
+            "date": "26 Jun 2025",
+            "iso": "2025-06-26",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Vehicle parts",
+            "sub": "Department of the Air Force · US$87K · 2022",
+            "status": "Contract",
+            "date": "12 Sep 2022",
+            "iso": "2022-09-12",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "DIVE trailer (CUSTOMIZED)",
+            "sub": "Department of the Air Force · US$80K · 2026",
+            "status": "Contract",
+            "date": "23 Jun 2026",
+            "iso": "2026-06-23",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$247K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$216K · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI L3P3MXXX2W59",
+            "url": "https://www.usaspending.gov/recipient/ba534416-6291-55ee-06b2-b05eff8455b5-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911RX25FA083",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911RX25FA083_9700_GS30F040BA_4732"
+          },
+          {
+            "title": "USAspending.gov · FA527022P0098",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA527022P0098_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA487726P0052",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA487726P0052_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "c236d106c3358d08"
+    },
+    "trs-international-manufacturing-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TRS INTERNATIONAL MANUFACTURING INC. is a US company, with its seat in Foothill Ranch. US federal spending records show US$172K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "TRS INTERNATIONAL MANUFACTURING INC. is a US company, with its seat in Foothill Ranch. US federal spending records show US$172K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Foothill Ranch, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PZ8MPSPMLGX8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Foothill Ranch, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PZ8MPSPMLGX8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TRS INTERNATIONAL MANUFACTURING INC., UEI PZ8MPSPMLGX8",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/43f85b70-f691-dc04-46f5-e0b3a1d79270-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/43f85b70-f691-dc04-46f5-e0b3a1d79270-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Foothill Ranch",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TRS INTERNATIONAL MANUFACTURING INC. is a US company, with its seat in Foothill Ranch. US federal spending records show US$172K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$172K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "11",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$94K",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Foothill Ranch, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PZ8MPSPMLGX8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "MQ-4 USN- zeroize and FILL cable SET",
+            "sub": "Department of the Navy · US$78K · 2026–2027",
+            "status": "Contract",
+            "date": "28 May 2026",
+            "iso": "2026-05-28",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A625PK719",
+            "sub": "Defense Logistics Agency · US$71K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Mar 2025",
+            "iso": "2025-03-20",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A626V3381",
+            "sub": "Defense Logistics Agency · US$22K · 2025–2026",
+            "status": "Contract",
+            "date": "19 Nov 2025",
+            "iso": "2025-11-19",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A626PD089",
+            "sub": "Defense Logistics Agency · US$21K · 2026",
+            "status": "Contract",
+            "date": "22 Jan 2026",
+            "iso": "2026-01-22",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126F0694",
+            "sub": "Defense Logistics Agency · US$20K · 2025",
+            "status": "Contract",
+            "date": "12 Nov 2025",
+            "iso": "2025-11-12",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126F0052",
+            "sub": "Defense Logistics Agency · US$12K · 2025",
+            "status": "Contract",
+            "date": "02 Oct 2025",
+            "iso": "2025-10-02",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A726V0710",
+            "sub": "Defense Logistics Agency · US$10K · 2025–2026",
+            "status": "Contract",
+            "date": "12 Nov 2025",
+            "iso": "2025-11-12",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M125F3218",
+            "sub": "Defense Logistics Agency · US$9K · 2025",
+            "status": "Contract",
+            "date": "18 Sep 2025",
+            "iso": "2025-09-18",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$259K · 7 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$156K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PZ8MPSPMLGX8",
+            "url": "https://www.usaspending.gov/recipient/43f85b70-f691-dc04-46f5-e0b3a1d79270-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833526F1144",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526F1144_9700_N6833524D0049_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A625PK719",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A625PK719_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626V3381",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626V3381_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PD089",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PD089_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F0694",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F0694_9700_SPE7M225D60BS_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F0052",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F0052_9700_SPE7M225D60BS_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726V0710",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726V0710_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M125F3218",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M125F3218_9700_SPE7M225D60BS_9700"
+          }
+        ]
+      },
+      "card_hash": "5aa79d89aaf303ae"
     }
   }
 }
