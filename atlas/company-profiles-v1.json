@@ -892230,8 +892230,8 @@
         ]
       ],
       "about": {
-        "workspace": "Photonis Defense, Inc. is a US company registered in 1987, with its seat in Lancaster. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
-        "overview": "Photonis Defense, Inc. is a US company registered in 1987, with its seat in Lancaster. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+        "workspace": "Photonis Defense, Inc. is a US company registered in 1987, with its seat in Lancaster. US federal spending records show US$14.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Department of the Army.",
+        "overview": "Photonis Defense, Inc. is a US company registered in 1987, with its seat in Lancaster. US federal spending records show US$14.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -892332,6 +892332,14 @@
           "href": "https://api.gleif.org/api/v1/lei-records/549300ACUU2W923TR112"
         },
         {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3ec87f3c-1032-86d6-e786-769320f9a8e3-C/latest"
+        },
+        {
           "claim": "Recipient of US Department of Defense contracts",
           "sources": 1,
           "date": "",
@@ -892356,11 +892364,26 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Photonis Defense, Inc. is a US company registered in 1987, with its seat in Lancaster. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead": "Photonis Defense, Inc. is a US company registered in 1987, with its seat in Lancaster. US federal spending records show US$14.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 6 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
-        "figures": [],
+        "figures": [
+          {
+            "value": "US$14.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Army",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
         "facts": [
           [
             "1987",
@@ -892380,6 +892403,60 @@
         ],
         "activity": [
           {
+            "title": "Binod systems",
+            "sub": "Department of the Army · US$11.8M · 2027",
+            "status": "Contract",
+            "date": "26 Feb 2027",
+            "iso": "2027-02-26",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Delivery order 0001",
+            "sub": "Department of the Army · US$1.6M · 2026–2027",
+            "status": "Contract",
+            "date": "27 Feb 2026",
+            "iso": "2026-02-27",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "G/J MPM -1611AS474-1",
+            "sub": "Department of the Navy · US$681K · 2025–2026",
+            "status": "Contract",
+            "date": "07 Oct 2025",
+            "iso": "2025-10-07",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Production of 9 MPM 1611AS474-1 units",
+            "sub": "Department of the Navy · US$542K · 2026–2027",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Teardown and evaluation under CLIN 0003 of 2 units - P/N 1611AS474-1 G/J MPM S/N AAAA215 REV L shows NO RF OUTP/N 1511AS",
+            "sub": "Department of the Navy · US$10K · 2026",
+            "status": "Contract",
+            "date": "30 Jun 2026",
+            "iso": "2026-06-30",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Teardown and evaluations",
+            "sub": "Department of the Navy · US$5K · 2025–2026",
+            "status": "Contract",
+            "date": "10 Dec 2025",
+            "iso": "2025-12-10",
+            "ongoing": false,
+            "src": 8
+          },
+          {
             "title": "US Department of Defense contracts",
             "sub": "Recipient profile on USAspending.gov",
             "status": "Contracts",
@@ -892389,7 +892466,30 @@
             "src": 2
           }
         ],
-        "network": [],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$26.8M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2.5M · 4 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              5,
+              6
+            ]
+          }
+        ],
         "products": [],
         "news": [],
         "sources": [
@@ -892400,10 +892500,34 @@
           {
             "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/3ec87f3c-1032-86d6-e786-769320f9a8e3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W91CRB26FA317",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W91CRB26FA317_9700_W91CRB26DA006_9700"
+          },
+          {
+            "title": "USAspending.gov · W91CRB26FA111",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W91CRB26FA111_9700_W91CRB26DA006_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F0002_9700_N6893622D0018_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5333",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5333_9700_N6893622D0018_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5292",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5292_9700_N6893622D0018_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F0067",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F0067_9700_N6893622D0018_9700"
           }
         ]
       },
-      "card_hash": "b5a657b6ce320696"
+      "card_hash": "aa7748e28c74b1fc"
     }
   }
 }
