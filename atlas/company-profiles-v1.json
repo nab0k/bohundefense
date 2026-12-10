@@ -569073,8 +569073,59 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "JirAlytics",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Automatic Stock Replenishment",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Global Electronic Medical System",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ACA Platform",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "JirAlytics",
+              "ACA Group implemented JirAlytics, a data platform built on top of Jira that integrates with tools like Power BI to centralise reporting on b",
+              "grey"
+            ],
+            [
+              "Automatic Stock Replenishment",
+              "We developed an AI-driven Automatic Stock Replenishment (ASR) system with real-time updates, automated ordering, and a user-friendly interfa",
+              "grey"
+            ],
+            [
+              "Global Electronic Medical System",
+              "Together with ACA Group, the hospital built GEMS (Global Electronic Medical System) on the ACA Platform, with a joint development team and a",
+              "grey"
+            ],
+            [
+              "ACA Platform",
+              "Together with ACA Group, the hospital built GEMS (Global Electronic Medical System) on the ACA Platform, with a joint development team and a",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -569187,7 +569238,7 @@
           }
         ]
       },
-      "card_hash": "9b7b24efe12741fa"
+      "card_hash": "39ef112464e801d0"
     },
     "newelec": {
       "developments": [
@@ -873468,6 +873519,207 @@
         ]
       },
       "card_hash": "b07e9c43e1857816"
+    },
+    "nomad-global-communication-solutions-incorporated": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NOMAD GLOBAL COMMUNICATION SOLUTIONS, INCORPORATED is a US company, with its seat in Columbia Falls. US federal spending records show US$2.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "NOMAD GLOBAL COMMUNICATION SOLUTIONS, INCORPORATED is a US company, with its seat in Columbia Falls. US federal spending records show US$2.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Columbia Falls, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ESY3CTEH56A7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Columbia Falls, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ESY3CTEH56A7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NOMAD GLOBAL COMMUNICATION SOLUTIONS, INCORPORATED, UEI ESY3CTEH56A7",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/49cce457-f91b-897d-d213-61afb6a14e2a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/49cce457-f91b-897d-d213-61afb6a14e2a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Columbia Falls",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NOMAD GLOBAL COMMUNICATION SOLUTIONS, INCORPORATED is a US company, with its seat in Columbia Falls. US federal spending records show US$2.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Columbia Falls, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ESY3CTEH56A7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Vandenberg telemetry system",
+            "sub": "Department of the Air Force · US$4.0M · 2021–2026",
+            "status": "Contract",
+            "date": "23 Sep 2021",
+            "iso": "2021-09-23",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Mobile AIR combat maneuvering instrumentation (ACMI) special access program facility (SAPF)",
+            "sub": "Department of the Air Force · US$2.2M · 2025–2026",
+            "status": "Contract",
+            "date": "18 Feb 2025",
+            "iso": "2025-02-18",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$8.6M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ESY3CTEH56A7",
+            "url": "https://www.usaspending.gov/recipient/49cce457-f91b-897d-d213-61afb6a14e2a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA486121F0401",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA486121F0401_9700_FA486121D0007_9700"
+          },
+          {
+            "title": "USAspending.gov · FA248625CB002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA248625CB002_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF670",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF670_9700_HQ085926DF807_9700"
+          }
+        ]
+      },
+      "card_hash": "43eba7d734b29eb4"
     }
   }
 }
