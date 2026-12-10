@@ -885934,6 +885934,537 @@
         ]
       },
       "card_hash": "e89d9ba5c934cb5b"
+    },
+    "goldhofer-aktiengesellschaft": {
+      "developments": [],
+      "country": "DE",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Goldhofer Aktiengesellschaft is a German company registered in 2024, with its seat in Memmingen. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Goldhofer Aktiengesellschaft is a German company registered in 2024, with its seat in Memmingen. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2024",
+            "Registered"
+          ],
+          [
+            "Memmingen, Germany",
+            "Headquarters"
+          ],
+          [
+            "LEI 529900KLGGEVXTFZBF61",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2024",
+            "Registered"
+          ],
+          [
+            "Memmingen, Germany",
+            "Headquarters"
+          ],
+          [
+            "LEI 529900KLGGEVXTFZBF61",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Goldhofer Aktiengesellschaft, LEI 529900KLGGEVXTFZBF61",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/529900KLGGEVXTFZBF61"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/dd949e40-7e86-78da-8a0c-10f78d437500-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Memmingen",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Goldhofer Aktiengesellschaft is a German company registered in 2024, with its seat in Memmingen. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2024",
+            "Registered",
+            null
+          ],
+          [
+            "Memmingen, Germany",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 529900KLGGEVXTFZBF61",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 529900KLGGEVXTFZBF61",
+            "url": "https://api.gleif.org/api/v1/lei-records/529900KLGGEVXTFZBF61"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/dd949e40-7e86-78da-8a0c-10f78d437500-C/latest"
+          }
+        ]
+      },
+      "card_hash": "c54b8819d485ca6f"
+    },
+    "mcquade-and-bannigan-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MCQUADE AND BANNIGAN, INC. is a US company, with its seat in Utica. US federal spending records show US$95K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "overview": "MCQUADE AND BANNIGAN, INC. is a US company, with its seat in Utica. US federal spending records show US$95K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 2 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Utica, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N44KDL4TALG5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Utica, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N44KDL4TALG5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MCQUADE AND BANNIGAN, INC., UEI N44KDL4TALG5",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5ac3c898-804c-d0ca-2896-25d3fb0da55a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5ac3c898-804c-d0ca-2896-25d3fb0da55a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Utica",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MCQUADE AND BANNIGAN, INC. is a US company, with its seat in Utica. US federal spending records show US$95K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$95K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Utica, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI N44KDL4TALG5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "S2P2: SNOW PLOW cutting EDGES/BROOM cores and related PARTS: W911S226U3172",
+            "sub": "Department of the Army · US$95K · 2026",
+            "status": "Contract",
+            "date": "28 May 2026",
+            "iso": "2026-05-28",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "S2P2: SNOW PLOW cutting EDGES/ broom CORES: SOLICITATION: W911S225U1458",
+            "sub": "Department of the Army · US$46K · 2025",
+            "status": "Contract",
+            "date": "20 Aug 2025",
+            "iso": "2025-08-20",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$236K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI N44KDL4TALG5",
+            "url": "https://www.usaspending.gov/recipient/5ac3c898-804c-d0ca-2896-25d3fb0da55a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA572",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA572_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W911S225PA695",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S225PA695_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "16401c598573790c"
+    },
+    "owen-motor-sports-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-10",
+      "status_label": "Reviewed card · 10 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "OWEN MOTOR SPORTS INC is a US company, with its seat in Charleston. US federal spending records show US$125K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "OWEN MOTOR SPORTS INC is a US company, with its seat in Charleston. US federal spending records show US$125K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Charleston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GQ1ZN1C9M8R3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Charleston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GQ1ZN1C9M8R3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity OWEN MOTOR SPORTS INC, UEI GQ1ZN1C9M8R3",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/86726166-2ca0-fa39-3882-a7435345fb91-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "sources": 1,
+          "date": "10 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/86726166-2ca0-fa39-3882-a7435345fb91-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "10 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Charleston",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "OWEN MOTOR SPORTS INC is a US company, with its seat in Charleston. US federal spending records show US$125K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$125K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Charleston, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI GQ1ZN1C9M8R3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Polaris xpeditions 3 EACH",
+            "sub": "Department of the Air Force · US$125K · 2026",
+            "status": "Contract",
+            "date": "08 Jan 2026",
+            "iso": "2026-01-08",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$250K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI GQ1ZN1C9M8R3",
+            "url": "https://www.usaspending.gov/recipient/86726166-2ca0-fa39-3882-a7435345fb91-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA440726S0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA440726S0005_9700_47QSMA18D08R2_4732"
+          }
+        ]
+      },
+      "card_hash": "4b2a431f7eee481e"
     }
   }
 }
