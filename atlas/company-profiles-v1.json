@@ -353304,8 +353304,69 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "3D tracking radars",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "MFTR-2100 SERIES",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "MSTS-2100 SERIES",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "MFTR-2100/42 Tracking Radar",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "transponders",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "3D tracking radars",
+              "A wide range of three-dimensional (3D) tracking radars for highly precise measurements. Our 3D tracking radars deliver precise Time-Space Po",
+              "grey"
+            ],
+            [
+              "MFTR-2100 SERIES",
+              "MFTR-2100 SERIES Antenna gain: 36 dB, 39 dB, 42 dB and 45 dB Transmit power: 80W, 160W (lightweight), 960W (high power), 2160W, 3840W Target",
+              "grey"
+            ],
+            [
+              "MSTS-2100 SERIES",
+              "MSTS-2100 SERIES Antenna gain: 42dB and 45dB Transmit power: 960W and 3840W Target velocity: +/- 10,000 m/s Pedestal type: MSP-2100/45 Range",
+              "grey"
+            ],
+            [
+              "MFTR-2100/42 Tracking Radar",
+              "MFTR-2100/42 Tracking Radar Phased-array antennas provide a higher signal-to-noise ratio and wider field of view.",
+              "grey"
+            ],
+            [
+              "transponders",
+              "Weibel transponders are mounted in the tracked object, which receives the radar signal and re-transmits this signal with a user configurable",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -353456,7 +353517,7 @@
           }
         ]
       },
-      "card_hash": "54b8778bcae9dd06"
+      "card_hash": "814276129ea416be"
     },
     "rh-marine-netherlands-bv": {
       "developments": [
@@ -939143,6 +939204,525 @@
         ]
       },
       "card_hash": "4f25ea66f292913d"
+    },
+    "drone-round-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DRONE ROUND, LLC is a US company, with its seat in Gilbert. US federal spending records show US$92K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "DRONE ROUND, LLC is a US company, with its seat in Gilbert. US federal spending records show US$92K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Gilbert, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K7AYAQ82UG96",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Gilbert, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K7AYAQ82UG96",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DRONE ROUND, LLC, UEI K7AYAQ82UG96",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/80da42c4-cd71-b22c-24ff-beb6c46c162f-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/80da42c4-cd71-b22c-24ff-beb6c46c162f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Gilbert",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DRONE ROUND, LLC is a US company, with its seat in Gilbert. US federal spending records show US$92K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$92K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Gilbert, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI K7AYAQ82UG96",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Purchase of a drone training course and ammunition",
+            "sub": "Department of the Air Force · US$92K · 2026",
+            "status": "Contract",
+            "date": "28 May 2026",
+            "iso": "2026-05-28",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$184K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI K7AYAQ82UG96",
+            "url": "https://www.usaspending.gov/recipient/80da42c4-cd71-b22c-24ff-beb6c46c162f-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA282326P0030",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA282326P0030_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "0acb2c1005a5583d"
+    },
+    "general-pacific-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GENERAL PACIFIC, INC is a US company, with its seat in Fairview. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "GENERAL PACIFIC, INC is a US company, with its seat in Fairview. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fairview, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CL5GJKRHVHM1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fairview, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CL5GJKRHVHM1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GENERAL PACIFIC, INC, UEI CL5GJKRHVHM1",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/66a3be27-a372-21e3-6ac4-237f5557d37c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/66a3be27-a372-21e3-6ac4-237f5557d37c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fairview",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GENERAL PACIFIC, INC is a US company, with its seat in Fairview. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$71K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fairview, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CL5GJKRHVHM1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "UAV parts and ACCESSORIES.",
+            "sub": "Department of the Navy · US$71K · 2026",
+            "status": "Contract",
+            "date": "23 Mar 2026",
+            "iso": "2026-03-23",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$142K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CL5GJKRHVHM1",
+            "url": "https://www.usaspending.gov/recipient/66a3be27-a372-21e3-6ac4-237f5557d37c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6600126P6083",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600126P6083_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d970539c5a73ff30"
+    },
+    "the-wrekd-company-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THE WREKD COMPANY LLC is a US company, with its seat in Monroe. US federal spending records show US$84K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "overview": "THE WREKD COMPANY LLC is a US company, with its seat in Monroe. US federal spending records show US$84K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Monroe, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FUQEZJX58K89",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Monroe, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FUQEZJX58K89",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THE WREKD COMPANY LLC, UEI FUQEZJX58K89",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/14319d3b-0201-73a9-834e-21d9aba3d949-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/14319d3b-0201-73a9-834e-21d9aba3d949-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Monroe",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THE WREKD COMPANY LLC is a US company, with its seat in Monroe. US federal spending records show US$84K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$84K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Monroe, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FUQEZJX58K89",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "S2P2: FPV drone PACKAGE: W911S226U2343",
+            "sub": "Department of the Army · US$45K · 2026",
+            "status": "Contract",
+            "date": "10 Mar 2026",
+            "iso": "2026-03-10",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "S2P2 - TINY whoop trainer FPV (DRONE) package W911S226U2335",
+            "sub": "Department of the Army · US$23K · 2026",
+            "status": "Contract",
+            "date": "10 Mar 2026",
+            "iso": "2026-03-10",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "S2P2: FPV tools and spares equipment SOLICITATION# W911S226U2344",
+            "sub": "Department of the Army · US$16K · 2026",
+            "status": "Contract",
+            "date": "13 Mar 2026",
+            "iso": "2026-03-13",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$168K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FUQEZJX58K89",
+            "url": "https://www.usaspending.gov/recipient/14319d3b-0201-73a9-834e-21d9aba3d949-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA258",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA258_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA268",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA268_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA259",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA259_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "af649fd8a791ee29"
     }
   }
 }
