@@ -595275,8 +595275,39 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Rozgłośnia Okrętowa PA/GA T-B",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "AFRODYTA",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Rozgłośnia Okrętowa PA/GA T-B",
+              "Rozgłośnia Okrętowa PA/GA T-B realizuje zarówno jednostronną jak i dwustronną komunikację na okręcie – ogłaszanie komunikatów słownych oraz ",
+              "grey"
+            ],
+            [
+              "AFRODYTA",
+              "Rozgłośnia Okrętowa PA/GA T-B AFRODYTA Rozgłośnia Okrętowa PA/GA T-B realizuje zarówno jednostronną jak i dwustronną komunikację na okręcie ",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -595389,7 +595420,7 @@
           }
         ]
       },
-      "card_hash": "2e7159954a0e7cf2"
+      "card_hash": "200619e4669d359f"
     },
     "krajowa-agencja-informacyjna-info-sp-z-o-o": {
       "developments": [
@@ -903707,8 +903738,8 @@
     "woodward-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-10",
-      "status_label": "Reviewed card · 10 Dec 2026",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -903718,8 +903749,8 @@
         ]
       ],
       "about": {
-        "workspace": "WOODWARD, INC. is a US company, with its seat in Loves Park. US federal spending records show US$77.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 171 contracts; the largest customer is the Defense Logistics Agency.",
-        "overview": "WOODWARD, INC. is a US company, with its seat in Loves Park. US federal spending records show US$77.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 171 contracts; the largest customer is the Defense Logistics Agency."
+        "workspace": "WOODWARD, INC. is a US company, with its seat in Loves Park. US federal spending records show US$77.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 171 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "WOODWARD, INC. is a US company, with its seat in Loves Park. US federal spending records show US$77.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 171 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
@@ -903768,15 +903799,15 @@
         {
           "claim": "Legal entity WOODWARD, INC., UEI E8DPL4KSPGU5",
           "sources": 1,
-          "date": "10 Dec 2026",
+          "date": "11 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/3c70206b-a370-563e-5c34-14712e589353-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
           "sources": 1,
-          "date": "10 Dec 2026",
+          "date": "11 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/3c70206b-a370-563e-5c34-14712e589353-C/latest"
@@ -903784,7 +903815,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "10 Dec 2026",
+          "date": "11 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -903798,21 +903829,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "WOODWARD, INC. is a US company, with its seat in Loves Park. US federal spending records show US$77.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 171 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead": "WOODWARD, INC. is a US company, with its seat in Loves Park. US federal spending records show US$77.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 171 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$77.3M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026",
             "src": [
               1
             ]
           },
           {
             "value": "171",
-            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
             "src": [
               1
             ]
@@ -903954,7 +903985,7 @@
           }
         ]
       },
-      "card_hash": "ade78fac6cea5655"
+      "card_hash": "b667feb184798771"
     },
     "at-t-enterprises-llc": {
       "developments": [],
@@ -909226,6 +909257,470 @@
         ]
       },
       "card_hash": "2e02bf1fa0822f71"
+    },
+    "federal-realty-investment-co-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FEDERAL REALTY INVESTMENT CO LLC is a US company, with its seat in Houston. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FEDERAL REALTY INVESTMENT CO LLC is a US company, with its seat in Houston. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FVDDFNFQ2C71",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FVDDFNFQ2C71",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FEDERAL REALTY INVESTMENT CO LLC, UEI FVDDFNFQ2C71",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/453e7b46-71c5-cb06-9cc3-6c16ccceb9cc-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/453e7b46-71c5-cb06-9cc3-6c16ccceb9cc-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Houston",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FEDERAL REALTY INVESTMENT CO LLC is a US company, with its seat in Houston. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$100K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "15",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Houston, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FVDDFNFQ2C71",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P1241",
+            "sub": "Defense Logistics Agency · US$43K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126V065H",
+            "sub": "Defense Logistics Agency · US$31K · 2026–2027",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7L126F1198",
+            "sub": "Defense Logistics Agency · US$16K · 2025–2026",
+            "status": "Contract",
+            "date": "06 Nov 2025",
+            "iso": "2025-11-06",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M226P2832",
+            "sub": "Defense Logistics Agency · US$13K · 2026",
+            "status": "Contract",
+            "date": "01 Jun 2026",
+            "iso": "2026-06-01",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526V1695",
+            "sub": "Defense Logistics Agency · US$11K · 2025–2026",
+            "status": "Contract",
+            "date": "08 Dec 2025",
+            "iso": "2025-12-08",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L026F0732",
+            "sub": "Defense Logistics Agency · US$10K · 2025–2026",
+            "status": "Contract",
+            "date": "06 Nov 2025",
+            "iso": "2025-11-06",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A626PH470",
+            "sub": "Defense Logistics Agency · US$2K · 2026",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M126V1942",
+            "sub": "Defense Logistics Agency · US$2K · 2025–2026",
+            "status": "Contract",
+            "date": "07 Nov 2025",
+            "iso": "2025-11-07",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$228K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FVDDFNFQ2C71",
+            "url": "https://www.usaspending.gov/recipient/453e7b46-71c5-cb06-9cc3-6c16ccceb9cc-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1241",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1241_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V065H",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V065H_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126F1198",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126F1198_9700_SPE7L325D60PW_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P2832",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P2832_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V1695",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V1695_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L026F0732",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L026F0732_9700_SPE7L425D60UV_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PH470",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PH470_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V1942",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V1942_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d414449c96eff364"
+    },
+    "xenturis-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "XENTURIS LLC is a US company, with its seat in Missoula. US federal spending records show US$772K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "XENTURIS LLC is a US company, with its seat in Missoula. US federal spending records show US$772K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Missoula, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VEK9L8TJ5HL7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Missoula, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VEK9L8TJ5HL7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity XENTURIS LLC, UEI VEK9L8TJ5HL7",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/b7a9a4d2-8581-489b-7ca1-44f7a6e215e7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b7a9a4d2-8581-489b-7ca1-44f7a6e215e7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Missoula",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "XENTURIS LLC is a US company, with its seat in Missoula. US federal spending records show US$772K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$772K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$498K",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Missoula, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI VEK9L8TJ5HL7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Environmental NODE instrumentation for acoustic DATA collection",
+            "sub": "Department of the Navy · US$498K · 2026–2027",
+            "status": "Contract",
+            "date": "21 Jul 2026",
+            "iso": "2026-07-21",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Hydraulic fluid dispensers",
+            "sub": "Department of the Air Force · US$148K · 2026",
+            "status": "Contract",
+            "date": "24 Jul 2026",
+            "iso": "2026-07-24",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "The 820TH RED horse squadron requires the purchase and delivery of a cable trailer in accordance with attachment 1 - quo",
+            "sub": "Department of the Air Force · US$127K · 2026",
+            "status": "Contract",
+            "date": "17 Mar 2026",
+            "iso": "2026-03-17",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$995K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$549K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI VEK9L8TJ5HL7",
+            "url": "https://www.usaspending.gov/recipient/b7a9a4d2-8581-489b-7ca1-44f7a6e215e7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0018926PL241",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0018926PL241_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA812526P0056",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA812526P0056_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA486126P0016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA486126P0016_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "825d9c06999d6a4f"
     }
   }
 }
