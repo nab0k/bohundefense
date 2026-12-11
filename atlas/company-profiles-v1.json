@@ -933180,6 +933180,170 @@
         ]
       },
       "card_hash": "ec57ad230a9aac3b"
+    },
+    "aircraft-rubber-manufacturing-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AIRCRAFT RUBBER MANUFACTURING, INC. is a US company, with its seat in Redmond. US federal spending records show US$128K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "AIRCRAFT RUBBER MANUFACTURING, INC. is a US company, with its seat in Redmond. US federal spending records show US$128K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Redmond, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JM1ALNFEKET3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Redmond, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JM1ALNFEKET3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AIRCRAFT RUBBER MANUFACTURING, INC., UEI JM1ALNFEKET3",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4f48d189-fbd5-f9e8-382f-1e4fb9b3982a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4f48d189-fbd5-f9e8-382f-1e4fb9b3982a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Redmond",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AIRCRAFT RUBBER MANUFACTURING, INC. is a US company, with its seat in Redmond. US federal spending records show US$128K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$128K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Redmond, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JM1ALNFEKET3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Bladder assembly for organization PHD-E20 FY: 2026, AMS: N63394-26-SIMACQ-PHD-E20-0002",
+            "sub": "Department of the Navy · US$128K · 2026",
+            "status": "Contract",
+            "date": "12 Mar 2026",
+            "iso": "2026-03-12",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$256K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JM1ALNFEKET3",
+            "url": "https://www.usaspending.gov/recipient/4f48d189-fbd5-f9e8-382f-1e4fb9b3982a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6339426P4010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6339426P4010_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "4f94ca38332e7ae8"
     }
   }
 }
