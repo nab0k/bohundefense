@@ -936209,6 +936209,620 @@
         ]
       },
       "card_hash": "5a96461c9b83be5f"
+    },
+    "applied-concepts-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Applied Concepts, Inc. is a US company registered in 1977, with its seat in Richardson. US federal spending records show US$32K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "Applied Concepts, Inc. is a US company registered in 1977, with its seat in Richardson. US federal spending records show US$32K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1977",
+            "Registered"
+          ],
+          [
+            "Richardson, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300CS8QD69C3FR214",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1977",
+            "Registered"
+          ],
+          [
+            "Richardson, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300CS8QD69C3FR214",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Applied Concepts, Inc., LEI 549300CS8QD69C3FR214",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300CS8QD69C3FR214"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f1f34e68-19a7-a927-c526-f307e34a6ee4-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f1f34e68-19a7-a927-c526-f307e34a6ee4-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Richardson",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Applied Concepts, Inc. is a US company registered in 1977, with its seat in Richardson. US federal spending records show US$32K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$32K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Army",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1977",
+            "Registered",
+            null
+          ],
+          [
+            "Richardson, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300CS8QD69C3FR214",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "S2P2: traffic trailers solicitation # W911S226U2831",
+            "sub": "Department of the Army · US$32K · 2026",
+            "status": "Contract",
+            "date": "21 Apr 2026",
+            "iso": "2026-04-21",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$63K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300CS8QD69C3FR214",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300CS8QD69C3FR214"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/f1f34e68-19a7-a927-c526-f307e34a6ee4-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA438",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA438_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "1a5d56f9e5b91ab9"
+    },
+    "doble-engineering-company": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DOBLE ENGINEERING COMPANY is a US company registered in 1920, with its seat in Boston. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "DOBLE ENGINEERING COMPANY is a US company registered in 1920, with its seat in Boston. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1920",
+            "Registered"
+          ],
+          [
+            "Boston, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300AS7HV2AQPLV521",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1920",
+            "Registered"
+          ],
+          [
+            "Boston, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300AS7HV2AQPLV521",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DOBLE ENGINEERING COMPANY, LEI 549300AS7HV2AQPLV521",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300AS7HV2AQPLV521"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9440db07-4530-a888-48d8-19c5b8ddd1d8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Boston",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DOBLE ENGINEERING COMPANY is a US company registered in 1920, with its seat in Boston. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1920",
+            "Registered",
+            null
+          ],
+          [
+            "Boston, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300AS7HV2AQPLV521",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300AS7HV2AQPLV521",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300AS7HV2AQPLV521"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/9440db07-4530-a888-48d8-19c5b8ddd1d8-C/latest"
+          }
+        ]
+      },
+      "card_hash": "81c903936750e13c"
+    },
+    "lexmark-international-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LEXMARK INTERNATIONAL, INC. is a US company registered in 1990, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "LEXMARK INTERNATIONAL, INC. is a US company registered in 1990, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1990",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300TGOGJOCWL57Z97",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1990",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300TGOGJOCWL57Z97",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LEXMARK INTERNATIONAL, INC., LEI 549300TGOGJOCWL57Z97",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300TGOGJOCWL57Z97"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b5761441-88ba-46c0-ee91-002403efa112-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LEXMARK INTERNATIONAL, INC. is a US company registered in 1990, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1990",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300TGOGJOCWL57Z97",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300TGOGJOCWL57Z97",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300TGOGJOCWL57Z97"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/b5761441-88ba-46c0-ee91-002403efa112-C/latest"
+          }
+        ]
+      },
+      "card_hash": "f8342052a5f0ff8f"
     }
   }
 }
