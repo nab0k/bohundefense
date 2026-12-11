@@ -926502,6 +926502,195 @@
         ]
       },
       "card_hash": "5a25c28b840e8198"
+    },
+    "quality-equipment-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Quality Equipment, LLC is a US company registered in 2018, with its seat in Fuquay Varina. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Quality Equipment, LLC is a US company registered in 2018, with its seat in Fuquay Varina. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2018",
+            "Registered"
+          ],
+          [
+            "Fuquay Varina, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300RX2D82HOP30196",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2018",
+            "Registered"
+          ],
+          [
+            "Fuquay Varina, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300RX2D82HOP30196",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Quality Equipment, LLC, LEI 549300RX2D82HOP30196",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300RX2D82HOP30196"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8a43d325-16fc-8eb4-fb6d-681e5df9eebc-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fuquay Varina",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Quality Equipment, LLC is a US company registered in 2018, with its seat in Fuquay Varina. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2018",
+            "Registered",
+            null
+          ],
+          [
+            "Fuquay Varina, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300RX2D82HOP30196",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300RX2D82HOP30196",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300RX2D82HOP30196"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/8a43d325-16fc-8eb4-fb6d-681e5df9eebc-C/latest"
+          }
+        ]
+      },
+      "card_hash": "7b6f7d58ce039965"
     }
   }
 }
