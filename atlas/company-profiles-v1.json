@@ -931951,6 +931951,170 @@
         ]
       },
       "card_hash": "34ad49f92cc23875"
+    },
+    "grifin-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GRIFIN LLC is a US company, with its seat in Standish. US federal spending records show US$178K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "GRIFIN LLC is a US company, with its seat in Standish. US federal spending records show US$178K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Standish, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YJMFWEPKJX55",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Standish, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YJMFWEPKJX55",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GRIFIN LLC, UEI YJMFWEPKJX55",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/3b4606a1-1700-950d-ee11-2b346cd83faf-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3b4606a1-1700-950d-ee11-2b346cd83faf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Standish",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GRIFIN LLC is a US company, with its seat in Standish. US federal spending records show US$178K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$178K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Standish, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI YJMFWEPKJX55",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "KC-46 JACK stand testers for FIVE, conus locations",
+            "sub": "Department of the Air Force · US$178K · 2026–2027",
+            "status": "Contract",
+            "date": "02 Mar 2026",
+            "iso": "2026-03-02",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$357K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI YJMFWEPKJX55",
+            "url": "https://www.usaspending.gov/recipient/3b4606a1-1700-950d-ee11-2b346cd83faf-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA445226F0023",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA445226F0023_9700_FA445222D0001_9700"
+          }
+        ]
+      },
+      "card_hash": "da32a748c6bbee2b"
     }
   }
 }
