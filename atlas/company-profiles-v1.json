@@ -454151,8 +454151,59 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Sveising",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Slipp-/Dokksetting",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Maskin-/Rørarbeid",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Rengjøring / Overflatebehandling",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Sveising",
+              "Sveising Vi moderniserer og utfører det meste av sveiseoppdrag.",
+              "grey"
+            ],
+            [
+              "Slipp-/Dokksetting",
+              "Slipp-/Dokksetting Landsdelens største tørrdokk, god kapasitet for slippsetting og mye kaiplass.",
+              "grey"
+            ],
+            [
+              "Maskin-/Rørarbeid",
+              "Maskin-/Rørarbeid Vi utfører det meste av maskin-/dreiearbeid. Spør oss!",
+              "grey"
+            ],
+            [
+              "Rengjøring / Overflatebehandling",
+              "Rengjøring / Overflatebehandling Trenger båten en grundig rengjøring eller overflatebehandling ?",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -454265,7 +454316,7 @@
           }
         ]
       },
-      "card_hash": "aca140eff25c4f9c"
+      "card_hash": "212a89115b132f12"
     },
     "cr-daniels-inc": {
       "developments": [],
@@ -939723,6 +939774,495 @@
         ]
       },
       "card_hash": "af649fd8a791ee29"
+    },
+    "data-link-solutions-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DATA LINK SOLUTIONS LLC is a US company, with its seat in Cedar Rapids. US federal spending records show US$396.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 78 contracts; the largest customer is the Department of the Navy.",
+        "overview": "DATA LINK SOLUTIONS LLC is a US company, with its seat in Cedar Rapids. US federal spending records show US$396.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 78 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Cedar Rapids, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PPVTFMDK1NN5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Cedar Rapids, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PPVTFMDK1NN5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DATA LINK SOLUTIONS LLC, UEI PPVTFMDK1NN5",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c98b136d-0e1d-f50a-801c-a39f5aca7224-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c98b136d-0e1d-f50a-801c-a39f5aca7224-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Cedar Rapids",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DATA LINK SOLUTIONS LLC is a US company, with its seat in Cedar Rapids. US federal spending records show US$396.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 78 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$396.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "78",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Cedar Rapids, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PPVTFMDK1NN5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "MIDS JTRS spares production",
+            "sub": "Department of the Navy · US$361.4M · 2025–2027",
+            "status": "Contract",
+            "date": "17 Sep 2025",
+            "iso": "2025-09-17",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "MIDS JTRS terminal & spares production",
+            "sub": "Department of the Navy · US$157.6M · 2024–2026",
+            "status": "Contract",
+            "date": "21 Jun 2024",
+            "iso": "2024-06-21",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "MIDS JTRS SE&I balance",
+            "sub": "Department of the Navy · US$156.0M · 2024–2027",
+            "status": "Contract",
+            "date": "13 Dec 2024",
+            "iso": "2024-12-13",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Spares MIDS JTRS",
+            "sub": "Defense Contract Management Agency · US$134.2M · 2021–2023",
+            "status": "Contract",
+            "date": "01 Jul 2021",
+            "iso": "2021-07-01",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "MIDS JTRS terminals (WITH WARRANTY)",
+            "sub": "Defense Contract Management Agency · US$124.0M · 2023–2025",
+            "status": "Contract",
+            "date": "30 Jun 2023",
+            "iso": "2023-06-30",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "MIDS JTRS SE&I",
+            "sub": "Department of the Navy · US$94.6M · 2022–2027",
+            "status": "Contract",
+            "date": "19 Apr 2022",
+            "iso": "2022-04-19",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "MIDS JTRS SE&I (CPFF) balance",
+            "sub": "Department of the Navy · US$81.6M · 2023–2026",
+            "status": "Contract",
+            "date": "31 Mar 2023",
+            "iso": "2023-03-31",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "This delivery order is for 313 MIDS JTRS AV5 terminals with WARRANTIES.",
+            "sub": "Defense Contract Management Agency · US$78.5M · 2025–2028",
+            "status": "Contract",
+            "date": "26 Nov 2025",
+            "iso": "2025-11-26",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.2B · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$336.8M · 3 contracts",
+            "status": "verified",
+            "src": [
+              5,
+              6,
+              9
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$7.5M",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$100K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PPVTFMDK1NN5",
+            "url": "https://www.usaspending.gov/recipient/c98b136d-0e1d-f50a-801c-a39f5aca7224-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0003925F4045",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003925F4045_9700_N0003924D4004_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003924F4054",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003924F4054_9700_N0003924D4004_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003925F4069",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003925F4069_9700_N0003924D4004_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003921F1045",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003921F1045_9700_N0003920D0057_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003923F4030",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003923F4030_9700_N0003920D0057_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003922F4014",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003922F4014_9700_N0003920D0057_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003923F4013",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003923F4013_9700_N0003920D0057_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003926FE010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003926FE010_9700_N0003924D4004_9700"
+          }
+        ]
+      },
+      "card_hash": "4e4bef053b1db34f"
+    },
+    "pauley-enterprises-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PAULEY ENTERPRISES LLC is a US company, with its seat in Fresno. US federal spending records show US$198K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "PAULEY ENTERPRISES LLC is a US company, with its seat in Fresno. US federal spending records show US$198K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fresno, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S6SYJUZJA1K9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fresno, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S6SYJUZJA1K9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PAULEY ENTERPRISES LLC, UEI S6SYJUZJA1K9",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/73389a44-363e-fc26-b7bf-9a2df7894150-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/73389a44-363e-fc26-b7bf-9a2df7894150-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fresno",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PAULEY ENTERPRISES LLC is a US company, with its seat in Fresno. US federal spending records show US$198K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$198K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fresno, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI S6SYJUZJA1K9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526F1374",
+            "sub": "Defense Logistics Agency · US$74K · 2026",
+            "status": "Contract",
+            "date": "25 Jun 2026",
+            "iso": "2026-06-25",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526F2373",
+            "sub": "Defense Logistics Agency · US$63K · 2026–2027",
+            "status": "Contract",
+            "date": "27 Aug 2026",
+            "iso": "2026-08-27",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726P3306",
+            "sub": "Defense Logistics Agency · US$62K · 2025–2027",
+            "status": "Contract",
+            "date": "01 Dec 2025",
+            "iso": "2025-12-01",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M026P0350",
+            "sub": "Defense Logistics Agency · 2025–2026",
+            "status": "Contract",
+            "date": "27 Oct 2025",
+            "iso": "2025-10-27",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$396K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI S6SYJUZJA1K9",
+            "url": "https://www.usaspending.gov/recipient/73389a44-363e-fc26-b7bf-9a2df7894150-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526F1374",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526F1374_9700_SPE7M526D60NQ_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526F2373",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526F2373_9700_SPE7M526D60NQ_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P3306",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P3306_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P0350",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P0350_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "fdd37650dc8291b0"
     }
   }
 }
