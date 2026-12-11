@@ -914102,6 +914102,362 @@
         ]
       },
       "card_hash": "f7797b23a25f7a66"
+    },
+    "telops-inc": {
+      "developments": [],
+      "country": "CA",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TELOPS INC. is a Canadian company registered in 2023, with its seat in Québec. Canada’s open contract records list 16 federal contracts with it (2010–2026), 6 of them defence contracts (a defence buyer, defence goods or R&D). US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "TELOPS INC. is a Canadian company registered in 2023, with its seat in Québec. Canada’s open contract records list 16 federal contracts with it (2010–2026), 6 of them defence contracts (a defence buyer, defence goods or R&D). US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2023",
+            "Registered"
+          ],
+          [
+            "Québec, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500DGPK8LK58WAX33",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2023",
+            "Registered"
+          ],
+          [
+            "Québec, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 894500DGPK8LK58WAX33",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TELOPS INC., LEI 894500DGPK8LK58WAX33",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/894500DGPK8LK58WAX33"
+        },
+        {
+          "claim": "Contracts with the Government of Canada",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Open Government Canada",
+          "href": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4b37f666-235e-125c-a4a0-50604b90a8e4-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Québec",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TELOPS INC. is a Canadian company registered in 2023, with its seat in Québec. Canada’s open contract records list 16 federal contracts with it (2010–2026), 6 of them defence contracts (a defence buyer, defence goods or R&D). US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "16",
+            "label": "contracts on record (6 defence contracts)",
+            "src": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "value": "C$1.2M",
+            "label": "largest: Innovation, Science and Economic Development Canada, 2022",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2023",
+            "Registered",
+            null
+          ],
+          [
+            "Québec, Canada",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 894500DGPK8LK58WAX33",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Research contracts (specify)",
+            "sub": "Innovation, Science and Economic Development Canada · C$1.2M · 2022–2023",
+            "status": "Contract",
+            "date": "24 Oct 2022",
+            "iso": "2022-10-24",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Measuring, controlling, laboratory, medical and optical equipment and parts",
+            "sub": "National Research Council Canada · C$1.2M · 2026–2027",
+            "status": "Contract",
+            "date": "27 Aug 2026",
+            "iso": "2026-08-27",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "DETECTORS, HAZARD, EXPLOSIVES",
+            "sub": "National Defence · C$636K · 2011",
+            "status": "Contract",
+            "date": "28 Feb 2011",
+            "iso": "2011-02-28",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Military (R&D)",
+            "sub": "National Defence · C$525K · 2010–2012",
+            "status": "Contract",
+            "date": "01 Jun 2010",
+            "iso": "2010-06-01",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Military (R&D)",
+            "sub": "National Defence · C$501K · 2010–2011",
+            "status": "Contract",
+            "date": "11 Jun 2010",
+            "iso": "2010-06-11",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Research contracts",
+            "sub": "Innovation, Science and Economic Development Canada · C$478K · 2021–2022",
+            "status": "Contract",
+            "date": "16 Apr 2021",
+            "iso": "2021-04-16",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Special industry machinery",
+            "sub": "National Research Council Canada · C$366K · 2026",
+            "status": "Contract",
+            "date": "22 Jun 2026",
+            "iso": "2026-06-22",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Research contracts",
+            "sub": "National Research Council Canada · C$162K · 2019",
+            "status": "Contract",
+            "date": "04 Feb 2019",
+            "iso": "2019-02-04",
+            "ongoing": false,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "National Research Council Canada",
+            "sub": "Customer · C$1.8M · 3 contracts",
+            "status": "verified",
+            "src": [
+              4,
+              9,
+              10
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Innovation, Science and Economic Development Canada",
+            "sub": "Customer · C$1.7M · 2 contracts",
+            "status": "verified",
+            "src": [
+              3,
+              8,
+              11
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "National Defence",
+            "sub": "Customer · C$1.7M · 11 contracts",
+            "status": "verified",
+            "src": [
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 894500DGPK8LK58WAX33",
+            "url": "https://api.gleif.org/api/v1/lei-records/894500DGPK8LK58WAX33"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/4b37f666-235e-125c-a4a0-50604b90a8e4-C/latest"
+          },
+          {
+            "title": "Open Government Canada · C-2022-2023-Q3-00378",
+            "url": "https://search.open.canada.ca/contracts/record/ic,C-2022-2023-Q3-00378"
+          },
+          {
+            "title": "Open Government Canada · C-2026-2027-Q2-00442",
+            "url": "https://search.open.canada.ca/contracts/record/nrc-cnrc,C-2026-2027-Q2-00442"
+          },
+          {
+            "title": "Open Government Canada · C-2010-2011-Q4-04321",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2010-2011-Q4-04321"
+          },
+          {
+            "title": "Open Government Canada · C-2010-2011-Q1-02317",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2010-2011-Q1-02317"
+          },
+          {
+            "title": "Open Government Canada · C-2010-2011-Q1-02738",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2010-2011-Q1-02738"
+          },
+          {
+            "title": "Open Government Canada · C-2021-2022-Q1-00351",
+            "url": "https://search.open.canada.ca/contracts/record/ic,C-2021-2022-Q1-00351"
+          },
+          {
+            "title": "Open Government Canada · C-2026-2027-Q1-00627",
+            "url": "https://search.open.canada.ca/contracts/record/nrc-cnrc,C-2026-2027-Q1-00627"
+          },
+          {
+            "title": "Open Government Canada · C-2018-2019-Q4-01106",
+            "url": "https://search.open.canada.ca/contracts/record/nrc-cnrc,C-2018-2019-Q4-01106"
+          },
+          {
+            "title": "Open Government Canada · contracts",
+            "url": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+          }
+        ]
+      },
+      "card_hash": "2ee683998fdd8646"
     }
   }
 }
