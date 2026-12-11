@@ -419286,12 +419286,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L4 · verified · relevant competence, no military sale on record"
+          "Defence participation L1 · supported · named military products"
         ]
       ],
       "about": {
-        "workspace": "ZODIAC MILPRO INTERNATIONAL is a French company registered in 2011, with its seat in Paris. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/TOULON (24 Apr 2025).",
-        "overview": "ZODIAC MILPRO INTERNATIONAL is a French company registered in 2011, with its seat in Paris. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/TOULON (24 Apr 2025)."
+        "workspace": "ZODIAC MILPRO INTERNATIONAL is a French company registered in 2011, with its seat in Paris. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/TOULON (24 Apr 2025). Its website presents military products including SRR.",
+        "overview": "ZODIAC MILPRO INTERNATIONAL is a French company registered in 2011, with its seat in Paris. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/TOULON (24 Apr 2025). Its website presents military products including SRR."
       },
       "facts": {
         "workspace": [
@@ -419324,7 +419324,7 @@
         ]
       },
       "attributes": [
-        "Defence L4"
+        "Defence L1"
       ],
       "taxonomy": {
         "domains": [],
@@ -419375,8 +419375,109 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "FUTURA COMMANDO",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "MARK™",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ERB",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ZMSR",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SRA",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SRR",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "SRMN",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ZODIAC HURRICANE",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "EQUINOX 930USV",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "FUTURA COMMANDO",
+              "FUTURA COMMANDO Elite agility for special operations, unmatched in performance and speed.",
+              "grey"
+            ],
+            [
+              "MARK™",
+              "MARK™ Enduring classic for versatile, robust marine operations.",
+              "grey"
+            ],
+            [
+              "ERB",
+              "ERB Quick-deploy response boats for urgent search and rescue missions.",
+              "grey"
+            ],
+            [
+              "ZMSR",
+              "ZMSR Highly stable in surf rescue missions.",
+              "grey"
+            ],
+            [
+              "SRA",
+              "SRA Durable and adaptable aluminum RIBs for the most demanding missions.",
+              "grey"
+            ],
+            [
+              "SRR",
+              "SRR Built for professional and military units for day to day missions.",
+              "green"
+            ],
+            [
+              "SRMN",
+              "SRMN The original RIBs: tough, simple and functional.",
+              "grey"
+            ],
+            [
+              "ZODIAC HURRICANE",
+              "ZODIAC HURRICANE Customizable high-end RIBs for the most extreme maritime tasks.",
+              "grey"
+            ],
+            [
+              "EQUINOX 930USV",
+              "EQUINOX 930USV Modular by design mission-ready by nature.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -419442,6 +419543,14 @@
           "href": "https://ted.europa.eu/en/notice/-/detail/265196-2025"
         },
         {
+          "claim": "SRR: “SRR Built for professional and military units for day to day missions.”",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://zodiacmilpro.com/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "03 Dec 2026",
@@ -419458,7 +419567,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "ZODIAC MILPRO INTERNATIONAL is a French company registered in 2011, with its seat in Paris. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/TOULON (24 Apr 2025).",
+        "lead": "ZODIAC MILPRO INTERNATIONAL is a French company registered in 2011, with its seat in Paris. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). EU procurement records (TED) list a contract award by MARINE/DCSSF/DSSF/TOULON (24 Apr 2025). Its website presents military products including SRR.",
         "lead_src": [
           1
         ],
@@ -419510,7 +419619,17 @@
           }
         ],
         "network": [],
-        "products": [],
+        "products": [
+          {
+            "name": "SRR",
+            "role": "makes",
+            "status": "supported",
+            "quote": "SRR Built for professional and military units for day to day missions.",
+            "src": [
+              4
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -419524,10 +419643,14 @@
           {
             "title": "TED notice 265196-2025",
             "url": "https://ted.europa.eu/en/notice/-/detail/265196-2025"
+          },
+          {
+            "title": "Company website",
+            "url": "https://zodiacmilpro.com/"
           }
         ]
       },
-      "card_hash": "c4a143ad75df1a52"
+      "card_hash": "f6ea1077c578ab1a"
     },
     "byte-computer": {
       "developments": [
@@ -754072,8 +754195,8 @@
         ]
       ],
       "about": {
-        "workspace": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
-        "overview": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+        "workspace": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -754120,7 +754243,7 @@
           "href": "https://www.usaspending.gov/search"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
           "sources": 1,
           "date": "06 Dec 2026",
           "status": "Verified",
@@ -754139,21 +754262,21 @@
       "footprint": [],
       "page": {
         "v": 2,
-        "lead": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead": "LOADER MONKEY LLC is a US company. US federal spending records show US$26K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$26K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Army",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Army",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
             "src": [
               1
             ]
@@ -754202,7 +754325,7 @@
           }
         ]
       },
-      "card_hash": "d952573f6fe64189"
+      "card_hash": "8e4953bdaacd7695"
     },
     "rcs-rocket-motor-components-inc": {
       "developments": [],
@@ -777165,8 +777288,8 @@
         ]
       ],
       "about": {
-        "workspace": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
-        "overview": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+        "workspace": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
@@ -777213,7 +777336,7 @@
           "href": "https://www.usaspending.gov/search"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
           "sources": 1,
           "date": "07 Dec 2026",
           "status": "Verified",
@@ -777232,21 +777355,21 @@
       "footprint": [],
       "page": {
         "v": 2,
-        "lead": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead": "M&M PRECISION COMPONENTS, LLC is a US company. US federal spending records show US$461K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$461K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Defense Logistics Agency",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Defense Logistics Agency",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
             "src": [
               1
             ]
@@ -777295,7 +777418,7 @@
           }
         ]
       },
-      "card_hash": "c3a6276abcce6ad7"
+      "card_hash": "24ee426d6c972e35"
     },
     "rolls-royce-solutions-america-inc": {
       "developments": [],
@@ -815040,8 +815163,8 @@
         ]
       ],
       "about": {
-        "workspace": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
-        "overview": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+        "workspace": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -815088,7 +815211,7 @@
           "href": "https://www.usaspending.gov/search"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 10 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
           "sources": 1,
           "date": "08 Dec 2026",
           "status": "Verified",
@@ -815107,21 +815230,21 @@
       "footprint": [],
       "page": {
         "v": 2,
-        "lead": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 10 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead": "SANKS MACHINING INC is a US company. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$21K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 10 Dec 2026, almost all Department of the Navy",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Navy",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 10 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
             "src": [
               1
             ]
@@ -815170,7 +815293,7 @@
           }
         ]
       },
-      "card_hash": "3923115ab4d6fb2b"
+      "card_hash": "6aca812295c77ce5"
     },
     "aeroforge-inc": {
       "developments": [],
@@ -903769,6 +903892,710 @@
         ]
       },
       "card_hash": "3be4fcf09474a661"
+    },
+    "mikel-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MIKEL INC is a US company, with its seat in Middletown. US federal spending records show US$14.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "MIKEL INC is a US company, with its seat in Middletown. US federal spending records show US$14.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Middletown, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JDUKDPBD4JT9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Middletown, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JDUKDPBD4JT9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MIKEL INC, UEI JDUKDPBD4JT9",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/896f3ae3-1a17-64a0-0c4c-643d50530811-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/896f3ae3-1a17-64a0-0c4c-643d50530811-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Middletown",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MIKEL INC is a US company, with its seat in Middletown. US federal spending records show US$14.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$14.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Middletown, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JDUKDPBD4JT9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Configuration MANAGEMENT, integrated logistics SUPPORT, IN-SERVICE engineering SUPPORT, DATA and project MANAGEMENT, and",
+            "sub": "Department of the Navy · US$29.7M · 2024–2027",
+            "status": "Contract",
+            "date": "03 Jul 2024",
+            "iso": "2024-07-03",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Base year services (LOE)",
+            "sub": "Department of the Navy · US$5.2M · 2024–2029",
+            "status": "Contract",
+            "date": "29 Sep 2024",
+            "iso": "2024-09-29",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Technical DATA package (TDP)",
+            "sub": "Department of the Navy · US$798K · 2023–2025",
+            "status": "Contract",
+            "date": "11 Aug 2023",
+            "iso": "2023-08-11",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Undersea communication systems",
+            "sub": "Department of the Navy · US$776K · 2026–2027",
+            "status": "Contract",
+            "date": "12 Jun 2026",
+            "iso": "2026-06-12",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$51.0M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JDUKDPBD4JT9",
+            "url": "https://www.usaspending.gov/recipient/896f3ae3-1a17-64a0-0c4c-643d50530811-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6660424F3010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6660424F3010_9700_N0017819D8122_9700"
+          },
+          {
+            "title": "USAspending.gov · N6660424FC428",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6660424FC428_9700_N6660424DC410_9700"
+          },
+          {
+            "title": "USAspending.gov · N6660423FY301",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6660423FY301_9700_N6660423DY300_9700"
+          },
+          {
+            "title": "USAspending.gov · N6660426F0001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6660426F0001_9700_N6660423DY300_9700"
+          }
+        ]
+      },
+      "card_hash": "4af564de5d21057b"
+    },
+    "olb-associates-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "OLB ASSOCIATES LLC is a US company, with its seat in Delafield. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 163 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "OLB ASSOCIATES LLC is a US company, with its seat in Delafield. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 163 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Delafield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI X14MMN2GEWG3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Delafield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI X14MMN2GEWG3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity OLB ASSOCIATES LLC, UEI X14MMN2GEWG3",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/424428e3-c571-4262-0b50-0879847d61a3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/424428e3-c571-4262-0b50-0879847d61a3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Delafield",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "OLB ASSOCIATES LLC is a US company, with its seat in Delafield. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 163 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "163",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Delafield, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI X14MMN2GEWG3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L526P2164",
+            "sub": "Defense Logistics Agency · US$162K · 2026",
+            "status": "Contract",
+            "date": "17 Jun 2026",
+            "iso": "2026-06-17",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7L526P2336",
+            "sub": "Defense Logistics Agency · US$155K · 2026–2027",
+            "status": "Contract",
+            "date": "13 Jul 2026",
+            "iso": "2026-07-13",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7L026F4151",
+            "sub": "Defense Logistics Agency · US$95K · 2026",
+            "status": "Contract",
+            "date": "26 May 2026",
+            "iso": "2026-05-26",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPRAL126P0012",
+            "sub": "Defense Logistics Agency · US$90K · 2026",
+            "status": "Contract",
+            "date": "04 May 2026",
+            "iso": "2026-05-04",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L026F5562",
+            "sub": "Defense Logistics Agency · US$61K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Jul 2026",
+            "iso": "2026-07-09",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L526P0603",
+            "sub": "Defense Logistics Agency · US$55K · 2025–2026",
+            "status": "Contract",
+            "date": "08 Dec 2025",
+            "iso": "2025-12-08",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L526P2211",
+            "sub": "Defense Logistics Agency · US$54K · 2026",
+            "status": "Contract",
+            "date": "24 Jun 2026",
+            "iso": "2026-06-24",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7L126F0211",
+            "sub": "Defense Logistics Agency · US$40K · 2025–2026",
+            "status": "Contract",
+            "date": "09 Oct 2025",
+            "iso": "2025-10-09",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$2.2M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI X14MMN2GEWG3",
+            "url": "https://www.usaspending.gov/recipient/424428e3-c571-4262-0b50-0879847d61a3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P2164",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P2164_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P2336",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P2336_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L026F4151",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L026F4151_9700_SPE7L426D61GF_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRAL126P0012",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRAL126P0012_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L026F5562",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L026F5562_9700_SPE7L426D61GF_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P0603",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P0603_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P2211",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P2211_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126F0211",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126F0211_9700_SPE7L325D61CN_9700"
+          }
+        ]
+      },
+      "card_hash": "44c20c4c1a55dd87"
+    },
+    "silvus-technologies": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SILVUS TECHNOLOGIES, INC. is a US company, with its seat in Los Angeles. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "SILVUS TECHNOLOGIES, INC. is a US company, with its seat in Los Angeles. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Los Angeles, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E5DNKR1BPQR6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Los Angeles, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E5DNKR1BPQR6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SILVUS TECHNOLOGIES, INC., UEI E5DNKR1BPQR6",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5721d729-6551-8480-4e7a-63c2916b3175-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5721d729-6551-8480-4e7a-63c2916b3175-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Los Angeles",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SILVUS TECHNOLOGIES, INC. is a US company, with its seat in Los Angeles. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Los Angeles, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI E5DNKR1BPQR6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "This acquisition is for a complete commercial OFF-THE-SHELF (COTS) system providing tactical radios with ancillary equip",
+            "sub": "Department of the Air Force · US$1.7M · 2026–2027",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "TF-99 silvus radio purchase",
+            "sub": "Department of the Air Force · US$431K · 2025–2026",
+            "status": "Contract",
+            "date": "25 Oct 2025",
+            "iso": "2025-10-25",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "TF-99 radios",
+            "sub": "Department of the Air Force · US$335K · 2026",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "This contract is for the procurement of a lightweight manpack CEMA PLATFORM.",
+            "sub": "Department of the Army · 2026–2027",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$5.0M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · 1 contract",
+            "status": "verified",
+            "src": [
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Rheinmetall Air Defence AG",
+            "country": "CH",
+            "in_catalogue": true,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "Die Rheinmetall Air Defence AG und der HF-Spezialist Silvus Technologies haben eine Vereinbarung über die Lieferung passiver Hochfrequenzsensoren geschlossen.",
+            "src": [
+              6,
+              7
+            ]
+          }
+        ],
+        "products": [
+          {
+            "name": "passive Hochfrequenzsensoren",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Die Rheinmetall Air Defence AG und der HF-Spezialist Silvus Technologies haben eine Vereinbarung über die Lieferung passiver Hochfrequenzsensoren geschlossen.",
+            "src": [
+              6
+            ]
+          }
+        ],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI E5DNKR1BPQR6",
+            "url": "https://www.usaspending.gov/recipient/5721d729-6551-8480-4e7a-63c2916b3175-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA480326P0030",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326P0030_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA491326P0001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA491326P0001_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA480326P0031",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326P0031_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W56KGY26CA002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGY26CA002_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "hartpunkt.de",
+            "url": "https://www.hartpunkt.de/silvus-technologies-liefert-passive-sensoren-fuer-luftverteidigungssysteme-von-rheinmetall/"
+          },
+          {
+            "title": "edrmagazine.eu",
+            "url": "https://www.edrmagazine.eu/%E2%96%BA-rheinmetall-and-silvus-technologies-strengthen-airspace-security"
+          }
+        ]
+      },
+      "card_hash": "97fb25809d57bfcf"
     }
   }
 }
