@@ -919538,6 +919538,400 @@
         ]
       },
       "card_hash": "f1f9d4247bcd3ef9"
+    },
+    "flexsys-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FLEXSYS INC is a US company, with its seat in Ann Arbor. US federal spending records show US$8.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FLEXSYS INC is a US company, with its seat in Ann Arbor. US federal spending records show US$8.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ann Arbor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NCBLGNKFZM78",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ann Arbor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NCBLGNKFZM78",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FLEXSYS INC, UEI NCBLGNKFZM78",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/ec8d6bbc-abc9-123a-87a6-dc7f1d4e87ef-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ec8d6bbc-abc9-123a-87a6-dc7f1d4e87ef-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ann Arbor",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FLEXSYS INC is a US company, with its seat in Ann Arbor. US federal spending records show US$8.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$8.3M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$6.9M",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Ann Arbor, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NCBLGNKFZM78",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726C0026",
+            "sub": "Defense Logistics Agency · US$3.5M · 2025–2026",
+            "status": "Contract",
+            "date": "07 Nov 2025",
+            "iso": "2025-11-07",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726C0049",
+            "sub": "Defense Logistics Agency · US$3.5M · 2026",
+            "status": "Contract",
+            "date": "15 Jan 2026",
+            "iso": "2026-01-15",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "KC-135 engine pylon fairing",
+            "sub": "Department of the Air Force · US$1.4M · 2026–2027",
+            "status": "Contract",
+            "date": "11 Jun 2026",
+            "iso": "2026-06-11",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$13.9M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$2.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NCBLGNKFZM78",
+            "url": "https://www.usaspending.gov/recipient/ec8d6bbc-abc9-123a-87a6-dc7f1d4e87ef-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726C0049",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726C0049_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726C0026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726C0026_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA239426CB028",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA239426CB028_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "88e65bfa0c45e368"
+    },
+    "space-micro-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-11",
+      "status_label": "Reviewed card · 11 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SPACE MICRO INC is a US company, with its seat in San Diego. US federal spending records show US$8.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "SPACE MICRO INC is a US company, with its seat in San Diego. US federal spending records show US$8.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "San Diego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ED9EEK4ZRZG4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "San Diego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ED9EEK4ZRZG4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SPACE MICRO INC, UEI ED9EEK4ZRZG4",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/40e3f09a-7ace-9aad-3233-6400dac5c22c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "sources": 1,
+          "date": "11 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/40e3f09a-7ace-9aad-3233-6400dac5c22c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "11 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Diego",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SPACE MICRO INC is a US company, with its seat in San Diego. US federal spending records show US$8.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$8.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "San Diego, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ED9EEK4ZRZG4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "DESIGN, DEMONSTRATE, and deploy a scalable LINK-182 space radio with a pointing API for LEO/GEO comms",
+            "sub": "Department of the Air Force · US$8.4M · 2026–2027",
+            "status": "Contract",
+            "date": "28 Apr 2026",
+            "iso": "2026-04-28",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "SBIR PH II topic & prototype deliverable for nanosatellite payloads for tactical INTELLIGENCE, SURVEILLANCE, and reconna",
+            "sub": "Defense Contract Management Agency · US$2.0M · 2021–2023",
+            "status": "Contract",
+            "date": "22 Apr 2021",
+            "iso": "2021-04-22",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$16.8M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$2.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ED9EEK4ZRZG4",
+            "url": "https://www.usaspending.gov/recipient/40e3f09a-7ace-9aad-3233-6400dac5c22c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA881926CB004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA881926CB004_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · H9240521C0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240521C0010_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "24ea6c6cc8217311"
     }
   }
 }
