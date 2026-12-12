@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "cdcb035c021f5025"
+      "card_hash": "185f16fa64fb7123"
     },
     "mbda-france": {
       "developments": [
@@ -978439,6 +978439,197 @@
         ]
       },
       "card_hash": "3dafea3554343089"
+    },
+    "oeco-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "OECO, LLC is a US company, with its seat in Portland. US federal spending records show US$222K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "OECO, LLC is a US company, with its seat in Portland. US federal spending records show US$222K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Portland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI UDYYLUQJ4AH1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Portland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI UDYYLUQJ4AH1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity OECO, LLC, UEI UDYYLUQJ4AH1",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/1bc5f5fb-d932-881b-a045-bec678ef52a9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/1bc5f5fb-d932-881b-a045-bec678ef52a9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Portland",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "OECO, LLC is a US company, with its seat in Portland. US federal spending records show US$222K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$222K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Portland, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI UDYYLUQJ4AH1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "N0016422DGP73 - delivery order #6",
+            "sub": "Department of the Navy · US$215K · 2026",
+            "status": "Contract",
+            "date": "30 Jan 2026",
+            "iso": "2026-01-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "REGULATOR, current",
+            "sub": "Department of the Navy · US$24K · 2019–2022",
+            "status": "Contract",
+            "date": "23 May 2019",
+            "iso": "2019-05-23",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "REGULATOR,CURRENT",
+            "sub": "Department of the Navy · US$7K · 2025–2026",
+            "status": "Contract",
+            "date": "14 Oct 2025",
+            "iso": "2025-10-14",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$468K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI UDYYLUQJ4AH1",
+            "url": "https://www.usaspending.gov/recipient/1bc5f5fb-d932-881b-a045-bec678ef52a9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0016426FG022",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FG022_9700_N0016422DGP73_9700"
+          },
+          {
+            "title": "USAspending.gov · N0038319FF702",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038319FF702_9700_N0038314D012N_9700"
+          },
+          {
+            "title": "USAspending.gov · N0038326FXY00",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326FXY00_9700_N0038321DXY01_9700"
+          }
+        ]
+      },
+      "card_hash": "d171e3f025324a3c"
     }
   }
 }
