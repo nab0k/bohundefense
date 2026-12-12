@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "185f16fa64fb7123"
+      "card_hash": "cdcb035c021f5025"
     },
     "mbda-france": {
       "developments": [
@@ -972088,6 +972088,768 @@
         ]
       },
       "card_hash": "dc8cdab6ac237013"
+    },
+    "fuse-integration-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FUSE INTEGRATION, INC. is a US company, with its seat in San Diego. US federal spending records show US$53.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "FUSE INTEGRATION, INC. is a US company, with its seat in San Diego. US federal spending records show US$53.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "San Diego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI U35VSLMQRME6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "San Diego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI U35VSLMQRME6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FUSE INTEGRATION, INC., UEI U35VSLMQRME6",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/34b5def5-3db7-c0a1-32fc-fbf8f08ad53b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/34b5def5-3db7-c0a1-32fc-fbf8f08ad53b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Diego",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FUSE INTEGRATION, INC. is a US company, with its seat in San Diego. US federal spending records show US$53.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$53.9M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "San Diego, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI U35VSLMQRME6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Rattler",
+            "sub": "Department of the Navy · US$42.2M · 2023–2025",
+            "status": "Contract",
+            "date": "10 Mar 2023",
+            "iso": "2023-03-10",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Research and development services for NEXT-GEN tactical EDGE experimentation",
+            "sub": "Department of the Navy · US$40.6M · 2025–2030",
+            "status": "Contract",
+            "date": "10 Apr 2025",
+            "iso": "2025-04-10",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Procurement of KRAKEN/CORE PODS and labor for testing and experimenting for beyond LINE of sight (BLOS) tehnology",
+            "sub": "Department of the Navy · US$30.6M · 2026–2028",
+            "status": "Contract",
+            "date": "20 May 2026",
+            "iso": "2026-05-20",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$167.3M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI U35VSLMQRME6",
+            "url": "https://www.usaspending.gov/recipient/34b5def5-3db7-c0a1-32fc-fbf8f08ad53b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0042123F1855",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042123F1855_9700_N0042122G0002_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042125F0484",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042125F0484_9700_N0042122G0002_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042126F0369",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F0369_9700_N0042122G0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF309",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF309_9700_HQ085926DE555_9700"
+          }
+        ]
+      },
+      "card_hash": "3aec5049864e18ab"
+    },
+    "narda-holdings-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NARDA HOLDINGS, INC. is a US company, with its seat in Hauppauge. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 40 contracts; the largest customer is the Department of the Navy.",
+        "overview": "NARDA HOLDINGS, INC. is a US company, with its seat in Hauppauge. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 40 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Hauppauge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XZD2ZB1SN2R1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Hauppauge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XZD2ZB1SN2R1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NARDA HOLDINGS, INC., UEI XZD2ZB1SN2R1",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f0f66394-d96e-90e9-ddb2-e4082df54f32-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f0f66394-d96e-90e9-ddb2-e4082df54f32-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Hauppauge",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NARDA HOLDINGS, INC. is a US company, with its seat in Hauppauge. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 40 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "40",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$1.2M",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Hauppauge, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI XZD2ZB1SN2R1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Miteq radio frequency (RF) amplifiers - delivery order #1",
+            "sub": "Department of the Navy · US$902K · 2026",
+            "status": "Contract",
+            "date": "21 May 2026",
+            "iso": "2026-05-21",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "P/N: 561R892H02, image rejection mixer",
+            "sub": "Department of the Navy · US$308K · 2026",
+            "status": "Contract",
+            "date": "09 Apr 2026",
+            "iso": "2026-04-09",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "MONITOR,RADIO frequ",
+            "sub": "Department of the Navy · US$162K · 2025–2026",
+            "status": "Contract",
+            "date": "02 Sep 2025",
+            "iso": "2025-09-02",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126V4494",
+            "sub": "Defense Logistics Agency · US$162K · 2026",
+            "status": "Contract",
+            "date": "06 Jan 2026",
+            "iso": "2026-01-06",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526P4196",
+            "sub": "Defense Logistics Agency · US$118K · 2026–2027",
+            "status": "Contract",
+            "date": "30 Jul 2026",
+            "iso": "2026-07-30",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Amplifier",
+            "sub": "Department of the Navy · US$112K · 2026",
+            "status": "Contract",
+            "date": "15 Apr 2026",
+            "iso": "2026-04-15",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A726PE858",
+            "sub": "Defense Logistics Agency · US$75K · 2026–2027",
+            "status": "Contract",
+            "date": "05 Aug 2026",
+            "iso": "2026-08-05",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M526P3977",
+            "sub": "Defense Logistics Agency · US$67K · 2026",
+            "status": "Contract",
+            "date": "07 Jul 2026",
+            "iso": "2026-07-07",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2.7M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1.1M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              5,
+              6
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI XZD2ZB1SN2R1",
+            "url": "https://www.usaspending.gov/recipient/f0f66394-d96e-90e9-ddb2-e4082df54f32-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6660426FF601",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6660426FF601_9700_N6660426DF600_9700"
+          },
+          {
+            "title": "USAspending.gov · N0016426PW023",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426PW023_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010425PSB85",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010425PSB85_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V4494",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V4494_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P4196",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P4196_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0016426PW026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426PW026_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726PE858",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726PE858_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P3977",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P3977_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5401c08bfab0fc4c"
+    },
+    "utah-state-university-space-dynamics-laboratory": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UTAH STATE UNIVERSITY SPACE DYNAMICS LABORATORY is a US company, with its seat in North Logan. US federal spending records show US$108.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 32 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "UTAH STATE UNIVERSITY SPACE DYNAMICS LABORATORY is a US company, with its seat in North Logan. US federal spending records show US$108.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 32 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "North Logan, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z3KMZ212SL85",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "North Logan, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z3KMZ212SL85",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UTAH STATE UNIVERSITY SPACE DYNAMICS LABORATORY, UEI Z3KMZ212SL85",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d40557c2-6876-05d9-0860-a0e72d4483ab-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d40557c2-6876-05d9-0860-a0e72d4483ab-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "North Logan",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UTAH STATE UNIVERSITY SPACE DYNAMICS LABORATORY is a US company, with its seat in North Logan. US federal spending records show US$108.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 32 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$108.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "32",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$68.3M",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "North Logan, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI Z3KMZ212SL85",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Snapet to 08 advanced enterprise systems",
+            "sub": "Department of the Air Force · US$75.5M · 2022–2028",
+            "status": "Contract",
+            "date": "16 Mar 2022",
+            "iso": "2022-03-16",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Future operationally resilient ground EVOLUTION(FORGE) mission DATA PROCESSING(MDP) OPEN repository and CODE ESCROW(FORC",
+            "sub": "Missile Defense Agency · US$36.2M · 2022–2028",
+            "status": "Contract",
+            "date": "28 Sep 2022",
+            "iso": "2022-09-28",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Precision atomic CLOCKS, magnetometers & navigation FOLLOW-ON (PACMAN-FO) and communications and PNT convergence",
+            "sub": "Department of the Air Force · US$33.4M · 2032–2030",
+            "status": "Contract",
+            "date": "29 Sep 2032",
+            "iso": "2032-09-29",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Small satellite portifolo (SSP) continuation of contract action to 01 FA9453-22-F-0007.",
+            "sub": "Department of the Air Force · US$22.2M · 2025–2029",
+            "status": "Contract",
+            "date": "10 Apr 2025",
+            "iso": "2025-04-10",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Research and development labor ONLY",
+            "sub": "Missile Defense Agency · US$21.3M · 2022–2028",
+            "status": "Contract",
+            "date": "23 Apr 2022",
+            "iso": "2022-04-23",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Snapet to 11 wayfinder",
+            "sub": "Department of the Air Force · US$20.2M · 2024–2029",
+            "status": "Contract",
+            "date": "01 Apr 2024",
+            "iso": "2024-04-01",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Snapet to 4 geospace environment impacts and applications",
+            "sub": "Department of the Air Force · US$18.5M · 2022–2028",
+            "status": "Contract",
+            "date": "02 May 2022",
+            "iso": "2022-05-02",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "MDA/GM technical direction agent (TDA) TEAM support",
+            "sub": "Missile Defense Agency · US$15.5M · 2022–2028",
+            "status": "Contract",
+            "date": "16 May 2022",
+            "iso": "2022-05-16",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$238.1M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$112.8M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              6
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI Z3KMZ212SL85",
+            "url": "https://www.usaspending.gov/recipient/d40557c2-6876-05d9-0860-a0e72d4483ab-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA945322F0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945322F0005_9700_FA945322D0005_9700"
+          },
+          {
+            "title": "USAspending.gov · HQ085422F0065",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085422F0065_9700_HQ085422D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA945323F0006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945323F0006_9700_FA945322D0005_9700"
+          },
+          {
+            "title": "USAspending.gov · FA945325FX014",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945325FX014_9700_FA945322D0005_9700"
+          },
+          {
+            "title": "USAspending.gov · HQ085422F0031",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085422F0031_9700_HQ085422D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA945324F0003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945324F0003_9700_FA945322D0005_9700"
+          },
+          {
+            "title": "USAspending.gov · FA945322F0009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945322F0009_9700_FA945322D0005_9700"
+          },
+          {
+            "title": "USAspending.gov · HQ085422F0039",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085422F0039_9700_HQ085422D0001_9700"
+          }
+        ]
+      },
+      "card_hash": "287887ec7326b048"
     }
   }
 }
