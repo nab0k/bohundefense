@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "cdcb035c021f5025"
+      "card_hash": "185f16fa64fb7123"
     },
     "mbda-france": {
       "developments": [
@@ -978808,6 +978808,184 @@
         ]
       },
       "card_hash": "e0e88680b8c3e7ed"
+    },
+    "brandywine-communications": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BRANDYWINE COMMUNICATIONS is a US company, with its seat in Santa Ana. US federal spending records show US$337K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "BRANDYWINE COMMUNICATIONS is a US company, with its seat in Santa Ana. US federal spending records show US$337K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Santa Ana, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CS7UG7SC6MF5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Santa Ana, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CS7UG7SC6MF5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BRANDYWINE COMMUNICATIONS, UEI CS7UG7SC6MF5",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/970aa38d-87d4-f5b1-1056-707cd1f3efe0-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/970aa38d-87d4-f5b1-1056-707cd1f3efe0-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Santa Ana",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BRANDYWINE COMMUNICATIONS is a US company, with its seat in Santa Ana. US federal spending records show US$337K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$337K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Santa Ana, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CS7UG7SC6MF5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Brandywine virginia class TIME and frequency distribution system (TFDS).",
+            "sub": "Department of the Navy · US$225K · 2026–2027",
+            "status": "Contract",
+            "date": "22 May 2026",
+            "iso": "2026-05-22",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Brandywine virginia class TIME and frequency distribution system (TFDS).",
+            "sub": "Department of the Navy · US$112K · 2026–2027",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$674K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CS7UG7SC6MF5",
+            "url": "https://www.usaspending.gov/recipient/970aa38d-87d4-f5b1-1056-707cd1f3efe0-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6600126F8907",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600126F8907_9700_N6600126D0029_9700"
+          },
+          {
+            "title": "USAspending.gov · N6600126F8704",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600126F8704_9700_N6600126D0029_9700"
+          }
+        ]
+      },
+      "card_hash": "23f46eb6849d85da"
     }
   }
 }
