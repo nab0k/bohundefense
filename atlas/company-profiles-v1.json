@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "cdcb035c021f5025"
+      "card_hash": "185f16fa64fb7123"
     },
     "mbda-france": {
       "developments": [
@@ -982152,6 +982152,170 @@
         ]
       },
       "card_hash": "9ad46753980defcd"
+    },
+    "snr-systems-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SNR SYSTEMS LLC is a US company, with its seat in Norman. US federal spending records show US$175K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "SNR SYSTEMS LLC is a US company, with its seat in Norman. US federal spending records show US$175K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Norman, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PBK1J5QBTXB1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Norman, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PBK1J5QBTXB1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SNR SYSTEMS LLC, UEI PBK1J5QBTXB1",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/58256c2f-d6a0-1217-1c0a-db9e602d5462-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/58256c2f-d6a0-1217-1c0a-db9e602d5462-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Norman",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SNR SYSTEMS LLC is a US company, with its seat in Norman. US federal spending records show US$175K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$175K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Norman, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PBK1J5QBTXB1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "S2P2: nevion videoipath renewal solicitation #W911S226U2887",
+            "sub": "Department of the Army · US$175K · 2026",
+            "status": "Contract",
+            "date": "29 Apr 2026",
+            "iso": "2026-04-29",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$350K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PBK1J5QBTXB1",
+            "url": "https://www.usaspending.gov/recipient/58256c2f-d6a0-1217-1c0a-db9e602d5462-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA473",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA473_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "32239047070e979c"
     }
   }
 }
