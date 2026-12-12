@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "185f16fa64fb7123"
+      "card_hash": "cdcb035c021f5025"
     },
     "mbda-france": {
       "developments": [
@@ -971136,6 +971136,207 @@
         ]
       },
       "card_hash": "931f504409cd9de9"
+    },
+    "skt2-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SKT2, LLC is a US company, with its seat in Vancouver. US federal spending records show US$4.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "overview": "SKT2, LLC is a US company, with its seat in Vancouver. US federal spending records show US$4.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Vancouver, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CUWEVJGLV481",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Vancouver, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CUWEVJGLV481",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SKT2, LLC, UEI CUWEVJGLV481",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a03c22a8-9d36-eb9c-2cf6-142548fee847-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a03c22a8-9d36-eb9c-2cf6-142548fee847-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Vancouver",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SKT2, LLC is a US company, with its seat in Vancouver. US federal spending records show US$4.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$4.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Vancouver, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CUWEVJGLV481",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "BODY-WORN ruggedized 5G mobile device accessory that enhances COMMUNICATIONS, operational EFFECTIVENESS, and mission cap",
+            "sub": "Department of the Army · US$4.5M · 2026–2028",
+            "status": "Contract",
+            "date": "10 Jul 2026",
+            "iso": "2026-07-10",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A726F5754",
+            "sub": "Defense Logistics Agency · US$107K · 2026",
+            "status": "Contract",
+            "date": "04 May 2026",
+            "iso": "2026-05-04",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726PA129",
+            "sub": "Defense Logistics Agency · US$36K · 2026",
+            "status": "Contract",
+            "date": "13 Jul 2026",
+            "iso": "2026-07-13",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$9.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$285K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CUWEVJGLV481",
+            "url": "https://www.usaspending.gov/recipient/a03c22a8-9d36-eb9c-2cf6-142548fee847-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W91CRB26CA030",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W91CRB26CA030_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F5754",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F5754_9700_SPE4A726D0145_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726PA129",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726PA129_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "62723a75637f9c59"
     }
   }
 }
