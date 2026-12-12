@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "cdcb035c021f5025"
+      "card_hash": "185f16fa64fb7123"
     },
     "mbda-france": {
       "developments": [
@@ -977744,6 +977744,170 @@
         ]
       },
       "card_hash": "8be73801ad9f7948"
+    },
+    "g3-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "G3 TECHNOLOGIES INC is a US company, with its seat in Columbia. US federal spending records show US$320K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "G3 TECHNOLOGIES INC is a US company, with its seat in Columbia. US federal spending records show US$320K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Columbia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DP5SRT1HDFA3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Columbia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DP5SRT1HDFA3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity G3 TECHNOLOGIES INC, UEI DP5SRT1HDFA3",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2c3ddd7d-4575-e3d8-ab94-6c28c90bfedf-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2c3ddd7d-4575-e3d8-ab94-6c28c90bfedf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Columbia",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "G3 TECHNOLOGIES INC is a US company, with its seat in Columbia. US federal spending records show US$320K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$320K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Columbia, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DP5SRT1HDFA3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Procurement of electronic equipment",
+            "sub": "Department of the Army · US$320K · 2026",
+            "status": "Contract",
+            "date": "19 Mar 2026",
+            "iso": "2026-03-19",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$640K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DP5SRT1HDFA3",
+            "url": "https://www.usaspending.gov/recipient/2c3ddd7d-4575-e3d8-ab94-6c28c90bfedf-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911QY26FA062",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911QY26FA062_9700_W911QY22D0004_9700"
+          }
+        ]
+      },
+      "card_hash": "a8ce1abe6c9641b1"
     }
   }
 }
