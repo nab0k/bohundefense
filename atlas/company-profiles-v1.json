@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "cdcb035c021f5025"
+      "card_hash": "185f16fa64fb7123"
     },
     "mbda-france": {
       "developments": [
@@ -964369,6 +964369,821 @@
         ]
       },
       "card_hash": "8d77987ca155be4b"
+    },
+    "compunetix-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "COMPUNETIX INC is a US company, with its seat in Monroeville. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 7 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "COMPUNETIX INC is a US company, with its seat in Monroeville. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 7 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Monroeville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ENKEEGPLQM86",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Monroeville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ENKEEGPLQM86",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity COMPUNETIX INC, UEI ENKEEGPLQM86",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/85e933f9-a9a3-4fa7-7863-7d687067bba9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/85e933f9-a9a3-4fa7-7863-7d687067bba9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Monroeville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "COMPUNETIX INC is a US company, with its seat in Monroeville. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 7 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "7",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$1.2M",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Monroeville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ENKEEGPLQM86",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "C-SIDE J-SIDE intercom equipment",
+            "sub": "Department of the Air Force · US$802K · 2026",
+            "status": "Contract",
+            "date": "05 Mar 2026",
+            "iso": "2026-03-05",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Rackmount touch screen console",
+            "sub": "Department of the Navy · US$541K · 2025–2026",
+            "status": "Contract",
+            "date": "25 Nov 2025",
+            "iso": "2025-11-25",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "16869- security upgrades for AEROPROP-PMD",
+            "sub": "Department of the Air Force · US$410K · 2026–2027",
+            "status": "Contract",
+            "date": "14 Aug 2026",
+            "iso": "2026-08-14",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "The secondary crash NET (SCN) console is a joint interoperability TEST command (JITC)-CERTIFIED emergency response SYSTE",
+            "sub": "Department of the Air Force · US$74K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Sep 2025",
+            "iso": "2025-09-17",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Replacement 1152 SDAP - 00-6611-0921",
+            "sub": "Department of the Navy · US$34K · 2026",
+            "status": "Contract",
+            "date": "13 Apr 2026",
+            "iso": "2026-04-13",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Compunetix equipment",
+            "sub": "Department of the Navy · US$25K · 2026",
+            "status": "Contract",
+            "date": "30 Apr 2026",
+            "iso": "2026-04-30",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Compunetix for OSS SUPPORT-COMPONENTS",
+            "sub": "Department of the Air Force · 2022–2023",
+            "status": "Contract",
+            "date": "22 Sep 2022",
+            "iso": "2022-09-22",
+            "ongoing": false,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$2.5M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.2M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              6
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ENKEEGPLQM86",
+            "url": "https://www.usaspending.gov/recipient/85e933f9-a9a3-4fa7-7863-7d687067bba9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA910126FB026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA910126FB026_9700_FA910124DB002_9700"
+          },
+          {
+            "title": "USAspending.gov · N0042126F0359",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F0359_9700_N0042125D0049_9700"
+          },
+          {
+            "title": "USAspending.gov · FA910126FB068",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA910126FB068_9700_FA910124DB002_9700"
+          },
+          {
+            "title": "USAspending.gov · FA446025P0083",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA446025P0083_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0042126F0277",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F0277_9700_N0042125D0049_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626P5176",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626P5176_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA930222F0100",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA930222F0100_9700_FA930220D0010_9700"
+          }
+        ]
+      },
+      "card_hash": "5ba24fc6358b3a56"
+    },
+    "micro-usa-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MICRO USA INC is a US company, with its seat in Poway. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "MICRO USA INC is a US company, with its seat in Poway. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Poway, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HQXCRY51KBJ7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Poway, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HQXCRY51KBJ7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MICRO USA INC, UEI HQXCRY51KBJ7",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f73eba76-449c-29af-3a99-dfcea17337fa-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f73eba76-449c-29af-3a99-dfcea17337fa-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Poway",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MICRO USA INC is a US company, with its seat in Poway. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Poway, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI HQXCRY51KBJ7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "C2P BPA CALL 6 KITS",
+            "sub": "Department of the Navy · US$2.5M · 2026–2027",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Spares KIT#7 (C2PS aegis ashore OBRP)",
+            "sub": "Department of the Navy · US$797K · 2025",
+            "status": "Contract",
+            "date": "31 Mar 2025",
+            "iso": "2025-03-31",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126V6685",
+            "sub": "Defense Logistics Agency · US$16K · 2026",
+            "status": "Contract",
+            "date": "10 Mar 2026",
+            "iso": "2026-03-10",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$5.8M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$32K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI HQXCRY51KBJ7",
+            "url": "https://www.usaspending.gov/recipient/f73eba76-449c-29af-3a99-dfcea17337fa-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0003926FA033",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003926FA033_9700_N0003923A1003_9700"
+          },
+          {
+            "title": "USAspending.gov · N0003925F1015",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0003925F1015_9700_N0003923A1003_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V6685",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V6685_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "c4e923e6ccf42f5e"
+    },
+    "teledyne-flir-commercial-systems-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Teledyne FLIR Commercial Systems, Inc. is a US company registered in 1996, with its seat in Sacramento. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Teledyne FLIR Commercial Systems, Inc. is a US company registered in 1996, with its seat in Sacramento. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1996",
+            "Registered"
+          ],
+          [
+            "Sacramento, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300TUNYVPRUOVFE80",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1996",
+            "Registered"
+          ],
+          [
+            "Sacramento, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300TUNYVPRUOVFE80",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Teledyne FLIR Commercial Systems, Inc., LEI 549300TUNYVPRUOVFE80",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300TUNYVPRUOVFE80"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2f053b97-144d-f8df-09ab-4b51a7e243ac-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Sacramento",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Teledyne FLIR Commercial Systems, Inc. is a US company registered in 1996, with its seat in Sacramento. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1996",
+            "Registered",
+            null
+          ],
+          [
+            "Sacramento, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300TUNYVPRUOVFE80",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300TUNYVPRUOVFE80",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300TUNYVPRUOVFE80"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/2f053b97-144d-f8df-09ab-4b51a7e243ac-C/latest"
+          }
+        ]
+      },
+      "card_hash": "c94ac7feebf7d0db"
+    },
+    "triangle-rubber-co-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TRIANGLE RUBBER CO.INC. is a US company, with its seat in Bohemia. US federal spending records show US$641K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "TRIANGLE RUBBER CO.INC. is a US company, with its seat in Bohemia. US federal spending records show US$641K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Bohemia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HLQNW4AYPYE7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Bohemia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HLQNW4AYPYE7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TRIANGLE RUBBER CO.INC., UEI HLQNW4AYPYE7",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/00d5de1c-1c61-41bf-3038-567a35b6ce80-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/00d5de1c-1c61-41bf-3038-567a35b6ce80-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Bohemia",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TRIANGLE RUBBER CO.INC. is a US company, with its seat in Bohemia. US federal spending records show US$641K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$641K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Bohemia, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI HLQNW4AYPYE7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "TR-343 transducer BOOT assemblies",
+            "sub": "Department of the Navy · US$641K · 2026",
+            "status": "Contract",
+            "date": "30 Jan 2026",
+            "iso": "2026-01-30",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.3M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI HLQNW4AYPYE7",
+            "url": "https://www.usaspending.gov/recipient/00d5de1c-1c61-41bf-3038-567a35b6ce80-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0016426FG015",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FG015_9700_N0016425DGP82_9700"
+          }
+        ]
+      },
+      "card_hash": "36cfdd4b923a950e"
     }
   }
 }
