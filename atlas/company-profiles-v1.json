@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "cdcb035c021f5025"
+      "card_hash": "185f16fa64fb7123"
     },
     "mbda-france": {
       "developments": [
@@ -967997,6 +967997,386 @@
         ]
       },
       "card_hash": "40431bda5bc837e8"
+    },
+    "kinly-us-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "KINLY US CORPORATION is a US company registered in 1985, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "KINLY US CORPORATION is a US company registered in 1985, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1985",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 9845009B1540EF42B761",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1985",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 9845009B1540EF42B761",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity KINLY US CORPORATION, LEI 9845009B1540EF42B761",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/9845009B1540EF42B761"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6fe6b4dc-2100-ca62-c1c1-af38a5ecb659-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "KINLY US CORPORATION is a US company registered in 1985, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1985",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 9845009B1540EF42B761",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 9845009B1540EF42B761",
+            "url": "https://api.gleif.org/api/v1/lei-records/9845009B1540EF42B761"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/6fe6b4dc-2100-ca62-c1c1-af38a5ecb659-C/latest"
+          }
+        ]
+      },
+      "card_hash": "c58781ac5d2d8acb"
+    },
+    "q-net-security-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Q-NET SECURITY, INC is a US company, with its seat in Saint Louis. US federal spending records show US$112K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "Q-NET SECURITY, INC is a US company, with its seat in Saint Louis. US federal spending records show US$112K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Saint Louis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KAYDM7M6L5J9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Saint Louis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KAYDM7M6L5J9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Q-NET SECURITY, INC, UEI KAYDM7M6L5J9",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/79aa8f65-ed99-0568-3da8-8ec9c0782b01-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/79aa8f65-ed99-0568-3da8-8ec9c0782b01-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Saint Louis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Q-NET SECURITY, INC is a US company, with its seat in Saint Louis. US federal spending records show US$112K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$112K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Saint Louis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KAYDM7M6L5J9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "This is a DO for the purchase of 10 QNET-DEVELOPED crypto engine units (V2)",
+            "sub": "Department of the Air Force · US$56K · 2026",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "TASK order for NON-RECURRING engineering services - technical exchange MEETINGS, meeting MINUTES, technical ASSISTANCE/E",
+            "sub": "Department of the Air Force · US$50K · 2026",
+            "status": "Contract",
+            "date": "22 Jun 2026",
+            "iso": "2026-06-22",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "The purpose of this TASK order is for the contractor to travel to SAN ANTONIO, TX, from 28 JUNE 2026 to 01 JULY 2026, to",
+            "sub": "Department of the Air Force · US$6K · 2026",
+            "status": "Contract",
+            "date": "28 Jun 2026",
+            "iso": "2026-06-28",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$223K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KAYDM7M6L5J9",
+            "url": "https://www.usaspending.gov/recipient/79aa8f65-ed99-0568-3da8-8ec9c0782b01-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA830726FB063",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA830726FB063_9700_FA830725DB004_9700"
+          },
+          {
+            "title": "USAspending.gov · FA830726FB107",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA830726FB107_9700_FA830725DB004_9700"
+          },
+          {
+            "title": "USAspending.gov · FA830726FB112",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA830726FB112_9700_FA830725DB004_9700"
+          }
+        ]
+      },
+      "card_hash": "adb46a4aa6684d99"
     }
   }
 }
