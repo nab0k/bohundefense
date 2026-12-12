@@ -10583,7 +10583,7 @@
           }
         ]
       },
-      "card_hash": "cdcb035c021f5025"
+      "card_hash": "185f16fa64fb7123"
     },
     "mbda-france": {
       "developments": [
@@ -975064,6 +975064,384 @@
         ]
       },
       "card_hash": "c4b341ffd3ac4f54"
+    },
+    "raytheon-systems-limited": {
+      "developments": [],
+      "country": "GB",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "RAYTHEON SYSTEMS LIMITED is a British company registered in 1964, with its seat in Harlow. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "RAYTHEON SYSTEMS LIMITED is a British company registered in 1964, with its seat in Harlow. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1964",
+            "Registered"
+          ],
+          [
+            "Harlow, United Kingdom",
+            "Headquarters"
+          ],
+          [
+            "LEI KZSJNRMICBYSJV5SPE53",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1964",
+            "Registered"
+          ],
+          [
+            "Harlow, United Kingdom",
+            "Headquarters"
+          ],
+          [
+            "LEI KZSJNRMICBYSJV5SPE53",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity RAYTHEON SYSTEMS LIMITED, LEI KZSJNRMICBYSJV5SPE53",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/KZSJNRMICBYSJV5SPE53"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b6432912-1799-ca11-6a8c-cf87786a8bf1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Harlow",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "RAYTHEON SYSTEMS LIMITED is a British company registered in 1964, with its seat in Harlow. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1964",
+            "Registered",
+            null
+          ],
+          [
+            "Harlow, United Kingdom",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI KZSJNRMICBYSJV5SPE53",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI KZSJNRMICBYSJV5SPE53",
+            "url": "https://api.gleif.org/api/v1/lei-records/KZSJNRMICBYSJV5SPE53"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/b6432912-1799-ca11-6a8c-cf87786a8bf1-C/latest"
+          }
+        ]
+      },
+      "card_hash": "0e58a2e751bb74a8"
+    },
+    "fabritek-company-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FABRITEK COMPANY, INC. is a US company registered in 1964, with its seat in Winchester. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "FABRITEK COMPANY, INC. is a US company registered in 1964, with its seat in Winchester. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1964",
+            "Registered"
+          ],
+          [
+            "Winchester, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900N7T5QGP4ME0D90",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1964",
+            "Registered"
+          ],
+          [
+            "Winchester, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900N7T5QGP4ME0D90",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FABRITEK COMPANY, INC., LEI 254900N7T5QGP4ME0D90",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900N7T5QGP4ME0D90"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cbd165ee-0621-08e0-cf63-33bddc368472-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Winchester",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FABRITEK COMPANY, INC. is a US company registered in 1964, with its seat in Winchester. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1964",
+            "Registered",
+            null
+          ],
+          [
+            "Winchester, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900N7T5QGP4ME0D90",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900N7T5QGP4ME0D90",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900N7T5QGP4ME0D90"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/cbd165ee-0621-08e0-cf63-33bddc368472-C/latest"
+          }
+        ]
+      },
+      "card_hash": "fa1f19dd33948fb4"
     }
   }
 }
