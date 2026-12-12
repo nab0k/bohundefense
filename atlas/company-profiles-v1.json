@@ -152999,8 +152999,8 @@
     "l3-technologies-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-11",
-      "status_label": "Reviewed card · 11 Dec 2026",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -153010,8 +153010,8 @@
         ]
       ],
       "about": {
-        "workspace": "L3 TECHNOLOGIES, INC. is a US company, with its seat in Camden. US federal spending records show US$972.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 325 contracts; the largest customer is the Department of the Navy.",
-        "overview": "L3 TECHNOLOGIES, INC. is a US company, with its seat in Camden. US federal spending records show US$972.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 325 contracts; the largest customer is the Department of the Navy."
+        "workspace": "L3 TECHNOLOGIES, INC. is a US company, with its seat in Camden. US federal spending records show US$972.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 325 contracts; the largest customer is the Department of the Navy.",
+        "overview": "L3 TECHNOLOGIES, INC. is a US company, with its seat in Camden. US federal spending records show US$972.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 325 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -153060,15 +153060,15 @@
         {
           "claim": "Legal entity L3 TECHNOLOGIES, INC., UEI FRJQGQHDX4J3",
           "sources": 1,
-          "date": "11 Dec 2026",
+          "date": "12 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/a7fcc56d-a9b9-2518-3763-f96f3085abf1-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 11 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
           "sources": 1,
-          "date": "11 Dec 2026",
+          "date": "12 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/a7fcc56d-a9b9-2518-3763-f96f3085abf1-C/latest"
@@ -153076,7 +153076,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "11 Dec 2026",
+          "date": "12 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -153090,21 +153090,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "L3 TECHNOLOGIES, INC. is a US company, with its seat in Camden. US federal spending records show US$972.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 11 Dec 2026 across 325 contracts; the largest customer is the Department of the Navy.",
+        "lead": "L3 TECHNOLOGIES, INC. is a US company, with its seat in Camden. US federal spending records show US$972.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 325 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$972.9M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 11 Dec 2026",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026",
             "src": [
               1
             ]
           },
           {
             "value": "325",
-            "label": "contracts with activity, FY2026–27, to 11 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
             "src": [
               1
             ]
@@ -153310,7 +153310,7 @@
           }
         ]
       },
-      "card_hash": "20809463d4ee34f9"
+      "card_hash": "f8ef9227f5840d47"
     },
     "rhinestahl-corporation": {
       "developments": [],
@@ -477611,12 +477611,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L4 · verified · relevant competence, no military sale on record"
+          "Defence participation L1 · supported · named military products"
         ]
       ],
       "about": {
-        "workspace": "SILLINGER is a French company registered in 2000, with its seat in Mer. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025).",
-        "overview": "SILLINGER is a French company registered in 2000, with its seat in Mer. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025)."
+        "workspace": "SILLINGER is a French company registered in 2000, with its seat in Mer. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). Its website presents military products including RAFALE.",
+        "overview": "SILLINGER is a French company registered in 2000, with its seat in Mer. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). Its website presents military products including RAFALE."
       },
       "facts": {
         "workspace": [
@@ -477649,7 +477649,7 @@
         ]
       },
       "attributes": [
-        "Defence L4"
+        "Defence L1"
       ],
       "taxonomy": {
         "domains": [],
@@ -477682,8 +477682,59 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "RAFALE",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        },
+        {
+          "label": "UM",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SRD",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SRD SUB",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "RAFALE",
+              "Embarcations semi-rigides à coque polyester. Grâce à son étrave perce-vague et sa carène en V profond, la gamme RAFALE s’adapte à une utilis",
+              "green"
+            ],
+            [
+              "UM",
+              "EMBARCATIONS PLIABLES UM Dimensions : 3.8 m à 6.3 m",
+              "grey"
+            ],
+            [
+              "SRD",
+              "SRD Dimensions : 3.8 m à 5.25 m",
+              "grey"
+            ],
+            [
+              "SRD SUB",
+              "SRD SUB Dimensions: 3.8m à 5.25m",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -477725,6 +477776,14 @@
           "href": "https://ted.europa.eu/en/notice/-/detail/600703-2025"
         },
         {
+          "claim": "RAFALE: “Embarcations semi-rigides à coque polyester. Grâce à son étrave perce-vague et sa carène en V profond, la gamme RAFALE s’adapte à une utilisation intensive en condition extrême dans le cadre d’un usage militaire et professionnel.”",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://sillinger.fr/gammes-produits/rafale"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "03 Dec 2026",
@@ -477741,7 +477800,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SILLINGER is a French company registered in 2000, with its seat in Mer. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025).",
+        "lead": "SILLINGER is a French company registered in 2000, with its seat in Mer. EU procurement records (TED) list a contract award by Union des Groupements d'Achats Publics (15 Sep 2025). Its website presents military products including RAFALE.",
         "lead_src": [
           1
         ],
@@ -477783,7 +477842,17 @@
           }
         ],
         "network": [],
-        "products": [],
+        "products": [
+          {
+            "name": "RAFALE",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Embarcations semi-rigides à coque polyester. Grâce à son étrave perce-vague et sa carène en V profond, la gamme RAFALE s’adapte à une utilisation intensive en condition extrême dans le cadre d’un usag",
+            "src": [
+              3
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -477793,10 +477862,14 @@
           {
             "title": "TED notice 600703-2025",
             "url": "https://ted.europa.eu/en/notice/-/detail/600703-2025"
+          },
+          {
+            "title": "Company website",
+            "url": "https://sillinger.fr/gammes-produits/rafale"
           }
         ]
       },
-      "card_hash": "2959df64e769241c"
+      "card_hash": "f34d36f125aac5c3"
     },
     "sira-societa-per-l-informatica-la-ricerca-e-l-automazione-srl": {
       "developments": [
@@ -484658,8 +484731,129 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "CISAILLE PCU30CL GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "CISAILLE PCU40 GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CISAILLE PCU50 GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CISAILLE PCU60 GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ÉCARTEUR PSP40CL GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ÉCARTEUR PSP40 GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ÉCARTEUR PSP50 GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "GRIFFE COUPANTE EN METAL POUR T1",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ÉCARTEUR PSP60 GAMME PENTHEON GEN2",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "OUTIL COMBINE CT5114",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "OUTIL COMBINE HCT5114",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "CISAILLE PCU30CL GAMME PENTHEON GEN2",
+              "CISAILLE PCU30CL GAMME PENTHEON GEN2 G170500",
+              "grey"
+            ],
+            [
+              "CISAILLE PCU40 GAMME PENTHEON GEN2",
+              "CISAILLE PCU40 GAMME PENTHEON GEN2 G170501",
+              "grey"
+            ],
+            [
+              "CISAILLE PCU50 GAMME PENTHEON GEN2",
+              "CISAILLE PCU50 GAMME PENTHEON GEN2 G170502",
+              "grey"
+            ],
+            [
+              "CISAILLE PCU60 GAMME PENTHEON GEN2",
+              "CISAILLE PCU60 GAMME PENTHEON GEN2 G170503",
+              "grey"
+            ],
+            [
+              "ÉCARTEUR PSP40CL GAMME PENTHEON GEN2",
+              "ÉCARTEUR PSP40CL GAMME PENTHEON GEN2 G170504",
+              "grey"
+            ],
+            [
+              "ÉCARTEUR PSP40 GAMME PENTHEON GEN2",
+              "ÉCARTEUR PSP40 GAMME PENTHEON GEN2 G170505",
+              "grey"
+            ],
+            [
+              "ÉCARTEUR PSP50 GAMME PENTHEON GEN2",
+              "ÉCARTEUR PSP50 GAMME PENTHEON GEN2 G170506",
+              "grey"
+            ],
+            [
+              "GRIFFE COUPANTE EN METAL POUR T1",
+              "GRIFFE COUPANTE EN METAL POUR T1 G172410",
+              "grey"
+            ],
+            [
+              "ÉCARTEUR PSP60 GAMME PENTHEON GEN2",
+              "ÉCARTEUR PSP60 GAMME PENTHEON GEN2 G170507",
+              "grey"
+            ],
+            [
+              "OUTIL COMBINE CT5114",
+              "OUTIL COMBINE CT5114 G170551",
+              "grey"
+            ],
+            [
+              "OUTIL COMBINE HCT5114",
+              "OUTIL COMBINE HCT5114 G170552",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -484772,7 +484966,7 @@
           }
         ]
       },
-      "card_hash": "771bd16a9186c2f1"
+      "card_hash": "83f3801f3eb1542d"
     },
     "hemeria-surveillance": {
       "developments": [
@@ -485284,8 +485478,129 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Motopompe feux de forêts VORTEX P7M",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Patch de colmatage magnétique",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Casque VFR EVO",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Sac PANTHER SECURHIT",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CHAMBRE A MOUSSE",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "DEVERSOIR A MOUSSE",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "GENERATEUR DE MOUSSE FOMAX 7",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "ENROULEUR ELECTRIQUE D'INTERVENTION",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "GROUPE ELECTROGENE HX 3000 C5",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Civière Bellisle",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Kit de réalité virtuelle Elementary",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Motopompe feux de forêts VORTEX P7M",
+              "Motopompe feux de forêts VORTEX P7M Motopompe portable à dos ultra-compacte (10.8 kg), puissante (270L/min, 17 bar), conçue pour les zones i",
+              "grey"
+            ],
+            [
+              "Patch de colmatage magnétique",
+              "Patch de colmatage magnétique Flexible, repositionnable et prêt à l’emploi – arrêtez les fuites et sécurisez vos installations",
+              "grey"
+            ],
+            [
+              "Casque VFR EVO",
+              "Casque VFR EVO Robuste et extrêmement confortable, le casque VFR EVO est idéal pour la lutte contre les incendies dans les bâtiments et autr",
+              "grey"
+            ],
+            [
+              "Sac PANTHER SECURHIT",
+              "Sac PANTHER SECURHIT – Sac d’intervention ergonomique pour pompiers et équipes d’urgence Le sac PANTHER de SECURHIT est un sac d’interventio",
+              "grey"
+            ],
+            [
+              "CHAMBRE A MOUSSE",
+              "CHAMBRE A MOUSSE",
+              "grey"
+            ],
+            [
+              "DEVERSOIR A MOUSSE",
+              "DEVERSOIR A MOUSSE",
+              "grey"
+            ],
+            [
+              "GENERATEUR DE MOUSSE FOMAX 7",
+              "GENERATEUR DE MOUSSE FOMAX 7",
+              "grey"
+            ],
+            [
+              "ENROULEUR ELECTRIQUE D'INTERVENTION",
+              "ENROULEUR ELECTRIQUE D'INTERVENTION",
+              "grey"
+            ],
+            [
+              "GROUPE ELECTROGENE HX 3000 C5",
+              "GROUPE ELECTROGENE HX 3000 C5",
+              "grey"
+            ],
+            [
+              "Civière Bellisle",
+              "La civière Bellisle est un équipement de secours conçu pour assurer l'immobilisation sécurisée des victimes grâce à sa forme en gouttière.",
+              "grey"
+            ],
+            [
+              "Kit de réalité virtuelle Elementary",
+              "Le kit de réalité virtuelle Elementary de Flashgroup est une solution immersive dédiée à la formation professionnelle en sécurité incendie, ",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -485398,7 +485713,7 @@
           }
         ]
       },
-      "card_hash": "8b274a560a38ea1f"
+      "card_hash": "8b88dcc1cfb6f099"
     },
     "mario-international-technology-service-sp-z-o-o": {
       "developments": [
@@ -947829,6 +948144,590 @@
         ]
       },
       "card_hash": "c3fd5917e80f0899"
+    },
+    "american-unmanned-aircraft-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AMERICAN UNMANNED AIRCRAFT LLC is a US company, with its seat in Jacksonville. US federal spending records show US$6K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "AMERICAN UNMANNED AIRCRAFT LLC is a US company, with its seat in Jacksonville. US federal spending records show US$6K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Jacksonville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SS9NEUU9D9Q5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Jacksonville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SS9NEUU9D9Q5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AMERICAN UNMANNED AIRCRAFT LLC, UEI SS9NEUU9D9Q5",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/93dfd38f-052a-d571-28e6-1d12f39176f2-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/93dfd38f-052a-d571-28e6-1d12f39176f2-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Jacksonville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AMERICAN UNMANNED AIRCRAFT LLC is a US company, with its seat in Jacksonville. US federal spending records show US$6K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$6K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Jacksonville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SS9NEUU9D9Q5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "1 heavy LIFT drone",
+            "sub": "Department of the Air Force · US$46K · 2023",
+            "status": "Contract",
+            "date": "24 Jul 2023",
+            "iso": "2023-07-24",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$52K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SS9NEUU9D9Q5",
+            "url": "https://www.usaspending.gov/recipient/93dfd38f-052a-d571-28e6-1d12f39176f2-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA441723P0074",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA441723P0074_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "ebd5ac609b999f64"
+    },
+    "baker-fencing-solutions-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BAKER FENCING SOLUTIONS INC is a US company, with its seat in Scottsdale. US federal spending records show US$327K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "BAKER FENCING SOLUTIONS INC is a US company, with its seat in Scottsdale. US federal spending records show US$327K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Scottsdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CL83K4FA5CA4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Scottsdale, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CL83K4FA5CA4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BAKER FENCING SOLUTIONS INC, UEI CL83K4FA5CA4",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/ccddf7c2-f535-5537-2bae-f95885958b4c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ccddf7c2-f535-5537-2bae-f95885958b4c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Scottsdale",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BAKER FENCING SOLUTIONS INC is a US company, with its seat in Scottsdale. US federal spending records show US$327K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$327K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "16",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Scottsdale, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CL83K4FA5CA4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P0738",
+            "sub": "Defense Logistics Agency · US$150K · 2026",
+            "status": "Contract",
+            "date": "02 Feb 2026",
+            "iso": "2026-02-02",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M426P0148",
+            "sub": "Defense Logistics Agency · US$55K · 2025–2026",
+            "status": "Contract",
+            "date": "02 Oct 2025",
+            "iso": "2025-10-02",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726P7704",
+            "sub": "Defense Logistics Agency · US$25K · 2026",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M825P2439",
+            "sub": "Defense Logistics Agency · US$25K · 2025–2026",
+            "status": "Contract",
+            "date": "29 Sep 2025",
+            "iso": "2025-09-29",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7L126P7941",
+            "sub": "Defense Logistics Agency · US$24K · 2026",
+            "status": "Contract",
+            "date": "11 Jun 2026",
+            "iso": "2026-06-11",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7L126P3986",
+            "sub": "Defense Logistics Agency · US$22K · 2026",
+            "status": "Contract",
+            "date": "04 Feb 2026",
+            "iso": "2026-02-04",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M026P1398",
+            "sub": "Defense Logistics Agency · US$16K · 2026",
+            "status": "Contract",
+            "date": "10 Feb 2026",
+            "iso": "2026-02-10",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A726P6805",
+            "sub": "Defense Logistics Agency · US$13K · 2026",
+            "status": "Contract",
+            "date": "12 Feb 2026",
+            "iso": "2026-02-12",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$656K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CL83K4FA5CA4",
+            "url": "https://www.usaspending.gov/recipient/ccddf7c2-f535-5537-2bae-f95885958b4c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P0738",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P0738_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M426P0148",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M426P0148_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P7704",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P7704_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M825P2439",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M825P2439_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P7941",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P7941_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126P3986",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126P3986_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P1398",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P1398_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P6805",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P6805_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "13a177d6587e0bea"
+    },
+    "unusual-machines-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UNUSUAL MACHINES INC is a US company, with its seat in Orlando. US federal spending records show US$6K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "UNUSUAL MACHINES INC is a US company, with its seat in Orlando. US federal spending records show US$6K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Orlando, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JXMXE2T7WYG3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Orlando, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JXMXE2T7WYG3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UNUSUAL MACHINES INC, UEI JXMXE2T7WYG3",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c81485da-bc5a-9907-f9dd-a9e0f89c3f39-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c81485da-bc5a-9907-f9dd-a9e0f89c3f39-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Orlando",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UNUSUAL MACHINES INC is a US company, with its seat in Orlando. US federal spending records show US$6K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$6K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Orlando, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JXMXE2T7WYG3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SUAS build components supporting TRAINING. includes FPV GOGGLES, VIDEO/RADIO RECEIVERS, RADIOS, flight CONTROLLERS, vide",
+            "sub": "Department of the Air Force · US$6K · 2026",
+            "status": "Contract",
+            "date": "27 Aug 2026",
+            "iso": "2026-08-27",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$12K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JXMXE2T7WYG3",
+            "url": "https://www.usaspending.gov/recipient/c81485da-bc5a-9907-f9dd-a9e0f89c3f39-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA910126PB065",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA910126PB065_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "10809874e57b21cf"
     }
   }
 }
