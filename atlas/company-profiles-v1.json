@@ -140115,8 +140115,8 @@
         ]
       ],
       "about": {
-        "workspace": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1,293 contracts; the largest customer is the Department of the Navy.",
-        "overview": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1,293 contracts; the largest customer is the Department of the Navy."
+        "workspace": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1,294 contracts; the largest customer is the Department of the Navy.",
+        "overview": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1,294 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -140195,7 +140195,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1,293 contracts; the largest customer is the Department of the Navy.",
+        "lead": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.1B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1,294 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
@@ -140208,7 +140208,7 @@
             ]
           },
           {
-            "value": "1,293",
+            "value": "1,294",
             "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
             "src": [
               1
@@ -140534,7 +140534,7 @@
           }
         ]
       },
-      "card_hash": "10a86d0438f6d10a"
+      "card_hash": "756db3122a26307c"
     },
     "sitime": {
       "developments": [],
@@ -978986,6 +978986,973 @@
         ]
       },
       "card_hash": "23f46eb6849d85da"
+    },
+    "diamond-antenna-microwave-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Diamond Antenna and Microwave Corporation is a US company, with its seat in Wilmington. US federal spending records show US$2.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 12 contracts; the largest customer is the Department of the Navy.",
+        "overview": "Diamond Antenna and Microwave Corporation is a US company, with its seat in Wilmington. US federal spending records show US$2.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 12 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300O5QGVCFFWLG592",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300O5QGVCFFWLG592",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Diamond Antenna and Microwave Corporation, LEI 549300O5QGVCFFWLG592",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300O5QGVCFFWLG592"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/932204be-c3e7-ca5e-50c0-61ea2e66c4d8-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/932204be-c3e7-ca5e-50c0-61ea2e66c4d8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Diamond Antenna and Microwave Corporation is a US company, with its seat in Wilmington. US federal spending records show US$2.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 12 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "12",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300O5QGVCFFWLG592",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SWITCH,ROTARY",
+            "sub": "Department of the Navy · US$1.3M · 2025–2026",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Rotary joint SLP R",
+            "sub": "Department of the Navy · US$414K · 2025–2026",
+            "status": "Contract",
+            "date": "16 Dec 2025",
+            "iso": "2025-12-16",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "TW16 SAP PR1301344179 rotary coupler OVERHAUL/REPAIR for AN/SPN-43C for organization TW0",
+            "sub": "Department of the Navy · US$348K · 2026–2027",
+            "status": "Contract",
+            "date": "20 Apr 2026",
+            "iso": "2026-04-20",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "SPS-67(V)1 rotary coupler new manufacture",
+            "sub": "Department of the Navy · US$262K · 2026",
+            "status": "Contract",
+            "date": "27 Feb 2026",
+            "iso": "2026-02-27",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "COUPLER,RADAR recei",
+            "sub": "Department of the Navy · US$121K · 2024–2025",
+            "status": "Contract",
+            "date": "28 Mar 2024",
+            "iso": "2024-03-28",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Rotary joint SLP R",
+            "sub": "Department of the Navy · US$95K · 2025–2026",
+            "status": "Contract",
+            "date": "27 Oct 2025",
+            "iso": "2025-10-27",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "COUPLER, ROTARY, RADI UMTE",
+            "sub": "Defense Logistics Agency · US$92K · 2025–2027",
+            "status": "Contract",
+            "date": "21 Aug 2025",
+            "iso": "2025-08-21",
+            "ongoing": true,
+            "src": 9
+          },
+          {
+            "title": "UMTE COUPLER, ROTARY, RADI",
+            "sub": "Defense Logistics Agency · US$52K · 2026–2027",
+            "status": "Contract",
+            "date": "27 May 2026",
+            "iso": "2026-05-27",
+            "ongoing": true,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$4.9M · 6 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$197K · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              9,
+              10
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300O5QGVCFFWLG592",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300O5QGVCFFWLG592"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/932204be-c3e7-ca5e-50c0-61ea2e66c4d8-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0010426CYA10",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426CYA10_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PJA60",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PJA60_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0042126P1104",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126P1104_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0016426FL047",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FL047_9700_N0016425DWP13_9700"
+          },
+          {
+            "title": "USAspending.gov · N0010424PCB06",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010424PCB06_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PJA37",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PJA37_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRHA525P0011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRHA525P0011_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRHA526P0006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRHA526P0006_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "0d42db46444d29ce"
+    },
+    "digital-video-group-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DIGITAL VIDEO GROUP INC is a US company, with its seat in Ashland. US federal spending records show US$138K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Defense Media Activity.",
+        "overview": "DIGITAL VIDEO GROUP INC is a US company, with its seat in Ashland. US federal spending records show US$138K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Defense Media Activity."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ashland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LNWMEFZ7JUV9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ashland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LNWMEFZ7JUV9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DIGITAL VIDEO GROUP INC, UEI LNWMEFZ7JUV9",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2e255550-9d2d-045f-3003-aff59dc5d9ac-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2e255550-9d2d-045f-3003-aff59dc5d9ac-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ashland",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DIGITAL VIDEO GROUP INC is a US company, with its seat in Ashland. US federal spending records show US$138K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 1 contracts; the largest customer is the Defense Media Activity.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$138K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Defense Media Activity",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Ashland, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LNWMEFZ7JUV9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "LIVEU, LU-DATA-075, 75GB of DATA per UNI",
+            "sub": "Defense Media Activity · US$445K · 2024–2027",
+            "status": "Contract",
+            "date": "30 Sep 2024",
+            "iso": "2024-09-30",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Media Activity",
+            "sub": "Customer · US$584K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LNWMEFZ7JUV9",
+            "url": "https://www.usaspending.gov/recipient/2e255550-9d2d-045f-3003-aff59dc5d9ac-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ051624F0093",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ051624F0093_9700_GS03F0141W_4730"
+          }
+        ]
+      },
+      "card_hash": "03e9bf1e21c72731"
+    },
+    "eidim-group-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EIDIM GROUP INC. is a US company, with its seat in Fullerton. US federal spending records show US$168K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "EIDIM GROUP INC. is a US company, with its seat in Fullerton. US federal spending records show US$168K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fullerton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RY5JGX8KWHV5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fullerton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RY5JGX8KWHV5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EIDIM GROUP INC., UEI RY5JGX8KWHV5",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4eb5da4c-e634-2220-0935-c738a55b82f2-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4eb5da4c-e634-2220-0935-c738a55b82f2-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fullerton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EIDIM GROUP INC. is a US company, with its seat in Fullerton. US federal spending records show US$168K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$168K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$138K",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fullerton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI RY5JGX8KWHV5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Conference ROOM modernization for B222 AUDITORIUM, B226 AUDITORIUM, B60 auditorium",
+            "sub": "Department of the Navy · US$138K · 2026",
+            "status": "Contract",
+            "date": "21 May 2026",
+            "iso": "2026-05-21",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "TAA compliant PUSH-TO-TALK USB heads",
+            "sub": "Defense Logistics Agency · US$30K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$277K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$59K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI RY5JGX8KWHV5",
+            "url": "https://www.usaspending.gov/recipient/4eb5da4c-e634-2220-0935-c738a55b82f2-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0017326F5040",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017326F5040_9700_GS03F105AA_4732"
+          },
+          {
+            "title": "USAspending.gov · SPMYM226P5802",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPMYM226P5802_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "79a98439c0a1e3bb"
+    },
+    "general-microwave-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-12",
+      "status_label": "Reviewed card · 12 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GENERAL MICROWAVE CORPORATION is a US company, with its seat in Syosset. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "GENERAL MICROWAVE CORPORATION is a US company, with its seat in Syosset. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Syosset, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TRL2CYVH8P43",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Syosset, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TRL2CYVH8P43",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GENERAL MICROWAVE CORPORATION, UEI TRL2CYVH8P43",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/deaf3e44-f862-142a-50b9-d95a8689bd77-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "sources": 1,
+          "date": "12 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/deaf3e44-f862-142a-50b9-d95a8689bd77-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "12 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Syosset",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GENERAL MICROWAVE CORPORATION is a US company, with its seat in Syosset. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "13",
+            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$2.3M",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Syosset, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI TRL2CYVH8P43",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "DLA spares single purchase contract for a QTY of 50 EACH of attenuator variable",
+            "sub": "Defense Logistics Agency · US$1.1M · 2026–2027",
+            "status": "Contract",
+            "date": "18 Feb 2026",
+            "iso": "2026-02-18",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "DO ALR-56M",
+            "sub": "Defense Logistics Agency · US$422K · 2025–2026",
+            "status": "Contract",
+            "date": "18 Dec 2025",
+            "iso": "2025-12-18",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Repairs for the ALQ-161 EW system",
+            "sub": "Department of the Air Force · US$347K · 2025–2026",
+            "status": "Contract",
+            "date": "26 Nov 2025",
+            "iso": "2025-11-26",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "ALR-56M frequency converter BUY",
+            "sub": "Department of the Air Force · US$307K · 2025–2026",
+            "status": "Contract",
+            "date": "16 Dec 2025",
+            "iso": "2025-12-16",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526P2268",
+            "sub": "Defense Logistics Agency · US$305K · 2026",
+            "status": "Contract",
+            "date": "18 Mar 2026",
+            "iso": "2026-03-18",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "ALR-56M IF assembly",
+            "sub": "Department of the Air Force · US$207K · 2025–2026",
+            "status": "Contract",
+            "date": "21 Jan 2025",
+            "iso": "2025-01-21",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M126P6675",
+            "sub": "Defense Logistics Agency · US$173K · 2026–2027",
+            "status": "Contract",
+            "date": "18 May 2026",
+            "iso": "2026-05-18",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M126V3540",
+            "sub": "Defense Logistics Agency · US$146K · 2025–2026",
+            "status": "Contract",
+            "date": "09 Dec 2025",
+            "iso": "2025-12-09",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$4.5M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.5M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$91K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI TRL2CYVH8P43",
+            "url": "https://www.usaspending.gov/recipient/deaf3e44-f862-142a-50b9-d95a8689bd77-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRRA226C0007",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRRA226C0007_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRWA126F0006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA126F0006_9700_SPRWA122D0006_9700"
+          },
+          {
+            "title": "USAspending.gov · FA852226F0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA852226F0005_9700_FA852225D0007_9700"
+          },
+          {
+            "title": "USAspending.gov · FA852226F0009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA852226F0009_9700_FA852225D0006_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P2268",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P2268_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA852225F0016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA852225F0016_9700_SPRWA122D0006_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P6675",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P6675_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V3540",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V3540_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "2a6a1422de56474b"
     }
   }
 }
