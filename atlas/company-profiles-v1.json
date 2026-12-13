@@ -543346,8 +543346,39 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "ElotecniQ",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "EloTemp",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "ElotecniQ",
+              "ElotecniQ for Elotec Ajax EN54 lar beboeren utsette fellesalarmen ved en uønsket brannalarm i egen leilighet. Da slipper resten av bygget å ",
+              "grey"
+            ],
+            [
+              "EloTemp",
+              "EloTemp er en liten trådløs sensor som kontinuerlig overvåker temperatur.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -543460,7 +543491,7 @@
           }
         ]
       },
-      "card_hash": "6b779a6ab674f675"
+      "card_hash": "f1ad817afa0eefc4"
     },
     "heatsec-as": {
       "developments": [
