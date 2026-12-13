@@ -1019410,6 +1019410,182 @@
         ]
       },
       "card_hash": "77af653a835fa98e"
+    },
+    "blind-industries-and-services-of-maryland": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-13",
+      "status_label": "Reviewed card · 13 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Blind Industries and Services of Maryland is a US company, with its seat in Baltimore. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Blind Industries and Services of Maryland is a US company, with its seat in Baltimore. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Baltimore, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900W2Z752MUJRSK98",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Baltimore, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900W2Z752MUJRSK98",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Blind Industries and Services of Maryland, LEI 254900W2Z752MUJRSK98",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900W2Z752MUJRSK98"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/94594bbd-4b47-0662-b3e5-1fec98e7e127-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "13 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Baltimore",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Blind Industries and Services of Maryland is a US company, with its seat in Baltimore. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Baltimore, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900W2Z752MUJRSK98",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900W2Z752MUJRSK98",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900W2Z752MUJRSK98"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/94594bbd-4b47-0662-b3e5-1fec98e7e127-C/latest"
+          }
+        ]
+      },
+      "card_hash": "f8c8213452fe1226"
     }
   }
 }
