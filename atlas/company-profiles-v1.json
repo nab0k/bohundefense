@@ -994226,6 +994226,821 @@
         ]
       },
       "card_hash": "88e569538fc3a4f4"
+    },
+    "bnc-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-13",
+      "status_label": "Reviewed card · 13 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BNC CORP. is a US company, with its seat in San Rafael. US federal spending records show US$639K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "BNC CORP. is a US company, with its seat in San Rafael. US federal spending records show US$639K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "San Rafael, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ETNVA5F96KF5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "San Rafael, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ETNVA5F96KF5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BNC CORP., UEI ETNVA5F96KF5",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/37e75e86-eb30-e817-719f-fb077582ec0b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 13 Dec 2026",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/37e75e86-eb30-e817-719f-fb077582ec0b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "13 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Rafael",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BNC CORP. is a US company, with its seat in San Rafael. US federal spending records show US$639K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$639K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 13 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 13 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "San Rafael, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ETNVA5F96KF5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SOLE source award to BNC CORP. (23908) for various scintillation detectors",
+            "sub": "Department of the Navy · US$293K · 2026",
+            "status": "Contract",
+            "date": "31 Jul 2026",
+            "iso": "2026-07-31",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "This is a commercial procurement for seventy (70) scionix holland manufactured BETA detectors",
+            "sub": "Department of the Navy · US$201K · 2026–2027",
+            "status": "Contract",
+            "date": "17 Jun 2026",
+            "iso": "2026-06-17",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "This is a commercial procurement for scionix holland B.V. manufactured crystal SCINTILLATORS.",
+            "sub": "Department of the Navy · US$126K · 2026",
+            "status": "Contract",
+            "date": "17 Aug 2026",
+            "iso": "2026-08-17",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "TLO 0310-01 frequency synthesizer",
+            "sub": "Department of the Navy · US$18K · 2026",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.3M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ETNVA5F96KF5",
+            "url": "https://www.usaspending.gov/recipient/37e75e86-eb30-e817-719f-fb077582ec0b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6600126P6218",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600126P6218_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6600126P6166",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600126P6166_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6600126P6250",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600126P6250_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017826P6707",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017826P6707_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "78e26c3b4fdec08c"
+    },
+    "caes-mission-systems-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-13",
+      "status_label": "Reviewed card · 13 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CAES MISSION SYSTEMS LLC is a US company, with its seat in Lancaster. US federal spending records show US$3.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CAES MISSION SYSTEMS LLC is a US company, with its seat in Lancaster. US federal spending records show US$3.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lancaster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MEUXC25TGDD8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lancaster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MEUXC25TGDD8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CAES MISSION SYSTEMS LLC, UEI MEUXC25TGDD8",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/72b7cd30-02a1-fe7c-17c8-5248ae85836f-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 13 Dec 2026",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/72b7cd30-02a1-fe7c-17c8-5248ae85836f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "13 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lancaster",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CAES MISSION SYSTEMS LLC is a US company, with its seat in Lancaster. US federal spending records show US$3.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 14 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 13 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "14",
+            "label": "contracts with activity, FY2026–27, to 13 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$2.9M",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lancaster, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MEUXC25TGDD8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P1763",
+            "sub": "Defense Logistics Agency · US$906K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126P3779",
+            "sub": "Defense Logistics Agency · US$690K · 2026–2027",
+            "status": "Contract",
+            "date": "24 Feb 2026",
+            "iso": "2026-02-24",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126P5110",
+            "sub": "Defense Logistics Agency · US$584K · 2026–2027",
+            "status": "Contract",
+            "date": "30 Mar 2026",
+            "iso": "2026-03-30",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526P3934",
+            "sub": "Defense Logistics Agency · US$521K · 2026–2028",
+            "status": "Contract",
+            "date": "21 Jul 2026",
+            "iso": "2026-07-21",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Flight termination receivers",
+            "sub": "Department of the Navy · US$325K · 2026–2027",
+            "status": "Contract",
+            "date": "26 Aug 2026",
+            "iso": "2026-08-26",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "IMAS P/N: PCRO-13288",
+            "sub": "Department of the Navy · US$294K · 2026–2027",
+            "status": "Contract",
+            "date": "19 Aug 2026",
+            "iso": "2026-08-19",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Receiver subassembl",
+            "sub": "Department of the Navy · US$245K · 2026–2027",
+            "status": "Contract",
+            "date": "03 Jun 2026",
+            "iso": "2026-06-03",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Diplexer",
+            "sub": "Department of the Navy · US$144K · 2025–2027",
+            "status": "Contract",
+            "date": "25 Mar 2025",
+            "iso": "2025-03-25",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$5.6M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.9M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              6,
+              7
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MEUXC25TGDD8",
+            "url": "https://www.usaspending.gov/recipient/72b7cd30-02a1-fe7c-17c8-5248ae85836f-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1763",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1763_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P3779",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P3779_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P5110",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P5110_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P3934",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P3934_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6893626P5381",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626P5381_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0016426PW063",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426PW063_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038326PPA74",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326PPA74_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038325PP035",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038325PP035_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a09935c62d376ca6"
+    },
+    "gigacom-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-13",
+      "status_label": "Reviewed card · 13 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GIGACOM INC is a US company, with its seat in Fort Walton Beach. US federal spending records show US$408K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "GIGACOM INC is a US company, with its seat in Fort Walton Beach. US federal spending records show US$408K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fort Walton Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K6J9EN3VMCB6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fort Walton Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K6J9EN3VMCB6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GIGACOM INC, UEI K6J9EN3VMCB6",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/da0177db-9403-bc70-9c17-c005b4fccc92-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 13 Dec 2026",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/da0177db-9403-bc70-9c17-c005b4fccc92-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "13 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fort Walton Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GIGACOM INC is a US company, with its seat in Fort Walton Beach. US federal spending records show US$408K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$408K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 13 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 13 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fort Walton Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI K6J9EN3VMCB6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "The DET 9 ACC/TRSS requires 51 model S-911, 5-12 GHZ SYNTHESIZER/WAVEFORM GENERATORS.",
+            "sub": "Department of the Air Force · US$408K · 2026",
+            "status": "Contract",
+            "date": "22 Apr 2026",
+            "iso": "2026-04-22",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$816K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI K6J9EN3VMCB6",
+            "url": "https://www.usaspending.gov/recipient/da0177db-9403-bc70-9c17-c005b4fccc92-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA488726F0051",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA488726F0051_9700_FA488724A0007_9700"
+          }
+        ]
+      },
+      "card_hash": "6a6c17fe7f4f060d"
+    },
+    "technomad-associates-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-13",
+      "status_label": "Reviewed card · 13 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TECHNOMAD ASSOCIATES, LLC is a US company, with its seat in South Deerfield. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "TECHNOMAD ASSOCIATES, LLC is a US company, with its seat in South Deerfield. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "South Deerfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JKL3G4GZ6564",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "South Deerfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JKL3G4GZ6564",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TECHNOMAD ASSOCIATES, LLC, UEI JKL3G4GZ6564",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e49af705-08df-a84b-c2f1-b38f310cb6c3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 13 Dec 2026",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e49af705-08df-a84b-c2f1-b38f310cb6c3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "13 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "South Deerfield",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TECHNOMAD ASSOCIATES, LLC is a US company, with its seat in South Deerfield. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$14K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 13 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 13 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "South Deerfield, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JKL3G4GZ6564",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE8EN26P0138",
+            "sub": "Defense Logistics Agency · US$14K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Nov 2025",
+            "iso": "2025-11-17",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$29K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JKL3G4GZ6564",
+            "url": "https://www.usaspending.gov/recipient/e49af705-08df-a84b-c2f1-b38f310cb6c3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE8EN26P0138",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EN26P0138_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "9772ab4e36d9999e"
     }
   }
 }
