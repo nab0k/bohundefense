@@ -1020896,6 +1020896,197 @@
         ]
       },
       "card_hash": "7090c79d5b7ad2bf"
+    },
+    "civitas-core-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-13",
+      "status_label": "Reviewed card · 13 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CIVITAS CORE LLC is a US company, with its seat in Tucson. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CIVITAS CORE LLC is a US company, with its seat in Tucson. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tucson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MG5ABBNRFK37",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tucson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MG5ABBNRFK37",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CIVITAS CORE LLC, UEI MG5ABBNRFK37",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/675b219c-d65f-7ffb-618b-5e73fd6b4962-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 13 Dec 2026",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/675b219c-d65f-7ffb-618b-5e73fd6b4962-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "13 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tucson",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CIVITAS CORE LLC is a US company, with its seat in Tucson. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$14K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 13 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 13 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tucson, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MG5ABBNRFK37",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A026P1939",
+            "sub": "Defense Logistics Agency · US$9K · 2026",
+            "status": "Contract",
+            "date": "15 Jun 2026",
+            "iso": "2026-06-15",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A726PE143",
+            "sub": "Defense Logistics Agency · US$5K · 2026",
+            "status": "Contract",
+            "date": "21 Jul 2026",
+            "iso": "2026-07-21",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7L226V0889",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "07 Jul 2026",
+            "iso": "2026-07-07",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$28K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MG5ABBNRFK37",
+            "url": "https://www.usaspending.gov/recipient/675b219c-d65f-7ffb-618b-5e73fd6b4962-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A026P1939",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A026P1939_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726PE143",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726PE143_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L226V0889",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L226V0889_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "ed49403b0605ef83"
     }
   }
 }
