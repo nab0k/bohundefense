@@ -1018205,6 +1018205,192 @@
         ]
       },
       "card_hash": "d5d70c6c0a46f6f3"
+    },
+    "pioneer-aerospace-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-13",
+      "status_label": "Reviewed card · 13 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PIONEER AEROSPACE CORP is a US company, with its seat in Milton. US federal spending records show US$38K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "overview": "PIONEER AEROSPACE CORP is a US company, with its seat in Milton. US federal spending records show US$38K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 2 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Milton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI M888MTTQ8GU5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Milton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI M888MTTQ8GU5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PIONEER AEROSPACE CORP, UEI M888MTTQ8GU5",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/6d6462ae-83fb-0ffe-3d4b-5bac401e073d-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 13 Dec 2026",
+          "sources": 1,
+          "date": "13 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6d6462ae-83fb-0ffe-3d4b-5bac401e073d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "13 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Milton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PIONEER AEROSPACE CORP is a US company, with its seat in Milton. US federal spending records show US$38K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 13 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$38K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 13 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 13 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Milton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI M888MTTQ8GU5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "RAIL TYPE V",
+            "sub": "Department of the Army · US$38K · 2026",
+            "status": "Contract",
+            "date": "24 Mar 2026",
+            "iso": "2026-03-24",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A720PB204",
+            "sub": "Defense Logistics Agency · 2020–2021",
+            "status": "Contract",
+            "date": "08 Jun 2020",
+            "iso": "2020-06-08",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$76K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · 1 contract",
+            "status": "verified",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI M888MTTQ8GU5",
+            "url": "https://www.usaspending.gov/recipient/6d6462ae-83fb-0ffe-3d4b-5bac401e073d-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W912CH26F0096",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0096_9700_W56HZV21D0022_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A720PB204",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A720PB204_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8f92465497017c6a"
     }
   }
 }
