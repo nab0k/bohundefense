@@ -412771,12 +412771,12 @@
       "meta": [
         [
           "shield",
-          "Defence participation L3 · verified · contracts with defence customers"
+          "Defence participation L2 · supported · specialised components for defence systems"
         ]
       ],
       "about": {
-        "workspace": "Gentas GmbH is a German company, with its seat in Overath. EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (07 Aug 2026). EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (02 Dec 2025).",
-        "overview": "Gentas GmbH is a German company, with its seat in Overath. EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (07 Aug 2026). EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (02 Dec 2025)."
+        "workspace": "Gentas GmbH is a German company, with its seat in Overath. EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (07 Aug 2026). EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (02 Dec 2025). Its website presents military products including NATO main light switch, ignition switch and components.",
+        "overview": "Gentas GmbH is a German company, with its seat in Overath. EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (07 Aug 2026). EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (02 Dec 2025). Its website presents military products including NATO main light switch, ignition switch and components."
       },
       "facts": {
         "workspace": [
@@ -412801,7 +412801,7 @@
         ]
       },
       "attributes": [
-        "Defence L3"
+        "Defence L2"
       ],
       "taxonomy": {
         "domains": [],
@@ -412852,8 +412852,39 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "EM shielded ignition cables",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "NATO main light switch, ignition switch and components",
+          "level": "L0",
+          "icon": "crosshair"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "EM shielded ignition cables",
+              "Production of heavy duty EM shielded ignition cables for resistor and standard spark plugs.",
+              "grey"
+            ],
+            [
+              "NATO main light switch, ignition switch and components",
+              "NATO main light switch, ignition switch and components",
+              "green"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -412919,6 +412950,14 @@
           "href": "https://ted.europa.eu/en/notice/-/detail/799316-2025"
         },
         {
+          "claim": "NATO main light switch, ignition switch and components: “NATO main light switch, ignition switch and components”",
+          "sources": 1,
+          "date": "03 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://gentas.com/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
           "date": "03 Dec 2026",
@@ -412935,7 +412974,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Gentas GmbH is a German company, with its seat in Overath. EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (07 Aug 2026). EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (02 Dec 2025).",
+        "lead": "Gentas GmbH is a German company, with its seat in Overath. EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (07 Aug 2026). EU procurement records (TED) list a contract award by Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (02 Dec 2025). Its website presents military products including NATO main light switch, ignition switch and components.",
         "lead_src": [
           1
         ],
@@ -412982,7 +413021,17 @@
           }
         ],
         "network": [],
-        "products": [],
+        "products": [
+          {
+            "name": "NATO main light switch, ignition switch and components",
+            "role": "makes",
+            "status": "supported",
+            "quote": "NATO main light switch, ignition switch and components",
+            "src": [
+              4
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -412996,10 +413045,14 @@
           {
             "title": "TED notice 799316-2025",
             "url": "https://ted.europa.eu/en/notice/-/detail/799316-2025"
+          },
+          {
+            "title": "Company website",
+            "url": "https://gentas.com/"
           }
         ]
       },
-      "card_hash": "5e4ef9d3e835dded"
+      "card_hash": "d8cf4c94962244a0"
     },
     "saab-deutschland-gmbh": {
       "developments": [
@@ -557756,8 +557809,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Schlitzwandfräsen",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Greifersysteme",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Seilbagger",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Schlitzwandfräsen",
+              "Unsere Schlitzwandfräsen zeigen auch unter härtesten Bedingungen eine Top-Performance. Jetzt mehr über die robusten Fräsensysteme von Bauer ",
+              "grey"
+            ],
+            [
+              "Greifersysteme",
+              "Robust, zuverlässig, effizient – dafür stehen unsere Greifersysteme für die Herstellung von gegreiferten Schlitzwänden. Jetzt alle Vorteile ",
+              "grey"
+            ],
+            [
+              "Seilbagger",
+              "Bauer-Seilbagger dienen als Trägergeräte für unsere Schlitzwandgreifer, Fräsen, Mäkler oder für die Bodenverdichtung. Lernen Sie unsere Allr",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -557870,7 +557964,7 @@
           }
         ]
       },
-      "card_hash": "198ffe90a136b7b7"
+      "card_hash": "3630957ecf172d71"
     },
     "db-systemtechnik-gmbh": {
       "developments": [
@@ -1027861,6 +1027955,426 @@
         ]
       },
       "card_hash": "1f0c0f03ab6021bd"
+    },
+    "rem-products-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "REM PRODUCTS INC is a US company, with its seat in Cochise. US federal spending records show US$343K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 24 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "REM PRODUCTS INC is a US company, with its seat in Cochise. US federal spending records show US$343K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 24 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Cochise, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HE55S5J42HJ9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Cochise, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HE55S5J42HJ9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity REM PRODUCTS INC, UEI HE55S5J42HJ9",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/999f5ca1-3b31-45c5-96ef-29b97c515bc6-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/999f5ca1-3b31-45c5-96ef-29b97c515bc6-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Cochise",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "REM PRODUCTS INC is a US company, with its seat in Cochise. US federal spending records show US$343K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 24 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$343K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "24",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Cochise, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI HE55S5J42HJ9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M525P1306",
+            "sub": "Defense Logistics Agency · US$451K · 2024–2027",
+            "status": "Contract",
+            "date": "10 Dec 2024",
+            "iso": "2024-12-10",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A713MG253",
+            "sub": "Defense Logistics Agency · US$67K · 2013–2019",
+            "status": "Contract",
+            "date": "17 Sep 2013",
+            "iso": "2013-09-17",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M125V9610",
+            "sub": "Defense Logistics Agency · US$50K · 2025–2026",
+            "status": "Contract",
+            "date": "19 Sep 2025",
+            "iso": "2025-09-19",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126P4597",
+            "sub": "Defense Logistics Agency · US$43K · 2026",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126P6534",
+            "sub": "Defense Logistics Agency · US$35K · 2026",
+            "status": "Contract",
+            "date": "13 May 2026",
+            "iso": "2026-05-13",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M525P4697",
+            "sub": "Defense Logistics Agency · US$34K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Jun 2025",
+            "iso": "2025-06-17",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M526V2398",
+            "sub": "Defense Logistics Agency · US$32K · 2026",
+            "status": "Contract",
+            "date": "20 Jan 2026",
+            "iso": "2026-01-20",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M126V3503",
+            "sub": "Defense Logistics Agency · US$32K · 2025–2026",
+            "status": "Contract",
+            "date": "09 Dec 2025",
+            "iso": "2025-12-09",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1.1M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI HE55S5J42HJ9",
+            "url": "https://www.usaspending.gov/recipient/999f5ca1-3b31-45c5-96ef-29b97c515bc6-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P1306",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P1306_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A713MG253",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A713MG253_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M125V9610",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M125V9610_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P4597",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P4597_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P6534",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P6534_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P4697",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P4697_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V2398",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V2398_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V3503",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V3503_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "9cd4bf4ed11df364"
+    },
+    "ttec-government-solutions-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TTEC GOVERNMENT SOLUTIONS LLC is a US company, with its seat in Austin. US federal spending records show US$350K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "TTEC GOVERNMENT SOLUTIONS LLC is a US company, with its seat in Austin. US federal spending records show US$350K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Austin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZSFKFBKXEXX3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Austin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZSFKFBKXEXX3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TTEC GOVERNMENT SOLUTIONS LLC, UEI ZSFKFBKXEXX3",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a8a72db3-fd38-615a-e6f2-7107655bcb03-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a8a72db3-fd38-615a-e6f2-7107655bcb03-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Austin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TTEC GOVERNMENT SOLUTIONS LLC is a US company, with its seat in Austin. US federal spending records show US$350K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$350K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Austin, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ZSFKFBKXEXX3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "NCIS EZ PASS transponders",
+            "sub": "Department of the Navy · US$350K · 2026–2027",
+            "status": "Contract",
+            "date": "29 Jan 2026",
+            "iso": "2026-01-29",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$700K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ZSFKFBKXEXX3",
+            "url": "https://www.usaspending.gov/recipient/a8a72db3-fd38-615a-e6f2-7107655bcb03-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0018926PW008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0018926PW008_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "f34d5bb7c370588f"
     }
   }
 }
