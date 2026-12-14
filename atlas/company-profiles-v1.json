@@ -1041095,6 +1041095,551 @@
         ]
       },
       "card_hash": "fc7da9f49390c9d4"
+    },
+    "electronic-concepts-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Electronic Concepts, Inc. is a US company, with its seat in Dover. US federal spending records show US$200K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "Electronic Concepts, Inc. is a US company, with its seat in Dover. US federal spending records show US$200K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300Y8M3ZMUG2XRU02",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300Y8M3ZMUG2XRU02",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Electronic Concepts, Inc., LEI 549300Y8M3ZMUG2XRU02",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300Y8M3ZMUG2XRU02"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/90d51c1b-d8ae-08cf-13a8-5b16e46ac034-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/90d51c1b-d8ae-08cf-13a8-5b16e46ac034-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dover",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Electronic Concepts, Inc. is a US company, with its seat in Dover. US federal spending records show US$200K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 16 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$200K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "16",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Dover, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300Y8M3ZMUG2XRU02",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P1957",
+            "sub": "Defense Logistics Agency · US$102K · 2026",
+            "status": "Contract",
+            "date": "05 Mar 2026",
+            "iso": "2026-03-05",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126P2888",
+            "sub": "Defense Logistics Agency · US$43K · 2026",
+            "status": "Contract",
+            "date": "05 Jan 2026",
+            "iso": "2026-01-05",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526P4853",
+            "sub": "Defense Logistics Agency · US$10K · 2026",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126V069K",
+            "sub": "Defense Logistics Agency · US$8K · 2026",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M426V1503",
+            "sub": "Defense Logistics Agency · US$8K · 2025–2026",
+            "status": "Contract",
+            "date": "19 Dec 2025",
+            "iso": "2025-12-19",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M126V6263",
+            "sub": "Defense Logistics Agency · US$8K · 2026",
+            "status": "Contract",
+            "date": "18 Feb 2026",
+            "iso": "2026-02-18",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M526V1640",
+            "sub": "Defense Logistics Agency · US$7K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Dec 2025",
+            "iso": "2025-12-03",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE7M126P5911",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "30 Apr 2026",
+            "iso": "2026-04-30",
+            "ongoing": false,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$392K · 8 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300Y8M3ZMUG2XRU02",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300Y8M3ZMUG2XRU02"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/90d51c1b-d8ae-08cf-13a8-5b16e46ac034-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1957",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1957_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P2888",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P2888_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P4853",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P4853_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V069K",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V069K_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M426V1503",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M426V1503_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V6263",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V6263_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V1640",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V1640_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P5911",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P5911_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "1b984c9cdb6fc8e4"
+    },
+    "mark-electronics-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MARK ELECTRONICS INC is a US company, with its seat in Glenside. US federal spending records show US$177K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "MARK ELECTRONICS INC is a US company, with its seat in Glenside. US federal spending records show US$177K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Glenside, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NNY3HQKN9935",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Glenside, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NNY3HQKN9935",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MARK ELECTRONICS INC, UEI NNY3HQKN9935",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/123ea104-e11b-dfed-fbcd-90eb94203cbb-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/123ea104-e11b-dfed-fbcd-90eb94203cbb-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Glenside",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MARK ELECTRONICS INC is a US company, with its seat in Glenside. US federal spending records show US$177K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$177K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Glenside, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NNY3HQKN9935",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826V0971",
+            "sub": "Defense Logistics Agency · US$98K · 2026–2027",
+            "status": "Contract",
+            "date": "20 May 2026",
+            "iso": "2026-05-20",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M826P1970",
+            "sub": "Defense Logistics Agency · US$33K · 2026",
+            "status": "Contract",
+            "date": "01 Jul 2026",
+            "iso": "2026-07-01",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M826P0846",
+            "sub": "Defense Logistics Agency · US$22K · 2026",
+            "status": "Contract",
+            "date": "12 Feb 2026",
+            "iso": "2026-02-12",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M826P2195",
+            "sub": "Defense Logistics Agency · US$10K · 2026",
+            "status": "Contract",
+            "date": "22 Jul 2026",
+            "iso": "2026-07-22",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M026P3887",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "22 Jul 2026",
+            "iso": "2026-07-22",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126V2883",
+            "sub": "Defense Logistics Agency · US$7K · 2025–2026",
+            "status": "Contract",
+            "date": "25 Nov 2025",
+            "iso": "2025-11-25",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$355K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NNY3HQKN9935",
+            "url": "https://www.usaspending.gov/recipient/123ea104-e11b-dfed-fbcd-90eb94203cbb-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826V0971",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826V0971_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1970",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1970_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P0846",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P0846_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P2195",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P2195_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P3887",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P3887_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V2883",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V2883_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "f42a0362c51b0460"
     }
   }
 }
