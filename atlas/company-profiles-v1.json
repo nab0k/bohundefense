@@ -540221,8 +540221,39 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "CRX VISION",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "CRx25P",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "CRX VISION",
+              "Digitální radiografický systém Waygate Technologies CRx Vision",
+              "grey"
+            ],
+            [
+              "CRx25P",
+              "Digitizér CRx25P představuje nejnovější generaci přenosných CR skenerů.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -540335,7 +540366,7 @@
           }
         ]
       },
-      "card_hash": "0391f196a9c69937"
+      "card_hash": "fbfafc4df4dc94cb"
     },
     "continental-reifen-deutschland": {
       "developments": [
@@ -1024045,6 +1024076,451 @@
         ]
       },
       "card_hash": "a5a567a644b2da78"
+    },
+    "nts-technical-systems-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NTS TECHNICAL SYSTEMS, LLC is a US company registered in 1968, with its seat in Glendale. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "NTS TECHNICAL SYSTEMS, LLC is a US company registered in 1968, with its seat in Glendale. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1968",
+            "Registered"
+          ],
+          [
+            "Glendale, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493000CMVLGTJJKOC22",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1968",
+            "Registered"
+          ],
+          [
+            "Glendale, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493000CMVLGTJJKOC22",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NTS TECHNICAL SYSTEMS, LLC, LEI 5493000CMVLGTJJKOC22",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493000CMVLGTJJKOC22"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6d6d7759-d956-e115-8a14-41d05de753be-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Glendale",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NTS TECHNICAL SYSTEMS, LLC is a US company registered in 1968, with its seat in Glendale. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1968",
+            "Registered",
+            null
+          ],
+          [
+            "Glendale, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493000CMVLGTJJKOC22",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493000CMVLGTJJKOC22",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493000CMVLGTJJKOC22"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/6d6d7759-d956-e115-8a14-41d05de753be-C/latest"
+          }
+        ]
+      },
+      "card_hash": "12e8cac9b6605c36"
+    },
+    "semper-fi-partners-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SEMPER FI PARTNERS, LLC is a US company, with its seat in Miramar. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 17 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SEMPER FI PARTNERS, LLC is a US company, with its seat in Miramar. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 17 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Miramar, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SKW6T43M2Z61",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Miramar, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SKW6T43M2Z61",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SEMPER FI PARTNERS, LLC, UEI SKW6T43M2Z61",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/9baebd71-b63b-e6db-2b35-2d913d5a09e6-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9baebd71-b63b-e6db-2b35-2d913d5a09e6-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Miramar",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SEMPER FI PARTNERS, LLC is a US company, with its seat in Miramar. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 17 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$71K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "17",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Miramar, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SKW6T43M2Z61",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M226V2189",
+            "sub": "Defense Logistics Agency · US$24K · 2026",
+            "status": "Contract",
+            "date": "04 Mar 2026",
+            "iso": "2026-03-04",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526V3556",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "26 Mar 2026",
+            "iso": "2026-03-26",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526V0994",
+            "sub": "Defense Logistics Agency · US$8K · 2025–2026",
+            "status": "Contract",
+            "date": "12 Nov 2025",
+            "iso": "2025-11-12",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M026P3346",
+            "sub": "Defense Logistics Agency · US$8K · 2026",
+            "status": "Contract",
+            "date": "15 Jun 2026",
+            "iso": "2026-06-15",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126V4220",
+            "sub": "Defense Logistics Agency · US$7K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Dec 2025",
+            "iso": "2025-12-23",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A126V0543",
+            "sub": "Defense Logistics Agency · US$5K · 2026",
+            "status": "Contract",
+            "date": "12 May 2026",
+            "iso": "2026-05-12",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M026V1042",
+            "sub": "Defense Logistics Agency · US$4K · 2025–2026",
+            "status": "Contract",
+            "date": "21 Nov 2025",
+            "iso": "2025-11-21",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE8ED26P0419",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "28 Jan 2026",
+            "iso": "2026-01-28",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$142K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SKW6T43M2Z61",
+            "url": "https://www.usaspending.gov/recipient/9baebd71-b63b-e6db-2b35-2d913d5a09e6-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V2189",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V2189_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V3556",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V3556_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V0994",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V0994_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P3346",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P3346_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V4220",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V4220_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A126V0543",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A126V0543_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026V1042",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026V1042_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8ED26P0419",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8ED26P0419_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "e238e70a735ba0dd"
     }
   }
 }
