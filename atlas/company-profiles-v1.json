@@ -1042530,6 +1042530,195 @@
         ]
       },
       "card_hash": "f1f26158a4154eb4"
+    },
+    "esl-power-systems-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ESL Power Systems, Inc. is a US company registered in 1995, with its seat in Santa Ana. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "ESL Power Systems, Inc. is a US company registered in 1995, with its seat in Santa Ana. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1995",
+            "Registered"
+          ],
+          [
+            "Santa Ana, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300XSZPEDYYBGK440",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1995",
+            "Registered"
+          ],
+          [
+            "Santa Ana, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300XSZPEDYYBGK440",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ESL Power Systems, Inc., LEI 549300XSZPEDYYBGK440",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300XSZPEDYYBGK440"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9fa273bd-3fcf-b72f-009b-76750d53f5cf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Santa Ana",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ESL Power Systems, Inc. is a US company registered in 1995, with its seat in Santa Ana. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1995",
+            "Registered",
+            null
+          ],
+          [
+            "Santa Ana, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300XSZPEDYYBGK440",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300XSZPEDYYBGK440",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300XSZPEDYYBGK440"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/9fa273bd-3fcf-b72f-009b-76750d53f5cf-C/latest"
+          }
+        ]
+      },
+      "card_hash": "0c9f9eed72e9a6bb"
     }
   }
 }
