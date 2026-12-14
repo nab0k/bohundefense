@@ -1029348,6 +1029348,518 @@
         ]
       },
       "card_hash": "da823e214e06b670"
+    },
+    "benpw-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BENPW LLC is a US company, with its seat in Nashua. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 21 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "BENPW LLC is a US company, with its seat in Nashua. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 21 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Nashua, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI WBGHU2ABCUK6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Nashua, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI WBGHU2ABCUK6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BENPW LLC, UEI WBGHU2ABCUK6",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e52cffe8-e8f3-4fcd-b15a-acca22dcb891-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e52cffe8-e8f3-4fcd-b15a-acca22dcb891-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Nashua",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BENPW LLC is a US company, with its seat in Nashua. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 21 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$65K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "21",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Nashua, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI WBGHU2ABCUK6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126F3045",
+            "sub": "Defense Logistics Agency · US$20K · 2026",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126F0145",
+            "sub": "Defense Logistics Agency · US$17K · 2025–2026",
+            "status": "Contract",
+            "date": "09 Oct 2025",
+            "iso": "2025-10-09",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126F4124",
+            "sub": "Defense Logistics Agency · US$12K · 2026",
+            "status": "Contract",
+            "date": "18 Jun 2026",
+            "iso": "2026-06-18",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126F5338",
+            "sub": "Defense Logistics Agency · US$10K · 2026",
+            "status": "Contract",
+            "date": "25 Aug 2026",
+            "iso": "2026-08-25",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526F0653",
+            "sub": "Defense Logistics Agency · US$4K · 2026",
+            "status": "Contract",
+            "date": "29 Apr 2026",
+            "iso": "2026-04-29",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M226P0404",
+            "sub": "Defense Logistics Agency · US$3K · 2025",
+            "status": "Contract",
+            "date": "29 Oct 2025",
+            "iso": "2025-10-29",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M226V4616",
+            "sub": "Defense Logistics Agency · US$3K · 2026–2027",
+            "status": "Contract",
+            "date": "06 Aug 2026",
+            "iso": "2026-08-06",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M226V2838",
+            "sub": "Defense Logistics Agency · US$2K · 2026",
+            "status": "Contract",
+            "date": "07 Apr 2026",
+            "iso": "2026-04-07",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$136K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI WBGHU2ABCUK6",
+            "url": "https://www.usaspending.gov/recipient/e52cffe8-e8f3-4fcd-b15a-acca22dcb891-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F3045",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F3045_9700_SPE7M526D60AY_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F0145",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F0145_9700_SPE7M526D60AY_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F4124",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F4124_9700_SPE7M526D60AY_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F5338",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F5338_9700_SPE7M526D60AY_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526F0653",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526F0653_9700_SPE7M526D61BW_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P0404",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P0404_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V4616",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V4616_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V2838",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V2838_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "144088684041419a"
+    },
+    "lyons-pride-enterprise-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LYONS PRIDE ENTERPRISE LLC is a US company, with its seat in Summerville. US federal spending records show US$19K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 27 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "LYONS PRIDE ENTERPRISE LLC is a US company, with its seat in Summerville. US federal spending records show US$19K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 27 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Summerville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DTNXCJ9U5MX5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Summerville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DTNXCJ9U5MX5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LYONS PRIDE ENTERPRISE LLC, UEI DTNXCJ9U5MX5",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/aaea3e00-c5f7-a2f4-20ad-39fc63870c70-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/aaea3e00-c5f7-a2f4-20ad-39fc63870c70-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Summerville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LYONS PRIDE ENTERPRISE LLC is a US company, with its seat in Summerville. US federal spending records show US$19K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 27 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$19K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "27",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Summerville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DTNXCJ9U5MX5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L126F012W",
+            "sub": "Defense Logistics Agency · US$6K · 2026",
+            "status": "Contract",
+            "date": "18 Jun 2026",
+            "iso": "2026-06-18",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7L126F075Q",
+            "sub": "Defense Logistics Agency · US$4K · 2026–2027",
+            "status": "Contract",
+            "date": "27 Jul 2026",
+            "iso": "2026-07-27",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126V005A",
+            "sub": "Defense Logistics Agency · US$2K · 2026",
+            "status": "Contract",
+            "date": "12 Jun 2026",
+            "iso": "2026-06-12",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526V4567",
+            "sub": "Defense Logistics Agency · US$2K · 2026",
+            "status": "Contract",
+            "date": "11 May 2026",
+            "iso": "2026-05-11",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526V6913",
+            "sub": "Defense Logistics Agency · US$1K · 2026–2027",
+            "status": "Contract",
+            "date": "18 Aug 2026",
+            "iso": "2026-08-18",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126P7360",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "01 Jun 2026",
+            "iso": "2026-06-01",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A726PC980",
+            "sub": "Defense Logistics Agency · US$0K · 2026",
+            "status": "Contract",
+            "date": "23 Jun 2026",
+            "iso": "2026-06-23",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M926P0163",
+            "sub": "Defense Logistics Agency · US$0K · 2026",
+            "status": "Contract",
+            "date": "04 May 2026",
+            "iso": "2026-05-04",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$35K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DTNXCJ9U5MX5",
+            "url": "https://www.usaspending.gov/recipient/aaea3e00-c5f7-a2f4-20ad-39fc63870c70-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126F012W",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126F012W_9700_SPE7L426D62TA_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126F075Q",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126F075Q_9700_SPE7L426D62TA_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V005A",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V005A_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V4567",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V4567_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V6913",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V6913_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P7360",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P7360_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726PC980",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726PC980_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M926P0163",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M926P0163_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a8539cf1ccf940c1"
     }
   }
 }
