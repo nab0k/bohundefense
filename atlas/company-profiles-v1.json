@@ -1042366,6 +1042366,170 @@
         ]
       },
       "card_hash": "67ae1a85a1a426f2"
+    },
+    "nidaz-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NIDAZ LLC is a US company, with its seat in Stafford. US federal spending records show US$181K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "NIDAZ LLC is a US company, with its seat in Stafford. US federal spending records show US$181K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Stafford, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HNV8VYLQ4G45",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Stafford, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HNV8VYLQ4G45",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NIDAZ LLC, UEI HNV8VYLQ4G45",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4e802a80-a59d-179f-655c-2d66cfaa9de9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4e802a80-a59d-179f-655c-2d66cfaa9de9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Stafford",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NIDAZ LLC is a US company, with its seat in Stafford. US federal spending records show US$181K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$181K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Stafford, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI HNV8VYLQ4G45",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "GAS FLOW proportional counter",
+            "sub": "Department of the Army · US$181K · 2025–2026",
+            "status": "Contract",
+            "date": "06 Oct 2025",
+            "iso": "2025-10-06",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$361K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI HNV8VYLQ4G45",
+            "url": "https://www.usaspending.gov/recipient/4e802a80-a59d-179f-655c-2d66cfaa9de9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911KF26CA003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911KF26CA003_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "f1f26158a4154eb4"
     }
   }
 }
