@@ -1044400,6 +1044400,590 @@
         ]
       },
       "card_hash": "70a7ce9d232df7cd"
+    },
+    "cloud11-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CLOUD11 LLC is a US company, with its seat in Atlanta. US federal spending records show US$650K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CLOUD11 LLC is a US company, with its seat in Atlanta. US federal spending records show US$650K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Atlanta, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VKX3TCHV8VM3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Atlanta, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VKX3TCHV8VM3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CLOUD11 LLC, UEI VKX3TCHV8VM3",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/8fabe3cf-3233-c8f8-9f91-0d110eae0545-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8fabe3cf-3233-c8f8-9f91-0d110eae0545-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Atlanta",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CLOUD11 LLC is a US company, with its seat in Atlanta. US federal spending records show US$650K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$650K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "11",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Atlanta, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI VKX3TCHV8VM3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE8EN26V0830",
+            "sub": "Defense Logistics Agency · US$208K · 2026–2027",
+            "status": "Contract",
+            "date": "08 Jul 2026",
+            "iso": "2026-07-08",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126V0638",
+            "sub": "Defense Logistics Agency · US$130K · 2025–2026",
+            "status": "Contract",
+            "date": "10 Oct 2025",
+            "iso": "2025-10-10",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE8EN26V0863",
+            "sub": "Defense Logistics Agency · US$81K · 2026–2027",
+            "status": "Contract",
+            "date": "20 Jul 2026",
+            "iso": "2026-07-20",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE8EN26V0821",
+            "sub": "Defense Logistics Agency · US$76K · 2026–2027",
+            "status": "Contract",
+            "date": "06 Jul 2026",
+            "iso": "2026-07-06",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE8EN26V0898",
+            "sub": "Defense Logistics Agency · US$56K · 2026–2027",
+            "status": "Contract",
+            "date": "03 Aug 2026",
+            "iso": "2026-08-03",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A726P5925",
+            "sub": "Defense Logistics Agency · US$36K · 2026",
+            "status": "Contract",
+            "date": "26 Jan 2026",
+            "iso": "2026-01-26",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE8EN26P7085",
+            "sub": "Defense Logistics Agency · US$35K · 2026–2027",
+            "status": "Contract",
+            "date": "02 Jul 2026",
+            "iso": "2026-07-02",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M526P2118",
+            "sub": "Defense Logistics Agency · US$17K · 2026",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1.3M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI VKX3TCHV8VM3",
+            "url": "https://www.usaspending.gov/recipient/8fabe3cf-3233-c8f8-9f91-0d110eae0545-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE8EN26V0830",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EN26V0830_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V0638",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V0638_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8EN26V0863",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EN26V0863_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8EN26V0821",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EN26V0821_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8EN26V0898",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EN26V0898_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P5925",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P5925_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8EN26P7085",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EN26P7085_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P2118",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P2118_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8076bd8d2f2b0691"
+    },
+    "derecktor-florida-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DERECKTOR FLORIDA, INC. is a US company, with its seat in Dania Beach. US federal spending records show US$9.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "DERECKTOR FLORIDA, INC. is a US company, with its seat in Dania Beach. US federal spending records show US$9.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Dania Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G52MY2848SE6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Dania Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G52MY2848SE6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DERECKTOR FLORIDA, INC., UEI G52MY2848SE6",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5db98d56-516b-6058-227c-2fb0ef0d2664-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5db98d56-516b-6058-227c-2fb0ef0d2664-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dania Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DERECKTOR FLORIDA, INC. is a US company, with its seat in Dania Beach. US federal spending records show US$9.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$9.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Dania Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI G52MY2848SE6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "3228 SWG hydrographic survey BOAT",
+            "sub": "Department of the Army · US$9.1M · 2026–2028",
+            "status": "Contract",
+            "date": "15 Jul 2026",
+            "iso": "2026-07-15",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$18.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI G52MY2848SE6",
+            "url": "https://www.usaspending.gov/recipient/5db98d56-516b-6058-227c-2fb0ef0d2664-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W912BU26CA021",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912BU26CA021_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "27d067cca94c7fe0"
+    },
+    "tai-holdings-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TAI HOLDINGS, INC is a US company, with its seat in Pensacola. US federal spending records show US$14.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "TAI HOLDINGS, INC is a US company, with its seat in Pensacola. US federal spending records show US$14.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Pensacola, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VFTMUZKK1NU7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Pensacola, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VFTMUZKK1NU7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TAI HOLDINGS, INC, UEI VFTMUZKK1NU7",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/68d613d9-35cf-3b4f-54ad-0158ac3c1b9b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/68d613d9-35cf-3b4f-54ad-0158ac3c1b9b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Pensacola",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TAI HOLDINGS, INC is a US company, with its seat in Pensacola. US federal spending records show US$14.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$14.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Pensacola, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI VFTMUZKK1NU7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Inland river towboat",
+            "sub": "Department of the Army · US$14.0M · 2026",
+            "status": "Contract",
+            "date": "04 Mar 2026",
+            "iso": "2026-03-04",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$28.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI VFTMUZKK1NU7",
+            "url": "https://www.usaspending.gov/recipient/68d613d9-35cf-3b4f-54ad-0158ac3c1b9b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W912ES26PA044",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912ES26PA044_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8379f93278cbe517"
     }
   }
 }
