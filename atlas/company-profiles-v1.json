@@ -559399,8 +559399,129 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Fixations",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Rivets",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Goupilles",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Vis",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Écrous",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Rondelles",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Boulons",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Tresses",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Raccords",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Colliers",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Vérins",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Fixations",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Rivets",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Goupilles",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Vis",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Écrous",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Rondelles",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Boulons",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Tresses",
+              "PRODUITS Fixations, rivets, goupilles, vis, écrous, rondelles, boulons, tresses…",
+              "grey"
+            ],
+            [
+              "Raccords",
+              "Fixations Raccords Colliers Kits Tresses Métalliques Vérins",
+              "grey"
+            ],
+            [
+              "Colliers",
+              "Fixations Raccords Colliers Kits Tresses Métalliques Vérins",
+              "grey"
+            ],
+            [
+              "Vérins",
+              "Fixations Raccords Colliers Kits Tresses Métalliques Vérins",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -559513,7 +559634,7 @@
           }
         ]
       },
-      "card_hash": "72fbde40875812b2"
+      "card_hash": "33e67f732686c6ed"
     },
     "s3-solutions": {
       "developments": [
@@ -559606,8 +559727,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "spare parts",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "spare parts",
+              "S3 SOLUTIONS is a privately held and operated provider of high quality, certified spare parts to both the Civil and Defense markets.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -559720,7 +559862,7 @@
           }
         ]
       },
-      "card_hash": "49fafff5bf0e24b0"
+      "card_hash": "597364e7a879b44a"
     },
     "passalacqua-ugo": {
       "developments": [
@@ -563828,8 +563970,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "composants électroniques",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "oscillateurs à Quartz et Crystal de haute précision",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "produits Microsemi",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "composants électroniques",
+              "AST est spécialisée dans la localisation et l'approvisionnement de composants électroniques actifs et passifs, circuits intégrés, transistor",
+              "grey"
+            ],
+            [
+              "oscillateurs à Quartz et Crystal de haute précision",
+              "ainsi que distributeur officiel d’oscillateurs à Quartz et Crystal de haute précision de marque Quartzcom dont le siège social est en Suisse",
+              "grey"
+            ],
+            [
+              "produits Microsemi",
+              "Notre société est également à même de fournir sous un délai court une large gamme des produits Microsemi avec certificat fabricant.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -563942,7 +564125,7 @@
           }
         ]
       },
-      "card_hash": "c251a37978089ee9"
+      "card_hash": "0612422d327f692b"
     },
     "gba-zabala-conseil-en-innovation-sa": {
       "developments": [
@@ -1026890,6 +1027073,794 @@
         ]
       },
       "card_hash": "402b07b9cd0d299f"
+    },
+    "carr-lane-manufacturing-co": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CARR LANE MANUFACTURING CO is a US company, with its seat in Saint Louis. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "CARR LANE MANUFACTURING CO is a US company, with its seat in Saint Louis. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Saint Louis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GXDUVHKJQLX7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Saint Louis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GXDUVHKJQLX7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CARR LANE MANUFACTURING CO, UEI GXDUVHKJQLX7",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/637cda29-a36c-ad0d-c6f1-51f36d211adb-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/637cda29-a36c-ad0d-c6f1-51f36d211adb-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Saint Louis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CARR LANE MANUFACTURING CO is a US company, with its seat in Saint Louis. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Saint Louis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI GXDUVHKJQLX7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "PLUNGER,HAND",
+            "sub": "Department of the Navy · US$2K · 2026",
+            "status": "Contract",
+            "date": "09 Feb 2026",
+            "iso": "2026-02-09",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$4K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI GXDUVHKJQLX7",
+            "url": "https://www.usaspending.gov/recipient/637cda29-a36c-ad0d-c6f1-51f36d211adb-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0038326PFA20",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038326PFA20_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a7d293537e3cbece"
+    },
+    "north-hills-signal-processing-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NORTH HILLS SIGNAL PROCESSING CORP. is a US company, with its seat in Bohemia. US federal spending records show US$129K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "NORTH HILLS SIGNAL PROCESSING CORP. is a US company, with its seat in Bohemia. US federal spending records show US$129K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Bohemia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NJG8L42JQ9L8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Bohemia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NJG8L42JQ9L8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NORTH HILLS SIGNAL PROCESSING CORP., UEI NJG8L42JQ9L8",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/48ca051c-e059-5efc-ea52-f6a9a1bb4994-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/48ca051c-e059-5efc-ea52-f6a9a1bb4994-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Bohemia",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NORTH HILLS SIGNAL PROCESSING CORP. is a US company, with its seat in Bohemia. US federal spending records show US$129K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$129K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Bohemia, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NJG8L42JQ9L8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726P0791",
+            "sub": "Defense Logistics Agency · US$107K · 2025–2026",
+            "status": "Contract",
+            "date": "15 Oct 2025",
+            "iso": "2025-10-15",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526P2374",
+            "sub": "Defense Logistics Agency · US$22K · 2026",
+            "status": "Contract",
+            "date": "06 Apr 2026",
+            "iso": "2026-04-06",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A726P8283",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "19 Mar 2026",
+            "iso": "2026-03-19",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M125V5126",
+            "sub": "Defense Logistics Agency · 2025",
+            "status": "Contract",
+            "date": "16 May 2025",
+            "iso": "2025-05-16",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A625PU694",
+            "sub": "Defense Logistics Agency · 2025",
+            "status": "Contract",
+            "date": "10 Jun 2025",
+            "iso": "2025-06-10",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A525P7292",
+            "sub": "Defense Logistics Agency · 2025",
+            "status": "Contract",
+            "date": "23 Jul 2025",
+            "iso": "2025-07-23",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$265K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NJG8L42JQ9L8",
+            "url": "https://www.usaspending.gov/recipient/48ca051c-e059-5efc-ea52-f6a9a1bb4994-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P0791",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P0791_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P2374",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P2374_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P8283",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P8283_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M125V5126",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M125V5126_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A625PU694",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A625PU694_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A525P7292",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525P7292_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5f6361ca69917294"
+    },
+    "orion-systems-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ORION SYSTEMS, INC. is a US company, with its seat in Fairless Hills. US federal spending records show US$341K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "ORION SYSTEMS, INC. is a US company, with its seat in Fairless Hills. US federal spending records show US$341K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fairless Hills, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MMM1BMXJ8GJ5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fairless Hills, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MMM1BMXJ8GJ5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ORION SYSTEMS, INC., UEI MMM1BMXJ8GJ5",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/02ed7902-f2fe-3e77-6a90-5383bea4e890-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/02ed7902-f2fe-3e77-6a90-5383bea4e890-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fairless Hills",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ORION SYSTEMS, INC. is a US company, with its seat in Fairless Hills. US federal spending records show US$341K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$341K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fairless Hills, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MMM1BMXJ8GJ5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "EQUIPMENT, DELIVERY, INSTALLATION, CONFIGURATION, and training for VOIP/RADIO IP system",
+            "sub": "Department of the Air Force · US$341K · 2026",
+            "status": "Contract",
+            "date": "30 Sep 2026",
+            "iso": "2026-09-30",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$682K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MMM1BMXJ8GJ5",
+            "url": "https://www.usaspending.gov/recipient/02ed7902-f2fe-3e77-6a90-5383bea4e890-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA488726P0059",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA488726P0059_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a0eaa8ab1a350a08"
+    },
+    "safety-security-international-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SAFETY & SECURITY INTERNATIONAL, INC. is a US company, with its seat in Greensboro. US federal spending records show US$5.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SAFETY & SECURITY INTERNATIONAL, INC. is a US company, with its seat in Greensboro. US federal spending records show US$5.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Greensboro, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EEMGLBKJMXW4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Greensboro, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EEMGLBKJMXW4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SAFETY & SECURITY INTERNATIONAL, INC., UEI EEMGLBKJMXW4",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/ffdc5c4f-f231-a891-a54b-b454899ce3b7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ffdc5c4f-f231-a891-a54b-b454899ce3b7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Greensboro",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SAFETY & SECURITY INTERNATIONAL, INC. is a US company, with its seat in Greensboro. US federal spending records show US$5.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$5.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Greensboro, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EEMGLBKJMXW4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "COMPUTER, digital DA",
+            "sub": "Defense Logistics Agency · US$5.0M · 2025–2027",
+            "status": "Contract",
+            "date": "03 Dec 2025",
+            "iso": "2025-12-03",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "HOUSING, panel vehic",
+            "sub": "Defense Logistics Agency · US$1.7M · 2025–2027",
+            "status": "Contract",
+            "date": "26 Sep 2025",
+            "iso": "2025-09-26",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Delivery order for TPQ-53 items",
+            "sub": "Defense Logistics Agency · US$215K · 2026–2027",
+            "status": "Contract",
+            "date": "24 Mar 2026",
+            "iso": "2026-03-24",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "New delivery ORDER.",
+            "sub": "Defense Logistics Agency · US$150K · 2026",
+            "status": "Contract",
+            "date": "06 Jan 2026",
+            "iso": "2026-01-06",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Delivery order for NIIN: 016638981",
+            "sub": "Defense Logistics Agency · US$83K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "New delivery order",
+            "sub": "Defense Logistics Agency · US$63K · 2026",
+            "status": "Contract",
+            "date": "05 Jan 2026",
+            "iso": "2026-01-05",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$12.7M · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EEMGLBKJMXW4",
+            "url": "https://www.usaspending.gov/recipient/ffdc5c4f-f231-a891-a54b-b454899ce3b7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRDL126C0036",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRDL126C0036_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRDL125C0138",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRDL125C0138_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPRBL126F0089",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRBL126F0089_9700_SPRBL123D0009_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRBL126F0057",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRBL126F0057_9700_SPRBL123D0009_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRBL126F0097",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRBL126F0097_9700_SPRBL123D0009_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRBL126F0055",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRBL126F0055_9700_SPRBL123D0009_9700"
+          }
+        ]
+      },
+      "card_hash": "1f0c0f03ab6021bd"
     }
   }
 }
