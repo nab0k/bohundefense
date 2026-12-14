@@ -1026726,6 +1026726,170 @@
         ]
       },
       "card_hash": "147b897504de8593"
+    },
+    "eastern-burlap-and-trading-company": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EASTERN BURLAP AND TRADING COMPANY is a US company, with its seat in Norfolk. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "EASTERN BURLAP AND TRADING COMPANY is a US company, with its seat in Norfolk. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Norfolk, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JGEKHVB5KLS9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Norfolk, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JGEKHVB5KLS9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EASTERN BURLAP AND TRADING COMPANY, UEI JGEKHVB5KLS9",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/7733bebe-32ab-74c1-f64d-290836f5b78e-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7733bebe-32ab-74c1-f64d-290836f5b78e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Norfolk",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EASTERN BURLAP AND TRADING COMPANY is a US company, with its seat in Norfolk. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Norfolk, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JGEKHVB5KLS9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Polycarbonate ventilator plastic and perforated",
+            "sub": "Defense Logistics Agency · US$3K · 2025",
+            "status": "Contract",
+            "date": "28 Oct 2025",
+            "iso": "2025-10-28",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$5K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JGEKHVB5KLS9",
+            "url": "https://www.usaspending.gov/recipient/7733bebe-32ab-74c1-f64d-290836f5b78e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPMYM126P9033",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPMYM126P9033_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "402b07b9cd0d299f"
     }
   }
 }
