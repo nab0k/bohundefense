@@ -1030495,8 +1030495,8 @@
         ]
       ],
       "about": {
-        "workspace": "Laird Plastics Inc is a US company, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
-        "overview": "Laird Plastics Inc is a US company, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+        "workspace": "Laird Plastics Inc is a US company, with its seat in Wilmington. US federal spending records show US$300K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 92 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "Laird Plastics Inc is a US company, with its seat in Wilmington. US federal spending records show US$300K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 92 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
@@ -1030589,6 +1030589,14 @@
           "href": "https://api.gleif.org/api/v1/lei-records/5493001YFIT52BCFL029"
         },
         {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/fa697cff-3537-0eda-3163-972da9b0941e-C/latest"
+        },
+        {
           "claim": "Recipient of US Department of Defense contracts",
           "sources": 1,
           "date": "",
@@ -1030613,11 +1030621,26 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Laird Plastics Inc is a US company, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead": "Laird Plastics Inc is a US company, with its seat in Wilmington. US federal spending records show US$300K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 92 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
-        "figures": [],
+        "figures": [
+          {
+            "value": "US$300K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "92",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
         "facts": [
           [
             "Wilmington, United States",
@@ -1030632,6 +1030655,78 @@
         ],
         "activity": [
           {
+            "title": "Contract SPE7M126F1592",
+            "sub": "Defense Logistics Agency · US$41K · 2026",
+            "status": "Contract",
+            "date": "22 Jan 2026",
+            "iso": "2026-01-22",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A626PC799",
+            "sub": "Defense Logistics Agency · US$27K · 2026",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A626PW870",
+            "sub": "Defense Logistics Agency · US$18K · 2026",
+            "status": "Contract",
+            "date": "06 Jul 2026",
+            "iso": "2026-07-06",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A626V183C",
+            "sub": "Defense Logistics Agency · US$17K · 2026",
+            "status": "Contract",
+            "date": "08 Jun 2026",
+            "iso": "2026-06-08",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A726V2499",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "17 Mar 2026",
+            "iso": "2026-03-17",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A626V7354",
+            "sub": "Defense Logistics Agency · US$13K · 2026",
+            "status": "Contract",
+            "date": "27 Jan 2026",
+            "iso": "2026-01-27",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A626PB231",
+            "sub": "Defense Logistics Agency · US$12K · 2026",
+            "status": "Contract",
+            "date": "06 Jan 2026",
+            "iso": "2026-01-06",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE4A625V058B",
+            "sub": "Defense Logistics Agency · US$11K · 2025–2026",
+            "status": "Contract",
+            "date": "24 Mar 2025",
+            "iso": "2025-03-24",
+            "ongoing": false,
+            "src": 10
+          },
+          {
             "title": "US Department of Defense contracts",
             "sub": "Recipient profile on USAspending.gov",
             "status": "Contracts",
@@ -1030641,7 +1030736,19 @@
             "src": 2
           }
         ],
-        "network": [],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$453K · 8 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
         "products": [],
         "news": [],
         "sources": [
@@ -1030652,10 +1030759,508 @@
           {
             "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/fa697cff-3537-0eda-3163-972da9b0941e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F1592",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F1592_9700_SPE4A623D5954_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PC799",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PC799_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PW870",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PW870_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626V183C",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626V183C_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726V2499",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726V2499_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626V7354",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626V7354_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PB231",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PB231_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A625V058B",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A625V058B_9700_-NONE-_-NONE-"
           }
         ]
       },
-      "card_hash": "092db4bf41cd58b3"
+      "card_hash": "3b7f0c32967f3aac"
+    },
+    "valcom-manufacturing-group-inc": {
+      "developments": [],
+      "country": "CA",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "VALCOM MANUFACTURING GROUP INC. is a Canadian company, with its seat in Guelph. Canada’s open contract records list 31 federal contracts with it (2008–2025), 5 of them defence contracts (a defence buyer, defence goods or R&D).",
+        "overview": "VALCOM MANUFACTURING GROUP INC. is a Canadian company, with its seat in Guelph. Canada’s open contract records list 31 federal contracts with it (2008–2025), 5 of them defence contracts (a defence buyer, defence goods or R&D)."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Guelph, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493002JOFCJ280H4F53",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Guelph, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493002JOFCJ280H4F53",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity VALCOM MANUFACTURING GROUP INC., LEI 5493002JOFCJ280H4F53",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/5493002JOFCJ280H4F53"
+        },
+        {
+          "claim": "Contracts with the Government of Canada",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Open Government Canada",
+          "href": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Guelph",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "VALCOM MANUFACTURING GROUP INC. is a Canadian company, with its seat in Guelph. Canada’s open contract records list 31 federal contracts with it (2008–2025), 5 of them defence contracts (a defence buyer, defence goods or R&D).",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "31",
+            "label": "contracts on record (5 defence contracts)",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "value": "C$3.5M",
+            "label": "largest: National Defence, 2009",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Guelph, Canada",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493002JOFCJ280H4F53",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Engineering and Technical Services - Aerospace Related, Military",
+            "sub": "National Defence · C$3.5M · 2009–2011",
+            "status": "Contract",
+            "date": "24 Mar 2009",
+            "iso": "2009-03-24",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Engineering and Technical Services - Aerospace Related, Military",
+            "sub": "National Defence · C$2.1M · 2012–2011",
+            "status": "Contract",
+            "date": "28 Mar 2012",
+            "iso": "2012-03-28",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Antennas, Waveguides and Related Equipment",
+            "sub": "National Defence · C$1.6M · 2008",
+            "status": "Contract",
+            "date": "20 May 2008",
+            "iso": "2008-05-20",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "National Defence · C$1.2M · 2021–2022",
+            "status": "Contract",
+            "date": "20 Jul 2021",
+            "iso": "2021-07-20",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Engineering and Technical Services - Aerospace Related, Military",
+            "sub": "National Defence · C$1.1M · 2011",
+            "status": "Contract",
+            "date": "09 Aug 2011",
+            "iso": "2011-08-09",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Engineering and Technical Services - Aerospace Related, Military",
+            "sub": "National Defence · C$1.0M · 2014–2011",
+            "status": "Contract",
+            "date": "04 Mar 2014",
+            "iso": "2014-03-04",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "ENGINEERING AND TECHNICAL SERVICES - AEROSPACE RELATED, MILITARY",
+            "sub": "National Defence · C$1.0M · 2013–2011",
+            "status": "Contract",
+            "date": "28 Jan 2013",
+            "iso": "2013-01-28",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Other equipment",
+            "sub": "National Defence · C$760K · 2017–2020",
+            "status": "Contract",
+            "date": "01 Mar 2017",
+            "iso": "2017-03-01",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "National Defence",
+            "sub": "Customer · C$12.4M · 31 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493002JOFCJ280H4F53",
+            "url": "https://search.gleif.org/#/record/5493002JOFCJ280H4F53"
+          },
+          {
+            "title": "Open Government Canada · C-2008-2009-Q4-05678",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2008-2009-Q4-05678"
+          },
+          {
+            "title": "Open Government Canada · C-2011-2012-Q4-05818",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2011-2012-Q4-05818"
+          },
+          {
+            "title": "Open Government Canada · C-2008-2009-Q1-00889",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2008-2009-Q1-00889"
+          },
+          {
+            "title": "Open Government Canada · C-2021-2022-Q2-00078",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2021-2022-Q2-00078"
+          },
+          {
+            "title": "Open Government Canada · C-2011-2012-Q2-02062",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2011-2012-Q2-02062"
+          },
+          {
+            "title": "Open Government Canada · C-2013-2014-Q4-03059",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2013-2014-Q4-03059"
+          },
+          {
+            "title": "Open Government Canada · C-2012-2013-Q4-01148",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2012-2013-Q4-01148"
+          },
+          {
+            "title": "Open Government Canada · C-2018-2019-Q2-00083",
+            "url": "https://search.open.canada.ca/contracts/record/dnd-mdn,C-2018-2019-Q2-00083"
+          },
+          {
+            "title": "Open Government Canada · contracts",
+            "url": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+          }
+        ]
+      },
+      "card_hash": "fc8e5c62c57a362c"
+    },
+    "symbolic-displays-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-14",
+      "status_label": "Reviewed card · 14 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SYMBOLIC DISPLAYS, INC is a US company, with its seat in Santa Ana. US federal spending records show US$37K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SYMBOLIC DISPLAYS, INC is a US company, with its seat in Santa Ana. US federal spending records show US$37K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Santa Ana, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FQY6CHLEBKB5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Santa Ana, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FQY6CHLEBKB5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SYMBOLIC DISPLAYS, INC, UEI FQY6CHLEBKB5",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/401f09d4-5ba2-6426-20cc-514624262c39-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "sources": 1,
+          "date": "14 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/401f09d4-5ba2-6426-20cc-514624262c39-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "14 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Santa Ana",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SYMBOLIC DISPLAYS, INC is a US company, with its seat in Santa Ana. US federal spending records show US$37K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$37K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Santa Ana, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FQY6CHLEBKB5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Multipurpose display control panel for F-15",
+            "sub": "Defense Logistics Agency · US$18K · 2026",
+            "status": "Contract",
+            "date": "08 Apr 2026",
+            "iso": "2026-04-08",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M826V0191",
+            "sub": "Defense Logistics Agency · US$10K · 2025–2026",
+            "status": "Contract",
+            "date": "13 Nov 2025",
+            "iso": "2025-11-13",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M226V3153",
+            "sub": "Defense Logistics Agency · US$5K · 2026",
+            "status": "Contract",
+            "date": "29 Apr 2026",
+            "iso": "2026-04-29",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M826V0830",
+            "sub": "Defense Logistics Agency · US$4K · 2026",
+            "status": "Contract",
+            "date": "02 Apr 2026",
+            "iso": "2026-04-02",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$73K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FQY6CHLEBKB5",
+            "url": "https://www.usaspending.gov/recipient/401f09d4-5ba2-6426-20cc-514624262c39-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRWA126F0020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRWA126F0020_9700_SPRWA126D0005_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826V0191",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826V0191_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V3153",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V3153_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826V0830",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826V0830_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "564fd369d39173ee"
     }
   }
 }
