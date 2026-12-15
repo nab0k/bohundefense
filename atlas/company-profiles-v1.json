@@ -1073634,6 +1073634,777 @@
         ]
       },
       "card_hash": "57b7fab2e1018b2f"
+    },
+    "benchmark-connector-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BENCHMARK CONNECTOR CORPORATION is a US company, with its seat in Sunrise. US federal spending records show US$2.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 773 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "BENCHMARK CONNECTOR CORPORATION is a US company, with its seat in Sunrise. US federal spending records show US$2.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 773 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Sunrise, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KLEVDDYAD2W9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Sunrise, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KLEVDDYAD2W9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BENCHMARK CONNECTOR CORPORATION, UEI KLEVDDYAD2W9",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/90b4269d-b580-eb31-b3c1-a5ca02a1ba8b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/90b4269d-b580-eb31-b3c1-a5ca02a1ba8b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Sunrise",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BENCHMARK CONNECTOR CORPORATION is a US company, with its seat in Sunrise. US federal spending records show US$2.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 773 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "773",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Sunrise, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KLEVDDYAD2W9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P3437",
+            "sub": "Defense Logistics Agency · US$57K · 2026",
+            "status": "Contract",
+            "date": "10 Jun 2026",
+            "iso": "2026-06-10",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126P0450",
+            "sub": "Defense Logistics Agency · US$52K · 2025–2026",
+            "status": "Contract",
+            "date": "08 Oct 2025",
+            "iso": "2025-10-08",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M226P2073",
+            "sub": "Defense Logistics Agency · US$41K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M226V5087",
+            "sub": "Defense Logistics Agency · US$38K · 2026",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526F2334",
+            "sub": "Defense Logistics Agency · US$35K · 2026",
+            "status": "Contract",
+            "date": "26 Aug 2026",
+            "iso": "2026-08-26",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M526F0112",
+            "sub": "Defense Logistics Agency · US$32K · 2026",
+            "status": "Contract",
+            "date": "22 Jan 2026",
+            "iso": "2026-01-22",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M526F1816",
+            "sub": "Defense Logistics Agency · US$32K · 2026",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M525P5198",
+            "sub": "Defense Logistics Agency · US$30K · 2025–2026",
+            "status": "Contract",
+            "date": "21 Jul 2025",
+            "iso": "2025-07-21",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$2.6M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KLEVDDYAD2W9",
+            "url": "https://www.usaspending.gov/recipient/90b4269d-b580-eb31-b3c1-a5ca02a1ba8b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P3437",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P3437_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P0450",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P0450_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P2073",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P2073_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V5087",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V5087_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526F2334",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526F2334_9700_SPE7M126D61DG_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526F0112",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526F0112_9700_SPE7M126D60JS_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526F1816",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526F1816_9700_SPE7M126D61DG_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P5198",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P5198_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "cfa92b99fe8e25b7"
+    },
+    "excelitas-technologies-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EXCELITAS TECHNOLOGIES CORP. is a US company registered in 2010, with its seat in Wilmington. US federal spending records show US$50K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "EXCELITAS TECHNOLOGIES CORP. is a US company registered in 2010, with its seat in Wilmington. US federal spending records show US$50K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2010",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493001KJFQIB7D17Q74",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2010",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493001KJFQIB7D17Q74",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EXCELITAS TECHNOLOGIES CORP., LEI 5493001KJFQIB7D17Q74",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493001KJFQIB7D17Q74"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/60e683bb-2d21-cc11-7ebd-13c66096ddb3-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/60e683bb-2d21-cc11-7ebd-13c66096ddb3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EXCELITAS TECHNOLOGIES CORP. is a US company registered in 2010, with its seat in Wilmington. US federal spending records show US$50K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$50K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2010",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493001KJFQIB7D17Q74",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "HV switches",
+            "sub": "Department of the Navy · US$36K · 2026",
+            "status": "Contract",
+            "date": "20 Feb 2026",
+            "iso": "2026-02-20",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "HV switches",
+            "sub": "Department of the Navy · US$14K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Dec 2025",
+            "iso": "2025-12-17",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$100K · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493001KJFQIB7D17Q74",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493001KJFQIB7D17Q74"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/60e683bb-2d21-cc11-7ebd-13c66096ddb3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0017826P6649",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017826P6649_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017826P6627",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017826P6627_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d25abe6671e57662"
+    },
+    "spacecraft-components-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SPACECRAFT COMPONENTS CORP is a US company, with its seat in North Las Vegas. US federal spending records show US$1.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 544 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SPACECRAFT COMPONENTS CORP is a US company, with its seat in North Las Vegas. US federal spending records show US$1.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 544 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "North Las Vegas, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PNHTDAAYRXL3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "North Las Vegas, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PNHTDAAYRXL3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SPACECRAFT COMPONENTS CORP, UEI PNHTDAAYRXL3",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f95f6a8f-b0dc-9fa9-56a3-e4c8afef5dbf-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f95f6a8f-b0dc-9fa9-56a3-e4c8afef5dbf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "North Las Vegas",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SPACECRAFT COMPONENTS CORP is a US company, with its seat in North Las Vegas. US federal spending records show US$1.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 544 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "544",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "North Las Vegas, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PNHTDAAYRXL3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M525P1984",
+            "sub": "Defense Logistics Agency · US$160K · 2025–2026",
+            "status": "Contract",
+            "date": "13 Feb 2025",
+            "iso": "2025-02-13",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526V4803",
+            "sub": "Defense Logistics Agency · US$78K · 2026",
+            "status": "Contract",
+            "date": "18 May 2026",
+            "iso": "2026-05-18",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M123P2563",
+            "sub": "Defense Logistics Agency · US$52K · 2023–2026",
+            "status": "Contract",
+            "date": "17 Jan 2023",
+            "iso": "2023-01-17",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M523P6832",
+            "sub": "Defense Logistics Agency · US$50K · 2023–2026",
+            "status": "Contract",
+            "date": "18 Sep 2023",
+            "iso": "2023-09-18",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M524P6486",
+            "sub": "Defense Logistics Agency · US$49K · 2024–2026",
+            "status": "Contract",
+            "date": "05 Aug 2024",
+            "iso": "2024-08-05",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M526V5387",
+            "sub": "Defense Logistics Agency · US$38K · 2026",
+            "status": "Contract",
+            "date": "10 Jun 2026",
+            "iso": "2026-06-10",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M522V6190",
+            "sub": "Defense Logistics Agency · US$36K · 2022–2026",
+            "status": "Contract",
+            "date": "12 Apr 2022",
+            "iso": "2022-04-12",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M026P1448",
+            "sub": "Defense Logistics Agency · US$35K · 2026",
+            "status": "Contract",
+            "date": "29 Jan 2026",
+            "iso": "2026-01-29",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1.5M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$9K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PNHTDAAYRXL3",
+            "url": "https://www.usaspending.gov/recipient/f95f6a8f-b0dc-9fa9-56a3-e4c8afef5dbf-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P1984",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P1984_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V4803",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V4803_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M123P2563",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M123P2563_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M523P6832",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M523P6832_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M524P6486",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M524P6486_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V5387",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V5387_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M522V6190",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M522V6190_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P1448",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P1448_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b13165c7bdb79a72"
     }
   }
 }
