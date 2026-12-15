@@ -583405,8 +583405,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "E‑shop",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Půjčovna",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Školení",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "E‑shop",
+              "E‑shop",
+              "grey"
+            ],
+            [
+              "Půjčovna",
+              "Půjčovna",
+              "grey"
+            ],
+            [
+              "Školení",
+              "Školení",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -583519,7 +583560,7 @@
           }
         ]
       },
-      "card_hash": "77d5852401eb7f00"
+      "card_hash": "e48237d94cb771a8"
     },
     "koenig-bauer-cee-sp-z-o-o-organizacni-slozka": {
       "developments": [
@@ -1060048,6 +1060089,498 @@
         ]
       },
       "card_hash": "5e1cba5c5de1fff1"
+    },
+    "jorgensen-s-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "JORGENSEN'S, INC. is a US company, with its seat in Richfield. US federal spending records show US$33K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "JORGENSEN'S, INC. is a US company, with its seat in Richfield. US federal spending records show US$33K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Richfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D2YNPAZQLWR5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Richfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D2YNPAZQLWR5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity JORGENSEN'S, INC., UEI D2YNPAZQLWR5",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/852d82ec-2170-76b7-3974-4530cee56189-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/852d82ec-2170-76b7-3974-4530cee56189-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Richfield",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "JORGENSEN'S, INC. is a US company, with its seat in Richfield. US federal spending records show US$33K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$33K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Richfield, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI D2YNPAZQLWR5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "775TH CES/CED - EOD ATVS in accordance with (IAW) statement of WORK (SOW)",
+            "sub": "Department of the Air Force · US$33K · 2026",
+            "status": "Contract",
+            "date": "29 Apr 2026",
+            "iso": "2026-04-29",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$65K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI D2YNPAZQLWR5",
+            "url": "https://www.usaspending.gov/recipient/852d82ec-2170-76b7-3974-4530cee56189-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA820126F0175",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA820126F0175_9700_47QSMA21D08NA_4732"
+          }
+        ]
+      },
+      "card_hash": "9e11aebe14c62380"
+    },
+    "lenco-industries-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LENCO INDUSTRIES, INC. is a US company, with its seat in Pittsfield. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "LENCO INDUSTRIES, INC. is a US company, with its seat in Pittsfield. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Pittsfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E7B4AJ3F7W89",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Pittsfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E7B4AJ3F7W89",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LENCO INDUSTRIES, INC., UEI E7B4AJ3F7W89",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a463e1da-c1b9-72d3-b9f1-2a41148e6742-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a463e1da-c1b9-72d3-b9f1-2a41148e6742-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Pittsfield",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LENCO INDUSTRIES, INC. is a US company, with its seat in Pittsfield. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$34K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Pittsfield, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI E7B4AJ3F7W89",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Marine depot maintenance command (MDMC) is requesting the procurement of proprietary bearcat lenco parts in support of a",
+            "sub": "Department of the Navy · US$34K · 2026",
+            "status": "Contract",
+            "date": "30 Apr 2026",
+            "iso": "2026-04-30",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$67K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI E7B4AJ3F7W89",
+            "url": "https://www.usaspending.gov/recipient/a463e1da-c1b9-72d3-b9f1-2a41148e6742-C/latest"
+          },
+          {
+            "title": "USAspending.gov · M6700426P0016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_M6700426P0016_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3886f6cbb5858991"
+    },
+    "lewis-trailer-sales-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LEWIS TRAILER SALES, INC. is a US company, with its seat in Saucier. US federal spending records show US$30K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "LEWIS TRAILER SALES, INC. is a US company, with its seat in Saucier. US federal spending records show US$30K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Saucier, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KSJGUVZZNND9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Saucier, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KSJGUVZZNND9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LEWIS TRAILER SALES, INC., UEI KSJGUVZZNND9",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/bbb8d7ca-983f-156a-bf73-4a7a34dc85f3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/bbb8d7ca-983f-156a-bf73-4a7a34dc85f3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Saucier",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LEWIS TRAILER SALES, INC. is a US company, with its seat in Saucier. US federal spending records show US$30K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$30K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Saucier, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KSJGUVZZNND9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "S2P2: utility TRAILER: W911S226U2445",
+            "sub": "Department of the Army · US$30K · 2026",
+            "status": "Contract",
+            "date": "27 Jan 2026",
+            "iso": "2026-01-27",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$61K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KSJGUVZZNND9",
+            "url": "https://www.usaspending.gov/recipient/bbb8d7ca-983f-156a-bf73-4a7a34dc85f3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA141",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA141_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "556c4f3555bf82e3"
     }
   }
 }
