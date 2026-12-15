@@ -419353,8 +419353,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "DroneBlocker",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "DroneDetector",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "InfoDrone",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "DroneBlocker",
+              "DroneBlocker Détection, localisation & neutralisation (sélective, brouillage…)",
+              "grey"
+            ],
+            [
+              "DroneDetector",
+              "DroneDetector Détection & localisation des drones et pilotes, détection RF et signalement électronique.",
+              "grey"
+            ],
+            [
+              "InfoDrone",
+              "InfoDrone Signalement électronique (DRI), d ispositif léger, connecté (LTE) et autonome (batterie)",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -419505,7 +419546,7 @@
           }
         ]
       },
-      "card_hash": "9795f5177379f60f"
+      "card_hash": "01ed465aed9c893f"
     },
     "zodiac-milpro-international": {
       "developments": [
@@ -1059843,6 +1059884,170 @@
         ]
       },
       "card_hash": "c3edeb0eb0a1b9f6"
+    },
+    "boyers-equipment-co": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BOYERS EQUIPMENT CO is a US company, with its seat in Fairmont. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "BOYERS EQUIPMENT CO is a US company, with its seat in Fairmont. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fairmont, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JKYUDDWJN389",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fairmont, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JKYUDDWJN389",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BOYERS EQUIPMENT CO, UEI JKYUDDWJN389",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/b22e10c2-4431-a75d-73d0-f6a3c6e5331e-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b22e10c2-4431-a75d-73d0-f6a3c6e5331e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fairmont",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BOYERS EQUIPMENT CO is a US company, with its seat in Fairmont. US federal spending records show US$34K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$34K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fairmont, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JKYUDDWJN389",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Tractor purchase for marmet locks and DAM, BELLE, WV, U.S. ARMY corps of ENGINEERS, huntington DISTRICT.",
+            "sub": "Department of the Army · US$34K · 2026",
+            "status": "Contract",
+            "date": "02 Jul 2026",
+            "iso": "2026-07-02",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$69K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JKYUDDWJN389",
+            "url": "https://www.usaspending.gov/recipient/b22e10c2-4431-a75d-73d0-f6a3c6e5331e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W9123726PA046",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W9123726PA046_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5e1cba5c5de1fff1"
     }
   }
 }
