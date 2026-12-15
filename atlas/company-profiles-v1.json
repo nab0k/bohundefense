@@ -1064913,6 +1064913,577 @@
         ]
       },
       "card_hash": "4bbe1ae9b0366ed4"
+    },
+    "mjo-industries-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MJO Industries Inc is a US company, with its seat in Mckean. US federal spending records show US$67K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 12 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "MJO Industries Inc is a US company, with its seat in Mckean. US federal spending records show US$67K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 12 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Mckean, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493002EHTDX7FX7K057",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Mckean, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493002EHTDX7FX7K057",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MJO Industries Inc, LEI 5493002EHTDX7FX7K057",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493002EHTDX7FX7K057"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/28c65433-619e-c30b-3a4d-6ae20401d72d-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/28c65433-619e-c30b-3a4d-6ae20401d72d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Mckean",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MJO Industries Inc is a US company, with its seat in Mckean. US federal spending records show US$67K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 12 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$67K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "12",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Mckean, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493002EHTDX7FX7K057",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P0444",
+            "sub": "Defense Logistics Agency · US$31K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Oct 2025",
+            "iso": "2025-10-23",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M826V0006",
+            "sub": "Defense Logistics Agency · US$10K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M826V0312",
+            "sub": "Defense Logistics Agency · US$7K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Dec 2025",
+            "iso": "2025-12-03",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126V9845",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "08 Jun 2026",
+            "iso": "2026-06-08",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126P0908",
+            "sub": "Defense Logistics Agency · US$5K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Nov 2025",
+            "iso": "2025-11-03",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M826V0314",
+            "sub": "Defense Logistics Agency · US$5K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Dec 2025",
+            "iso": "2025-12-03",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M525V5663",
+            "sub": "Defense Logistics Agency · US$4K · 2025–2026",
+            "status": "Contract",
+            "date": "11 Jun 2025",
+            "iso": "2025-06-11",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE4A726P4359",
+            "sub": "Defense Logistics Agency · US$2K · 2025–2026",
+            "status": "Contract",
+            "date": "18 Dec 2025",
+            "iso": "2025-12-18",
+            "ongoing": false,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$137K · 8 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493002EHTDX7FX7K057",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493002EHTDX7FX7K057"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/28c65433-619e-c30b-3a4d-6ae20401d72d-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P0444",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P0444_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826V0006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826V0006_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826V0312",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826V0312_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V9845",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V9845_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P0908",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P0908_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826V0314",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826V0314_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525V5663",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525V5663_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726P4359",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P4359_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b26978b43e5d43da"
+    },
+    "pacific-ic-source": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PACIFIC IC SOURCE is a US company, with its seat in Yucaipa. US federal spending records show US$5.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 16 contracts; the largest customer is the Department of the Navy.",
+        "overview": "PACIFIC IC SOURCE is a US company, with its seat in Yucaipa. US federal spending records show US$5.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 16 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Yucaipa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XF9KFK5WBYS8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Yucaipa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XF9KFK5WBYS8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PACIFIC IC SOURCE, UEI XF9KFK5WBYS8",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/88e2537f-5185-22fd-03a3-afeb4aebb6fe-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/88e2537f-5185-22fd-03a3-afeb4aebb6fe-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Yucaipa",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PACIFIC IC SOURCE is a US company, with its seat in Yucaipa. US federal spending records show US$5.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 16 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$5.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "16",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Yucaipa, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI XF9KFK5WBYS8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Requirement for production hardware in support of electronic warfare (EW) and electronic attack (EA) communication jammi",
+            "sub": "Department of the Navy · US$1.6M · 2026",
+            "status": "Contract",
+            "date": "23 Jun 2026",
+            "iso": "2026-06-23",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Requirement for production hardware in support of electronic warfare (EW) and electronic attack (EA) communication jammi",
+            "sub": "Department of the Navy · US$1.4M · 2026",
+            "status": "Contract",
+            "date": "06 Mar 2026",
+            "iso": "2026-03-06",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Requirement for production hardware in support of electronic warfare (EW) and electronic attack (EA) communication jammi",
+            "sub": "Department of the Navy · US$1.1M · 2026–2027",
+            "status": "Contract",
+            "date": "24 Jul 2026",
+            "iso": "2026-07-24",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Procure hardware in support of electronic warfare (EW) and electronic attack (EA) communication jamming airborne and GRO",
+            "sub": "Department of the Navy · US$275K · 2025–2026",
+            "status": "Contract",
+            "date": "26 Nov 2025",
+            "iso": "2025-11-26",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Requirement for production hardware in support of electronic warfare (EW) and electronic attack (EA) communication jammi",
+            "sub": "Department of the Navy · US$175K · 2026",
+            "status": "Contract",
+            "date": "15 May 2026",
+            "iso": "2026-05-15",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Procure hardware in support of electronic warfare (EW) and electronic attack (EA) communication jamming airborne and GRO",
+            "sub": "Department of the Navy · US$145K · 2026",
+            "status": "Contract",
+            "date": "06 Feb 2026",
+            "iso": "2026-02-06",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Procure hardware in support of electronic warfare (EW) and electronic attack (EA) communication jamming airborne and GRO",
+            "sub": "Department of the Navy · US$105K · 2025–2026",
+            "status": "Contract",
+            "date": "07 Oct 2025",
+            "iso": "2025-10-07",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Requirement for production hardware in support of electronic warfare (EW) and electronic attack (EA) communication jammi",
+            "sub": "Department of the Navy · US$51K · 2026",
+            "status": "Contract",
+            "date": "23 Apr 2026",
+            "iso": "2026-04-23",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$9.9M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI XF9KFK5WBYS8",
+            "url": "https://www.usaspending.gov/recipient/88e2537f-5185-22fd-03a3-afeb4aebb6fe-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5262",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5262_9700_N6893623D0051_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5111",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5111_9700_N6893623D0051_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5329",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5329_9700_N6893623D0051_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F0057",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F0057_9700_N6893623D0051_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5213",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5213_9700_N6893623D0051_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5075",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5075_9700_N6893623D0051_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F0014",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F0014_9700_N6893623D0051_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5191",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5191_9700_N6893623D0051_9700"
+          }
+        ]
+      },
+      "card_hash": "1e2ce5e2b66f1cbd"
     }
   }
 }
