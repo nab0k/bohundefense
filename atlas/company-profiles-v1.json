@@ -1077835,6 +1077835,839 @@
         ]
       },
       "card_hash": "4e0363ad363af2a8"
+    },
+    "52-networks-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "52 NETWORKS, INC. is a US company, with its seat in Woodbridge. US federal spending records show US$42K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "52 NETWORKS, INC. is a US company, with its seat in Woodbridge. US federal spending records show US$42K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Woodbridge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FV4KBSNE5S75",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Woodbridge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FV4KBSNE5S75",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity 52 NETWORKS, INC., UEI FV4KBSNE5S75",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/29879ed3-075c-14ff-2010-3713eb4b94f1-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/29879ed3-075c-14ff-2010-3713eb4b94f1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Woodbridge",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "52 NETWORKS, INC. is a US company, with its seat in Woodbridge. US federal spending records show US$42K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$42K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Woodbridge, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FV4KBSNE5S75",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "A600 KVM switches",
+            "sub": "Department of the Air Force · US$41K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Required to be USED in the new space LXLB 4523226608",
+            "sub": "Department of the Navy · US$1K · 2026",
+            "status": "Contract",
+            "date": "01 Jul 2026",
+            "iso": "2026-07-01",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$82K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FV4KBSNE5S75",
+            "url": "https://www.usaspending.gov/recipient/29879ed3-075c-14ff-2010-3713eb4b94f1-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA558726FG068",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA558726FG068_9700_47QTCA22D00B3_4732"
+          },
+          {
+            "title": "USAspending.gov · N0016426FP732",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FP732_9700_47QTCA22D00B3_4732"
+          }
+        ]
+      },
+      "card_hash": "7f47cc3067aff3c9"
+    },
+    "caci-azure-summit-technology-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CACI AZURE SUMMIT TECHNOLOGY, LLC is a US company, with its seat in Fairfax. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CACI AZURE SUMMIT TECHNOLOGY, LLC is a US company, with its seat in Fairfax. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fairfax, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI P1LMDHFJSYH7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fairfax, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI P1LMDHFJSYH7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CACI AZURE SUMMIT TECHNOLOGY, LLC, UEI P1LMDHFJSYH7",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/0cc6a876-5ebd-096b-6518-f0a90ea13fa6-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/0cc6a876-5ebd-096b-6518-f0a90ea13fa6-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fairfax",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CACI AZURE SUMMIT TECHNOLOGY, LLC is a US company, with its seat in Fairfax. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "7",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$1.3M",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fairfax, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI P1LMDHFJSYH7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Production - MOTHERBOARD, 16X12 SWITCH, 80 MHZ MODULES, 500 MHZ MODULES, and board stack integrations",
+            "sub": "Department of the Navy · US$1.6M · 2025–2026",
+            "status": "Contract",
+            "date": "29 Jan 2025",
+            "iso": "2025-01-29",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Circuit CARD assemb",
+            "sub": "Defense Logistics Agency · US$1.3M · 2026",
+            "status": "Contract",
+            "date": "15 Jan 2026",
+            "iso": "2026-01-15",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "N0016422DJW52",
+            "sub": "Department of the Navy · US$607K · 2026",
+            "status": "Contract",
+            "date": "05 Mar 2026",
+            "iso": "2026-03-05",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Engineering logistic support SERVICES, SBIR phase III TASK order",
+            "sub": "Department of the Navy · US$554K · 2026",
+            "status": "Contract",
+            "date": "26 Feb 2026",
+            "iso": "2026-02-26",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Antenna ASSY",
+            "sub": "Department of the Navy · US$89K · 2026–2027",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Circuit CARD assemb",
+            "sub": "Department of the Navy · US$66K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Jul 2025",
+            "iso": "2025-07-23",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "PRODUCTION- 500 MHZ RX module and integration",
+            "sub": "Department of the Navy · US$8K · 2023–2025",
+            "status": "Contract",
+            "date": "11 May 2023",
+            "iso": "2023-05-11",
+            "ongoing": false,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$4.1M · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$2.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI P1LMDHFJSYH7",
+            "url": "https://www.usaspending.gov/recipient/0cc6a876-5ebd-096b-6518-f0a90ea13fa6-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0016425FJ043",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016425FJ043_9700_N0016422DJW52_9700"
+          },
+          {
+            "title": "USAspending.gov · SPRPA126PZA06",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRPA126PZA06_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0016426FJ022",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FJ022_9700_N0016422DJW52_9700"
+          },
+          {
+            "title": "USAspending.gov · N0016426FJ014",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FJ014_9700_N0016422DJW52_9700"
+          },
+          {
+            "title": "USAspending.gov · N0010426PSB73",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PSB73_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0038325PS074",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038325PS074_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0016423FJ088",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016423FJ088_9700_N0016422DJW52_9700"
+          }
+        ]
+      },
+      "card_hash": "f41ea7e21541a9ed"
+    },
+    "fassmer-service-america-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FASSMER SERVICE AMERICA LLC is a US company, with its seat in Lauderhill. US federal spending records show US$57K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "FASSMER SERVICE AMERICA LLC is a US company, with its seat in Lauderhill. US federal spending records show US$57K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lauderhill, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZLGJVJDVY623",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lauderhill, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZLGJVJDVY623",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FASSMER SERVICE AMERICA LLC, UEI ZLGJVJDVY623",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e298c48b-a579-a1dd-e6fc-8d502e30afed-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e298c48b-a579-a1dd-e6fc-8d502e30afed-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lauderhill",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FASSMER SERVICE AMERICA LLC is a US company, with its seat in Lauderhill. US federal spending records show US$57K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$57K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lauderhill, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ZLGJVJDVY623",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "USNS comfort LIFEBOAT/TENDER BOAT materials",
+            "sub": "Department of the Navy · US$35K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Dec 2025",
+            "iso": "2025-12-17",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "This requirement is to procure two fassmer complete exhaust system KITS",
+            "sub": "Department of the Navy · US$22K · 2026",
+            "status": "Contract",
+            "date": "13 Jan 2026",
+            "iso": "2026-01-13",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$113K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ZLGJVJDVY623",
+            "url": "https://www.usaspending.gov/recipient/e298c48b-a579-a1dd-e6fc-8d502e30afed-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N3220526P5025",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N3220526P5025_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0040626PS014",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0040626PS014_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "4380bfc73666dc53"
+    },
+    "flightcom-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FLIGHTCOM CORPORATION is a US company, with its seat in Lake Oswego. US federal spending records show US$79K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FLIGHTCOM CORPORATION is a US company, with its seat in Lake Oswego. US federal spending records show US$79K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lake Oswego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z9XCDNLE9QA5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lake Oswego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z9XCDNLE9QA5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FLIGHTCOM CORPORATION, UEI Z9XCDNLE9QA5",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c6083b9b-1e21-096d-235a-9b38eb8dafcc-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c6083b9b-1e21-096d-235a-9b38eb8dafcc-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lake Oswego",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FLIGHTCOM CORPORATION is a US company, with its seat in Lake Oswego. US federal spending records show US$79K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$79K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$42K",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lake Oswego, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI Z9XCDNLE9QA5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "HERO SAFE headsets for the combined TEST FORCE.",
+            "sub": "Department of the Air Force · US$37K · 2026",
+            "status": "Contract",
+            "date": "23 Jan 2026",
+            "iso": "2026-01-23",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126F1202",
+            "sub": "Defense Logistics Agency · US$22K · 2025–2026",
+            "status": "Contract",
+            "date": "18 Dec 2025",
+            "iso": "2025-12-18",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526V1379",
+            "sub": "Defense Logistics Agency · US$20K · 2025",
+            "status": "Contract",
+            "date": "21 Nov 2025",
+            "iso": "2025-11-21",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$83K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$74K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI Z9XCDNLE9QA5",
+            "url": "https://www.usaspending.gov/recipient/c6083b9b-1e21-096d-235a-9b38eb8dafcc-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA930226P0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA930226P0010_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F1202",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F1202_9700_SPE7M526D60DV_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V1379",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V1379_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "331ba0212a5022b3"
     }
   }
 }
