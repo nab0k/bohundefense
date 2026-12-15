@@ -1069274,6 +1069274,220 @@
         ]
       },
       "card_hash": "eb0f146ac041eeb5"
+    },
+    "fei-zyfer-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FEI-ZYFER, INC. is a US company, with its seat in Garden Grove. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FEI-ZYFER, INC. is a US company, with its seat in Garden Grove. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Garden Grove, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NM9FK57NHH44",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Garden Grove, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NM9FK57NHH44",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FEI-ZYFER, INC., UEI NM9FK57NHH44",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/36d3bc67-f8a8-6ae2-3f06-336d6f73c6d1-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/36d3bc67-f8a8-6ae2-3f06-336d6f73c6d1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Garden Grove",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FEI-ZYFER, INC. is a US company, with its seat in Garden Grove. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Garden Grove, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NM9FK57NHH44",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "NOMENCLATURE: electronic component NSN: 5998-01-618-3930 PART NUMBER: 13659875",
+            "sub": "Defense Logistics Agency · US$1.6M · 2026–2027",
+            "status": "Contract",
+            "date": "06 Mar 2026",
+            "iso": "2026-03-06",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Electronic MODULE,S",
+            "sub": "Department of the Navy · US$86K · 2026",
+            "status": "Contract",
+            "date": "22 Jun 2026",
+            "iso": "2026-06-22",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Circuit CARD assemb",
+            "sub": "Department of the Navy · US$41K · 2025–2026",
+            "status": "Contract",
+            "date": "16 Oct 2025",
+            "iso": "2025-10-16",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Circuit CARD assemb",
+            "sub": "Department of the Navy · US$14K · 2026–2027",
+            "status": "Contract",
+            "date": "27 Feb 2026",
+            "iso": "2026-02-27",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$3.3M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$282K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NM9FK57NHH44",
+            "url": "https://www.usaspending.gov/recipient/36d3bc67-f8a8-6ae2-3f06-336d6f73c6d1-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPRRA226F0060",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPRRA226F0060_9700_SPRRA225D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · N0010426PNB33",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PNB33_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PJA04",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PJA04_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0010426PJB18",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PJB18_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "ce5f9986ccb8e402"
     }
   }
 }
