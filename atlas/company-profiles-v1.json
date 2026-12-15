@@ -1079963,6 +1079963,184 @@
         ]
       },
       "card_hash": "6c619200ca5a961a"
+    },
+    "crt-electronics-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-15",
+      "status_label": "Reviewed card · 15 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CRT ELECTRONICS INC is a US company, with its seat in Las Vegas. US federal spending records show US$113K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CRT ELECTRONICS INC is a US company, with its seat in Las Vegas. US federal spending records show US$113K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Las Vegas, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SNFFH9P7AKA4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Las Vegas, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SNFFH9P7AKA4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CRT ELECTRONICS INC, UEI SNFFH9P7AKA4",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f068fd03-9137-bfb3-d4bc-9e6865ffd82b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f068fd03-9137-bfb3-d4bc-9e6865ffd82b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "15 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Las Vegas",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CRT ELECTRONICS INC is a US company, with its seat in Las Vegas. US federal spending records show US$113K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$113K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Las Vegas, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SNFFH9P7AKA4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P1385",
+            "sub": "Defense Logistics Agency · US$310K · 2026",
+            "status": "Contract",
+            "date": "08 Jan 2026",
+            "iso": "2026-01-08",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M525P1252",
+            "sub": "Defense Logistics Agency · 2024–2025",
+            "status": "Contract",
+            "date": "06 Dec 2024",
+            "iso": "2024-12-06",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$423K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SNFFH9P7AKA4",
+            "url": "https://www.usaspending.gov/recipient/f068fd03-9137-bfb3-d4bc-9e6865ffd82b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1385",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1385_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P1252",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P1252_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d8aa919615600bd3"
     }
   }
 }
