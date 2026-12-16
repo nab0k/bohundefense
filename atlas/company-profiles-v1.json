@@ -595897,8 +595897,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Carterie",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Carterie",
+              "Carterie Cartes de visite, faire-part, calendriers",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -596011,7 +596032,7 @@
           }
         ]
       },
-      "card_hash": "e426e602919d17f0"
+      "card_hash": "7efc9b9776f2ab95"
     },
     "terideal": {
       "developments": [
@@ -598026,8 +598047,59 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Vêtements de sport et de loisirs",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Objets et textiles publicitaires",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Vêtements professionnels",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Cadeaux de prestige",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Vêtements de sport et de loisirs",
+              "la société PSP a su développer un savoir-faire reconnu et une maîtrise de la personnalisation des articles publicitaires, des vêtements de s",
+              "grey"
+            ],
+            [
+              "Objets et textiles publicitaires",
+              "Objets et textiles publicitaires Objets publicitaires Textiles publicitaires Vêtements professionnels Supports de communication",
+              "grey"
+            ],
+            [
+              "Vêtements professionnels",
+              "Vêtements professionnels Support de communication Supports de communication",
+              "grey"
+            ],
+            [
+              "Cadeaux de prestige",
+              "SÉLECTION PRESTIGE Cadeaux de prestige",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -598140,7 +598212,7 @@
           }
         ]
       },
-      "card_hash": "293df7c9272ac871"
+      "card_hash": "99a6262c2704cb85"
     },
     "soc-etude-gen-infrastructure": {
       "developments": [
