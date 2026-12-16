@@ -1091715,6 +1091715,1223 @@
         ]
       },
       "card_hash": "da64f472ba9808fb"
+    },
+    "fic-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FIC CORPORATION is a US company, with its seat in Rockville. US federal spending records show US$387K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FIC CORPORATION is a US company, with its seat in Rockville. US federal spending records show US$387K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Rockville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XEMRV3GEDMM5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Rockville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XEMRV3GEDMM5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FIC CORPORATION, UEI XEMRV3GEDMM5",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f9d70f8d-6bfe-d823-ca67-07b89f157e22-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f9d70f8d-6bfe-d823-ca67-07b89f157e22-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rockville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FIC CORPORATION is a US company, with its seat in Rockville. US federal spending records show US$387K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$387K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "15",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Rockville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI XEMRV3GEDMM5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M226V3136",
+            "sub": "Defense Logistics Agency · US$225K · 2026",
+            "status": "Contract",
+            "date": "28 Apr 2026",
+            "iso": "2026-04-28",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M226V3137",
+            "sub": "Defense Logistics Agency · US$112K · 2026",
+            "status": "Contract",
+            "date": "28 Apr 2026",
+            "iso": "2026-04-28",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M223V1215",
+            "sub": "Defense Logistics Agency · US$18K · 2023–2026",
+            "status": "Contract",
+            "date": "27 Feb 2023",
+            "iso": "2023-02-27",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M226P1590",
+            "sub": "Defense Logistics Agency · US$16K · 2026",
+            "status": "Contract",
+            "date": "09 Feb 2026",
+            "iso": "2026-02-09",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M226P3856",
+            "sub": "Defense Logistics Agency · US$12K · 2026–2027",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M223V2254",
+            "sub": "Defense Logistics Agency · US$11K · 2023–2027",
+            "status": "Contract",
+            "date": "31 Jul 2023",
+            "iso": "2023-07-31",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7L126V3378",
+            "sub": "Defense Logistics Agency · US$6K · 2025–2026",
+            "status": "Contract",
+            "date": "15 Dec 2025",
+            "iso": "2025-12-15",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M526V5459",
+            "sub": "Defense Logistics Agency · US$4K · 2026–2027",
+            "status": "Contract",
+            "date": "30 Jul 2026",
+            "iso": "2026-07-30",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$790K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI XEMRV3GEDMM5",
+            "url": "https://www.usaspending.gov/recipient/f9d70f8d-6bfe-d823-ca67-07b89f157e22-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V3136",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V3136_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V3137",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V3137_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M223V1215",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M223V1215_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P1590",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P1590_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P3856",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P3856_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M223V2254",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M223V2254_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V3378",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V3378_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V5459",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V5459_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "456ba257d9313042"
+    },
+    "g3-tapes-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "G3 TAPES, INC. is a US company, with its seat in Lakeside. US federal spending records show US$1.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 142 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "G3 TAPES, INC. is a US company, with its seat in Lakeside. US federal spending records show US$1.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 142 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lakeside, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DA69N8NWS8C5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lakeside, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DA69N8NWS8C5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity G3 TAPES, INC., UEI DA69N8NWS8C5",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d175e75e-6c77-3354-69de-2c824f8534f6-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d175e75e-6c77-3354-69de-2c824f8534f6-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lakeside",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "G3 TAPES, INC. is a US company, with its seat in Lakeside. US federal spending records show US$1.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 142 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.3M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "142",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lakeside, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DA69N8NWS8C5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A626F400B",
+            "sub": "Defense Logistics Agency · US$331K · 2026",
+            "status": "Contract",
+            "date": "28 Aug 2026",
+            "iso": "2026-08-28",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A626F305B",
+            "sub": "Defense Logistics Agency · US$66K · 2026",
+            "status": "Contract",
+            "date": "12 Aug 2026",
+            "iso": "2026-08-12",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A626F373H",
+            "sub": "Defense Logistics Agency · US$66K · 2026",
+            "status": "Contract",
+            "date": "19 Aug 2026",
+            "iso": "2026-08-19",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE4A626F399D",
+            "sub": "Defense Logistics Agency · US$66K · 2026",
+            "status": "Contract",
+            "date": "28 Aug 2026",
+            "iso": "2026-08-28",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A626F399C",
+            "sub": "Defense Logistics Agency · US$66K · 2026",
+            "status": "Contract",
+            "date": "28 Aug 2026",
+            "iso": "2026-08-28",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A626F408S",
+            "sub": "Defense Logistics Agency · US$66K · 2026",
+            "status": "Contract",
+            "date": "02 Sep 2026",
+            "iso": "2026-09-02",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE4A626F408R",
+            "sub": "Defense Logistics Agency · US$66K · 2026",
+            "status": "Contract",
+            "date": "02 Sep 2026",
+            "iso": "2026-09-02",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126F0053",
+            "sub": "Defense Logistics Agency · US$55K · 2025–2026",
+            "status": "Contract",
+            "date": "02 Oct 2025",
+            "iso": "2025-10-02",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$2.1M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DA69N8NWS8C5",
+            "url": "https://www.usaspending.gov/recipient/d175e75e-6c77-3354-69de-2c824f8534f6-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F400B",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F400B_9700_SPE4A625D0102_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F408S",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F408S_9700_SPE4A625D0102_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F408R",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F408R_9700_SPE4A625D0102_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F399D",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F399D_9700_SPE4A625D0102_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F399C",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F399C_9700_SPE4A625D0102_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F373H",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F373H_9700_SPE4A625D0102_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F305B",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F305B_9700_SPE4A625D0102_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F0053",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F0053_9700_SPE7M225D60FY_9700"
+          }
+        ]
+      },
+      "card_hash": "25ce018f30256cec"
+    },
+    "met-one-instruments-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Met One Instruments, Inc. is a US company, with its seat in Grants Pass. US federal spending records show US$25K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "Met One Instruments, Inc. is a US company, with its seat in Grants Pass. US federal spending records show US$25K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Grants Pass, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300GXAK041N3M2665",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Grants Pass, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300GXAK041N3M2665",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Met One Instruments, Inc., LEI 549300GXAK041N3M2665",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300GXAK041N3M2665"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/bc4d0e85-d82a-4a83-7b1c-85294866dcbf-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/bc4d0e85-d82a-4a83-7b1c-85294866dcbf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Grants Pass",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Met One Instruments, Inc. is a US company, with its seat in Grants Pass. US federal spending records show US$25K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$25K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Grants Pass, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300GXAK041N3M2665",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Weather sensor and assemblies",
+            "sub": "Department of the Navy · US$25K · 2026",
+            "status": "Contract",
+            "date": "07 Jul 2026",
+            "iso": "2026-07-07",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$49K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300GXAK041N3M2665",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300GXAK041N3M2665"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/bc4d0e85-d82a-4a83-7b1c-85294866dcbf-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6893626P5277",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626P5277_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "7130ec841e35fcaf"
+    },
+    "npas-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NPAS, INC. is a US company, with its seat in Delaware. US federal spending records show US$263K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "NPAS, INC. is a US company, with its seat in Delaware. US federal spending records show US$263K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Delaware, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SEP4TGL126S7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Delaware, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SEP4TGL126S7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NPAS, INC., UEI SEP4TGL126S7",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e7e44f31-f706-8e5b-9d80-eb5959c9c344-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e7e44f31-f706-8e5b-9d80-eb5959c9c344-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Delaware",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NPAS, INC. is a US company, with its seat in Delaware. US federal spending records show US$263K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 13 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$263K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "13",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Delaware, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SEP4TGL126S7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126V5433",
+            "sub": "Defense Logistics Agency · US$92K · 2026–2027",
+            "status": "Contract",
+            "date": "27 Jan 2026",
+            "iso": "2026-01-27",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M525P1211",
+            "sub": "Defense Logistics Agency · US$67K · 2024–2026",
+            "status": "Contract",
+            "date": "05 Dec 2024",
+            "iso": "2024-12-05",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M525P0853",
+            "sub": "Defense Logistics Agency · US$44K · 2024–2026",
+            "status": "Contract",
+            "date": "14 Nov 2024",
+            "iso": "2024-11-14",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526P1113",
+            "sub": "Defense Logistics Agency · US$40K · 2025–2026",
+            "status": "Contract",
+            "date": "15 Dec 2025",
+            "iso": "2025-12-15",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526P0214",
+            "sub": "Defense Logistics Agency · US$24K · 2025–2027",
+            "status": "Contract",
+            "date": "08 Oct 2025",
+            "iso": "2025-10-08",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126F2185",
+            "sub": "Defense Logistics Agency · US$22K · 2026",
+            "status": "Contract",
+            "date": "12 Mar 2026",
+            "iso": "2026-03-12",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M126P3826",
+            "sub": "Defense Logistics Agency · US$20K · 2026",
+            "status": "Contract",
+            "date": "13 Feb 2026",
+            "iso": "2026-02-13",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M126F4935",
+            "sub": "Defense Logistics Agency · US$19K · 2026",
+            "status": "Contract",
+            "date": "06 Aug 2026",
+            "iso": "2026-08-06",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$592K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SEP4TGL126S7",
+            "url": "https://www.usaspending.gov/recipient/e7e44f31-f706-8e5b-9d80-eb5959c9c344-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V5433",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V5433_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P1211",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P1211_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P0853",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P0853_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1113",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1113_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P0214",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P0214_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F2185",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F2185_9700_SPE7M126D60BK_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P3826",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P3826_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F4935",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F4935_9700_SPE7M126D60BK_9700"
+          }
+        ]
+      },
+      "card_hash": "c22309f82f5a7802"
+    },
+    "rpmc-lasers-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "RPMC LASERS INC. is a US company, with its seat in O Fallon. US federal spending records show US$129K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "overview": "RPMC LASERS INC. is a US company, with its seat in O Fallon. US federal spending records show US$129K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 3 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "O Fallon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L8PDRZYW95T4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "O Fallon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI L8PDRZYW95T4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity RPMC LASERS INC., UEI L8PDRZYW95T4",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d4a37291-08c2-c86c-c121-67773d7f7fa4-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d4a37291-08c2-c86c-c121-67773d7f7fa4-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "O Fallon",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "RPMC LASERS INC. is a US company, with its seat in O Fallon. US federal spending records show US$129K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$129K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$79K",
+            "label": "largest customer: Department of the Army",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "O Fallon, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI L8PDRZYW95T4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "AEROSPACE-GRADE pulsed laser",
+            "sub": "Department of the Army · US$79K · 2026–2027",
+            "status": "Contract",
+            "date": "20 Jul 2026",
+            "iso": "2026-07-20",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "RPMC ablation laser",
+            "sub": "Department of the Air Force · US$26K · 2026",
+            "status": "Contract",
+            "date": "25 Jun 2026",
+            "iso": "2026-06-25",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Microchip for lasers needed for lidar TESTING.",
+            "sub": "Department of the Navy · US$24K · 2026",
+            "status": "Contract",
+            "date": "10 Feb 2026",
+            "iso": "2026-02-10",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$159K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$53K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$48K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI L8PDRZYW95T4",
+            "url": "https://www.usaspending.gov/recipient/d4a37291-08c2-c86c-c121-67773d7f7fa4-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W9132V26PA001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W9132V26PA001_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA875126P0026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875126P0026_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017326P5052",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017326P5052_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b4302a8b054f0987"
     }
   }
 }
