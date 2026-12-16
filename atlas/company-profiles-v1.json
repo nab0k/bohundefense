@@ -82528,8 +82528,8 @@
     "echodyne-corp": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-11-25",
-      "status_label": "Reviewed card · 25 Nov 2026",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -82539,8 +82539,8 @@
         ]
       ],
       "about": {
-        "workspace": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense in FY2026–27, to 25 Nov 2026 across 1 contracts; the largest customer is the Department of the Army.",
-        "overview": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense in FY2026–27, to 25 Nov 2026 across 1 contracts; the largest customer is the Department of the Army."
+        "workspace": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -82589,15 +82589,15 @@
         {
           "claim": "Legal entity ECHODYNE CORP, UEI PQ2DF16FQHA3",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "16 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/ae97ccab-aa0c-7794-4613-c4189587d8ad-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "16 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/ae97ccab-aa0c-7794-4613-c4189587d8ad-C/latest"
@@ -82605,7 +82605,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "25 Nov 2026",
+          "date": "16 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -82619,29 +82619,24 @@
       ],
       "page": {
         "v": 2,
-        "lead": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense in FY2026–27, to 25 Nov 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$3.5M",
-            "label": "US Department of Defense obligations, FY2026–27, to 25 Nov 2026, almost all Department of the Army",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Department of the Army",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
             "src": [
               1
             ]
-          },
-          {
-            "value": "US$4.8B",
-            "label": "raised from 1 investor, as reported in the press",
-            "src": []
           }
         ],
         "facts": [
@@ -82677,65 +82672,9 @@
               1,
               2
             ]
-          },
-          {
-            "type": "customer",
-            "name": "Joint Interagency Task Force 401",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer",
-            "status": "verified",
-            "quote": "Die Zusammenarbeit folgt auf jüngste Aufträge beider Unternehmen durch die US-amerikanische Joint Interagency Task Force 401, die den Ausbau der Drohnenabwehr vorantreibt.",
-            "src": [
-              3
-            ]
-          },
-          {
-            "type": "investor",
-            "name": "Shield AI",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Investor · US$4.8B",
-            "status": "verified",
-            "quote": "$4.8B will be paid to Echodyne when the deal closes",
-            "src": [
-              4
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "U.S. and allied forces",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer",
-            "status": "verified",
-            "quote": "In September, Joint Interagency Task Force 401 awarded Echodyne a contract with a $250 million ceiling to supply counter-drone radar to U.S. and allied forces.",
-            "src": [
-              5
-            ]
           }
         ],
-        "products": [
-          {
-            "name": "EchoShield",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Zum Einsatz kommt unter anderem das Radarsystem EchoShield des US-Herstellers Echodyne.",
-            "src": [
-              6,
-              7
-            ]
-          },
-          {
-            "name": "Murmus",
-            "role": "supplies to",
-            "status": "candidate",
-            "quote": "Zum Einsatz kommt unter anderem das Radarsystem EchoShield des US-Herstellers Echodyne.",
-            "src": [
-              6
-            ]
-          }
-        ],
+        "products": [],
         "news": [],
         "sources": [
           {
@@ -82745,30 +82684,10 @@
           {
             "title": "USAspending.gov · W912CH26PA005",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26PA005_9700_-NONE-_-NONE-"
-          },
-          {
-            "title": "militaeraktuell.at",
-            "url": "https://militaeraktuell.at/echodyne-acs-gemeinsame-drohnenabwehrloesung/"
-          },
-          {
-            "title": "tectonicdefense.com",
-            "url": "https://www.tectonicdefense.com/shield-ai-raises-2-5b-to-buy-echodyne-for-5-3b/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/shield-to-acquire-radar-maker-echodyne-in-a-deal-valued-at-up-to-5-3-billion/"
-          },
-          {
-            "title": "militaeraktuell.at",
-            "url": "https://militaeraktuell.at/murmus-tschechiens-mobiles-drohnenabwehrsystem/"
-          },
-          {
-            "title": "drones-magazin.de",
-            "url": "https://www.drones-magazin.de/presse/echodyne-echoshield-selected-for-bae-systems-anti-threat-system/"
           }
         ]
       },
-      "card_hash": "70244d96782d3444"
+      "card_hash": "ec41d14c7e66b93f"
     },
     "grid-aero": {
       "developments": [],
@@ -835874,8 +835793,8 @@
     "cummins-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-14",
-      "status_label": "Reviewed card · 14 Dec 2026",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -835885,8 +835804,8 @@
         ]
       ],
       "about": {
-        "workspace": "CUMMINS INC is a US company, with its seat in Columbus. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 4,915 contracts; the largest customer is the Department of the Army.",
-        "overview": "CUMMINS INC is a US company, with its seat in Columbus. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 4,915 contracts; the largest customer is the Department of the Army."
+        "workspace": "CUMMINS INC is a US company, with its seat in Columbus. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 4,915 contracts; the largest customer is the Department of the Army.",
+        "overview": "CUMMINS INC is a US company, with its seat in Columbus. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 4,915 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -835935,15 +835854,15 @@
         {
           "claim": "Legal entity CUMMINS INC, UEI KQ2SB6N1APB7",
           "sources": 1,
-          "date": "14 Dec 2026",
+          "date": "16 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/bd24e068-bcad-bd3f-24c2-233dee816bd1-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 14 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
           "sources": 1,
-          "date": "14 Dec 2026",
+          "date": "16 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/bd24e068-bcad-bd3f-24c2-233dee816bd1-C/latest"
@@ -835951,7 +835870,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "14 Dec 2026",
+          "date": "16 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -835965,21 +835884,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "CUMMINS INC is a US company, with its seat in Columbus. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 14 Dec 2026 across 4,915 contracts; the largest customer is the Department of the Army.",
+        "lead": "CUMMINS INC is a US company, with its seat in Columbus. US federal spending records show US$64.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 4,915 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$64.7M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 14 Dec 2026",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026",
             "src": [
               1
             ]
           },
           {
             "value": "4,915",
-            "label": "contracts with activity, FY2026–27, to 14 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
             "src": [
               1
             ]
@@ -836150,7 +836069,7 @@
           }
         ]
       },
-      "card_hash": "b04595797710b705"
+      "card_hash": "de42c4cb246fb88f"
     },
     "marine-group-boat-works-llc": {
       "developments": [],
@@ -1112402,6 +1112321,617 @@
         ]
       },
       "card_hash": "2f7ae311c1db005b"
+    },
+    "enveil-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ENVEIL, INC. is a US company, with its seat in Fulton. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "ENVEIL, INC. is a US company, with its seat in Fulton. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Fulton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QJMDMYEAWSF6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Fulton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QJMDMYEAWSF6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ENVEIL, INC., UEI QJMDMYEAWSF6",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e6aef230-2ffe-5888-8612-a50aa7f5aa73-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e6aef230-2ffe-5888-8612-a50aa7f5aa73-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Fulton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ENVEIL, INC. is a US company, with its seat in Fulton. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Fulton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI QJMDMYEAWSF6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "BULK operational assessment client AND/OR server application license",
+            "sub": "Department of the Air Force · US$3.5M · 2026–2027",
+            "status": "Contract",
+            "date": "16 Apr 2026",
+            "iso": "2026-04-16",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$7.1M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI QJMDMYEAWSF6",
+            "url": "https://www.usaspending.gov/recipient/e6aef230-2ffe-5888-8612-a50aa7f5aa73-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA480326P0018",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326P0018_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "faa07c4872ca9c27"
+    },
+    "first-american-business-solutions-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FIRST AMERICAN BUSINESS SOLUTIONS, INC. is a US company, with its seat in New Port Richey. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "FIRST AMERICAN BUSINESS SOLUTIONS, INC. is a US company, with its seat in New Port Richey. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "New Port Richey, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MEKRJFSHMN71",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "New Port Richey, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MEKRJFSHMN71",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FIRST AMERICAN BUSINESS SOLUTIONS, INC., UEI MEKRJFSHMN71",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a33036af-b234-6e83-0f07-5153bba8054d-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a33036af-b234-6e83-0f07-5153bba8054d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "New Port Richey",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FIRST AMERICAN BUSINESS SOLUTIONS, INC. is a US company, with its seat in New Port Richey. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$10K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "New Port Richey, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MEKRJFSHMN71",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "ACQUIRE, install and provide training for the secondary crash network at eareckson AIR station in accordance with the pr",
+            "sub": "Department of the Air Force · US$133K · 2025–2027",
+            "status": "Contract",
+            "date": "30 Jul 2025",
+            "iso": "2025-07-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "ACQUIRE, install and provide training for the secondary crash network and at WAKE island in accordance with the project ",
+            "sub": "Department of the Air Force · US$105K · 2025–2026",
+            "status": "Contract",
+            "date": "28 Jul 2025",
+            "iso": "2025-07-28",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "ACQUIRE, install and provide training for the secondary crash network at KING salmon in accordance with the project stat",
+            "sub": "Department of the Air Force · US$100K · 2025–2026",
+            "status": "Contract",
+            "date": "28 Jul 2025",
+            "iso": "2025-07-28",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$348K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MEKRJFSHMN71",
+            "url": "https://www.usaspending.gov/recipient/a33036af-b234-6e83-0f07-5153bba8054d-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA521525C0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA521525C0010_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA521525C0009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA521525C0009_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA521525C0011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA521525C0011_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a9a5ef6b7dff9d47"
+    },
+    "solitron-devices-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SOLITRON DEVICES, INC. is a US company, with its seat in West Palm Beach. US federal spending records show US$119K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SOLITRON DEVICES, INC. is a US company, with its seat in West Palm Beach. US federal spending records show US$119K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "West Palm Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N4UQGC93M295",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "West Palm Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N4UQGC93M295",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SOLITRON DEVICES, INC., UEI N4UQGC93M295",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/625ed3ff-59f7-1599-c647-305bd0c3bc68-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/625ed3ff-59f7-1599-c647-305bd0c3bc68-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "West Palm Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SOLITRON DEVICES, INC. is a US company, with its seat in West Palm Beach. US federal spending records show US$119K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$119K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "11",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "West Palm Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI N4UQGC93M295",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M524P5537",
+            "sub": "Defense Logistics Agency · US$81K · 2024–2026",
+            "status": "Contract",
+            "date": "17 Jun 2024",
+            "iso": "2024-06-17",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126P0858",
+            "sub": "Defense Logistics Agency · US$60K · 2025–2026",
+            "status": "Contract",
+            "date": "21 Oct 2025",
+            "iso": "2025-10-21",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M524P6012",
+            "sub": "Defense Logistics Agency · US$54K · 2024–2025",
+            "status": "Contract",
+            "date": "11 Jul 2024",
+            "iso": "2024-07-11",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526P0179",
+            "sub": "Defense Logistics Agency · US$46K · 2025–2026",
+            "status": "Contract",
+            "date": "06 Oct 2025",
+            "iso": "2025-10-06",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526P3543",
+            "sub": "Defense Logistics Agency · US$31K · 2026",
+            "status": "Contract",
+            "date": "04 Jun 2026",
+            "iso": "2026-06-04",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M026P2650",
+            "sub": "Defense Logistics Agency · US$29K · 2026",
+            "status": "Contract",
+            "date": "30 Apr 2026",
+            "iso": "2026-04-30",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M526P2396",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "20 Mar 2026",
+            "iso": "2026-03-20",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M525P4854",
+            "sub": "Defense Logistics Agency · US$11K · 2025–2026",
+            "status": "Contract",
+            "date": "27 Jun 2025",
+            "iso": "2025-06-27",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$443K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI N4UQGC93M295",
+            "url": "https://www.usaspending.gov/recipient/625ed3ff-59f7-1599-c647-305bd0c3bc68-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M524P5537",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M524P5537_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P0858",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P0858_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M524P6012",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M524P6012_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P0179",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P0179_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P3543",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P3543_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P2650",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P2650_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P2396",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P2396_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P4854",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P4854_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "db67892393514d47"
     }
   }
 }
