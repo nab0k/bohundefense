@@ -596311,8 +596311,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "BROLIS LP5X",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "BROLIS FTAL LS-850e",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "BROLIS SM",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "BROLIS LP5X",
+              "BROLIS LP5X aiming laser",
+              "grey"
+            ],
+            [
+              "BROLIS FTAL LS-850e",
+              "BROLIS FTAL LS-850e",
+              "grey"
+            ],
+            [
+              "BROLIS SM",
+              "BROLIS SM",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -596425,7 +596466,7 @@
           }
         ]
       },
-      "card_hash": "2fba66717312a824"
+      "card_hash": "0f14a2a9c3ff3294"
     },
     "kenbit-spo-ka-z-ograniczona-odpowiedzialnoscia": {
       "developments": [
@@ -1092932,6 +1092973,810 @@
         ]
       },
       "card_hash": "b4302a8b054f0987"
+    },
+    "logus-manufacturing-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LOGUS MANUFACTURING CORP. is a US company, with its seat in West Palm Beach. US federal spending records show US$266K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "LOGUS MANUFACTURING CORP. is a US company, with its seat in West Palm Beach. US federal spending records show US$266K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "West Palm Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CFA6Y78KK6Z3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "West Palm Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CFA6Y78KK6Z3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LOGUS MANUFACTURING CORP., UEI CFA6Y78KK6Z3",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e2628660-0965-c89b-5ef4-b5d742a9cb6a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e2628660-0965-c89b-5ef4-b5d742a9cb6a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "West Palm Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LOGUS MANUFACTURING CORP. is a US company, with its seat in West Palm Beach. US federal spending records show US$266K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$266K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "15",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$213K",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "West Palm Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CFA6Y78KK6Z3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SWITCH,WAVEGUIDE",
+            "sub": "Department of the Navy · US$354K · 2025–2027",
+            "status": "Contract",
+            "date": "25 Aug 2025",
+            "iso": "2025-08-25",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A626P9906",
+            "sub": "Defense Logistics Agency · US$88K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Dec 2025",
+            "iso": "2025-12-17",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126V107R",
+            "sub": "Defense Logistics Agency · US$63K · 2026–2027",
+            "status": "Contract",
+            "date": "26 Aug 2026",
+            "iso": "2026-08-26",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "EVALUATION, OVERHAUL/REFURBISHMENT of AN/SPS-49 waveguide switches to include options for repairs",
+            "sub": "Department of the Navy · US$59K · 2025–2026",
+            "status": "Contract",
+            "date": "17 Jun 2025",
+            "iso": "2025-06-17",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126V6584",
+            "sub": "Defense Logistics Agency · US$14K · 2026",
+            "status": "Contract",
+            "date": "02 Mar 2026",
+            "iso": "2026-03-02",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M126F2303",
+            "sub": "Defense Logistics Agency · US$11K · 2026",
+            "status": "Contract",
+            "date": "19 Mar 2026",
+            "iso": "2026-03-19",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M526V0634",
+            "sub": "Defense Logistics Agency · US$9K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Oct 2025",
+            "iso": "2025-10-23",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M526P4245",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "17 Jul 2026",
+            "iso": "2026-07-17",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$466K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$404K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CFA6Y78KK6Z3",
+            "url": "https://www.usaspending.gov/recipient/e2628660-0965-c89b-5ef4-b5d742a9cb6a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0038325FZ000",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0038325FZ000_9700_N0038321GZ001_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626P9906",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626P9906_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V107R",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V107R_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0016425PW554",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016425PW554_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V6584",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V6584_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F2303",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F2303_9700_SPE7M525D60GC_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V0634",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V0634_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P4245",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P4245_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d89cf8450b654594"
+    },
+    "semiconductor-logistics-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SEMICONDUCTOR LOGISTICS CORP is a US company, with its seat in Santa Fe Springs. US federal spending records show US$481K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SEMICONDUCTOR LOGISTICS CORP is a US company, with its seat in Santa Fe Springs. US federal spending records show US$481K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Santa Fe Springs, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DJGNHPVR8DM4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Santa Fe Springs, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DJGNHPVR8DM4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SEMICONDUCTOR LOGISTICS CORP, UEI DJGNHPVR8DM4",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d16919f3-4820-725d-1b58-f8aa94a63e3e-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d16919f3-4820-725d-1b58-f8aa94a63e3e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Santa Fe Springs",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SEMICONDUCTOR LOGISTICS CORP is a US company, with its seat in Santa Fe Springs. US federal spending records show US$481K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 11 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$481K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "11",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Santa Fe Springs, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DJGNHPVR8DM4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126P9746",
+            "sub": "Defense Logistics Agency · US$152K · 2026",
+            "status": "Contract",
+            "date": "19 Aug 2026",
+            "iso": "2026-08-19",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526P2744",
+            "sub": "Defense Logistics Agency · US$55K · 2026",
+            "status": "Contract",
+            "date": "14 Apr 2026",
+            "iso": "2026-04-14",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126P7413",
+            "sub": "Defense Logistics Agency · US$54K · 2026–2027",
+            "status": "Contract",
+            "date": "10 Jun 2026",
+            "iso": "2026-06-10",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M026P0514",
+            "sub": "Defense Logistics Agency · US$45K · 2025–2026",
+            "status": "Contract",
+            "date": "06 Nov 2025",
+            "iso": "2025-11-06",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M026P0481",
+            "sub": "Defense Logistics Agency · US$39K · 2025–2026",
+            "status": "Contract",
+            "date": "04 Nov 2025",
+            "iso": "2025-11-04",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M026P2436",
+            "sub": "Defense Logistics Agency · US$38K · 2026",
+            "status": "Contract",
+            "date": "30 Apr 2026",
+            "iso": "2026-04-30",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M525P5371",
+            "sub": "Defense Logistics Agency · US$33K · 2025–2026",
+            "status": "Contract",
+            "date": "01 Aug 2025",
+            "iso": "2025-08-01",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M026P1388",
+            "sub": "Defense Logistics Agency · US$32K · 2026",
+            "status": "Contract",
+            "date": "23 Jan 2026",
+            "iso": "2026-01-23",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$929K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DJGNHPVR8DM4",
+            "url": "https://www.usaspending.gov/recipient/d16919f3-4820-725d-1b58-f8aa94a63e3e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P9746",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P9746_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P2744",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P2744_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P7413",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P7413_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P0514",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P0514_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P0481",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P0481_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P2436",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P2436_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P5371",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P5371_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P1388",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P1388_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a2b069a75c07a2ae"
+    },
+    "supplynet-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-16",
+      "status_label": "Reviewed card · 16 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SUPPLYNET, INC. is a US company, with its seat in Valley Cottage. US federal spending records show US$409K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 20 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SUPPLYNET, INC. is a US company, with its seat in Valley Cottage. US federal spending records show US$409K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 20 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Valley Cottage, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EUK1KTVCBCN5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Valley Cottage, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EUK1KTVCBCN5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SUPPLYNET, INC., UEI EUK1KTVCBCN5",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/84920dc6-0e8e-a7d6-4a15-6ca00e2e2a37-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "sources": 1,
+          "date": "16 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/84920dc6-0e8e-a7d6-4a15-6ca00e2e2a37-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "16 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Valley Cottage",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SUPPLYNET, INC. is a US company, with its seat in Valley Cottage. US federal spending records show US$409K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 20 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$409K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "20",
+            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$261K",
+            "label": "largest customer: Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Valley Cottage, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EUK1KTVCBCN5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A626PY720",
+            "sub": "Defense Logistics Agency · US$98K · 2026",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "TW14-P-1301300269_BATTERY eliminator and cables for organization TW0 FY: 2026",
+            "sub": "Department of the Navy · US$89K · 2026",
+            "status": "Contract",
+            "date": "20 May 2026",
+            "iso": "2026-05-20",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526V1591",
+            "sub": "Defense Logistics Agency · US$70K · 2025",
+            "status": "Contract",
+            "date": "02 Dec 2025",
+            "iso": "2025-12-02",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Radio cables and ancillary items",
+            "sub": "Department of the Navy · US$58K · 2026",
+            "status": "Contract",
+            "date": "25 Aug 2026",
+            "iso": "2026-08-25",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A626F1992",
+            "sub": "Defense Logistics Agency · US$18K · 2025–2026",
+            "status": "Contract",
+            "date": "05 Nov 2025",
+            "iso": "2025-11-05",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE4A626F157P",
+            "sub": "Defense Logistics Agency · US$17K · 2026",
+            "status": "Contract",
+            "date": "09 Jun 2026",
+            "iso": "2026-06-09",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Contract SPE4A626F169R",
+            "sub": "Defense Logistics Agency · US$17K · 2026",
+            "status": "Contract",
+            "date": "11 Jun 2026",
+            "iso": "2026-06-11",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE4A626F288A",
+            "sub": "Defense Logistics Agency · US$17K · 2026",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$497K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$295K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EUK1KTVCBCN5",
+            "url": "https://www.usaspending.gov/recipient/84920dc6-0e8e-a7d6-4a15-6ca00e2e2a37-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PY720",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PY720_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0042126P1121",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126P1121_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V1591",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V1591_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833526F1201",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526F1201_9700_N6833526D1003_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F1992",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F1992_9700_SPE4A624D5326_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F288A",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F288A_9700_SPE4A624D5764_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F169R",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F169R_9700_SPE4A624D5764_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626F157P",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F157P_9700_SPE4A624D5764_9700"
+          }
+        ]
+      },
+      "card_hash": "446bd5f031e6dc27"
     }
   }
 }
