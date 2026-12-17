@@ -598845,8 +598845,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Multifunkčný simulátor pre reaktory typu VVER 230",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Multifunkčný simulátor pre reaktory typu VVER 230",
+              "Pre potreby výcviku personálu jadrových zariadení sme vyvinuli multifunkčný simulátor pre reaktory typu VVER 230, simulačný počítačový výučb",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -598959,7 +598980,7 @@
           }
         ]
       },
-      "card_hash": "15931c1b69d6c900"
+      "card_hash": "267c119d51b634b1"
     },
     "pelican-products-inc": {
       "developments": [],
@@ -1128745,6 +1128766,170 @@
         ]
       },
       "card_hash": "7283beb46ad59e71"
+    },
+    "365-tech-hub-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "365 TECH HUB LLC is a US company, with its seat in Waldorf. US federal spending records show US$145K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "365 TECH HUB LLC is a US company, with its seat in Waldorf. US federal spending records show US$145K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Waldorf, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NKPLPT81NHY5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Waldorf, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NKPLPT81NHY5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity 365 TECH HUB LLC, UEI NKPLPT81NHY5",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2d9d7144-3a46-296e-bb6c-09d90a876c2a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2d9d7144-3a46-296e-bb6c-09d90a876c2a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Waldorf",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "365 TECH HUB LLC is a US company, with its seat in Waldorf. US federal spending records show US$145K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$145K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Waldorf, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NKPLPT81NHY5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "S2P2 : cctvs : W911S226U3567",
+            "sub": "Department of the Army · US$145K · 2026",
+            "status": "Contract",
+            "date": "31 Jul 2026",
+            "iso": "2026-07-31",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$290K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NKPLPT81NHY5",
+            "url": "https://www.usaspending.gov/recipient/2d9d7144-3a46-296e-bb6c-09d90a876c2a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911S226PA929",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S226PA929_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "6483b0d0d86bcaf2"
     }
   }
 }
