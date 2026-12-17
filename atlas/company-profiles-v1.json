@@ -614941,11 +614941,15 @@
         ]
       ],
       "about": {
-        "workspace": "CONCURRENT TECHNOLOGIES CORP is a US company, with its seat in Johnstown. US federal spending records show US$13.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 31 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "CONCURRENT TECHNOLOGIES CORP is a US company, with its seat in Johnstown. US federal spending records show US$13.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 31 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "Concurrent Technologies Corporation is a US company registered in 1987, with its seat in Johnstown. US federal spending records show US$13.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 31 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "Concurrent Technologies Corporation is a US company registered in 1987, with its seat in Johnstown. US federal spending records show US$13.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 31 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
+          [
+            "1987",
+            "Registered"
+          ],
           [
             "Johnstown, United States",
             "Headquarters"
@@ -614956,6 +614960,10 @@
           ]
         ],
         "overview": [
+          [
+            "1987",
+            "Registered"
+          ],
           [
             "Johnstown, United States",
             "Headquarters"
@@ -614977,29 +614985,132 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Portable Friction Stir Welder",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Reverse Sensitization Unit",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Portable Friction Stir Welder",
+              "Portable Friction Stir Welder",
+              "grey"
+            ],
+            [
+              "Reverse Sensitization Unit",
+              "Reverse Sensitization Unit",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
       },
       "evidence": [
         {
-          "claim": "Legal entity CONCURRENT TECHNOLOGIES CORP, LEI 549300UIKQDGA86T1552",
+          "claim": "Legal entity Concurrent Technologies Corporation, LEI 549300UIKQDGA86T1552",
           "sources": 1,
           "date": "04 Dec 2026",
           "status": "Verified",
           "source": "GLEIF",
-          "href": "https://search.gleif.org/#/record/549300UIKQDGA86T1552"
+          "href": "https://api.gleif.org/api/v1/lei-records/549300UIKQDGA86T1552"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 4 Dec 2026",
           "sources": 1,
           "date": "04 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2b7cb7e2-3346-bcbc-9b11-fb6835848b0c-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2b7cb7e2-3346-bcbc-9b11-fb6835848b0c-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/2b7cb7e2-3346-bcbc-9b11-fb6835848b0c-C/latest"
@@ -615021,7 +615132,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "CONCURRENT TECHNOLOGIES CORP is a US company, with its seat in Johnstown. US federal spending records show US$13.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 31 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "Concurrent Technologies Corporation is a US company registered in 1987, with its seat in Johnstown. US federal spending records show US$13.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 4 Dec 2026 across 31 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
@@ -615030,25 +615141,30 @@
             "value": "US$13.6M",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 4 Dec 2026",
             "src": [
-              9
+              2
             ]
           },
           {
             "value": "31",
             "label": "contracts with activity, FY2026–27, to 4 Dec 2026",
             "src": [
-              9
+              2
             ]
           },
           {
             "value": "US$8.4M",
             "label": "largest customer: Department of the Air Force",
             "src": [
-              9
+              2
             ]
           }
         ],
         "facts": [
+          [
+            "1987",
+            "Registered",
+            null
+          ],
           [
             "Johnstown, United States",
             "Headquarters",
@@ -615068,7 +615184,7 @@
             "date": "17 Feb 2022",
             "iso": "2022-02-17",
             "ongoing": true,
-            "src": 2
+            "src": 3
           },
           {
             "title": "Kirtland AFB DC microgrid",
@@ -615077,7 +615193,7 @@
             "date": "02 Aug 2022",
             "iso": "2022-08-02",
             "ongoing": true,
-            "src": 3
+            "src": 4
           },
           {
             "title": "CALL 003 large capacity energy storage",
@@ -615086,7 +615202,7 @@
             "date": "04 Dec 2030",
             "iso": "2030-12-04",
             "ongoing": true,
-            "src": 4
+            "src": 5
           },
           {
             "title": "Print IT NOW",
@@ -615095,7 +615211,7 @@
             "date": "07 Sep 2023",
             "iso": "2023-09-07",
             "ongoing": true,
-            "src": 5
+            "src": 6
           },
           {
             "title": "This proposed program intends to overcome the limits of existing AM powder BED fusion EQUIPMENT, specifically extending ",
@@ -615104,7 +615220,7 @@
             "date": "06 May 2024",
             "iso": "2024-05-06",
             "ongoing": true,
-            "src": 6
+            "src": 7
           },
           {
             "title": "Grape CALL 0002 flight charging infrastructure demonstration (FCID) SEE section J attachment 1 for FCID sowsee section J",
@@ -615113,7 +615229,7 @@
             "date": "23 Sep 2024",
             "iso": "2024-09-23",
             "ongoing": true,
-            "src": 7
+            "src": 8
           },
           {
             "title": "The purpose of this TASK order is to provide small caliber NRE for the build of PROTOTYPES, NRE EXECUTION.",
@@ -615122,7 +615238,25 @@
             "date": "21 May 2024",
             "iso": "2024-05-21",
             "ongoing": false,
-            "src": 8
+            "src": 9
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
@@ -615132,9 +615266,9 @@
             "sub": "Customer · US$30.1M · 4 contracts",
             "status": "verified",
             "src": [
-              3,
+              2,
               4,
-              6
+              5
             ]
           },
           {
@@ -615144,7 +615278,7 @@
             "status": "verified",
             "src": [
               2,
-              9
+              3
             ]
           },
           {
@@ -615153,8 +615287,8 @@
             "sub": "Customer · US$8.0M · 1 contract",
             "status": "verified",
             "src": [
-              5,
-              9
+              2,
+              6
             ]
           },
           {
@@ -615163,7 +615297,7 @@
             "sub": "Customer · US$2.7M · 1 contract",
             "status": "verified",
             "src": [
-              8,
+              2,
               9
             ]
           },
@@ -615173,7 +615307,7 @@
             "sub": "Customer · US$0K",
             "status": "verified",
             "src": [
-              9
+              2
             ]
           }
         ],
@@ -615182,7 +615316,11 @@
         "sources": [
           {
             "title": "GLEIF · LEI 549300UIKQDGA86T1552",
-            "url": "https://search.gleif.org/#/record/549300UIKQDGA86T1552"
+            "url": "https://api.gleif.org/api/v1/lei-records/549300UIKQDGA86T1552"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/2b7cb7e2-3346-bcbc-9b11-fb6835848b0c-C/latest"
           },
           {
             "title": "USAspending.gov · SP470122C0025",
@@ -615211,14 +615349,10 @@
           {
             "title": "USAspending.gov · W15QKN24F0253",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN24F0253_9700_W15QKN23D0013_9700"
-          },
-          {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 4 Dec 2026",
-            "url": "https://www.usaspending.gov/recipient/2b7cb7e2-3346-bcbc-9b11-fb6835848b0c-C/latest"
           }
         ]
       },
-      "card_hash": "3ad8237a52d5cf09"
+      "card_hash": "ced1b3b9177fc0a0"
     },
     "applied-research-associates-inc": {
       "developments": [],
@@ -1160871,6 +1161005,387 @@
         ]
       },
       "card_hash": "522a54e0bcbc726f"
+    },
+    "jay-moulding-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "JAY MOULDING CORP is a US company, with its seat in Cohoes. US federal spending records show US$188K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "JAY MOULDING CORP is a US company, with its seat in Cohoes. US federal spending records show US$188K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Cohoes, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z2BKVYPXJ741",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Cohoes, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z2BKVYPXJ741",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity JAY MOULDING CORP, UEI Z2BKVYPXJ741",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/71fc7f92-a356-9764-be55-cc195593dff9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/71fc7f92-a356-9764-be55-cc195593dff9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Cohoes",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "JAY MOULDING CORP is a US company, with its seat in Cohoes. US federal spending records show US$188K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 5 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$188K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Cohoes, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI Z2BKVYPXJ741",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126F3834",
+            "sub": "Defense Logistics Agency · US$59K · 2026",
+            "status": "Contract",
+            "date": "04 Jun 2026",
+            "iso": "2026-06-04",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126F4489",
+            "sub": "Defense Logistics Agency · US$51K · 2026",
+            "status": "Contract",
+            "date": "09 Jul 2026",
+            "iso": "2026-07-09",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M126F1970",
+            "sub": "Defense Logistics Agency · US$32K · 2026",
+            "status": "Contract",
+            "date": "26 Feb 2026",
+            "iso": "2026-02-26",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M126F1373",
+            "sub": "Defense Logistics Agency · US$27K · 2026",
+            "status": "Contract",
+            "date": "08 Jan 2026",
+            "iso": "2026-01-08",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M126F2731",
+            "sub": "Defense Logistics Agency · US$18K · 2026",
+            "status": "Contract",
+            "date": "09 Apr 2026",
+            "iso": "2026-04-09",
+            "ongoing": false,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$376K · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI Z2BKVYPXJ741",
+            "url": "https://www.usaspending.gov/recipient/71fc7f92-a356-9764-be55-cc195593dff9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F3834",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F3834_9700_SPE7MX26D0040_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F4489",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F4489_9700_SPE7MX26D0040_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F1970",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F1970_9700_SPE7MX23D0064_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F1373",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F1373_9700_SPE7MX23D0064_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126F2731",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126F2731_9700_SPE7MX23D0064_9700"
+          }
+        ]
+      },
+      "card_hash": "c61c9d1eb104dead"
+    },
+    "r2-wireless-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "R2 WIRELESS, INC. is a US company, with its seat in Washington. US federal spending records show US$30K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "R2 WIRELESS, INC. is a US company, with its seat in Washington. US federal spending records show US$30K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Washington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI V8RLDG9APX55",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Washington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI V8RLDG9APX55",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity R2 WIRELESS, INC., UEI V8RLDG9APX55",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/8b51a717-b585-e31b-e240-08ad79d26165-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8b51a717-b585-e31b-e240-08ad79d26165-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Washington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "R2 WIRELESS, INC. is a US company, with its seat in Washington. US federal spending records show US$30K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$30K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Washington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI V8RLDG9APX55",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Drone detection radar",
+            "sub": "Department of the Army · US$30K · 2026",
+            "status": "Contract",
+            "date": "21 Jul 2026",
+            "iso": "2026-07-21",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$60K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI V8RLDG9APX55",
+            "url": "https://www.usaspending.gov/recipient/8b51a717-b585-e31b-e240-08ad79d26165-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W50S8N26PA029",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W50S8N26PA029_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b30bb142d759469e"
     }
   }
 }
