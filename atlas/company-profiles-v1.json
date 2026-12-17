@@ -666210,8 +666210,8 @@
     "viasat": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-05",
-      "status_label": "Reviewed card · 05 Dec 2026",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -666221,8 +666221,8 @@
         ]
       ],
       "about": {
-        "workspace": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$219.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$219.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$218.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$218.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -666231,7 +666231,7 @@
             "Headquarters"
           ],
           [
-            "UEI L9Z1ASN3B8E7",
+            "LEI UFC8NYMNFSYIHNSM2I38",
             "Register"
           ]
         ],
@@ -666241,7 +666241,7 @@
             "Headquarters"
           ],
           [
-            "UEI L9Z1ASN3B8E7",
+            "LEI UFC8NYMNFSYIHNSM2I38",
             "Register"
           ]
         ]
@@ -666269,17 +666269,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity VIASAT INC, UEI L9Z1ASN3B8E7",
+          "claim": "Legal entity VIASAT INC, LEI UFC8NYMNFSYIHNSM2I38",
           "sources": 1,
-          "date": "05 Dec 2026",
+          "date": "17 Dec 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/3e01e0d6-80fd-1df8-fd7c-08efc2828a82-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/UFC8NYMNFSYIHNSM2I38"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
           "sources": 1,
-          "date": "05 Dec 2026",
+          "date": "17 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/3e01e0d6-80fd-1df8-fd7c-08efc2828a82-C/latest"
@@ -666287,7 +666287,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "05 Dec 2026",
+          "date": "17 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -666301,30 +666301,30 @@
       ],
       "page": {
         "v": 2,
-        "lead": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$219.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "VIASAT INC is a US company, with its seat in Carlsbad. US federal spending records show US$218.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 47 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$219.6M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026",
+            "value": "US$218.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "47",
-            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
             "value": "US$193.9M",
             "label": "largest customer: Department of the Air Force",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -666335,7 +666335,7 @@
             null
           ],
           [
-            "UEI L9Z1ASN3B8E7",
+            "LEI UFC8NYMNFSYIHNSM2I38",
             "Register",
             1
           ]
@@ -666421,9 +666421,9 @@
             "sub": "Customer · US$433.8M · 7 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              4
             ]
           },
           {
@@ -666432,17 +666432,17 @@
             "sub": "Customer · US$39.1M · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              7
+              7,
+              10
             ]
           },
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$2.0M",
+            "sub": "Customer · US$989K",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -666451,7 +666451,7 @@
             "sub": "Customer · US$75K",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -666460,7 +666460,7 @@
             "sub": "Customer · US$55K",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -666469,7 +666469,7 @@
             "sub": "Customer · US$0K",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -666479,70 +666479,16 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Space Systems Command",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer",
-            "status": "verified",
-            "quote": "In August, Viasat won a separate SSC contract to develop a dual-band X/Ka-band, mini-geosynchronous maneuverable satellite for the Protected Tactical SATCOM-Global program.",
-            "src": [
-              11
-            ]
-          },
-          {
-            "type": "supplier",
-            "name": "Rocket Lab",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Supplier",
-            "status": "verified",
-            "quote": "The company picked Rocket Lab to build the spacecraft for the mission.",
-            "src": [
-              11
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "U.S. Space Force",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer · US$115.0M",
-            "status": "verified",
-            "quote": "The command awarded Viasat an initial $115 million task order to design, deploy and expand the center.",
-            "src": [
-              12
-            ]
-          }
-        ],
-        "products": [
-          {
-            "name": "dual-band X/Ka-band mini-geosynchronous maneuverable satellite",
-            "role": "makes",
-            "status": "verified",
-            "quote": "In August, Viasat won a separate SSC contract to develop a dual-band X/Ka-band, mini-geosynchronous maneuverable satellite for the Protected Tactical SATCOM-Global program.",
-            "src": [
               11
             ]
           }
         ],
-        "news": [
-          {
-            "iso": "2026-08-01",
-            "kind": "Customer",
-            "title": "Customer: Space Systems Command",
-            "line": "In August, Viasat won a separate SSC contract to develop a dual-band X/Ka-band, mini-geosynchronous maneuverable satellite for the Protected Tactical SATCOM-Global program.",
-            "src": 11
-          }
-        ],
+        "products": [],
+        "news": [],
         "sources": [
           {
-            "title": "Register · UEI L9Z1ASN3B8E7",
-            "url": "https://www.usaspending.gov/recipient/3e01e0d6-80fd-1df8-fd7c-08efc2828a82-C/latest"
+            "title": "GLEIF · LEI UFC8NYMNFSYIHNSM2I38",
+            "url": "https://search.gleif.org/#/record/UFC8NYMNFSYIHNSM2I38"
           },
           {
             "title": "USAspending.gov · FA880726FB004",
@@ -666577,20 +666523,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA830724FB111_9700_FA830724DB004_9700"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 17 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/3e01e0d6-80fd-1df8-fd7c-08efc2828a82-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
-          },
-          {
-            "title": "airandspaceforces.com",
-            "url": "https://www.airandspaceforces.com/space-force-viasat-450m-ops-center-data-network/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/u-s-space-force-says-it-will-work-with-golden-dome-to-integrate-satellite-networks-at-a-new-operations-center/"
           }
         ]
       },
-      "card_hash": "b117f42eba5aae46"
+      "card_hash": "01c1f71f9f9d8a94"
     },
     "alamo-aircraft-ltd": {
       "developments": [],
@@ -1150995,6 +1150937,615 @@
         ]
       },
       "card_hash": "522440c8c53aa442"
+    },
+    "blue-ash-industrial-supply-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BLUE ASH INDUSTRIAL SUPPLY INC is a US company, with its seat in Blue Ash. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "BLUE ASH INDUSTRIAL SUPPLY INC is a US company, with its seat in Blue Ash. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Blue Ash, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LJ1NGBN4EXJ7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Blue Ash, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LJ1NGBN4EXJ7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BLUE ASH INDUSTRIAL SUPPLY INC, UEI LJ1NGBN4EXJ7",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2bdec29d-97d2-8f69-bd42-621dca49b457-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2bdec29d-97d2-8f69-bd42-621dca49b457-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Blue Ash",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BLUE ASH INDUSTRIAL SUPPLY INC is a US company, with its seat in Blue Ash. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Blue Ash, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LJ1NGBN4EXJ7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A626V7283",
+            "sub": "Defense Logistics Agency · US$2K · 2026",
+            "status": "Contract",
+            "date": "27 Jan 2026",
+            "iso": "2026-01-27",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$4K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LJ1NGBN4EXJ7",
+            "url": "https://www.usaspending.gov/recipient/2bdec29d-97d2-8f69-bd42-621dca49b457-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626V7283",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626V7283_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8dde6ee3b889dd12"
+    },
+    "impaq-reality-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "IMPAQ REALITY, LLC is a US company, with its seat in Orlando. US federal spending records show US$261K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "IMPAQ REALITY, LLC is a US company, with its seat in Orlando. US federal spending records show US$261K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Orlando, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GZPBGM2WNRX8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Orlando, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GZPBGM2WNRX8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity IMPAQ REALITY, LLC, UEI GZPBGM2WNRX8",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5fffcfa2-b41d-ba8a-3fbc-c936bfa2fcd6-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5fffcfa2-b41d-ba8a-3fbc-c936bfa2fcd6-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Orlando",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "IMPAQ REALITY, LLC is a US company, with its seat in Orlando. US federal spending records show US$261K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 15 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$261K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "15",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Orlando, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI GZPBGM2WNRX8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126P4026",
+            "sub": "Defense Logistics Agency · US$131K · 2026",
+            "status": "Contract",
+            "date": "17 Feb 2026",
+            "iso": "2026-02-17",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126P5555",
+            "sub": "Defense Logistics Agency · US$78K · 2026–2027",
+            "status": "Contract",
+            "date": "06 Apr 2026",
+            "iso": "2026-04-06",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526P1355",
+            "sub": "Defense Logistics Agency · US$13K · 2026",
+            "status": "Contract",
+            "date": "07 Jan 2026",
+            "iso": "2026-01-07",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M525P4674",
+            "sub": "Defense Logistics Agency · US$10K · 2025",
+            "status": "Contract",
+            "date": "16 Jun 2025",
+            "iso": "2025-06-16",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M524P7165",
+            "sub": "Defense Logistics Agency · US$9K · 2024–2026",
+            "status": "Contract",
+            "date": "16 Sep 2024",
+            "iso": "2024-09-16",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M526V6197",
+            "sub": "Defense Logistics Agency · US$8K · 2026–2027",
+            "status": "Contract",
+            "date": "20 Jul 2026",
+            "iso": "2026-07-20",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M226P3185",
+            "sub": "Defense Logistics Agency · US$8K · 2026",
+            "status": "Contract",
+            "date": "01 Jul 2026",
+            "iso": "2026-07-01",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract SPE7M526P1586",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "23 Jan 2026",
+            "iso": "2026-01-23",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$524K · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI GZPBGM2WNRX8",
+            "url": "https://www.usaspending.gov/recipient/5fffcfa2-b41d-ba8a-3fbc-c936bfa2fcd6-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P4026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P4026_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P5555",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P5555_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1355",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1355_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P4674",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P4674_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M524P7165",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M524P7165_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V6197",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V6197_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P3185",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P3185_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1586",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1586_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "829a0a92caa01de2"
+    },
+    "lincoln-electric-holdings-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LINCOLN ELECTRIC HOLDINGS, INC. is a US company registered in 1998, with its seat in Columbus. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "LINCOLN ELECTRIC HOLDINGS, INC. is a US company registered in 1998, with its seat in Columbus. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1998",
+            "Registered"
+          ],
+          [
+            "Columbus, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI BIMGBY40SIN95O01BN93",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1998",
+            "Registered"
+          ],
+          [
+            "Columbus, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI BIMGBY40SIN95O01BN93",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LINCOLN ELECTRIC HOLDINGS, INC., LEI BIMGBY40SIN95O01BN93",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/BIMGBY40SIN95O01BN93"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/460f8d4f-0ca2-1337-3ab9-97d1e03387b3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Columbus",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LINCOLN ELECTRIC HOLDINGS, INC. is a US company registered in 1998, with its seat in Columbus. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1998",
+            "Registered",
+            null
+          ],
+          [
+            "Columbus, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI BIMGBY40SIN95O01BN93",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI BIMGBY40SIN95O01BN93",
+            "url": "https://api.gleif.org/api/v1/lei-records/BIMGBY40SIN95O01BN93"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/460f8d4f-0ca2-1337-3ab9-97d1e03387b3-C/latest"
+          }
+        ]
+      },
+      "card_hash": "29408aa52b0353c7"
     }
   }
 }
