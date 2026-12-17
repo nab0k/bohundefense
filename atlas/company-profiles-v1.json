@@ -1160315,6 +1160315,184 @@
         ]
       },
       "card_hash": "cc9cdabfe2d8acef"
+    },
+    "delmaco-manufacturing-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DELMACO MANUFACTURING INC. is a US company, with its seat in Georgetown. US federal spending records show US$67K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "DELMACO MANUFACTURING INC. is a US company, with its seat in Georgetown. US federal spending records show US$67K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Georgetown, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KKSRJYZY3MN4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Georgetown, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KKSRJYZY3MN4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DELMACO MANUFACTURING INC., UEI KKSRJYZY3MN4",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a92c8230-f53f-60f1-744b-f4e66785caf8-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a92c8230-f53f-60f1-744b-f4e66785caf8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Georgetown",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DELMACO MANUFACTURING INC. is a US company, with its seat in Georgetown. US federal spending records show US$67K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$67K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Georgetown, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KKSRJYZY3MN4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726F7027",
+            "sub": "Defense Logistics Agency · US$34K · 2026",
+            "status": "Contract",
+            "date": "19 May 2026",
+            "iso": "2026-05-19",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A726F0416",
+            "sub": "Defense Logistics Agency · US$33K · 2025–2026",
+            "status": "Contract",
+            "date": "19 Oct 2025",
+            "iso": "2025-10-19",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$134K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KKSRJYZY3MN4",
+            "url": "https://www.usaspending.gov/recipient/a92c8230-f53f-60f1-744b-f4e66785caf8-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F7027",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F7027_9700_SPE4A722D5216_9700"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726F0416",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726F0416_9700_SPE4A722D5216_9700"
+          }
+        ]
+      },
+      "card_hash": "ed2d746d8a4f95db"
     }
   }
 }
