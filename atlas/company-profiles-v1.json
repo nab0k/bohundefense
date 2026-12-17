@@ -1159758,6 +1159758,170 @@
         ]
       },
       "card_hash": "65d746f3665d1b59"
+    },
+    "eic-solutions-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-17",
+      "status_label": "Reviewed card · 17 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EIC SOLUTIONS, INC. is a US company, with its seat in Warminster. US federal spending records show US$31K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "EIC SOLUTIONS, INC. is a US company, with its seat in Warminster. US federal spending records show US$31K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Warminster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GTH3YY2KMZN3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Warminster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GTH3YY2KMZN3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EIC SOLUTIONS, INC., UEI GTH3YY2KMZN3",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f08a8e6f-36f8-c53c-5b3f-b993ab09de04-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "sources": 1,
+          "date": "17 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f08a8e6f-36f8-c53c-5b3f-b993ab09de04-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "17 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Warminster",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EIC SOLUTIONS, INC. is a US company, with its seat in Warminster. US federal spending records show US$31K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$31K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Warminster, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI GTH3YY2KMZN3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Two rugged rackmount cases to transport and protect sensitive electronics",
+            "sub": "Department of the Army · US$31K · 2026",
+            "status": "Contract",
+            "date": "28 Aug 2026",
+            "iso": "2026-08-28",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$62K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI GTH3YY2KMZN3",
+            "url": "https://www.usaspending.gov/recipient/f08a8e6f-36f8-c53c-5b3f-b993ab09de04-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911QX26PA156",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX26PA156_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "0ee2a32bb9d743a3"
     }
   }
 }
