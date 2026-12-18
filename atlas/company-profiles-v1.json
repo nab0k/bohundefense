@@ -1189596,6 +1189596,401 @@
         ]
       },
       "card_hash": "8c9d88519c9e9223"
+    },
+    "rf-lambda-usa-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "RF-LAMBDA USA, LLC is a US company, with its seat in Carrollton. US federal spending records show US$206K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "RF-LAMBDA USA, LLC is a US company, with its seat in Carrollton. US federal spending records show US$206K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Carrollton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DMUYB7TTA1A1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Carrollton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DMUYB7TTA1A1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity RF-LAMBDA USA, LLC, UEI DMUYB7TTA1A1",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/44e8943f-aed9-333e-aaa5-7c9ec3a46972-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 18 Dec 2026",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/44e8943f-aed9-333e-aaa5-7c9ec3a46972-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "18 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Carrollton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "RF-LAMBDA USA, LLC is a US company, with its seat in Carrollton. US federal spending records show US$206K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$206K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 18 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 18 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Carrollton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DMUYB7TTA1A1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "RF lambda power AMP",
+            "sub": "Department of the Navy · US$80K · 2026",
+            "status": "Contract",
+            "date": "29 May 2026",
+            "iso": "2026-05-29",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Isolators",
+            "sub": "Department of the Navy · US$51K · 2026",
+            "status": "Contract",
+            "date": "14 Sep 2026",
+            "iso": "2026-09-14",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "RF amplifier and accessories",
+            "sub": "Department of the Navy · US$48K · 2026",
+            "status": "Contract",
+            "date": "11 Aug 2026",
+            "iso": "2026-08-11",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Sixteen units of the RF blanking SWITCH, P/N: RFSPSTA0218G, from RF-LAMBDA.",
+            "sub": "Department of the Navy · US$28K · 2026",
+            "status": "Contract",
+            "date": "10 Apr 2026",
+            "iso": "2026-04-10",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$412K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DMUYB7TTA1A1",
+            "url": "https://www.usaspending.gov/recipient/44e8943f-aed9-333e-aaa5-7c9ec3a46972-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0017826P6729",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017826P6729_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6893626P5387",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626P5387_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6893626P5368",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626P5368_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017326P2418",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017326P2418_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3ef57d485d702eca"
+    },
+    "spectron-glass-and-electronics-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SPECTRON GLASS AND ELECTRONICS INC is a US company, with its seat in Hauppauge. US federal spending records show US$8K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SPECTRON GLASS AND ELECTRONICS INC is a US company, with its seat in Hauppauge. US federal spending records show US$8K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Hauppauge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FZ5UVN1K5165",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Hauppauge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FZ5UVN1K5165",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SPECTRON GLASS AND ELECTRONICS INC, UEI FZ5UVN1K5165",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f29fb9a5-2e44-5cf3-d2ba-2c4d0c63dcfa-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 18 Dec 2026",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f29fb9a5-2e44-5cf3-d2ba-2c4d0c63dcfa-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "18 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Hauppauge",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SPECTRON GLASS AND ELECTRONICS INC is a US company, with its seat in Hauppauge. US federal spending records show US$8K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$8K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 18 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 18 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Hauppauge, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FZ5UVN1K5165",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P1251",
+            "sub": "Defense Logistics Agency · US$13K · 2026",
+            "status": "Contract",
+            "date": "06 Apr 2026",
+            "iso": "2026-04-06",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M126V2814",
+            "sub": "Defense Logistics Agency · US$5K · 2025",
+            "status": "Contract",
+            "date": "24 Nov 2025",
+            "iso": "2025-11-24",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M825P2317",
+            "sub": "Defense Logistics Agency · 2025",
+            "status": "Contract",
+            "date": "02 Sep 2025",
+            "iso": "2025-09-02",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$26K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FZ5UVN1K5165",
+            "url": "https://www.usaspending.gov/recipient/f29fb9a5-2e44-5cf3-d2ba-2c4d0c63dcfa-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1251",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1251_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V2814",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V2814_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M825P2317",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M825P2317_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "2a2eca29080ce083"
     }
   }
 }
