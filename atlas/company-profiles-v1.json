@@ -1196754,6 +1196754,886 @@
         ]
       },
       "card_hash": "9af9f14be250519b"
+    },
+    "luna-labs-usa-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Luna Labs USA, LLC is a US company registered in 2021, with its seat in Wilmington. US federal spending records show US$10.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 29 contracts; the largest customer is the Department of the Navy.",
+        "overview": "Luna Labs USA, LLC is a US company registered in 2021, with its seat in Wilmington. US federal spending records show US$10.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 29 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2021",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900N0AB3LP5VWJA61",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2021",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900N0AB3LP5VWJA61",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Luna Labs USA, LLC, LEI 254900N0AB3LP5VWJA61",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900N0AB3LP5VWJA61"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 18 Dec 2026",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/787ba395-4bc8-ce41-cc96-03ac33e4a4c2-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/787ba395-4bc8-ce41-cc96-03ac33e4a4c2-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "18 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Luna Labs USA, LLC is a US company registered in 2021, with its seat in Wilmington. US federal spending records show US$10.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 29 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$10.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 18 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "29",
+            "label": "contracts with activity, FY2026–27, to 18 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2021",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900N0AB3LP5VWJA61",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR phase II.5",
+            "sub": "Department of the Navy · US$2.1M · 2022–2027",
+            "status": "Contract",
+            "date": "24 Oct 2022",
+            "iso": "2022-10-24",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$2.0M · 2023–2027",
+            "status": "Contract",
+            "date": "27 Feb 2023",
+            "iso": "2023-02-27",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "SBIR phase II: lightweight lightning strike protective coating for extreme environments",
+            "sub": "Missile Defense Agency · US$2.0M · 2025–2027",
+            "status": "Contract",
+            "date": "02 Sep 2025",
+            "iso": "2025-09-02",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "SBIR phase II sequential SOLICITATION, topic # A17-075, LUNA LABS USA, LLC",
+            "sub": "Department of the Army · US$2.0M · 2025–2027",
+            "status": "Contract",
+            "date": "12 Jun 2025",
+            "iso": "2025-06-12",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "EO14042: research and development",
+            "sub": "Defense Contract Management Agency · US$2.0M · 2021–2023",
+            "status": "Contract",
+            "date": "05 Nov 2021",
+            "iso": "2021-11-05",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "873AUTHORITY SBIR phase II award resultant from SBIR 22.4 topic A224-010",
+            "sub": "Department of the Army · US$1.7M · 2023–2025",
+            "status": "Contract",
+            "date": "06 Sep 2023",
+            "iso": "2023-09-06",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Contract N0002424CT200",
+            "sub": "Department of the Navy · US$1.7M · 2024–2027",
+            "status": "Contract",
+            "date": "27 Sep 2024",
+            "iso": "2024-09-27",
+            "ongoing": true,
+            "src": 9
+          },
+          {
+            "title": "STTR phase II: readiplex - implantable biosensor for continuous monitoring of indicators of human performance",
+            "sub": "Department of the Air Force · US$1.7M · 2025–2027",
+            "status": "Contract",
+            "date": "19 May 2025",
+            "iso": "2025-05-19",
+            "ongoing": true,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$15.4M · 3 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$4.2M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              6,
+              8
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$2.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              10
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$2.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$2.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              7
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900N0AB3LP5VWJA61",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900N0AB3LP5VWJA61"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/787ba395-4bc8-ce41-cc96-03ac33e4a4c2-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833523C0004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833523C0004_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833523C0222",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833523C0222_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ086025CE028",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ086025CE028_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA156",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA156_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833522C0061",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833522C0061_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170123C0248",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170123C0248_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0002424CT200",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0002424CT200_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA238425CB034",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238425CB034_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "40f8c11bb20e47f7"
+    },
+    "quantech-services-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "QUANTECH SERVICES INC. is a US company registered in 1999, with its seat in Lexington. US federal spending records show US$15.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "QUANTECH SERVICES INC. is a US company registered in 1999, with its seat in Lexington. US federal spending records show US$15.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1999",
+            "Registered"
+          ],
+          [
+            "Lexington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300BMOX8WMXKIWE28",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1999",
+            "Registered"
+          ],
+          [
+            "Lexington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300BMOX8WMXKIWE28",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity QUANTECH SERVICES INC., LEI 549300BMOX8WMXKIWE28",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300BMOX8WMXKIWE28"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 18 Dec 2026",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a30fd916-d49c-ecde-6949-1733cc09be33-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a30fd916-d49c-ecde-6949-1733cc09be33-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "18 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lexington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "QUANTECH SERVICES INC. is a US company registered in 1999, with its seat in Lexington. US federal spending records show US$15.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$15.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 18 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 18 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1999",
+            "Registered",
+            null
+          ],
+          [
+            "Lexington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300BMOX8WMXKIWE28",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SSC/BC and SSC/SZ advisory and assistance services",
+            "sub": "Department of the Air Force · US$38.8M · 2024–2026",
+            "status": "Contract",
+            "date": "21 Aug 2024",
+            "iso": "2024-08-21",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Advisory and assistance SERVICES.",
+            "sub": "Department of the Air Force · US$7.3M · 2024–2027",
+            "status": "Contract",
+            "date": "19 Dec 2024",
+            "iso": "2024-12-19",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$61.3M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300BMOX8WMXKIWE28",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300BMOX8WMXKIWE28"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/a30fd916-d49c-ecde-6949-1733cc09be33-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA880624FB002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA880624FB002_9700_GS00Q14OADS613_4732"
+          },
+          {
+            "title": "USAspending.gov · FA881025FB004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA881025FB004_9700_GS00Q14OADS613_4732"
+          }
+        ]
+      },
+      "card_hash": "fb79ca72474b1c4e"
+    },
+    "sealandaire-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SeaLandAire Technologies, Inc. is a US company registered in 1997, with its seat in Jackson. US federal spending records show US$11.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SeaLandAire Technologies, Inc. is a US company registered in 1997, with its seat in Jackson. US federal spending records show US$11.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1997",
+            "Registered"
+          ],
+          [
+            "Jackson, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 2549000BBGMOYX2IOL59",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1997",
+            "Registered"
+          ],
+          [
+            "Jackson, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 2549000BBGMOYX2IOL59",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SeaLandAire Technologies, Inc., LEI 2549000BBGMOYX2IOL59",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/2549000BBGMOYX2IOL59"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 18 Dec 2026",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f575aa9b-cf59-fba6-fb0b-bcce089eeb12-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f575aa9b-cf59-fba6-fb0b-bcce089eeb12-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "18 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Jackson",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SeaLandAire Technologies, Inc. is a US company registered in 1997, with its seat in Jackson. US federal spending records show US$11.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$11.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 18 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 18 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1997",
+            "Registered",
+            null
+          ],
+          [
+            "Jackson, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 2549000BBGMOYX2IOL59",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Engineering and program MGMT support",
+            "sub": "Department of the Navy · US$16.4M · 2025–2030",
+            "status": "Contract",
+            "date": "07 May 2025",
+            "iso": "2025-05-07",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$15.9M · 2022–2027",
+            "status": "Contract",
+            "date": "02 Dec 2022",
+            "iso": "2022-12-02",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$1000K · 2026–2028",
+            "status": "Contract",
+            "date": "26 Mar 2026",
+            "iso": "2026-03-26",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$44.5M · 3 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 2549000BBGMOYX2IOL59",
+            "url": "https://api.gleif.org/api/v1/lei-records/2549000BBGMOYX2IOL59"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/f575aa9b-cf59-fba6-fb0b-bcce089eeb12-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833525C0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833525C0010_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833523F0030",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833523F0030_9700_N6833520G1049_9700"
+          },
+          {
+            "title": "USAspending.gov · N6833526C0190",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526C0190_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "9fe92c464c5d1c4c"
     }
   }
 }
