@@ -1149127,9 +1149127,9 @@
     },
     "abb-inc": {
       "developments": [],
-      "country": "CA",
-      "reviewed": "2026-12-17",
-      "status_label": "Reviewed card · 17 Dec 2026",
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -1149139,35 +1149139,35 @@
         ]
       ],
       "about": {
-        "workspace": "ABB Inc. is a Canadian company registered in 2015, with its seat in Montreal. Canada’s open contract records list 250 federal contracts with it (2005–2026), 27 of them defence contracts (a defence buyer, defence goods or R&D). US federal spending records list it as a recipient of contracts from the US Department of Defense.",
-        "overview": "ABB Inc. is a Canadian company registered in 2015, with its seat in Montreal. Canada’s open contract records list 250 federal contracts with it (2005–2026), 27 of them defence contracts (a defence buyer, defence goods or R&D). US federal spending records list it as a recipient of contracts from the US Department of Defense."
+        "workspace": "ABB INC. is a US company registered in 1980, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "ABB INC. is a US company registered in 1980, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense."
       },
       "facts": {
         "workspace": [
           [
-            "2015",
+            "1980",
             "Registered"
           ],
           [
-            "Montreal, Canada",
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "LEI 5493001NXML22SJSPK87",
+            "LEI 549300B2H6UTH0UQQ109",
             "Register"
           ]
         ],
         "overview": [
           [
-            "2015",
+            "1980",
             "Registered"
           ],
           [
-            "Montreal, Canada",
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "LEI 5493001NXML22SJSPK87",
+            "LEI 549300B2H6UTH0UQQ109",
             "Register"
           ]
         ]
@@ -1149233,20 +1149233,12 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity ABB Inc., LEI 5493001NXML22SJSPK87",
+          "claim": "Legal entity ABB INC., LEI 549300B2H6UTH0UQQ109",
           "sources": 1,
-          "date": "17 Dec 2026",
+          "date": "18 Dec 2026",
           "status": "Verified",
           "source": "GLEIF",
-          "href": "https://api.gleif.org/api/v1/lei-records/5493001NXML22SJSPK87"
-        },
-        {
-          "claim": "Contracts with the Government of Canada",
-          "sources": 1,
-          "date": "17 Dec 2026",
-          "status": "Verified",
-          "source": "Open Government Canada",
-          "href": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+          "href": "https://api.gleif.org/api/v1/lei-records/549300B2H6UTH0UQQ109"
         },
         {
           "claim": "Recipient of US Department of Defense contracts",
@@ -1149254,12 +1149246,12 @@
           "date": "",
           "status": "Verified",
           "source": "USAspending.gov",
-          "href": "https://www.usaspending.gov/recipient/53563a26-090f-b576-46b1-42d4d53270a1-C/latest"
+          "href": "https://www.usaspending.gov/recipient/5070f2ea-161c-e589-8950-3ef322f1c1d5-C/latest"
         },
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "17 Dec 2026",
+          "date": "18 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -1149267,124 +1149259,35 @@
       ],
       "footprint": [
         [
-          "Montreal",
+          "Wilmington",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "ABB Inc. is a Canadian company registered in 2015, with its seat in Montreal. Canada’s open contract records list 250 federal contracts with it (2005–2026), 27 of them defence contracts (a defence buyer, defence goods or R&D). US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead": "ABB INC. is a US company registered in 1980, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
         "lead_src": [
           1
         ],
-        "figures": [
-          {
-            "value": "250",
-            "label": "contracts on record (27 defence contracts)",
-            "src": [
-              3,
-              4,
-              5
-            ]
-          },
-          {
-            "value": "C$29.4M",
-            "label": "largest: Fisheries and Oceans Canada, 2017",
-            "src": [
-              3
-            ]
-          }
-        ],
+        "figures": [],
         "facts": [
           [
-            "2015",
+            "1980",
             "Registered",
             null
           ],
           [
-            "Montreal, Canada",
+            "Wilmington, United States",
             "Headquarters",
             null
           ],
           [
-            "LEI 5493001NXML22SJSPK87",
+            "LEI 549300B2H6UTH0UQQ109",
             "Register",
             1
           ]
         ],
         "activity": [
-          {
-            "title": "Ships and boats",
-            "sub": "Fisheries and Oceans Canada · C$29.4M · 2017–2022",
-            "status": "Contract",
-            "date": "12 Jan 2017",
-            "iso": "2017-01-12",
-            "ongoing": false,
-            "src": 3
-          },
-          {
-            "title": "Ships and boats",
-            "sub": "Fisheries and Oceans Canada · C$26.9M · 2017",
-            "status": "Contract",
-            "date": "12 Jan 2017",
-            "iso": "2017-01-12",
-            "ongoing": false,
-            "src": 4
-          },
-          {
-            "title": "Ships and boats",
-            "sub": "Fisheries and Oceans Canada · C$26.9M · 2017–2019",
-            "status": "Contract",
-            "date": "12 Jan 2017",
-            "iso": "2017-01-12",
-            "ongoing": false,
-            "src": 5
-          },
-          {
-            "title": "Repair of Ships and boats",
-            "sub": "Fisheries and Oceans Canada · C$22.0M · 2017",
-            "status": "Contract",
-            "date": "12 Jan 2017",
-            "iso": "2017-01-12",
-            "ongoing": false,
-            "src": 6
-          },
-          {
-            "title": "Ships and boats",
-            "sub": "Fisheries and Oceans Canada · C$22.0M · 2017–2019",
-            "status": "Contract",
-            "date": "12 Jan 2017",
-            "iso": "2017-01-12",
-            "ongoing": false,
-            "src": 7
-          },
-          {
-            "title": "Engineering consultants - other (specify)",
-            "sub": "Fisheries and Oceans Canada · C$12.1M · 2016–2018",
-            "status": "Contract",
-            "date": "08 Feb 2016",
-            "iso": "2016-02-08",
-            "ongoing": false,
-            "src": 8
-          },
-          {
-            "title": "Repair of Ships and boats",
-            "sub": "Fisheries and Oceans Canada · C$11.1M · 2017",
-            "status": "Contract",
-            "date": "12 Jan 2017",
-            "iso": "2017-01-12",
-            "ongoing": false,
-            "src": 9
-          },
-          {
-            "title": "Engineering consultants - other (specify)",
-            "sub": "Fisheries and Oceans Canada · C$9.0M · 2016–2018",
-            "status": "Contract",
-            "date": "08 Feb 2016",
-            "iso": "2016-02-08",
-            "ongoing": false,
-            "src": 10
-          },
           {
             "title": "US Department of Defense contracts",
             "sub": "Recipient profile on USAspending.gov",
@@ -1149395,114 +1149298,21 @@
             "src": 2
           }
         ],
-        "network": [
-          {
-            "type": "customer",
-            "name": "Fisheries and Oceans Canada",
-            "sub": "Customer · C$159.6M · 136 contracts",
-            "status": "verified",
-            "src": [
-              3,
-              4,
-              5
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "National Defence",
-            "sub": "Customer · 43 contracts",
-            "status": "verified",
-            "src": [
-              11
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Canadian Space Agency",
-            "sub": "Customer · 39 contracts",
-            "status": "verified",
-            "src": [
-              11
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "National Research Council Canada",
-            "sub": "Customer · 10 contracts",
-            "status": "verified",
-            "src": [
-              11
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Parks Canada",
-            "sub": "Customer · 8 contracts",
-            "status": "verified",
-            "src": [
-              11
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Public Services and Procurement Canada",
-            "sub": "Customer · 5 contracts",
-            "status": "verified",
-            "src": [
-              11
-            ]
-          }
-        ],
+        "network": [],
         "products": [],
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 5493001NXML22SJSPK87",
-            "url": "https://api.gleif.org/api/v1/lei-records/5493001NXML22SJSPK87"
+            "title": "GLEIF · LEI 549300B2H6UTH0UQQ109",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300B2H6UTH0UQQ109"
           },
           {
             "title": "USAspending.gov recipient profile",
-            "url": "https://www.usaspending.gov/recipient/53563a26-090f-b576-46b1-42d4d53270a1-C/latest"
-          },
-          {
-            "title": "Open Government Canada · C-2021-2022-Q4-02150",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2021-2022-Q4-02150"
-          },
-          {
-            "title": "Open Government Canada · C-2020-2021-Q1-01388",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2020-2021-Q1-01388"
-          },
-          {
-            "title": "Open Government Canada · C-2018-2019-Q4-01961",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2018-2019-Q4-01961"
-          },
-          {
-            "title": "Open Government Canada · C-2017-2018-Q2-01409",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2017-2018-Q2-01409"
-          },
-          {
-            "title": "Open Government Canada · C-2018-2019-Q1-01516",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2018-2019-Q1-01516"
-          },
-          {
-            "title": "Open Government Canada · C-2020-2021-Q4-02300",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2020-2021-Q4-02300"
-          },
-          {
-            "title": "Open Government Canada · C-2016-2017-Q4-02192",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2016-2017-Q4-02192"
-          },
-          {
-            "title": "Open Government Canada · C-2019-2020-Q1-01608",
-            "url": "https://search.open.canada.ca/contracts/record/dfo-mpo,C-2019-2020-Q1-01608"
-          },
-          {
-            "title": "Open Government Canada · contracts",
-            "url": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+            "url": "https://www.usaspending.gov/recipient/5070f2ea-161c-e589-8950-3ef322f1c1d5-C/latest"
           }
         ]
       },
-      "card_hash": "18d3fc26cf67cb77"
+      "card_hash": "ba88f0011acb2d2e"
     },
     "freed-transformer-co": {
       "developments": [],
