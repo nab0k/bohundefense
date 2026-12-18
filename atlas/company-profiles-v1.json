@@ -1189420,6 +1189420,182 @@
         ]
       },
       "card_hash": "d27fae650f4b7224"
+    },
+    "air-treatment-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Air Treatment Corporation is a US company, with its seat in Newport Beach. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Air Treatment Corporation is a US company, with its seat in Newport Beach. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Newport Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900X9D6VOPEQIPX40",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Newport Beach, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900X9D6VOPEQIPX40",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Air Treatment Corporation, LEI 254900X9D6VOPEQIPX40",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900X9D6VOPEQIPX40"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/547f881f-a0ac-62bc-b877-36ac0fb16b6d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "18 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Newport Beach",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Air Treatment Corporation is a US company, with its seat in Newport Beach. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Newport Beach, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900X9D6VOPEQIPX40",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900X9D6VOPEQIPX40",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900X9D6VOPEQIPX40"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/547f881f-a0ac-62bc-b877-36ac0fb16b6d-C/latest"
+          }
+        ]
+      },
+      "card_hash": "8c9d88519c9e9223"
     }
   }
 }
