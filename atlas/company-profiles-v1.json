@@ -1189991,6 +1189991,265 @@
         ]
       },
       "card_hash": "2a2eca29080ce083"
+    },
+    "mriglobal": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-18",
+      "status_label": "Reviewed card · 18 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MRIGlobal is a US company, with its seat in Kansas City. US federal spending records show US$19.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "MRIGlobal is a US company, with its seat in Kansas City. US federal spending records show US$19.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Kansas City, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 2549003DGE3N7C6FNH59",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Kansas City, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 2549003DGE3N7C6FNH59",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MRIGlobal, LEI 2549003DGE3N7C6FNH59",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/2549003DGE3N7C6FNH59"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 18 Dec 2026",
+          "sources": 1,
+          "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c0850ab0-038c-74b3-5f19-e86010788b7e-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c0850ab0-038c-74b3-5f19-e86010788b7e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "18 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Kansas City",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MRIGlobal is a US company, with its seat in Kansas City. US federal spending records show US$19.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 18 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$19.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 18 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 18 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Kansas City, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 2549003DGE3N7C6FNH59",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "RESEARCH, DEVELOPMENT, TEST, EVALUATION, and strategic initiatives for joint program executive office for CHEMICAL, BIOL",
+            "sub": "Department of the Air Force · US$60.6M · 2021–2026",
+            "status": "Contract",
+            "date": "15 Mar 2021",
+            "iso": "2021-03-15",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Information analysis center multiple award contract TASK order performance WORK statement (PWS) RESEARCH, DEVELOPMENT, T",
+            "sub": "Department of the Air Force · US$36.5M · 2024–2029",
+            "status": "Contract",
+            "date": "15 Jul 2024",
+            "iso": "2024-07-15",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Darpa research project",
+            "sub": "Defense Contract Management Agency · US$349K · 2024–2025",
+            "status": "Contract",
+            "date": "30 Jan 2024",
+            "iso": "2024-01-30",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$116.1M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$349K · 1 contract",
+            "status": "verified",
+            "src": [
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 2549003DGE3N7C6FNH59",
+            "url": "https://api.gleif.org/api/v1/lei-records/2549003DGE3N7C6FNH59"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/c0850ab0-038c-74b3-5f19-e86010788b7e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA807521F0020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA807521F0020_9700_FA807518D0017_9700"
+          },
+          {
+            "title": "USAspending.gov · FA807524F0027",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA807524F0027_9700_FA807518D0017_9700"
+          },
+          {
+            "title": "USAspending.gov · HR001124C0387",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0387_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "59ac3bd7486b84e2"
     }
   }
 }
