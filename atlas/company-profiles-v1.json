@@ -1226899,6 +1226899,794 @@
         ]
       },
       "card_hash": "92b05e90862b6f37"
+    },
+    "havik-solutions-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "HAVIK SOLUTIONS LLC is a US company, with its seat in San Diego. US federal spending records show US$1.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 4 contracts; the largest customer is the Department of the Army.",
+        "overview": "HAVIK SOLUTIONS LLC is a US company, with its seat in San Diego. US federal spending records show US$1.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 4 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "San Diego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K8SPC6ACJGE7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "San Diego, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K8SPC6ACJGE7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity HAVIK SOLUTIONS LLC, UEI K8SPC6ACJGE7",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/faf49e0b-1777-1806-7523-7172464be627-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/faf49e0b-1777-1806-7523-7172464be627-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Diego",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "HAVIK SOLUTIONS LLC is a US company, with its seat in San Diego. US federal spending records show US$1.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 4 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$675K",
+            "label": "largest customer: Department of the Army",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "San Diego, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI K8SPC6ACJGE7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Through an afwerx strategic funding increase (STRATFI), the continuation of havik sequential SBIR phase II is to improve",
+            "sub": "Department of the Air Force · US$6.0M · 2024–2028",
+            "status": "Contract",
+            "date": "03 Jul 2024",
+            "iso": "2024-07-03",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "TN ARNG requirement submitted through UAS marketplace for the havik solutions vendor through CSO W58RGZ-26-S-C001 on UAS",
+            "sub": "Department of the Army · US$675K · 2026",
+            "status": "Contract",
+            "date": "14 Sep 2026",
+            "iso": "2026-09-14",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Havik to ATAK upgrade",
+            "sub": "U.S. Special Operations Command · US$452K · 2026–2027",
+            "status": "Contract",
+            "date": "20 Aug 2026",
+            "iso": "2026-08-20",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Havik sustainment",
+            "sub": "U.S. Special Operations Command · US$112K · 2026–2027",
+            "status": "Contract",
+            "date": "03 Sep 2026",
+            "iso": "2026-09-03",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$6.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$1.4M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "U.S. Special Operations Command",
+            "sub": "Customer · US$1.1M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI K8SPC6ACJGE7",
+            "url": "https://www.usaspending.gov/recipient/faf49e0b-1777-1806-7523-7172464be627-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA002124C0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA002124C0005_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W58RGZ26FA034",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26FA034_9700_W58RGZ26G0042_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240326FE158",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240326FE158_9700_H9240323D0010_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240326FE171",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240326FE171_9700_H9240323D0010_9700"
+          }
+        ]
+      },
+      "card_hash": "7974e41d27645595"
+    },
+    "nolato-jabar-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NOLATO JABAR LLC is a US company, with its seat in Andover. US federal spending records show US$55K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "NOLATO JABAR LLC is a US company, with its seat in Andover. US federal spending records show US$55K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Andover, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NLPNXLFLMN33",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Andover, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NLPNXLFLMN33",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NOLATO JABAR LLC, UEI NLPNXLFLMN33",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/ccf465c9-fa25-a67b-3b76-af8b1e713c50-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ccf465c9-fa25-a67b-3b76-af8b1e713c50-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Andover",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NOLATO JABAR LLC is a US company, with its seat in Andover. US federal spending records show US$55K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$55K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Andover, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NLPNXLFLMN33",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P1045",
+            "sub": "Defense Logistics Agency · US$33K · 2025–2026",
+            "status": "Contract",
+            "date": "08 Dec 2025",
+            "iso": "2025-12-08",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M226V5067",
+            "sub": "Defense Logistics Agency · US$17K · 2026",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526V6381",
+            "sub": "Defense Logistics Agency · US$4K · 2026",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526V1796",
+            "sub": "Defense Logistics Agency · US$1K · 2025–2026",
+            "status": "Contract",
+            "date": "12 Dec 2025",
+            "iso": "2025-12-12",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M525P6200",
+            "sub": "Defense Logistics Agency · US$0K · 2025–2027",
+            "status": "Contract",
+            "date": "29 Sep 2025",
+            "iso": "2025-09-29",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M026V2369",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "12 Feb 2026",
+            "iso": "2026-02-12",
+            "ongoing": false,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$110K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NLPNXLFLMN33",
+            "url": "https://www.usaspending.gov/recipient/ccf465c9-fa25-a67b-3b76-af8b1e713c50-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1045",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1045_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V5067",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V5067_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V6381",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V6381_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V1796",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V1796_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M525P6200",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M525P6200_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026V2369",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026V2369_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8c18d8ffd2257f89"
+    },
+    "nor-fab-manufacturing-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NOR-FAB MANUFACTURING INC is a US company, with its seat in Gladstone. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "NOR-FAB MANUFACTURING INC is a US company, with its seat in Gladstone. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Gladstone, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E22XNBGFPMH4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Gladstone, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E22XNBGFPMH4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NOR-FAB MANUFACTURING INC, UEI E22XNBGFPMH4",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/63073d02-bad7-9aee-e82d-c9e4b2dd22be-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/63073d02-bad7-9aee-e82d-c9e4b2dd22be-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Gladstone",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NOR-FAB MANUFACTURING INC is a US company, with its seat in Gladstone. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Gladstone, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI E22XNBGFPMH4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "CAP, connector to support the production requirements at letterkenny ARMY depot for the W-17 cable assembly for the adva",
+            "sub": "Department of the Army · US$3K · 2026",
+            "status": "Contract",
+            "date": "27 Mar 2026",
+            "iso": "2026-03-27",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$6K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI E22XNBGFPMH4",
+            "url": "https://www.usaspending.gov/recipient/63073d02-bad7-9aee-e82d-c9e4b2dd22be-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911N226FA168",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911N226FA168_9700_W911N221D0052_9700"
+          }
+        ]
+      },
+      "card_hash": "6e5b20c2ba29467e"
+    },
+    "silver-object-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SILVER OBJECT, LLC is a US company, with its seat in North Hills. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SILVER OBJECT, LLC is a US company, with its seat in North Hills. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "North Hills, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YJ5AT1M7SLH1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "North Hills, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YJ5AT1M7SLH1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SILVER OBJECT, LLC, UEI YJ5AT1M7SLH1",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a5d65226-8558-68bc-1bec-0e87be085e45-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a5d65226-8558-68bc-1bec-0e87be085e45-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "North Hills",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SILVER OBJECT, LLC is a US company, with its seat in North Hills. US federal spending records show US$2K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "North Hills, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI YJ5AT1M7SLH1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A626P7841",
+            "sub": "Defense Logistics Agency · US$2K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Dec 2025",
+            "iso": "2025-12-03",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$4K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI YJ5AT1M7SLH1",
+            "url": "https://www.usaspending.gov/recipient/a5d65226-8558-68bc-1bec-0e87be085e45-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626P7841",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626P7841_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "03f63eca278c4ede"
     }
   }
 }
