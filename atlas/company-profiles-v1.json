@@ -1225468,6 +1225468,707 @@
         ]
       },
       "card_hash": "12bd199ed1bcbae5"
+    },
+    "cana-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Cana, LLC is a US company registered in 2005, with its seat in Los Angeles. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy.",
+        "overview": "Cana, LLC is a US company registered in 2005, with its seat in Los Angeles. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2005",
+            "Registered"
+          ],
+          [
+            "Los Angeles, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900TGEYXAEZM8C247",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2005",
+            "Registered"
+          ],
+          [
+            "Los Angeles, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900TGEYXAEZM8C247",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Cana, LLC, LEI 254900TGEYXAEZM8C247",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900TGEYXAEZM8C247"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/27371b6d-6a7b-f2c9-119a-8fc441598e6b-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/27371b6d-6a7b-f2c9-119a-8fc441598e6b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Los Angeles",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Cana, LLC is a US company registered in 2005, with its seat in Los Angeles. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "US$995K",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2005",
+            "Registered",
+            null
+          ],
+          [
+            "Los Angeles, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900TGEYXAEZM8C247",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Optimization models for an integrated military LOGISTICS, OPERATIONS, and maintenance planning TOOL",
+            "sub": "Department of the Navy · US$6.3M · 2022–2028",
+            "status": "Contract",
+            "date": "15 Nov 2022",
+            "iso": "2022-11-15",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Defense industrial base supply chain intelligence assistant",
+            "sub": "Department of the Air Force · US$200K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Statistical decay analysis to inform surge manufacturing risks within the defense industrial base",
+            "sub": "Department of the Air Force · US$200K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "THREE-DIMENSIONAL engineering designs from TWO-DIMENSIONAL legacy drawings",
+            "sub": "Department of the Air Force · US$200K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Knowledge graph scalability for the defense industrial bases intelligence systems",
+            "sub": "Department of the Air Force · US$200K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$7.3M · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.6M · 4 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              4,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900TGEYXAEZM8C247",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900TGEYXAEZM8C247"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/27371b6d-6a7b-f2c9-119a-8fc441598e6b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001423C1019",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001423C1019_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA860926PB004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA860926PB004_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA860926PB001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA860926PB001_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA860926PB006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA860926PB006_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA860926PB002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA860926PB002_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "afadecfb32d4943f"
+    },
+    "nexxon-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NEXXON INC is a US company, with its seat in Lake Elsinore. US federal spending records show US$488K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "NEXXON INC is a US company, with its seat in Lake Elsinore. US federal spending records show US$488K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lake Elsinore, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CFYHZEPM9TL6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lake Elsinore, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CFYHZEPM9TL6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NEXXON INC, UEI CFYHZEPM9TL6",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/597f59d0-7cef-c8c5-82ca-629396d2dfd9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/597f59d0-7cef-c8c5-82ca-629396d2dfd9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lake Elsinore",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NEXXON INC is a US company, with its seat in Lake Elsinore. US federal spending records show US$488K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 3 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$488K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lake Elsinore, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CFYHZEPM9TL6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126P9628",
+            "sub": "Defense Logistics Agency · US$256K · 2026",
+            "status": "Contract",
+            "date": "13 Aug 2026",
+            "iso": "2026-08-13",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M026P3680",
+            "sub": "Defense Logistics Agency · US$200K · 2026",
+            "status": "Contract",
+            "date": "09 Jul 2026",
+            "iso": "2026-07-09",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526P2701",
+            "sub": "Defense Logistics Agency · US$32K · 2026",
+            "status": "Contract",
+            "date": "13 Apr 2026",
+            "iso": "2026-04-13",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$975K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CFYHZEPM9TL6",
+            "url": "https://www.usaspending.gov/recipient/597f59d0-7cef-c8c5-82ca-629396d2dfd9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P9628",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P9628_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P3680",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P3680_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P2701",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P2701_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a5319f3c566696bd"
+    },
+    "rhoman-aerospace": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "RHOMAN AEROSPACE CORPORATION is a US company, with its seat in Marina Del Rey. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "RHOMAN AEROSPACE CORPORATION is a US company, with its seat in Marina Del Rey. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Marina Del Rey, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Y1X1FEH3U895",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Marina Del Rey, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Y1X1FEH3U895",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity RHOMAN AEROSPACE CORPORATION, UEI Y1X1FEH3U895",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e4a3495f-0d0f-940c-f868-17c82b2346dd-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e4a3495f-0d0f-940c-f868-17c82b2346dd-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Marina Del Rey",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "RHOMAN AEROSPACE CORPORATION is a US company, with its seat in Marina Del Rey. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Marina Del Rey, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI Y1X1FEH3U895",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SF241D026 digital spaceport of the FUTURE. the objective of this contract is to DEVELOP, TEST, and demonstrate an altern",
+            "sub": "Department of the Air Force · US$1.9M · 2024–2026",
+            "status": "Contract",
+            "date": "01 Aug 2024",
+            "iso": "2024-08-01",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Global positioning SYSTEM-DENIED unmanned aerial vehicle navigation in LAND and maritime ENVIRONMENTS: MODULAR, NO-EMIT,",
+            "sub": "Department of the Air Force · US$1.8M · 2026–2027",
+            "status": "Contract",
+            "date": "27 Feb 2026",
+            "iso": "2026-02-27",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Maritime global positioning SYSTEM-DENIED unmanned aerial vehicle autonomy and ALT-POSITIONING-NAVIGATION-TIMING, NO-EMI",
+            "sub": "Department of the Air Force · US$1.8M · 2024–2026",
+            "status": "Contract",
+            "date": "30 Aug 2024",
+            "iso": "2024-08-30",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Software deployable global positioning SYSTEM-DENIED unmanned aerial vehicle AUTONOMY: alternative POSITIONING, navigati",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2026",
+            "status": "Contract",
+            "date": "23 May 2025",
+            "iso": "2025-05-23",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$8.5M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI Y1X1FEH3U895",
+            "url": "https://www.usaspending.gov/recipient/e4a3495f-0d0f-940c-f868-17c82b2346dd-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA254124CB018",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA254124CB018_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0005_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P1112",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P1112_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0229",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0229_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5a4686a2891e642e"
     }
   }
 }
