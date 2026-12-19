@@ -1213621,6 +1213621,170 @@
         ]
       },
       "card_hash": "a0d37fbf7a93d99b"
+    },
+    "connectronics-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CONNECTRONICS CORP is a US company, with its seat in Toledo. US federal spending records show US$13K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "CONNECTRONICS CORP is a US company, with its seat in Toledo. US federal spending records show US$13K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Toledo, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CA3SCBN6PYP5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Toledo, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CA3SCBN6PYP5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CONNECTRONICS CORP, UEI CA3SCBN6PYP5",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f55b949f-f4c7-5eb4-906f-ad3b10cfba70-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f55b949f-f4c7-5eb4-906f-ad3b10cfba70-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Toledo",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CONNECTRONICS CORP is a US company, with its seat in Toledo. US federal spending records show US$13K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$13K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Toledo, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CA3SCBN6PYP5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526V0559",
+            "sub": "Defense Logistics Agency · US$13K · 2025–2026",
+            "status": "Contract",
+            "date": "20 Oct 2025",
+            "iso": "2025-10-20",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$26K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CA3SCBN6PYP5",
+            "url": "https://www.usaspending.gov/recipient/f55b949f-f4c7-5eb4-906f-ad3b10cfba70-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V0559",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V0559_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "22728e0e8561699e"
     }
   }
 }
