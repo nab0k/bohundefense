@@ -431092,8 +431092,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "High Flow Gas solution",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "High Flow Gas solution",
+              "Pall’s High Flow Gas solution delivers reliable particulate removal for large‑volume gas streams while helping operators lower upfront CAPEX",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -431239,7 +431260,7 @@
           }
         ]
       },
-      "card_hash": "1be61d7412a5e290"
+      "card_hash": "26d276d4b1415498"
     },
     "budpol-spo-ka-z-ograniczona-odpowiedzialnoscia": {
       "developments": [
@@ -1202912,6 +1202933,512 @@
         ]
       },
       "card_hash": "2c6820814efdcd37"
+    },
+    "jopana-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "JOPANA TECHNOLOGIES, INC. is a US company, with its seat in Oxnard. US federal spending records show US$753K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "JOPANA TECHNOLOGIES, INC. is a US company, with its seat in Oxnard. US federal spending records show US$753K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Oxnard, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FYYJMAKMV115",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Oxnard, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FYYJMAKMV115",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity JOPANA TECHNOLOGIES, INC., UEI FYYJMAKMV115",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d6376a3c-253c-9703-c6cf-ff665661c904-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d6376a3c-253c-9703-c6cf-ff665661c904-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Oxnard",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "JOPANA TECHNOLOGIES, INC. is a US company, with its seat in Oxnard. US federal spending records show US$753K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$753K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Oxnard, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FYYJMAKMV115",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Engineering services",
+            "sub": "Department of the Navy · US$662K · 2025–2026",
+            "status": "Contract",
+            "date": "13 Mar 2025",
+            "iso": "2025-03-13",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Incidental engineering in support of the EW and EA communications jamming airborne and GROUND-BASED systems and LABORATO",
+            "sub": "Department of the Navy · US$551K · 2026–2027",
+            "status": "Contract",
+            "date": "30 Mar 2026",
+            "iso": "2026-03-30",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FYYJMAKMV115",
+            "url": "https://www.usaspending.gov/recipient/d6376a3c-253c-9703-c6cf-ff665661c904-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6893625F0272",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893625F0272_9700_N6893625D0012_9700"
+          },
+          {
+            "title": "USAspending.gov · N6893626F5142",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626F5142_9700_N6893625D0012_9700"
+          }
+        ]
+      },
+      "card_hash": "68438b521d7f66c9"
+    },
+    "syntonics-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SYNTONICS LLC is a US company, with its seat in Columbia. US federal spending records show US$150K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SYNTONICS LLC is a US company, with its seat in Columbia. US federal spending records show US$150K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Columbia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SNRRKV46JJB9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Columbia, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SNRRKV46JJB9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SYNTONICS LLC, UEI SNRRKV46JJB9",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/39d6819c-0c19-71ff-f5fb-95298e9ceec3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/39d6819c-0c19-71ff-f5fb-95298e9ceec3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Columbia",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SYNTONICS LLC is a US company, with its seat in Columbia. US federal spending records show US$150K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$150K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Columbia, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SNRRKV46JJB9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Expendable DATA exfiltration (EDEX) advancements",
+            "sub": "Department of the Navy · US$3.1M · 2023–2027",
+            "status": "Contract",
+            "date": "01 Aug 2023",
+            "iso": "2023-08-01",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$3.3M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SNRRKV46JJB9",
+            "url": "https://www.usaspending.gov/recipient/39d6819c-0c19-71ff-f5fb-95298e9ceec3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001423C2014",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001423C2014_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5ee02704d3ac41e7"
+    },
+    "unity-tactical-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UNITY TACTICAL LLC is a US company, with its seat in Broussard. US federal spending records show US$131K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "UNITY TACTICAL LLC is a US company, with its seat in Broussard. US federal spending records show US$131K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Broussard, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DUSAAD9RUXJ7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Broussard, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DUSAAD9RUXJ7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UNITY TACTICAL LLC, UEI DUSAAD9RUXJ7",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4265efe9-54dd-7838-aa90-da88d2acf468-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4265efe9-54dd-7838-aa90-da88d2acf468-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Broussard",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UNITY TACTICAL LLC is a US company, with its seat in Broussard. US federal spending records show US$131K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$131K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Broussard, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DUSAAD9RUXJ7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Unity weapon sight mounts and hardware",
+            "sub": "Department of the Navy · US$131K · 2026",
+            "status": "Contract",
+            "date": "10 Jul 2026",
+            "iso": "2026-07-10",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$262K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DUSAAD9RUXJ7",
+            "url": "https://www.usaspending.gov/recipient/4265efe9-54dd-7838-aa90-da88d2acf468-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0016426FL117",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426FL117_9700_N0016425DS506_9700"
+          }
+        ]
+      },
+      "card_hash": "ffcac4e34c2a6af6"
     }
   }
 }
