@@ -1210508,6 +1210508,242 @@
         ]
       },
       "card_hash": "971b539d035b81ad"
+    },
+    "icd-alloys-and-metals-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-19",
+      "status_label": "Reviewed card · 19 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ICD ALLOYS AND METALS, LLC is a US company registered in 2013, with its seat in Dover. US federal spending records show US$3.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "ICD ALLOYS AND METALS, LLC is a US company registered in 2013, with its seat in Dover. US federal spending records show US$3.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2013",
+            "Registered"
+          ],
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900Y660XQ5B2JX302",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2013",
+            "Registered"
+          ],
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900Y660XQ5B2JX302",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ICD ALLOYS AND METALS, LLC, LEI 254900Y660XQ5B2JX302",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900Y660XQ5B2JX302"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 19 Dec 2026",
+          "sources": 1,
+          "date": "19 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8efb654a-3815-a31b-c0f8-252fba203608-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8efb654a-3815-a31b-c0f8-252fba203608-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "19 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dover",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ICD ALLOYS AND METALS, LLC is a US company registered in 2013, with its seat in Dover. US federal spending records show US$3.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 19 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 19 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 19 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2013",
+            "Registered",
+            null
+          ],
+          [
+            "Dover, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900Y660XQ5B2JX302",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Domestic production of tantalum metals",
+            "sub": "Defense Logistics Agency · US$3.6M · 2026–2029",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$7.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900Y660XQ5B2JX302",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900Y660XQ5B2JX302"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/8efb654a-3815-a31b-c0f8-252fba203608-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SP470126C0030",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SP470126C0030_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "114d0a359c33cf45"
     }
   }
 }
