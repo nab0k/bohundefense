@@ -1265229,6 +1265229,184 @@
         ]
       },
       "card_hash": "ab002406d10510c9"
+    },
+    "airsatone-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AIRSATONE LLC is a US company, with its seat in Wentzville. US federal spending records show US$91K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "AIRSATONE LLC is a US company, with its seat in Wentzville. US federal spending records show US$91K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Wentzville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S6SGN37AUB48",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Wentzville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S6SGN37AUB48",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AIRSATONE LLC, UEI S6SGN37AUB48",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/aed71973-5f83-03a5-8fb1-bd7d6e8e032c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/aed71973-5f83-03a5-8fb1-bd7d6e8e032c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wentzville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AIRSATONE LLC is a US company, with its seat in Wentzville. US federal spending records show US$91K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$91K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Wentzville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI S6SGN37AUB48",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P4428",
+            "sub": "Defense Logistics Agency · US$59K · 2026",
+            "status": "Contract",
+            "date": "03 Aug 2026",
+            "iso": "2026-08-03",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526V2833",
+            "sub": "Defense Logistics Agency · US$32K · 2026",
+            "status": "Contract",
+            "date": "12 Feb 2026",
+            "iso": "2026-02-12",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$182K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI S6SGN37AUB48",
+            "url": "https://www.usaspending.gov/recipient/aed71973-5f83-03a5-8fb1-bd7d6e8e032c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P4428",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P4428_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V2833",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V2833_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "4f8ef3f2e0af3a95"
     }
   }
 }
