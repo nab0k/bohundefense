@@ -1268723,6 +1268723,184 @@
         ]
       },
       "card_hash": "357d60b9a2b58ca9"
+    },
+    "trylene-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TRYLENE, INC. is a US company, with its seat in Houston. US federal spending records show US$27K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Defense Microelectronics Activity.",
+        "overview": "TRYLENE, INC. is a US company, with its seat in Houston. US federal spending records show US$27K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Defense Microelectronics Activity."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PJHANNALLLW6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PJHANNALLLW6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TRYLENE, INC., UEI PJHANNALLLW6",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/6003e0a2-3a4f-1b01-a2ec-6ca31fd87cbd-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6003e0a2-3a4f-1b01-a2ec-6ca31fd87cbd-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Houston",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TRYLENE, INC. is a US company, with its seat in Houston. US federal spending records show US$27K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Defense Microelectronics Activity.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$27K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Defense Microelectronics Activity",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Houston, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PJHANNALLLW6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "PCB fabrication and assembly of microelectronic components to to DESIGN, FABRICATE, ASSEMBLE, BUILD, TEST, EVALUATE, VER",
+            "sub": "Defense Microelectronics Activity · US$14K · 2026",
+            "status": "Contract",
+            "date": "04 Aug 2026",
+            "iso": "2026-08-04",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "PCB fabrication and assembly of microelectronic components to provide FLEXIBLE, FULL-SPECTRUM microelectronics solutions",
+            "sub": "Defense Microelectronics Activity · US$12K · 2026",
+            "status": "Contract",
+            "date": "06 Mar 2026",
+            "iso": "2026-03-06",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Microelectronics Activity",
+            "sub": "Customer · US$53K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PJHANNALLLW6",
+            "url": "https://www.usaspending.gov/recipient/6003e0a2-3a4f-1b01-a2ec-6ca31fd87cbd-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ072726FE093",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ072726FE093_9700_HQ072726AE006_9700"
+          },
+          {
+            "title": "USAspending.gov · HQ072726FE043",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ072726FE043_9700_HQ072726AE006_9700"
+          }
+        ]
+      },
+      "card_hash": "d10bb630baa064f6"
     }
   }
 }
