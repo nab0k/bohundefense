@@ -1255697,6 +1255697,898 @@
         ]
       },
       "card_hash": "32f2ed5d679a5802"
+    },
+    "cts-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CTS Corporation is a US company registered in 1929, with its seat in Indianapolis. US federal spending records show US$300K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "CTS Corporation is a US company registered in 1929, with its seat in Indianapolis. US federal spending records show US$300K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1929",
+            "Registered"
+          ],
+          [
+            "Indianapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300YV1HQLBVHOI649",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1929",
+            "Registered"
+          ],
+          [
+            "Indianapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300YV1HQLBVHOI649",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CTS Corporation, LEI 549300YV1HQLBVHOI649",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300YV1HQLBVHOI649"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/180bc93d-e080-7225-ff1c-506177d2f958-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/180bc93d-e080-7225-ff1c-506177d2f958-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Indianapolis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CTS Corporation is a US company registered in 1929, with its seat in Indianapolis. US federal spending records show US$300K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$300K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Navy",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1929",
+            "Registered",
+            null
+          ],
+          [
+            "Indianapolis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300YV1HQLBVHOI649",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "The project WILL focus on improving the reproducibility and manufacturing efficiency for RING shaped geometries using CT",
+            "sub": "Department of the Navy · US$630K · 2025–2029",
+            "status": "Contract",
+            "date": "18 Sep 2025",
+            "iso": "2025-09-18",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$930K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300YV1HQLBVHOI649",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300YV1HQLBVHOI649"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/180bc93d-e080-7225-ff1c-506177d2f958-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001425C1328",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001425C1328_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "67433b76db0069dc"
+    },
+    "mwn-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MWN, LLC is a US company, with its seat in Ankeny. US federal spending records show US$59K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "MWN, LLC is a US company, with its seat in Ankeny. US federal spending records show US$59K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ankeny, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E64UFRWPGAH4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ankeny, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E64UFRWPGAH4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MWN, LLC, UEI E64UFRWPGAH4",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/ea06dc87-41ff-cc6d-cd38-bee4be8f12f7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ea06dc87-41ff-cc6d-cd38-bee4be8f12f7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ankeny",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MWN, LLC is a US company, with its seat in Ankeny. US federal spending records show US$59K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$59K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Ankeny, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI E64UFRWPGAH4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "96514760851471",
+            "sub": "Department of the Army · US$59K · 2026",
+            "status": "Contract",
+            "date": "27 Mar 2026",
+            "iso": "2026-03-27",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$117K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI E64UFRWPGAH4",
+            "url": "https://www.usaspending.gov/recipient/ea06dc87-41ff-cc6d-cd38-bee4be8f12f7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W912EK26CA017",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912EK26CA017_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "7a3e660a17ee557d"
+    },
+    "new-wave-design-verification-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NEW WAVE DESIGN & VERIFICATION LLC is a US company, with its seat in Eden Prairie. US federal spending records show US$56K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "NEW WAVE DESIGN & VERIFICATION LLC is a US company, with its seat in Eden Prairie. US federal spending records show US$56K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Eden Prairie, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JQA2ZFLHC8Z6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Eden Prairie, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JQA2ZFLHC8Z6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NEW WAVE DESIGN & VERIFICATION LLC, UEI JQA2ZFLHC8Z6",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/47afc267-af4a-8139-dfb5-0d436620ad78-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/47afc267-af4a-8139-dfb5-0d436620ad78-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Eden Prairie",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NEW WAVE DESIGN & VERIFICATION LLC is a US company, with its seat in Eden Prairie. US federal spending records show US$56K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$56K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Eden Prairie, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JQA2ZFLHC8Z6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "New WAVE design brand field programmable GATE array cards",
+            "sub": "Department of the Navy · US$56K · 2026–2027",
+            "status": "Contract",
+            "date": "20 Aug 2026",
+            "iso": "2026-08-20",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$112K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JQA2ZFLHC8Z6",
+            "url": "https://www.usaspending.gov/recipient/47afc267-af4a-8139-dfb5-0d436620ad78-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6133126P0199",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6133126P0199_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "7bf0ab55afffebd1"
+    },
+    "shadin-lp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SHADIN LP is a US company, with its seat in Eden Prairie. US federal spending records show US$56K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SHADIN LP is a US company, with its seat in Eden Prairie. US federal spending records show US$56K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Eden Prairie, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CWEAXKEMGD25",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Eden Prairie, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CWEAXKEMGD25",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SHADIN LP, UEI CWEAXKEMGD25",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/deb5bc29-9bb8-b314-7506-c3a48be6c48c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/deb5bc29-9bb8-b314-7506-c3a48be6c48c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Eden Prairie",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SHADIN LP is a US company, with its seat in Eden Prairie. US federal spending records show US$56K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$56K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Eden Prairie, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CWEAXKEMGD25",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126P7743",
+            "sub": "Defense Logistics Agency · US$56K · 2026",
+            "status": "Contract",
+            "date": "16 Jun 2026",
+            "iso": "2026-06-16",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$112K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CWEAXKEMGD25",
+            "url": "https://www.usaspending.gov/recipient/deb5bc29-9bb8-b314-7506-c3a48be6c48c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126P7743",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126P7743_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "26f0a765d6467304"
+    },
+    "steve-lieber-associates-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "STEVE LIEBER & ASSOCIATES, INC. is a US company, with its seat in Webster. US federal spending records show US$59K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "STEVE LIEBER & ASSOCIATES, INC. is a US company, with its seat in Webster. US federal spending records show US$59K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Webster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LU4QK7BUNWL5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Webster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LU4QK7BUNWL5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity STEVE LIEBER & ASSOCIATES, INC., UEI LU4QK7BUNWL5",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4805169f-69be-79e0-e284-35a3daf928c1-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4805169f-69be-79e0-e284-35a3daf928c1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Webster",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "STEVE LIEBER & ASSOCIATES, INC. is a US company, with its seat in Webster. US federal spending records show US$59K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$59K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Webster, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LU4QK7BUNWL5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "BLUE force tracking (BFT) aircraft TRI-BAND PUCK antenna",
+            "sub": "Department of the Air Force · US$59K · 2026",
+            "status": "Contract",
+            "date": "26 Jun 2026",
+            "iso": "2026-06-26",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$117K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LU4QK7BUNWL5",
+            "url": "https://www.usaspending.gov/recipient/4805169f-69be-79e0-e284-35a3daf928c1-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA441726P0055",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA441726P0055_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "ae68c205cfb64c31"
     }
   }
 }
