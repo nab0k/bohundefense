@@ -1260597,6 +1260597,170 @@
         ]
       },
       "card_hash": "f763b25748892846"
+    },
+    "a3-meridian-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "A3 MERIDIAN LLC is a US company, with its seat in South San Francisco. US federal spending records show US$41K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "A3 MERIDIAN LLC is a US company, with its seat in South San Francisco. US federal spending records show US$41K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "South San Francisco, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Q41ZVNRNNZ63",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "South San Francisco, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Q41ZVNRNNZ63",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity A3 MERIDIAN LLC, UEI Q41ZVNRNNZ63",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/7b4004fc-12a1-54f8-4243-c300751a4750-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7b4004fc-12a1-54f8-4243-c300751a4750-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "South San Francisco",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "A3 MERIDIAN LLC is a US company, with its seat in South San Francisco. US federal spending records show US$41K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$41K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "South San Francisco, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI Q41ZVNRNNZ63",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P1783",
+            "sub": "Defense Logistics Agency · US$41K · 2026",
+            "status": "Contract",
+            "date": "08 Jun 2026",
+            "iso": "2026-06-08",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$83K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI Q41ZVNRNNZ63",
+            "url": "https://www.usaspending.gov/recipient/7b4004fc-12a1-54f8-4243-c300751a4750-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1783",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1783_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "05a8404d0a083658"
     }
   }
 }
