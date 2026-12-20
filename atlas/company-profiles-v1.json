@@ -1253583,6 +1253583,1184 @@
         ]
       },
       "card_hash": "33fc7422d54a96d0"
+    },
+    "norsat-international-inc": {
+      "developments": [],
+      "country": "CA",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NORSAT INTERNATIONAL INC. is a Canadian company, with its seat in Richmond. Canada’s open contract records list 19 federal contracts with it (2017–2026). US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "NORSAT INTERNATIONAL INC. is a Canadian company, with its seat in Richmond. Canada’s open contract records list 19 federal contracts with it (2017–2026). US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Richmond, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300IGKNFIJEZE4072",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Richmond, Canada",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300IGKNFIJEZE4072",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NORSAT INTERNATIONAL INC., LEI 549300IGKNFIJEZE4072",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300IGKNFIJEZE4072"
+        },
+        {
+          "claim": "Contracts with the Government of Canada",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Open Government Canada",
+          "href": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9cdd1316-991b-516a-3178-d6e7f1cc981e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Richmond",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NORSAT INTERNATIONAL INC. is a Canadian company, with its seat in Richmond. Canada’s open contract records list 19 federal contracts with it (2017–2026). US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "19",
+            "label": "contracts on record",
+            "src": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "value": "C$273K",
+            "label": "largest: Royal Canadian Mounted Police, 2017",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Richmond, Canada",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300IGKNFIJEZE4072",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$273K · 2017",
+            "status": "Contract",
+            "date": "06 Jul 2017",
+            "iso": "2017-07-06",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$60K · 2017",
+            "status": "Contract",
+            "date": "28 Aug 2017",
+            "iso": "2017-08-28",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$58K · 2020–2021",
+            "status": "Contract",
+            "date": "21 Dec 2020",
+            "iso": "2020-12-21",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$45K · 2018",
+            "status": "Contract",
+            "date": "25 Apr 2018",
+            "iso": "2018-04-25",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$27K · 2017",
+            "status": "Contract",
+            "date": "13 Jul 2017",
+            "iso": "2017-07-13",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$25K · 2022",
+            "status": "Contract",
+            "date": "16 Jun 2022",
+            "iso": "2022-06-16",
+            "ongoing": false,
+            "src": 8
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$24K · 2018",
+            "status": "Contract",
+            "date": "31 Oct 2018",
+            "iso": "2018-10-31",
+            "ongoing": false,
+            "src": 9
+          },
+          {
+            "title": "Communications/Networking equipment (includes analog, digital and combined analog/digital equipment, cabling, parts and peripherals)",
+            "sub": "Royal Canadian Mounted Police · C$23K · 2017–2018",
+            "status": "Contract",
+            "date": "26 Oct 2017",
+            "iso": "2017-10-26",
+            "ongoing": false,
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Royal Canadian Mounted Police",
+            "sub": "Customer · C$534K · 18 contracts",
+            "status": "verified",
+            "src": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Parks Canada",
+            "sub": "Customer · 1 contract",
+            "status": "verified",
+            "src": [
+              11
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300IGKNFIJEZE4072",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300IGKNFIJEZE4072"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/9cdd1316-991b-516a-3178-d6e7f1cc981e-C/latest"
+          },
+          {
+            "title": "Open Government Canada · C-2017-2018-Q2-00766",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2017-2018-Q2-00766"
+          },
+          {
+            "title": "Open Government Canada · C-2017-2018-Q2-00457",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2017-2018-Q2-00457"
+          },
+          {
+            "title": "Open Government Canada · C-2020-2021-Q3-00878",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2020-2021-Q3-00878"
+          },
+          {
+            "title": "Open Government Canada · C-2018-2019-Q2-01119",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2018-2019-Q2-01119"
+          },
+          {
+            "title": "Open Government Canada · C-2017-2018-Q2-00150",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2017-2018-Q2-00150"
+          },
+          {
+            "title": "Open Government Canada · C-2022-2023-Q1-00496",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2022-2023-Q1-00496"
+          },
+          {
+            "title": "Open Government Canada · C-2018-2019-Q3-00328",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2018-2019-Q3-00328"
+          },
+          {
+            "title": "Open Government Canada · C-2017-2018-Q3-00640",
+            "url": "https://search.open.canada.ca/contracts/record/rcmp-grc,C-2017-2018-Q3-00640"
+          },
+          {
+            "title": "Open Government Canada · contracts",
+            "url": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b"
+          }
+        ]
+      },
+      "card_hash": "f338c51cd4c262e9"
+    },
+    "butler-supply-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BUTLER SUPPLY, INC. is a US company, with its seat in Paducah. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "BUTLER SUPPLY, INC. is a US company, with its seat in Paducah. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Paducah, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EJWGYWFMY4T4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Paducah, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EJWGYWFMY4T4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BUTLER SUPPLY, INC., UEI EJWGYWFMY4T4",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4e06f787-3df7-bafb-4161-0fde6fd2a8ad-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4e06f787-3df7-bafb-4161-0fde6fd2a8ad-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Paducah",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BUTLER SUPPLY, INC. is a US company, with its seat in Paducah. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$65K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Paducah, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EJWGYWFMY4T4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "This is for the supply of electrical breakers to mcalpine locks and DAM. BID shall \\NINCLUDE purchase and delivery to mc",
+            "sub": "Department of the Army · US$65K · 2025–2026",
+            "status": "Contract",
+            "date": "22 Dec 2025",
+            "iso": "2025-12-22",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$130K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EJWGYWFMY4T4",
+            "url": "https://www.usaspending.gov/recipient/4e06f787-3df7-bafb-4161-0fde6fd2a8ad-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W912QR26FA042",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912QR26FA042_9700_W912QR25A0002_9700"
+          }
+        ]
+      },
+      "card_hash": "239d5556645ed04f"
+    },
+    "lb-supply-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LB SUPPLY LLC is a US company, with its seat in Midlothian. US federal spending records show US$69K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "LB SUPPLY LLC is a US company, with its seat in Midlothian. US federal spending records show US$69K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Midlothian, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K3NUKXQLGEW5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Midlothian, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI K3NUKXQLGEW5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LB SUPPLY LLC, UEI K3NUKXQLGEW5",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/25d2e321-7c52-0312-17d3-8dc96cd29b9d-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/25d2e321-7c52-0312-17d3-8dc96cd29b9d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Midlothian",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LB SUPPLY LLC is a US company, with its seat in Midlothian. US federal spending records show US$69K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$69K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Midlothian, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI K3NUKXQLGEW5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P1007",
+            "sub": "Defense Logistics Agency · US$69K · 2026",
+            "status": "Contract",
+            "date": "10 Mar 2026",
+            "iso": "2026-03-10",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$137K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI K3NUKXQLGEW5",
+            "url": "https://www.usaspending.gov/recipient/25d2e321-7c52-0312-17d3-8dc96cd29b9d-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1007",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1007_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3bf64356117b52c0"
+    },
+    "precision-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PRECISION TECHNOLOGIES INC is a US company, with its seat in Elgin. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "PRECISION TECHNOLOGIES INC is a US company, with its seat in Elgin. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Elgin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NZS4Z596SFV9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Elgin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NZS4Z596SFV9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PRECISION TECHNOLOGIES INC, UEI NZS4Z596SFV9",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/02bb1568-6ebc-e42d-82eb-ebd3399e7b34-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/02bb1568-6ebc-e42d-82eb-ebd3399e7b34-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Elgin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PRECISION TECHNOLOGIES INC is a US company, with its seat in Elgin. US federal spending records show US$71K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$71K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Elgin, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NZS4Z596SFV9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "CALL 0007 award for precision TECHNOLOGIES, INC.",
+            "sub": "Department of the Navy · US$65K · 2026",
+            "status": "Contract",
+            "date": "27 Apr 2026",
+            "iso": "2026-04-27",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "CALL 0003 award for precision PCB.",
+            "sub": "Department of the Navy · US$7K · 2025",
+            "status": "Contract",
+            "date": "31 Oct 2025",
+            "iso": "2025-10-31",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$143K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NZS4Z596SFV9",
+            "url": "https://www.usaspending.gov/recipient/02bb1568-6ebc-e42d-82eb-ebd3399e7b34-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0017826FA404",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017826FA404_9700_N0017825A1410_9700"
+          },
+          {
+            "title": "USAspending.gov · N0017826FA400",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017826FA400_9700_N0017825A1410_9700"
+          }
+        ]
+      },
+      "card_hash": "0fea0f717d264e23"
+    },
+    "surface-mount-depot-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SURFACE MOUNT DEPOT INC is a US company, with its seat in Oklahoma City. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "SURFACE MOUNT DEPOT INC is a US company, with its seat in Oklahoma City. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Oklahoma City, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KZF3WTJJLDK7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Oklahoma City, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KZF3WTJJLDK7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SURFACE MOUNT DEPOT INC, UEI KZF3WTJJLDK7",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d60a0fce-0f58-3bef-5918-93530963d918-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d60a0fce-0f58-3bef-5918-93530963d918-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Oklahoma City",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SURFACE MOUNT DEPOT INC is a US company, with its seat in Oklahoma City. US federal spending records show US$65K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$65K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Oklahoma City, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KZF3WTJJLDK7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P1492",
+            "sub": "Defense Logistics Agency · US$65K · 2026",
+            "status": "Contract",
+            "date": "15 Jan 2026",
+            "iso": "2026-01-15",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$130K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KZF3WTJJLDK7",
+            "url": "https://www.usaspending.gov/recipient/d60a0fce-0f58-3bef-5918-93530963d918-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1492",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1492_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "dfe8db55698efaf9"
+    },
+    "utah-state-university": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UTAH STATE UNIVERSITY is a US company, with its seat in Logan. US federal spending records show US$325K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "UTAH STATE UNIVERSITY is a US company, with its seat in Logan. US federal spending records show US$325K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Logan, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SPE2YDWHDYU4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Logan, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SPE2YDWHDYU4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UTAH STATE UNIVERSITY, UEI SPE2YDWHDYU4",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d345a8ea-b0ac-7e5d-b949-6507917f2140-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d345a8ea-b0ac-7e5d-b949-6507917f2140-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Logan",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UTAH STATE UNIVERSITY is a US company, with its seat in Logan. US federal spending records show US$325K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$325K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Logan, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SPE2YDWHDYU4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Research and development - labor (BY)",
+            "sub": "Department of the Navy · US$662K · 2024–2026",
+            "status": "Contract",
+            "date": "01 Dec 2024",
+            "iso": "2024-12-01",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Biomaterial protein and fiber development (BRDL)",
+            "sub": "Department of the Navy · US$325K · 2026",
+            "status": "Contract",
+            "date": "11 Mar 2026",
+            "iso": "2026-03-11",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.3M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SPE2YDWHDYU4",
+            "url": "https://www.usaspending.gov/recipient/d345a8ea-b0ac-7e5d-b949-6507917f2140-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6133124F0116",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6133124F0116_9700_N6133124D0010_9700"
+          },
+          {
+            "title": "USAspending.gov · N6133126F0054",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6133126F0054_9700_N6133124D0010_9700"
+          }
+        ]
+      },
+      "card_hash": "15b6c4d7d75aadf6"
     }
   }
 }
