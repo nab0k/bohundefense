@@ -1244391,6 +1244391,625 @@
         ]
       },
       "card_hash": "eef64e10aace2a15"
+    },
+    "cps-technologies-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CPS TECHNOLOGIES CORP. is a US company registered in 1987, with its seat in Wilmington. US federal spending records show US$706K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "overview": "CPS TECHNOLOGIES CORP. is a US company registered in 1987, with its seat in Wilmington. US federal spending records show US$706K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1987",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 529900V9XT8Q26X56N45",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1987",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 529900V9XT8Q26X56N45",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CPS TECHNOLOGIES CORP., LEI 529900V9XT8Q26X56N45",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/529900V9XT8Q26X56N45"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/33f88110-f168-0a9c-d623-61a55bc17a6d-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/33f88110-f168-0a9c-d623-61a55bc17a6d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CPS TECHNOLOGIES CORP. is a US company registered in 1987, with its seat in Wilmington. US federal spending records show US$706K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$706K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "US$606K",
+            "label": "largest customer: Department of the Army",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "1987",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 529900V9XT8Q26X56N45",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "A2-9957 STTR PH II CPS",
+            "sub": "Department of the Army · US$1.1M · 2025–2027",
+            "status": "Contract",
+            "date": "22 Sep 2025",
+            "iso": "2025-09-22",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "This is an award of a base contract under small business innovative research program topic 25.1-002.",
+            "sub": "Department of the Navy · US$240K · 2025–2026",
+            "status": "Contract",
+            "date": "15 Jul 2025",
+            "iso": "2025-07-15",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$1.8M · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$340K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 529900V9XT8Q26X56N45",
+            "url": "https://api.gleif.org/api/v1/lei-records/529900V9XT8Q26X56N45"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/33f88110-f168-0a9c-d623-61a55bc17a6d-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W15QKN25CA029",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25CA029_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · M6785425C6523",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_M6785425C6523_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "81c7ccc3d8608add"
+    },
+    "smiths-detection-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SMITHS DETECTION INC. is a US company, with its seat in Edgewood. US federal spending records show US$121K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "SMITHS DETECTION INC. is a US company, with its seat in Edgewood. US federal spending records show US$121K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Edgewood, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FHKLJV1NP651",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Edgewood, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FHKLJV1NP651",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SMITHS DETECTION INC., UEI FHKLJV1NP651",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f3261357-004d-9f85-a1b9-c147727004ca-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f3261357-004d-9f85-a1b9-c147727004ca-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Edgewood",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SMITHS DETECTION INC. is a US company, with its seat in Edgewood. US federal spending records show US$121K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$121K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Edgewood, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FHKLJV1NP651",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "NEXT generation chemical detector 1 aerosol and vapor chemical detector EFFORT.",
+            "sub": "Department of the Army · US$47.6M · 2018–2026",
+            "status": "Contract",
+            "date": "07 Sep 2018",
+            "iso": "2018-09-07",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$47.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FHKLJV1NP651",
+            "url": "https://www.usaspending.gov/recipient/f3261357-004d-9f85-a1b9-c147727004ca-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911SR18C0033",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911SR18C0033_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8c27262d18380357"
+    },
+    "the-administrators-of-tulane-educational-fund": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THE ADMINISTRATORS OF THE TULANE EDUCATIONAL FUND is a US company registered in 1951, with its seat in New Orleans. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "THE ADMINISTRATORS OF THE TULANE EDUCATIONAL FUND is a US company registered in 1951, with its seat in New Orleans. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1951",
+            "Registered"
+          ],
+          [
+            "New Orleans, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI L2H9SS8OA6BBRUZ33457",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1951",
+            "Registered"
+          ],
+          [
+            "New Orleans, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI L2H9SS8OA6BBRUZ33457",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THE ADMINISTRATORS OF THE TULANE EDUCATIONAL FUND, LEI L2H9SS8OA6BBRUZ33457",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/L2H9SS8OA6BBRUZ33457"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ce600306-35f6-a322-8af6-77e17ec30fe9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "New Orleans",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THE ADMINISTRATORS OF THE TULANE EDUCATIONAL FUND is a US company registered in 1951, with its seat in New Orleans. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1951",
+            "Registered",
+            null
+          ],
+          [
+            "New Orleans, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI L2H9SS8OA6BBRUZ33457",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI L2H9SS8OA6BBRUZ33457",
+            "url": "https://api.gleif.org/api/v1/lei-records/L2H9SS8OA6BBRUZ33457"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/ce600306-35f6-a322-8af6-77e17ec30fe9-C/latest"
+          }
+        ]
+      },
+      "card_hash": "0be7bd4660bf4734"
     }
   }
 }
