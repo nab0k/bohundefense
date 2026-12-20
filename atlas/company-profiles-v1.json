@@ -442583,8 +442583,29 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "QUICKBLOCK",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "QUICKBLOCK",
+              "QUICKBLOCK propose un système de cube modulable, conçu pour être assemblé rapidement par n’importe quel utilisateur.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -442697,7 +442718,7 @@
           }
         ]
       },
-      "card_hash": "094ad895f43d25e7"
+      "card_hash": "b69f4332127ccc9c"
     },
     "costruzioni-aeronautiche-tecnam-s-p-a": {
       "developments": [
@@ -1232404,6 +1232425,603 @@
         ]
       },
       "card_hash": "f4fed19a401c83e6"
+    },
+    "delaire-usa-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DELAIRE USA INC is a US company, with its seat in Eatontown. US federal spending records show US$474K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy.",
+        "overview": "DELAIRE USA INC is a US company, with its seat in Eatontown. US federal spending records show US$474K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Eatontown, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G11WN3JARNJ5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Eatontown, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI G11WN3JARNJ5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DELAIRE USA INC, UEI G11WN3JARNJ5",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/bf6dbdc4-ee7c-40df-7e2f-842cc000b076-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/bf6dbdc4-ee7c-40df-7e2f-842cc000b076-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Eatontown",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DELAIRE USA INC is a US company, with its seat in Eatontown. US federal spending records show US$474K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$474K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$340K",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Eatontown, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI G11WN3JARNJ5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Walts cables",
+            "sub": "Department of the Navy · US$340K · 2026",
+            "status": "Contract",
+            "date": "03 Jun 2026",
+            "iso": "2026-06-03",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526P5042",
+            "sub": "Defense Logistics Agency · US$68K · 2026–2027",
+            "status": "Contract",
+            "date": "15 Sep 2026",
+            "iso": "2026-09-15",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Cable assembly",
+            "sub": "Department of the Army · US$46K · 2026–2027",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE4A626PS710",
+            "sub": "Defense Logistics Agency · US$13K · 2026–2027",
+            "status": "Contract",
+            "date": "22 Jun 2026",
+            "iso": "2026-06-22",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE4A626V5054",
+            "sub": "Defense Logistics Agency · US$7K · 2025–2026",
+            "status": "Contract",
+            "date": "10 Dec 2025",
+            "iso": "2025-12-10",
+            "ongoing": false,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$681K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$175K · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$92K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI G11WN3JARNJ5",
+            "url": "https://www.usaspending.gov/recipient/bf6dbdc4-ee7c-40df-7e2f-842cc000b076-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6660426P0190",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6660426P0190_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P5042",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P5042_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W912CH26P0069",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26P0069_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626PS710",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626PS710_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A626V5054",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626V5054_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "979cbee1aa423c17"
+    },
+    "dimensional-communications-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DIMENSIONAL COMMUNICATIONS, INC. is a US company, with its seat in Mount Vernon. US federal spending records show US$81K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "DIMENSIONAL COMMUNICATIONS, INC. is a US company, with its seat in Mount Vernon. US federal spending records show US$81K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Mount Vernon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HGEDNN3PJM96",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Mount Vernon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HGEDNN3PJM96",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DIMENSIONAL COMMUNICATIONS, INC., UEI HGEDNN3PJM96",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/aa6eb092-d0e8-02ed-52e7-a2e67c661120-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/aa6eb092-d0e8-02ed-52e7-a2e67c661120-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Mount Vernon",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DIMENSIONAL COMMUNICATIONS, INC. is a US company, with its seat in Mount Vernon. US federal spending records show US$81K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$81K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Mount Vernon, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI HGEDNN3PJM96",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Upgrade conference ROOM AV system",
+            "sub": "Department of the Army · US$81K · 2026",
+            "status": "Contract",
+            "date": "16 Sep 2026",
+            "iso": "2026-09-16",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$163K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI HGEDNN3PJM96",
+            "url": "https://www.usaspending.gov/recipient/aa6eb092-d0e8-02ed-52e7-a2e67c661120-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911S826PA046",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911S826PA046_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "3a57f5a4eb808f5b"
+    },
+    "r-l-morrissey-associates-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-20",
+      "status_label": "Reviewed card · 20 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "R. L. MORRISSEY & ASSOCIATES, INC. is a US company registered in 1982, with its seat in Solon. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "R. L. MORRISSEY & ASSOCIATES, INC. is a US company registered in 1982, with its seat in Solon. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "1982",
+            "Registered"
+          ],
+          [
+            "Solon, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300DGACROOBO78718",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "1982",
+            "Registered"
+          ],
+          [
+            "Solon, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300DGACROOBO78718",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity R. L. MORRISSEY & ASSOCIATES, INC., LEI 549300DGACROOBO78718",
+          "sources": 1,
+          "date": "20 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300DGACROOBO78718"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8b7411ab-0da7-bf3b-c4c6-b259aa33bfd8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "20 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Solon",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "R. L. MORRISSEY & ASSOCIATES, INC. is a US company registered in 1982, with its seat in Solon. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "1982",
+            "Registered",
+            null
+          ],
+          [
+            "Solon, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300DGACROOBO78718",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300DGACROOBO78718",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300DGACROOBO78718"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/8b7411ab-0da7-bf3b-c4c6-b259aa33bfd8-C/latest"
+          }
+        ]
+      },
+      "card_hash": "ed4a1878f4b18cff"
     }
   }
 }
