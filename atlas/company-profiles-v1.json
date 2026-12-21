@@ -140444,7 +140444,7 @@
           }
         ]
       },
-      "card_hash": "faf744b093d17e20"
+      "card_hash": "f852aa78511c3a65"
     },
     "sitime": {
       "developments": [],
@@ -1311593,6 +1311593,334 @@
         ]
       },
       "card_hash": "4d12328d14194358"
+    },
+    "emet-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EMET CORP is a US company, with its seat in Buena Park. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "EMET CORP is a US company, with its seat in Buena Park. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Buena Park, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RLJ2AH1ZESR9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Buena Park, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RLJ2AH1ZESR9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EMET CORP, UEI RLJ2AH1ZESR9",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/0c8b6290-0cd0-66a2-51f0-d84edf8b59e8-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/0c8b6290-0cd0-66a2-51f0-d84edf8b59e8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Buena Park",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EMET CORP is a US company, with its seat in Buena Park. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$16K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Buena Park, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI RLJ2AH1ZESR9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M026V1996",
+            "sub": "Defense Logistics Agency · US$16K · 2026",
+            "status": "Contract",
+            "date": "20 Jan 2026",
+            "iso": "2026-01-20",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$33K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI RLJ2AH1ZESR9",
+            "url": "https://www.usaspending.gov/recipient/0c8b6290-0cd0-66a2-51f0-d84edf8b59e8-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026V1996",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026V1996_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "eef2455b491143d6"
+    },
+    "wess-del-incorporated": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "WESS-DEL INCORPORATED is a US company, with its seat in San Jose. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "WESS-DEL INCORPORATED is a US company, with its seat in San Jose. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "San Jose, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PL64U1TYLNG5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "San Jose, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PL64U1TYLNG5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity WESS-DEL INCORPORATED, UEI PL64U1TYLNG5",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/951637cb-be1c-c219-71fc-e440c382e198-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/951637cb-be1c-c219-71fc-e440c382e198-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Jose",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "WESS-DEL INCORPORATED is a US company, with its seat in San Jose. US federal spending records show US$16K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$16K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "San Jose, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PL64U1TYLNG5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Beryllium socket",
+            "sub": "Defense Logistics Agency · US$16K · 2026",
+            "status": "Contract",
+            "date": "23 Jun 2026",
+            "iso": "2026-06-23",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$32K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PL64U1TYLNG5",
+            "url": "https://www.usaspending.gov/recipient/951637cb-be1c-c219-71fc-e440c382e198-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPMYM326P1131",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPMYM326P1131_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "2f3691e30b676e08"
     }
   }
 }
