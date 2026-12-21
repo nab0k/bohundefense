@@ -140026,8 +140026,8 @@
         ]
       ],
       "about": {
-        "workspace": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,344 contracts; the largest customer is the Department of the Navy.",
-        "overview": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,344 contracts; the largest customer is the Department of the Navy."
+        "workspace": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,348 contracts; the largest customer is the Department of the Navy.",
+        "overview": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,348 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -140106,7 +140106,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,344 contracts; the largest customer is the Department of the Navy.",
+        "lead": "NORTHROP GRUMMAN SYSTEMS CORPORATION is a US company, with its seat in Melbourne. US federal spending records show US$4.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,348 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
@@ -140119,7 +140119,7 @@
             ]
           },
           {
-            "value": "1,344",
+            "value": "1,348",
             "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
             "src": [
               1
@@ -140444,7 +140444,7 @@
           }
         ]
       },
-      "card_hash": "eb2edd90bed7a76b"
+      "card_hash": "faf744b093d17e20"
     },
     "sitime": {
       "developments": [],
@@ -1317018,6 +1317018,393 @@
         ]
       },
       "card_hash": "077184947ca57c60"
+    },
+    "hitachi-high-tech-america-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "HITACHI HIGH-TECH AMERICA, INC. is a US company registered in 2001, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "HITACHI HIGH-TECH AMERICA, INC. is a US company registered in 2001, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2001",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493008WM12P64ICVC93",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2001",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493008WM12P64ICVC93",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity HITACHI HIGH-TECH AMERICA, INC., LEI 5493008WM12P64ICVC93",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493008WM12P64ICVC93"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/1faf93c1-be20-a35d-578d-4dc2a9448167-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "HITACHI HIGH-TECH AMERICA, INC. is a US company registered in 2001, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2001",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493008WM12P64ICVC93",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493008WM12P64ICVC93",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493008WM12P64ICVC93"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/1faf93c1-be20-a35d-578d-4dc2a9448167-C/latest"
+          }
+        ]
+      },
+      "card_hash": "455fee2b5dad6c67"
+    },
+    "university-corporation-for-atmospheric-research": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH is a US company, with its seat in Boulder. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH is a US company, with its seat in Boulder. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Boulder, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300S2W114Y8XHNO98",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Boulder, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300S2W114Y8XHNO98",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH, LEI 549300S2W114Y8XHNO98",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/549300S2W114Y8XHNO98"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/17129f15-ee78-f634-b9dd-d59533e0ca8e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Boulder",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH is a US company, with its seat in Boulder. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026",
+            "src": [
+              4
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              4
+            ]
+          },
+          {
+            "value": "US$1.7M",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Boulder, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300S2W114Y8XHNO98",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Commercial weather DATA PROGRAM: commercial and classified DATA assessment",
+            "sub": "Department of the Air Force · US$9.5M · 2020–2026",
+            "status": "Contract",
+            "date": "15 Oct 2020",
+            "iso": "2020-10-15",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "The research and development of the navys neptune SYSTEM. neptune is a spectral element solver for the COMPRESSIBLE, NON",
+            "sub": "Department of the Navy · US$3.0M · 2025–2027",
+            "status": "Contract",
+            "date": "29 Apr 2025",
+            "iso": "2025-04-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$10.8M · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$4.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300S2W114Y8XHNO98",
+            "url": "https://search.gleif.org/#/record/549300S2W114Y8XHNO98"
+          },
+          {
+            "title": "USAspending.gov · FA873021C0008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA873021C0008_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017325F2424",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017325F2424_9700_N0017325D2403_9700"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 21 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/17129f15-ee78-f634-b9dd-d59533e0ca8e-C/latest"
+          }
+        ]
+      },
+      "card_hash": "79a6dc1026112379"
     }
   }
 }
