@@ -164427,8 +164427,8 @@
     "serco-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-01",
-      "status_label": "Reviewed card · 01 Dec 2026",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -164438,8 +164438,8 @@
         ]
       ],
       "about": {
-        "workspace": "SERCO INC. is a US company, with its seat in Arlington. US federal spending records show US$14.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
-        "overview": "SERCO INC. is a US company, with its seat in Arlington. US federal spending records show US$14.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3 contracts; the largest customer is the Department of the Army."
+        "workspace": "SERCO INC. is a US company, with its seat in Arlington. US federal spending records show US$16.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "overview": "SERCO INC. is a US company, with its seat in Arlington. US federal spending records show US$16.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -164448,7 +164448,7 @@
             "Headquarters"
           ],
           [
-            "LEI 549300IOY1KKX4KLK978",
+            "UEI MFA3QKYKLL31",
             "Register"
           ]
         ],
@@ -164458,7 +164458,7 @@
             "Headquarters"
           ],
           [
-            "LEI 549300IOY1KKX4KLK978",
+            "UEI MFA3QKYKLL31",
             "Register"
           ]
         ]
@@ -164486,17 +164486,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity SERCO INC., LEI 549300IOY1KKX4KLK978",
+          "claim": "Legal entity SERCO INC., UEI MFA3QKYKLL31",
           "sources": 1,
-          "date": "01 Dec 2026",
+          "date": "21 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://search.gleif.org/#/record/549300IOY1KKX4KLK978"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/18d1839c-e0d6-40bf-7bc1-2c1bd6ec9da8-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 1 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
           "sources": 1,
-          "date": "01 Dec 2026",
+          "date": "21 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/18d1839c-e0d6-40bf-7bc1-2c1bd6ec9da8-C/latest"
@@ -164504,7 +164504,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "01 Dec 2026",
+          "date": "21 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -164518,23 +164518,23 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SERCO INC. is a US company, with its seat in Arlington. US federal spending records show US$14.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 1 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
+        "lead": "SERCO INC. is a US company, with its seat in Arlington. US federal spending records show US$16.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$14.5M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 1 Dec 2026, almost all Department of the Army",
+            "value": "US$16.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Army",
             "src": [
-              5
+              1
             ]
           },
           {
             "value": "3",
-            "label": "contracts with activity, FY2026–27, to 1 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
             "src": [
-              5
+              1
             ]
           }
         ],
@@ -164545,7 +164545,7 @@
             null
           ],
           [
-            "LEI 549300IOY1KKX4KLK978",
+            "UEI MFA3QKYKLL31",
             "Register",
             1
           ]
@@ -164553,16 +164553,16 @@
         "activity": [
           {
             "title": "Homeland defense - integrated AIR defense systems providing scientific and technological advice and recommendations on t",
-            "sub": "Department of the Army · US$53.8M · 2022–2026",
+            "sub": "Department of the Army · US$54.5M · 2022–2027",
             "status": "Contract",
             "date": "30 Jan 2022",
             "iso": "2022-01-30",
-            "ongoing": false,
+            "ongoing": true,
             "src": 2
           },
           {
             "title": "DESIGN, DEVELOPMENT, demonstration and integration (D3I) domain 3: reagan TEST SITE (RTS) technology development support",
-            "sub": "Department of the Army · US$47.8M · 2019–2026",
+            "sub": "Department of the Army · US$48.8M · 2019–2026",
             "status": "Contract",
             "date": "15 Aug 2019",
             "iso": "2019-08-15",
@@ -164583,12 +164583,12 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$116.0M · 2 contracts",
+            "sub": "Customer · US$119.5M · 2 contracts",
             "status": "verified",
             "src": [
+              1,
               2,
-              3,
-              5
+              3
             ]
           },
           {
@@ -164607,19 +164607,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              6
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "New Zealand Defence Force",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer · reported, not confirmed",
-            "status": "candidate",
-            "quote": "Serco has retained its Navigation Training Services contract with the New Zealand Defence Force, extending a commercial relationship supporting specialist maritime instruction and the professional development of naval personnel.",
-            "src": [
-              7
+              5
             ]
           }
         ],
@@ -164627,8 +164615,8 @@
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 549300IOY1KKX4KLK978",
-            "url": "https://search.gleif.org/#/record/549300IOY1KKX4KLK978"
+            "title": "Register · UEI MFA3QKYKLL31",
+            "url": "https://www.usaspending.gov/recipient/18d1839c-e0d6-40bf-7bc1-2c1bd6ec9da8-C/latest"
           },
           {
             "title": "USAspending.gov · W9126022FD107",
@@ -164643,20 +164631,12 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_0003_9700_W9113M16D0008_9700"
           },
           {
-            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 1 Dec 2026",
-            "url": "https://www.usaspending.gov/recipient/18d1839c-e0d6-40bf-7bc1-2c1bd6ec9da8-C/latest"
-          },
-          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
-          },
-          {
-            "title": "indefencemag.com",
-            "url": "https://indefencemag.com/serco-retains-new-zealand-naval-training-contract/"
           }
         ]
       },
-      "card_hash": "0c887c4aea800bd1"
+      "card_hash": "eddeaf589d5d89e0"
     },
     "the-boeing-company": {
       "developments": [],
@@ -164672,8 +164652,8 @@
         ]
       ],
       "about": {
-        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$21.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4,509 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$21.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4,509 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$21.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4,522 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$21.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4,522 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -164752,7 +164732,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$21.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4,509 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "THE BOEING COMPANY is a US company, with its seat in Tukwila. US federal spending records show US$21.4B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4,522 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
@@ -164765,7 +164745,7 @@
             ]
           },
           {
-            "value": "4,509",
+            "value": "4,522",
             "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
             "src": [
               1
@@ -165042,7 +165022,7 @@
           }
         ]
       },
-      "card_hash": "2f566619fda5350a"
+      "card_hash": "6a344b27bee4dbfe"
     },
     "media-broadcast-satellite-gmbh": {
       "developments": [
@@ -1285277,6 +1285257,821 @@
         ]
       },
       "card_hash": "8d83c82153f5ab0b"
+    },
+    "brandes-associates-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BRANDES ASSOCIATES, INC. is a US company, with its seat in Lone Tree. US federal spending records show US$13.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "BRANDES ASSOCIATES, INC. is a US company, with its seat in Lone Tree. US federal spending records show US$13.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lone Tree, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QGEYKEC8HHP5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lone Tree, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QGEYKEC8HHP5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BRANDES ASSOCIATES, INC., UEI QGEYKEC8HHP5",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/65433b49-ed0c-c2c7-2ebc-a731f1683fc1-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/65433b49-ed0c-c2c7-2ebc-a731f1683fc1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lone Tree",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BRANDES ASSOCIATES, INC. is a US company, with its seat in Lone Tree. US federal spending records show US$13.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$13.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lone Tree, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI QGEYKEC8HHP5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "DEVELOPMENT, INTEGRATION, TEST, and evaluation of digital products and DATA SYSTEMS, providing fleet users an automated ",
+            "sub": "Department of the Navy · US$24.8M · 2025–2027",
+            "status": "Contract",
+            "date": "11 Feb 2025",
+            "iso": "2025-02-11",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$38.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI QGEYKEC8HHP5",
+            "url": "https://www.usaspending.gov/recipient/65433b49-ed0c-c2c7-2ebc-a731f1683fc1-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6893625F3000",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893625F3000_9700_N0017819D7270_9700"
+          }
+        ]
+      },
+      "card_hash": "ffd921d647aa2b97"
+    },
+    "picogrid-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PICOGRID, INC. is a US company, with its seat in El Segundo. US federal spending records show US$345K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 11 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "PICOGRID, INC. is a US company, with its seat in El Segundo. US federal spending records show US$345K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 11 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "El Segundo, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EWN9HP5F45G3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "El Segundo, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EWN9HP5F45G3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PICOGRID, INC., UEI EWN9HP5F45G3",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5a2151d4-0f08-f119-cf7f-84f04f3317de-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5a2151d4-0f08-f119-cf7f-84f04f3317de-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "El Segundo",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PICOGRID, INC. is a US company, with its seat in El Segundo. US federal spending records show US$345K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 11 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$345K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "11",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$245K",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "El Segundo, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EWN9HP5F45G3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Picogrid platform extending SBIR research in LINE with congressional intent in support of the platform for active protec",
+            "sub": "Department of the Air Force · US$9.3M · 2025–2029",
+            "status": "Contract",
+            "date": "23 Jul 2025",
+            "iso": "2025-07-23",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Small business innovation research (SBIR), direct to phase II, topic A254-027, LOW-ALTITUDE passive detection SYSTEM.",
+            "sub": "Department of the Army · US$2.0M · 2025–2027",
+            "status": "Contract",
+            "date": "19 Sep 2025",
+            "iso": "2025-09-19",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "SBIR/STTR tacfi award",
+            "sub": "Department of the Air Force · US$2.0M · 2025–2027",
+            "status": "Contract",
+            "date": "11 Jun 2025",
+            "iso": "2025-06-11",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "STTR phase II proposal F2-17548 - adapting picogrid platform fireops as military and civil authorities integration dashb",
+            "sub": "Department of the Air Force · US$1.8M · 2024–2026",
+            "status": "Contract",
+            "date": "19 Apr 2024",
+            "iso": "2024-04-19",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Highly attritable camera (HAC)",
+            "sub": "Department of the Air Force · US$1.8M · 2024–2026",
+            "status": "Contract",
+            "date": "16 Aug 2024",
+            "iso": "2024-08-16",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "HIGH-PRECISION agile weather KIT",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2027",
+            "status": "Contract",
+            "date": "13 Jun 2025",
+            "iso": "2025-06-13",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Defender mobile situational awareness toolkit (DMSAT)",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2027",
+            "status": "Contract",
+            "date": "22 May 2025",
+            "iso": "2025-05-22",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Small business innovation research (SBIR), phase II, topic A23-012, nodes interoperable with the unified network",
+            "sub": "Department of the Army · US$1.1M · 2025–2027",
+            "status": "Contract",
+            "date": "07 Apr 2025",
+            "iso": "2025-04-07",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$18.1M · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$3.2M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              9
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EWN9HP5F45G3",
+            "url": "https://www.usaspending.gov/recipient/5a2151d4-0f08-f119-cf7f-84f04f3317de-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA488725C0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA488725C0005_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA285",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA285_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA485525C0007",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA485525C0007_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P0565",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0565_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0385",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0385_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P1101",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P1101_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0275",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0275_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA125",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA125_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "232390acb57e4e53"
+    },
+    "provantage-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PROVANTAGE LLC is a US company, with its seat in North Canton. US federal spending records show US$19K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "PROVANTAGE LLC is a US company, with its seat in North Canton. US federal spending records show US$19K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "North Canton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TB1FS3UMCPG3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "North Canton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TB1FS3UMCPG3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PROVANTAGE LLC, UEI TB1FS3UMCPG3",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a2736104-99ff-9113-0896-aec7c990bb56-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a2736104-99ff-9113-0896-aec7c990bb56-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "North Canton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PROVANTAGE LLC is a US company, with its seat in North Canton. US federal spending records show US$19K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$19K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "North Canton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI TB1FS3UMCPG3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Omitron computer products",
+            "sub": "Department of the Navy · US$19K · 2026",
+            "status": "Contract",
+            "date": "31 Aug 2026",
+            "iso": "2026-08-31",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$38K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI TB1FS3UMCPG3",
+            "url": "https://www.usaspending.gov/recipient/a2736104-99ff-9113-0896-aec7c990bb56-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6893626P5408",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893626P5408_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5e7271afa7629bd4"
+    },
+    "sentient-digital-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SENTIENT DIGITAL, INC. is a US company, with its seat in Warminster. US federal spending records show US$7.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SENTIENT DIGITAL, INC. is a US company, with its seat in Warminster. US federal spending records show US$7.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Warminster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MCW6XX5ENZP5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Warminster, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MCW6XX5ENZP5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SENTIENT DIGITAL, INC., UEI MCW6XX5ENZP5",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/7e2a2af3-d04c-3dc2-769f-6f2e4dacbec0-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7e2a2af3-d04c-3dc2-769f-6f2e4dacbec0-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Warminster",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SENTIENT DIGITAL, INC. is a US company, with its seat in Warminster. US federal spending records show US$7.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$7.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Warminster, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MCW6XX5ENZP5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR phase III research & development",
+            "sub": "Department of the Navy · US$17.0M · 2024–2029",
+            "status": "Contract",
+            "date": "06 Aug 2024",
+            "iso": "2024-08-06",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "LCAP and rfics product DEV NRE RDT&E",
+            "sub": "Department of the Navy · US$6.7M · 2024–2029",
+            "status": "Contract",
+            "date": "24 Jul 2024",
+            "iso": "2024-07-24",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Expeditionary compact autonomous acoustic processor (EXCAAP)",
+            "sub": "Department of the Navy · US$3.0M · 2024–2026",
+            "status": "Contract",
+            "date": "19 Mar 2024",
+            "iso": "2024-03-19",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "873AUTHORITY",
+            "sub": "Department of the Navy · US$999K · 2025–2028",
+            "status": "Contract",
+            "date": "12 Nov 2025",
+            "iso": "2025-11-12",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$35.2M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MCW6XX5ENZP5",
+            "url": "https://www.usaspending.gov/recipient/7e2a2af3-d04c-3dc2-769f-6f2e4dacbec0-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833524F0025",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833524F0025_9700_N6833520G3039_9700"
+          },
+          {
+            "title": "USAspending.gov · N0001924F1856",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001924F1856_9700_N0001924G0015_9700"
+          },
+          {
+            "title": "USAspending.gov · N0001424C2206",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001424C2206_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833526C0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526C0002_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a058a471c0a22901"
     }
   }
 }
