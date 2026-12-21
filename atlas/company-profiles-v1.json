@@ -1309623,6 +1309623,916 @@
         ]
       },
       "card_hash": "fe171c260a41fdec"
+    },
+    "barron-associates-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BARRON ASSOCIATES, INC. is a US company, with its seat in Charlottesville. US federal spending records show US$1.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "overview": "BARRON ASSOCIATES, INC. is a US company, with its seat in Charlottesville. US federal spending records show US$1.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Charlottesville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C8FUKQKC9JB4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Charlottesville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C8FUKQKC9JB4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BARRON ASSOCIATES, INC., UEI C8FUKQKC9JB4",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2fe81d5e-6a61-78cb-de3e-e368142c49c3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2fe81d5e-6a61-78cb-de3e-e368142c49c3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Charlottesville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BARRON ASSOCIATES, INC. is a US company, with its seat in Charlottesville. US federal spending records show US$1.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$1.1M",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Charlottesville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI C8FUKQKC9JB4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Advances the fusion of information for response to space threats (FIRST) suite of technologies to FLIGHT-READY MATURITY.",
+            "sub": "Department of the Air Force · US$4.8M · 2019–2027",
+            "status": "Contract",
+            "date": "23 Aug 2019",
+            "iso": "2019-08-23",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "STTR PHII research and development",
+            "sub": "Department of the Navy · US$2.0M · 2024–2028",
+            "status": "Contract",
+            "date": "31 Jan 2024",
+            "iso": "2024-01-31",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Small business innovation research (SBIR) phase II, topic A23-014, persistent INTELLIGENCE, SURVEILLANCE, and reconnaiss",
+            "sub": "Department of the Army · US$1.1M · 2025–2027",
+            "status": "Contract",
+            "date": "24 Mar 2025",
+            "iso": "2025-03-24",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Runtime assurance system development",
+            "sub": "Department of the Air Force · US$194K · 2026–2028",
+            "status": "Contract",
+            "date": "01 May 2026",
+            "iso": "2026-05-01",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$5.6M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$3.1M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$1.1M · 1 contract",
+            "status": "verified",
+            "src": [
+              4
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY",
+            "country": "US",
+            "status": "verified",
+            "sub": "Sub-contractor · 2025",
+            "src": [
+              6
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI C8FUKQKC9JB4",
+            "url": "https://www.usaspending.gov/recipient/2fe81d5e-6a61-78cb-de3e-e368142c49c3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA945319C0005",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945319C0005_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833524C0188",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833524C0188_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA102",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA102_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA239126CB001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA239126CB001_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · sub-award",
+            "url": "https://www.usaspending.gov/search"
+          }
+        ]
+      },
+      "card_hash": "45e13823fdc3df58"
+    },
+    "covar-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "COVAR, LLC is a US company, with its seat in Mclean. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "COVAR, LLC is a US company, with its seat in Mclean. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Mclean, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NL6YKVNN2G46",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Mclean, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NL6YKVNN2G46",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity COVAR, LLC, UEI NL6YKVNN2G46",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/3c263830-d364-5004-83cb-c4c322c0f2fa-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3c263830-d364-5004-83cb-c4c322c0f2fa-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Mclean",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "COVAR, LLC is a US company, with its seat in Mclean. US federal spending records show US$1.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Mclean, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NL6YKVNN2G46",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Generative AI informed force design",
+            "sub": "Department of the Navy · US$2.3M · 2025–2027",
+            "status": "Contract",
+            "date": "11 Feb 2025",
+            "iso": "2025-02-11",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$3.8M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NL6YKVNN2G46",
+            "url": "https://www.usaspending.gov/recipient/3c263830-d364-5004-83cb-c4c322c0f2fa-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001425C1301",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001425C1301_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "075059789b596fdd"
+    },
+    "critical-frequency-design-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CRITICAL FREQUENCY DESIGN LLC is a US company, with its seat in Melbourne. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 6 contracts; the largest customer is the Department of the Navy.",
+        "overview": "CRITICAL FREQUENCY DESIGN LLC is a US company, with its seat in Melbourne. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 6 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Melbourne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E2DHYME6B1T6",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Melbourne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E2DHYME6B1T6",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CRITICAL FREQUENCY DESIGN LLC, UEI E2DHYME6B1T6",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/43dc39ec-cb70-deb6-af26-4e3028c150a2-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/43dc39ec-cb70-deb6-af26-4e3028c150a2-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Melbourne",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CRITICAL FREQUENCY DESIGN LLC is a US company, with its seat in Melbourne. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 6 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Melbourne, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI E2DHYME6B1T6",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Small business innovation research (SBIR) phase II SEQUENTIAL, topic A21-107, CHIP-SCALE optical receivers for COMMUNICA",
+            "sub": "Department of the Army · US$1.9M · 2025–2027",
+            "status": "Contract",
+            "date": "21 Jul 2025",
+            "iso": "2025-07-21",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Referee",
+            "sub": "Department of the Navy · US$1.9M · 2024–2026",
+            "status": "Contract",
+            "date": "02 Apr 2024",
+            "iso": "2024-04-02",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract N0002424CS198",
+            "sub": "Department of the Navy · US$1.8M · 2024–2027",
+            "status": "Contract",
+            "date": "13 Sep 2024",
+            "iso": "2024-09-13",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "SBIR phase II TOPIC: N241-D01",
+            "sub": "Department of the Navy · US$1.5M · 2024–2027",
+            "status": "Contract",
+            "date": "19 Dec 2024",
+            "iso": "2024-12-19",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "SBIR 2 N231-010",
+            "sub": "Department of the Navy · US$1000K · 2024–2026",
+            "status": "Contract",
+            "date": "22 Oct 2024",
+            "iso": "2024-10-22",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Jammer hammer",
+            "sub": "Department of the Navy · US$550K · 2025–2027",
+            "status": "Contract",
+            "date": "27 Mar 2025",
+            "iso": "2025-03-27",
+            "ongoing": true,
+            "src": 7
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$8.6M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$1.9M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI E2DHYME6B1T6",
+            "url": "https://www.usaspending.gov/recipient/43dc39ec-cb70-deb6-af26-4e3028c150a2-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA183",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA183_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0001424C1134",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001424C1134_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0002424CS198",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0002424CS198_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6893625C0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893625C0002_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6893625C0009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6893625C0009_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0001425C1112",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001425C1112_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "08c38dfdbe9b3bec"
+    },
+    "eoptic-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EOPTIC, INC. is a US company, with its seat in Rochester. US federal spending records show US$2.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 7 contracts; the largest customer is the Department of the Army.",
+        "overview": "EOPTIC, INC. is a US company, with its seat in Rochester. US federal spending records show US$2.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 7 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Rochester, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RR4VC21ML545",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Rochester, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RR4VC21ML545",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EOPTIC, INC., UEI RR4VC21ML545",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/abae72fe-c501-3b02-f9a4-33edd6d6178c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/abae72fe-c501-3b02-f9a4-33edd6d6178c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rochester",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EOPTIC, INC. is a US company, with its seat in Rochester. US federal spending records show US$2.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 7 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "7",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Rochester, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI RR4VC21ML545",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR phase II, topic number A254-P001, eoptic INC.",
+            "sub": "Department of the Army · US$2.0M · 2026–2028",
+            "status": "Contract",
+            "date": "25 Sep 2026",
+            "iso": "2026-09-25",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Topic A254-002 - explosive ordnance disposal visual ordnance identification database (EODVOID)",
+            "sub": "Department of the Army · US$2.0M · 2025–2027",
+            "status": "Contract",
+            "date": "04 Aug 2025",
+            "iso": "2025-08-04",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Applied UV/IR for RAPID-MOVING objective recognition (AUROR)",
+            "sub": "Missile Defense Agency · US$2.0M · 2025–2027",
+            "status": "Contract",
+            "date": "26 Sep 2025",
+            "iso": "2025-09-26",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Versatile imaging system for target detection and assessment (VISTA) (CUAS) D2P2",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2027",
+            "status": "Contract",
+            "date": "04 Aug 2025",
+            "iso": "2025-08-04",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "FAST optically verified event array (FOVEA)",
+            "sub": "Department of the Air Force · US$1.2M · 2024–2026",
+            "status": "Contract",
+            "date": "28 Aug 2024",
+            "iso": "2024-08-28",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Night observation device WIDE-ANGLE tactical colored HEADS-UP-DISPLAY (NOD-WATCH)",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2027",
+            "status": "Contract",
+            "date": "02 Jul 2025",
+            "iso": "2025-07-02",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "System for targeting VIA aerial drone gimbal with laser designator and shortwave infrared SEE SPOT",
+            "sub": "Department of the Air Force · US$75K · 2026",
+            "status": "Contract",
+            "date": "19 Jun 2026",
+            "iso": "2026-06-19",
+            "ongoing": false,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$6.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$4.4M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              5,
+              6
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$2.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI RR4VC21ML545",
+            "url": "https://www.usaspending.gov/recipient/abae72fe-c501-3b02-f9a4-33edd6d6178c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W5170126CA246",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170126CA246_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA143",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA143_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ086025CE024",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ086025CE024_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA238525CB024",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238525CB024_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P0963",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0963_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0338",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0338_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0111",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0111_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a17fd41951f67b8d"
     }
   }
 }
