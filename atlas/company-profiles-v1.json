@@ -509167,8 +509167,69 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Cloudové řešení v Microsoft Azure",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Procesní automatizace (RPA)",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Hyperautomatizace",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "CASSIE",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Konzultace",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Cloudové řešení v Microsoft Azure",
+              "Cloudové řešení v Microsoft Azure Využijte cloudovou infrastrukturu, která roste spolu s vaším byznysem, zvyšuje bezpečnost a pomáhá efektiv",
+              "grey"
+            ],
+            [
+              "Procesní automatizace (RPA)",
+              "Procesní automatizace (RPA) Microsoft Power Automate využívá softwarové roboty k automatizaci rutinních a opakovaných činností, kterými ztrá",
+              "grey"
+            ],
+            [
+              "Hyperautomatizace",
+              "Hyperautomatizace Evoluce tradiční automatizace – místo řešení jednotlivých úkolů propojuje robotickou procesní automatizaci (RPA), AI a str",
+              "grey"
+            ],
+            [
+              "CASSIE",
+              "CASSIE Automatizujte správu certifikátů na všech zařízeních.",
+              "grey"
+            ],
+            [
+              "Konzultace",
+              "Konzultace Propojujeme technologie s vašimi obchodními cíli a ukazujeme cestu k digitální transformaci.",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -509281,7 +509342,7 @@
           }
         ]
       },
-      "card_hash": "3f8679404ca673d5"
+      "card_hash": "5b84bb7ad7614b2b"
     },
     "elaniton-labs-s-r-o": {
       "developments": [
@@ -1266150,8 +1266211,8 @@
     "amentum-technology-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-20",
-      "status_label": "Reviewed card · 20 Dec 2026",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -1266161,8 +1266222,8 @@
         ]
       ],
       "about": {
-        "workspace": "AMENTUM TECHNOLOGY, INC. is a US company, with its seat in Tullahoma. US federal spending records show US$372.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 31 contracts; the largest customer is the Missile Defense Agency.",
-        "overview": "AMENTUM TECHNOLOGY, INC. is a US company, with its seat in Tullahoma. US federal spending records show US$372.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 31 contracts; the largest customer is the Missile Defense Agency."
+        "workspace": "AMENTUM TECHNOLOGY, INC. is a US company, with its seat in Tullahoma. US federal spending records show US$372.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 31 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "AMENTUM TECHNOLOGY, INC. is a US company, with its seat in Tullahoma. US federal spending records show US$372.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 31 contracts; the largest customer is the Missile Defense Agency."
       },
       "facts": {
         "workspace": [
@@ -1266211,15 +1266272,15 @@
         {
           "claim": "Legal entity AMENTUM TECHNOLOGY, INC., UEI K8QPQLGTRM33",
           "sources": 1,
-          "date": "20 Dec 2026",
+          "date": "21 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/64d116c0-8e36-0200-3878-827560dca24a-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
           "sources": 1,
-          "date": "20 Dec 2026",
+          "date": "21 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/64d116c0-8e36-0200-3878-827560dca24a-C/latest"
@@ -1266227,7 +1266288,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "20 Dec 2026",
+          "date": "21 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -1266241,21 +1266302,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "AMENTUM TECHNOLOGY, INC. is a US company, with its seat in Tullahoma. US federal spending records show US$372.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 31 contracts; the largest customer is the Missile Defense Agency.",
+        "lead": "AMENTUM TECHNOLOGY, INC. is a US company, with its seat in Tullahoma. US federal spending records show US$372.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 31 contracts; the largest customer is the Missile Defense Agency.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$372.6M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026",
             "src": [
               1
             ]
           },
           {
             "value": "31",
-            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
             "src": [
               1
             ]
@@ -1266428,7 +1266489,7 @@
           }
         ]
       },
-      "card_hash": "a8f595f9e94c0f01"
+      "card_hash": "5ba8c7af39591591"
     },
     "mantech-tsg-2-joint-venture": {
       "developments": [],
@@ -1272987,6 +1273048,564 @@
         ]
       },
       "card_hash": "0785c0756892168f"
+    },
+    "abundance-solutions-and-logistics-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ABUNDANCE SOLUTIONS AND LOGISTICS LLC is a US company, with its seat in Chicago. US federal spending records show US$265K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "ABUNDANCE SOLUTIONS AND LOGISTICS LLC is a US company, with its seat in Chicago. US federal spending records show US$265K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Chicago, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N3SPJRRUHWK9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Chicago, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI N3SPJRRUHWK9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ABUNDANCE SOLUTIONS AND LOGISTICS LLC, UEI N3SPJRRUHWK9",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/13a343a2-b1d4-d3ae-182e-e397db848a43-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/13a343a2-b1d4-d3ae-182e-e397db848a43-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Chicago",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ABUNDANCE SOLUTIONS AND LOGISTICS LLC is a US company, with its seat in Chicago. US federal spending records show US$265K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 6 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$265K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "6",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Chicago, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI N3SPJRRUHWK9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7L126V224C",
+            "sub": "Defense Logistics Agency · US$244K · 2026–2027",
+            "status": "Contract",
+            "date": "16 Sep 2026",
+            "iso": "2026-09-16",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7L526P2789",
+            "sub": "Defense Logistics Agency · US$12K · 2026",
+            "status": "Contract",
+            "date": "14 Sep 2026",
+            "iso": "2026-09-14",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE8EF26V0510",
+            "sub": "Defense Logistics Agency · US$9K · 2026",
+            "status": "Contract",
+            "date": "11 Sep 2026",
+            "iso": "2026-09-11",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M026P4054",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "01 Aug 2026",
+            "iso": "2026-08-01",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPE7M326V4342",
+            "sub": "Defense Logistics Agency · 2026–2027",
+            "status": "Contract",
+            "date": "27 Aug 2026",
+            "iso": "2026-08-27",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M226V5154",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "02 Sep 2026",
+            "iso": "2026-09-02",
+            "ongoing": false,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$531K · 6 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI N3SPJRRUHWK9",
+            "url": "https://www.usaspending.gov/recipient/13a343a2-b1d4-d3ae-182e-e397db848a43-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7L126V224C",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126V224C_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7L526P2789",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P2789_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE8EF26V0510",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EF26V0510_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M326V4342",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M326V4342_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226V5154",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226V5154_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P4054",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P4054_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "72ed0fd1b38afa95"
+    },
+    "klein-educational-systems-inc-a-california-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "KLEIN EDUCATIONAL SYSTEMS INC A CALIFORNIA CORP is a US company, with its seat in Davis. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "KLEIN EDUCATIONAL SYSTEMS INC A CALIFORNIA CORP is a US company, with its seat in Davis. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Davis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LL31QE1LPWK8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Davis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LL31QE1LPWK8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity KLEIN EDUCATIONAL SYSTEMS INC A CALIFORNIA CORP, UEI LL31QE1LPWK8",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e549d145-f053-efd0-a044-6dec3c9b0a37-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e549d145-f053-efd0-a044-6dec3c9b0a37-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Davis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "KLEIN EDUCATIONAL SYSTEMS INC A CALIFORNIA CORP is a US company, with its seat in Davis. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$21K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Davis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LL31QE1LPWK8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Wiring training system",
+            "sub": "Defense Logistics Agency · US$21K · 2026",
+            "status": "Contract",
+            "date": "28 Jul 2026",
+            "iso": "2026-07-28",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$42K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LL31QE1LPWK8",
+            "url": "https://www.usaspending.gov/recipient/e549d145-f053-efd0-a044-6dec3c9b0a37-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPMYM226P7823",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPMYM226P7823_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8dfc06c0bfb3fabb"
+    },
+    "rf-specialties-of-pennsylvania-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "RF SPECIALTIES OF PENNSYLVANIA INC is a US company, with its seat in Ebensburg. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "RF SPECIALTIES OF PENNSYLVANIA INC is a US company, with its seat in Ebensburg. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ebensburg, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI WZ7VJMU86GK8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ebensburg, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI WZ7VJMU86GK8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity RF SPECIALTIES OF PENNSYLVANIA INC, UEI WZ7VJMU86GK8",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/68736f10-c43a-b0a5-5222-1e45f3cc9033-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/68736f10-c43a-b0a5-5222-1e45f3cc9033-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ebensburg",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "RF SPECIALTIES OF PENNSYLVANIA INC is a US company, with its seat in Ebensburg. US federal spending records show US$21K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$21K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Ebensburg, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI WZ7VJMU86GK8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "1 5/8 in heliflex AIR coaxial CABLE, corrugated jacketed",
+            "sub": "Defense Logistics Agency · US$21K · 2026",
+            "status": "Contract",
+            "date": "25 Aug 2026",
+            "iso": "2026-08-25",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$43K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI WZ7VJMU86GK8",
+            "url": "https://www.usaspending.gov/recipient/68736f10-c43a-b0a5-5222-1e45f3cc9033-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPMYM126P0470",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPMYM126P0470_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "c5263c0dab0ab2b2"
     }
   }
 }
