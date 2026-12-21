@@ -140444,7 +140444,7 @@
           }
         ]
       },
-      "card_hash": "f852aa78511c3a65"
+      "card_hash": "faf744b093d17e20"
     },
     "sitime": {
       "developments": [],
@@ -1309432,6 +1309432,197 @@
         ]
       },
       "card_hash": "9a961555352e74a0"
+    },
+    "benchmark-space-systems-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BENCHMARK SPACE SYSTEMS INC is a US company, with its seat in Burlington. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "BENCHMARK SPACE SYSTEMS INC is a US company, with its seat in Burlington. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Burlington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RNZLNG2CWG15",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Burlington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RNZLNG2CWG15",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BENCHMARK SPACE SYSTEMS INC, UEI RNZLNG2CWG15",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/91a4c3e8-216d-a46b-ef26-10c613bc2bab-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/91a4c3e8-216d-a46b-ef26-10c613bc2bab-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Burlington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BENCHMARK SPACE SYSTEMS INC is a US company, with its seat in Burlington. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Burlington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI RNZLNG2CWG15",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "A restartable ASCENT-BASED upper stage engine using thermal ignition",
+            "sub": "Department of the Air Force · US$12.8M · 2021–2027",
+            "status": "Contract",
+            "date": "21 May 2021",
+            "iso": "2021-05-21",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "F2D-14649 benchmark space SYSTEMS, INC. - the WORK to be accomplished includes conducting a thorough concept of operatio",
+            "sub": "Department of the Air Force · US$3.0M · 2025–2027",
+            "status": "Contract",
+            "date": "26 Jun 2025",
+            "iso": "2025-06-26",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Rapid ascent propellant loading equipment",
+            "sub": "Department of the Air Force · US$1.9M · 2025–2027",
+            "status": "Contract",
+            "date": "29 Aug 2025",
+            "iso": "2025-08-29",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$20.2M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI RNZLNG2CWG15",
+            "url": "https://www.usaspending.gov/recipient/91a4c3e8-216d-a46b-ef26-10c613bc2bab-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA930021C6017",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA930021C6017_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA254125CB057",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA254125CB057_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA930025C6020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA930025C6020_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "fe171c260a41fdec"
     }
   }
 }
