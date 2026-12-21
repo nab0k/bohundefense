@@ -494332,8 +494332,59 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Custom Products",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Technology Integration",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Specialist Support",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Additive Manufacturing Center of Excellence",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Custom Products",
+              "Custom Products – From mud mix hoppers to bulk storage systems, we design and supply a wide range of products that improve operational effic",
+              "grey"
+            ],
+            [
+              "Technology Integration",
+              "Technology Integration – Leveraging our technical expertise, we integrate new technologies into our solutions to ensure optimal performance ",
+              "grey"
+            ],
+            [
+              "Specialist Support",
+              "Specialist Support – Our team delivers expert support for control systems and related technologies, ensuring smooth operations and efficient",
+              "grey"
+            ],
+            [
+              "Additive Manufacturing Center of Excellence",
+              "Moreld Apply has established an Additive Manufacturing Center of Excellence, with a strong focus on leveraging advanced technologies such as",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -494446,7 +494497,7 @@
           }
         ]
       },
-      "card_hash": "d8c8b2ea1adae2b7"
+      "card_hash": "334b284caf5fea3a"
     },
     "aeroparts-machining-llc": {
       "developments": [],
@@ -1271999,6 +1272050,943 @@
         ]
       },
       "card_hash": "58763bf5561d2c97"
+    },
+    "agile-defense-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AGILE DEFENSE, LLC is a US company, with its seat in Mclean. US federal spending records show US$52.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 78 contracts; the largest customer is the Defense Information Systems Agency.",
+        "overview": "AGILE DEFENSE, LLC is a US company, with its seat in Mclean. US federal spending records show US$52.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 78 contracts; the largest customer is the Defense Information Systems Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Mclean, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KRGLGTXRYL94",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Mclean, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KRGLGTXRYL94",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AGILE DEFENSE, LLC, UEI KRGLGTXRYL94",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f7101b2d-1601-28c3-6099-efd981538f28-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f7101b2d-1601-28c3-6099-efd981538f28-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Mclean",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AGILE DEFENSE, LLC is a US company, with its seat in Mclean. US federal spending records show US$52.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 78 contracts; the largest customer is the Defense Information Systems Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$52.9M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Defense Information Systems Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "78",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Mclean, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KRGLGTXRYL94",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "TEC II SERVICES-LABOR RC",
+            "sub": "Defense Information Systems Agency · US$11.4M · 2024–2027",
+            "status": "Contract",
+            "date": "11 Mar 2024",
+            "iso": "2024-03-11",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "LABOR-WEB applications",
+            "sub": "Defense Information Systems Agency · US$7.4M · 2024–2027",
+            "status": "Contract",
+            "date": "23 Mar 2024",
+            "iso": "2024-03-23",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "TEC II SERVICES-FHU UC MENU items",
+            "sub": "Defense Information Systems Agency · US$6.5M · 2024–2026",
+            "status": "Contract",
+            "date": "24 May 2024",
+            "iso": "2024-05-24",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "TEC II SERVICES-FIRM fixed price",
+            "sub": "Defense Information Systems Agency · US$6.3M · 2024–2027",
+            "status": "Contract",
+            "date": "28 Feb 2024",
+            "iso": "2024-02-28",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Unified instrumentation (UI)",
+            "sub": "Defense Information Systems Agency · US$5.5M · 2024–2027",
+            "status": "Contract",
+            "date": "23 Aug 2024",
+            "iso": "2024-08-23",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "CDES T&E support services (PWS TASK 6.2)",
+            "sub": "Defense Information Systems Agency · US$5.3M · 2024–2027",
+            "status": "Contract",
+            "date": "07 Jun 2024",
+            "iso": "2024-06-07",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "TEC services",
+            "sub": "Defense Information Systems Agency · US$5.2M · 2024–2027",
+            "status": "Contract",
+            "date": "14 Mar 2024",
+            "iso": "2024-03-14",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Defense intelligence and security enterprise (DISE) TEST and evaluation focus TEAM (TEFT)",
+            "sub": "Defense Information Systems Agency · US$4.3M · 2024–2027",
+            "status": "Contract",
+            "date": "01 Mar 2024",
+            "iso": "2024-03-01",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Information Systems Agency",
+            "sub": "Customer · US$104.8M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KRGLGTXRYL94",
+            "url": "https://www.usaspending.gov/recipient/f7101b2d-1601-28c3-6099-efd981538f28-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0343",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0343_9700_HC102823D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0275",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0275_9700_HC102823D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0592",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0592_9700_HC102823D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0299",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0299_9700_HC102823D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0994",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0994_9700_HC102823D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0645",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0645_9700_HC102823D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0314",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0314_9700_HC102823D0002_9700"
+          },
+          {
+            "title": "USAspending.gov · HC102824F0301",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HC102824F0301_9700_HC102823D0002_9700"
+          }
+        ]
+      },
+      "card_hash": "c26c8fb6f425be06"
+    },
+    "assured-information-security-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ASSURED INFORMATION SECURITY, INC. is a US company, with its seat in Rome. US federal spending records show US$76.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 15 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "ASSURED INFORMATION SECURITY, INC. is a US company, with its seat in Rome. US federal spending records show US$76.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 15 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Rome, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PPEKTM9CTAJ3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Rome, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PPEKTM9CTAJ3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ASSURED INFORMATION SECURITY, INC., UEI PPEKTM9CTAJ3",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e5e572d2-35d2-2bc6-6335-fda9d2dda81f-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e5e572d2-35d2-2bc6-6335-fda9d2dda81f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rome",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ASSURED INFORMATION SECURITY, INC. is a US company, with its seat in Rome. US federal spending records show US$76.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 15 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$76.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "15",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Rome, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PPEKTM9CTAJ3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Azrael",
+            "sub": "Department of the Air Force · US$100.9M · 2023–2028",
+            "status": "Contract",
+            "date": "21 Apr 2023",
+            "iso": "2023-04-21",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Infinite reach II",
+            "sub": "Defense Contract Management Agency · US$49.6M · 2021–2022",
+            "status": "Contract",
+            "date": "29 Apr 2021",
+            "iso": "2021-04-29",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Tenshu",
+            "sub": "Department of the Air Force · US$49.4M · 2023–2027",
+            "status": "Contract",
+            "date": "21 Jul 2023",
+            "iso": "2023-07-21",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Resolute",
+            "sub": "Department of the Air Force · US$47.5M · 2021–2024",
+            "status": "Contract",
+            "date": "30 Sep 2021",
+            "iso": "2021-09-30",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Stalwart",
+            "sub": "Department of the Air Force · US$39.6M · 2024–2029",
+            "status": "Contract",
+            "date": "19 Jul 2024",
+            "iso": "2024-07-19",
+            "ongoing": true,
+            "src": 6
+          },
+          {
+            "title": "Intrepid",
+            "sub": "Department of the Air Force · US$37.9M · 2022–2027",
+            "status": "Contract",
+            "date": "03 Aug 2022",
+            "iso": "2022-08-03",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "The objective of donjon is to RESEARCH, SELECT, APPLY, and deliver AI/ML-BASED enhancements in in three areas critical t",
+            "sub": "Department of the Air Force · US$17.6M · 2026–2028",
+            "status": "Contract",
+            "date": "08 May 2026",
+            "iso": "2026-05-08",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Defense enterprise network access level innovation (DENALI) objective is to RESEARCH, DEVELOP, INTEGRATE, procure and de",
+            "sub": "Department of the Air Force · US$4.7M · 2025–2028",
+            "status": "Contract",
+            "date": "30 Jul 2025",
+            "iso": "2025-07-30",
+            "ongoing": true,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$374.1M · 7 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$49.6M · 1 contract",
+            "status": "verified",
+            "src": [
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$250K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PPEKTM9CTAJ3",
+            "url": "https://www.usaspending.gov/recipient/e5e572d2-35d2-2bc6-6335-fda9d2dda81f-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA875023F1006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875023F1006_9700_FA875022D1001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875021F1000",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875021F1000_9700_FA875018D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875023F1000",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875023F1000_9700_FA875023D1000_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875021F0001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875021F0001_9700_FA875021D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875024FB002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875024FB002_9700_FA875021D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875022F0002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875022F0002_9700_FA875021D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875026FB010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875026FB010_9700_FA875023D1000_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875025FB016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875025FB016_9700_FA875025DB001_9700"
+          }
+        ]
+      },
+      "card_hash": "34b74a618ff111b3"
+    },
+    "niktec-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NIKTEC, LLC is a US company. US federal spending records show US$22K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "NIKTEC, LLC is a US company. US federal spending records show US$22K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "UEI YHXRLH3FA2V4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "UEI YHXRLH3FA2V4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NIKTEC, LLC, UEI YHXRLH3FA2V4",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d1b1ca84-873b-bca7-19af-a680ceda57be-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d1b1ca84-873b-bca7-19af-a680ceda57be-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [],
+      "page": {
+        "v": 2,
+        "lead": "NIKTEC, LLC is a US company. US federal spending records show US$22K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$22K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "UEI YHXRLH3FA2V4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Printed circuit boards",
+            "sub": "Department of the Navy · US$22K · 2026",
+            "status": "Contract",
+            "date": "10 Aug 2026",
+            "iso": "2026-08-10",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$43K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI YHXRLH3FA2V4",
+            "url": "https://www.usaspending.gov/recipient/d1b1ca84-873b-bca7-19af-a680ceda57be-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6449826P2184",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6449826P2184_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "5ce9e309cf48e6b2"
+    },
+    "redeye-security-associates-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "REDEYE SECURITY & ASSOCIATES LLC is a US company, with its seat in Marianna. US federal spending records show US$96K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "REDEYE SECURITY & ASSOCIATES LLC is a US company, with its seat in Marianna. US federal spending records show US$96K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Marianna, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LAF3TLJKRUQ9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Marianna, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LAF3TLJKRUQ9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity REDEYE SECURITY & ASSOCIATES LLC, UEI LAF3TLJKRUQ9",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/8a390078-f484-933f-9954-167c313e43cf-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8a390078-f484-933f-9954-167c313e43cf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Marianna",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "REDEYE SECURITY & ASSOCIATES LLC is a US company, with its seat in Marianna. US federal spending records show US$96K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 7 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$96K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "7",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Marianna, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LAF3TLJKRUQ9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M126V122W",
+            "sub": "Defense Logistics Agency · US$46K · 2026",
+            "status": "Contract",
+            "date": "03 Sep 2026",
+            "iso": "2026-09-03",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE4A126V1847",
+            "sub": "Defense Logistics Agency · US$23K · 2026",
+            "status": "Contract",
+            "date": "16 Sep 2026",
+            "iso": "2026-09-16",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526V5532",
+            "sub": "Defense Logistics Agency · US$15K · 2026",
+            "status": "Contract",
+            "date": "15 Jun 2026",
+            "iso": "2026-06-15",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M526P3417",
+            "sub": "Defense Logistics Agency · US$7K · 2026",
+            "status": "Contract",
+            "date": "04 Jun 2026",
+            "iso": "2026-06-04",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Contract SPE7M526V6606",
+            "sub": "Defense Logistics Agency · US$5K · 2026",
+            "status": "Contract",
+            "date": "13 Aug 2026",
+            "iso": "2026-08-13",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "Contract SPE7M026P2640",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "28 Apr 2026",
+            "iso": "2026-04-28",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "Contract SPEFA326P0167",
+            "sub": "Defense Logistics Agency · 2026",
+            "status": "Contract",
+            "date": "31 Jul 2026",
+            "iso": "2026-07-31",
+            "ongoing": false,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$193K · 7 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LAF3TLJKRUQ9",
+            "url": "https://www.usaspending.gov/recipient/8a390078-f484-933f-9954-167c313e43cf-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M126V122W",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M126V122W_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE4A126V1847",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A126V1847_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V5532",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V5532_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P3417",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P3417_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V6606",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V6606_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P2640",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P2640_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPEFA326P0167",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPEFA326P0167_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "0785c0756892168f"
     }
   }
 }
