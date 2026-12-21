@@ -1292699,6 +1292699,693 @@
         ]
       },
       "card_hash": "b1c966ecaf17f632"
+    },
+    "cromulence-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CROMULENCE LLC is a US company, with its seat in Melbourne. US federal spending records show US$7.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "CROMULENCE LLC is a US company, with its seat in Melbourne. US federal spending records show US$7.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Melbourne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EBFVNANTLLK7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Melbourne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EBFVNANTLLK7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CROMULENCE LLC, UEI EBFVNANTLLK7",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/84138977-fe9d-4a7a-5de4-6844b2e52f33-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/84138977-fe9d-4a7a-5de4-6844b2e52f33-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Melbourne",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CROMULENCE LLC is a US company, with its seat in Melbourne. US federal spending records show US$7.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 4 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$7.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$6.0M",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Melbourne, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EBFVNANTLLK7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Hephaestus is to research and develop transformative tools to FIND, EXPLOIT, and patch vulnerabilities in MEDIUM-COMPLEX",
+            "sub": "Department of the Air Force · US$18.3M · 2023–2027",
+            "status": "Contract",
+            "date": "21 Dec 2023",
+            "iso": "2023-12-21",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Research IAW VERITAS, voicing exploitation and RESEARCH, INTUITION, and tradecraft to advance SOLUTIONS.",
+            "sub": "Department of the Navy · US$5.2M · 2022–2026",
+            "status": "Contract",
+            "date": "06 Sep 2022",
+            "iso": "2022-09-06",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "MAELSTROM: complementary tools for 5G",
+            "sub": "Department of the Air Force · US$3.6M · 2024–2027",
+            "status": "Contract",
+            "date": "30 May 2024",
+            "iso": "2024-05-30",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Enhanced SBOM for optimized software sustainment (E-BOSS) PROGRAM.",
+            "sub": "Defense Advanced Research Projects Agency · US$3.6M · 2024–2026",
+            "status": "Contract",
+            "date": "06 Aug 2024",
+            "iso": "2024-08-06",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$27.9M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$6.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Advanced Research Projects Agency",
+            "sub": "Customer · US$4.4M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EBFVNANTLLK7",
+            "url": "https://www.usaspending.gov/recipient/84138977-fe9d-4a7a-5de4-6844b2e52f33-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA875024CB003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875024CB003_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6600122C4029",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600122C4029_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA875024CB056",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875024CB056_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HR001124C0487",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0487_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "57350e668c6e9f81"
+    },
+    "pareto-frontier-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PARETO FRONTIER LLC is a US company, with its seat in Palm Harbor. US federal spending records show US$3.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "PARETO FRONTIER LLC is a US company, with its seat in Palm Harbor. US federal spending records show US$3.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Palm Harbor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CVH5ZAG7FCJ8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Palm Harbor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CVH5ZAG7FCJ8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PARETO FRONTIER LLC, UEI CVH5ZAG7FCJ8",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2b827e14-1572-0103-39ea-0a27f6acfb04-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2b827e14-1572-0103-39ea-0a27f6acfb04-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Palm Harbor",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PARETO FRONTIER LLC is a US company, with its seat in Palm Harbor. US federal spending records show US$3.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Palm Harbor, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CVH5ZAG7FCJ8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR phase III research & development",
+            "sub": "Department of the Navy · US$13.0M · 2025–2026",
+            "status": "Contract",
+            "date": "25 Sep 2025",
+            "iso": "2025-09-25",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "873AUTHORITY",
+            "sub": "Department of the Navy · US$2.0M · 2024–2027",
+            "status": "Contract",
+            "date": "12 Sep 2024",
+            "iso": "2024-09-12",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$745K · 2025–2026",
+            "status": "Contract",
+            "date": "04 Dec 2025",
+            "iso": "2025-12-04",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$19.4M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CVH5ZAG7FCJ8",
+            "url": "https://www.usaspending.gov/recipient/2b827e14-1572-0103-39ea-0a27f6acfb04-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833525F0367",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833525F0367_9700_N6833525G0030_9700"
+          },
+          {
+            "title": "USAspending.gov · N6426724C0155",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6426724C0155_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833526C0026",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526C0026_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "db0f192fd5f138b2"
+    },
+    "university-of-south-florida-institute-of-applied-engineering-incorporated": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-21",
+      "status_label": "Reviewed card · 21 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UNIVERSITY OF SOUTH FLORIDA INSTITUTE OF APPLIED ENGINEERING, INCORPORATED is a US company, with its seat in Tampa. US federal spending records show US$7.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 70 contracts; the largest customer is the U.S. Special Operations Command.",
+        "overview": "UNIVERSITY OF SOUTH FLORIDA INSTITUTE OF APPLIED ENGINEERING, INCORPORATED is a US company, with its seat in Tampa. US federal spending records show US$7.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 70 contracts; the largest customer is the U.S. Special Operations Command."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tampa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI W8LWB2FA8JE9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tampa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI W8LWB2FA8JE9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UNIVERSITY OF SOUTH FLORIDA INSTITUTE OF APPLIED ENGINEERING, INCORPORATED, UEI W8LWB2FA8JE9",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/0336420d-637a-7e12-1696-3505c7b56f10-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "sources": 1,
+          "date": "21 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/0336420d-637a-7e12-1696-3505c7b56f10-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "21 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tampa",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UNIVERSITY OF SOUTH FLORIDA INSTITUTE OF APPLIED ENGINEERING, INCORPORATED is a US company, with its seat in Tampa. US federal spending records show US$7.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 70 contracts; the largest customer is the U.S. Special Operations Command.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$7.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026, almost all U.S. Special Operations Command",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "70",
+            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tampa, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI W8LWB2FA8JE9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "To 67 PEO-M AOA",
+            "sub": "U.S. Special Operations Command · US$6.0M · 2024–2026",
+            "status": "Contract",
+            "date": "06 Sep 2024",
+            "iso": "2024-09-06",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "TO-074 RE-BLAST precision",
+            "sub": "U.S. Special Operations Command · US$4.7M · 2025–2029",
+            "status": "Contract",
+            "date": "28 Mar 2025",
+            "iso": "2025-03-28",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "REPETITIVE, LOW-LEVEL blast exposure (RLLBE) on special operations forces (SOF) service members (REBLAST-2)",
+            "sub": "U.S. Special Operations Command · US$4.4M · 2020–2023",
+            "status": "Contract",
+            "date": "30 Sep 2020",
+            "iso": "2020-09-30",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "SCIENCE, technology and engineering",
+            "sub": "U.S. Special Operations Command · US$3.8M · 2024–2025",
+            "status": "Contract",
+            "date": "09 Jul 2024",
+            "iso": "2024-07-09",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "S&T USF IDIQ oceanographic propagation study",
+            "sub": "U.S. Special Operations Command · US$2.9M · 2022–2025",
+            "status": "Contract",
+            "date": "10 Jan 2022",
+            "iso": "2022-01-10",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "SCIENCE, technology and engineering",
+            "sub": "U.S. Special Operations Command · US$2.2M · 2021–2025",
+            "status": "Contract",
+            "date": "30 Sep 2021",
+            "iso": "2021-09-30",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "PEO-M future combatant craft analysis of alternatives FOLLOW-ON",
+            "sub": "U.S. Special Operations Command · US$1.8M · 2026–2027",
+            "status": "Contract",
+            "date": "21 Aug 2026",
+            "iso": "2026-08-21",
+            "ongoing": true,
+            "src": 8
+          },
+          {
+            "title": "Virtual reality workbench phase 4",
+            "sub": "U.S. Special Operations Command · US$1.7M · 2024–2025",
+            "status": "Contract",
+            "date": "17 Jul 2024",
+            "iso": "2024-07-17",
+            "ongoing": false,
+            "src": 9
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "U.S. Special Operations Command",
+            "sub": "Customer · US$34.6M · 8 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$0K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI W8LWB2FA8JE9",
+            "url": "https://www.usaspending.gov/recipient/0336420d-637a-7e12-1696-3505c7b56f10-C/latest"
+          },
+          {
+            "title": "USAspending.gov · H9240524F0022",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240524F0022_9700_H9240520D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240525FE002",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240525FE002_9700_H9240520D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240520F0032",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240520F0032_9700_H9240520D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240522F0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240522F0010_9700_H9240520D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240522F0011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240522F0011_9700_H9240520D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240521F0035",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240521F0035_9700_H9240520D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · H9241926FE010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9241926FE010_9700_H9240520D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · H9240524F0016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_H9240524F0016_9700_H9240520D0001_9700"
+          }
+        ]
+      },
+      "card_hash": "586431fbda49e612"
     }
   }
 }
