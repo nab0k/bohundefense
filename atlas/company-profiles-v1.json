@@ -1400411,6 +1400411,184 @@
         ]
       },
       "card_hash": "299f8693655ad77f"
+    },
+    "autonomous-defense-technologies-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AUTONOMOUS DEFENSE TECHNOLOGIES CORP. is a US company, with its seat in New York. US federal spending records show US$9.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "AUTONOMOUS DEFENSE TECHNOLOGIES CORP. is a US company, with its seat in New York. US federal spending records show US$9.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "New York, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RCCAQXYN3JH9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "New York, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RCCAQXYN3JH9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AUTONOMOUS DEFENSE TECHNOLOGIES CORP., UEI RCCAQXYN3JH9",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/fb324521-005c-b5eb-88e2-9c3d9f17e65b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/fb324521-005c-b5eb-88e2-9c3d9f17e65b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "New York",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AUTONOMOUS DEFENSE TECHNOLOGIES CORP. is a US company, with its seat in New York. US federal spending records show US$9.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$9.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "New York, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI RCCAQXYN3JH9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Automated LOW-COST aerostructure MASS production",
+            "sub": "Department of the Air Force · US$9.0M · 2026–2028",
+            "status": "Contract",
+            "date": "26 May 2026",
+            "iso": "2026-05-26",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Autonomous collaborative platform LOW-COST, HIGH-VOLUME manufacturing",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2027",
+            "status": "Contract",
+            "date": "01 Aug 2025",
+            "iso": "2025-08-01",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$19.2M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI RCCAQXYN3JH9",
+            "url": "https://www.usaspending.gov/recipient/fb324521-005c-b5eb-88e2-9c3d9f17e65b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA239126CB021",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA239126CB021_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0351",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0351_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "ddacd4e3dd6fbdb6"
     }
   }
 }
