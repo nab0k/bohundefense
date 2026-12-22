@@ -855160,8 +855160,8 @@
     "rexel-usa-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-09",
-      "status_label": "Reviewed card · 09 Dec 2026",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -855171,35 +855171,27 @@
         ]
       ],
       "about": {
-        "workspace": "REXEL USA, INC. is a US company registered in 2006, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
-        "overview": "REXEL USA, INC. is a US company registered in 2006, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+        "workspace": "REXEL USA INC is a US company, with its seat in Beaverton. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "REXEL USA INC is a US company, with its seat in Beaverton. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
           [
-            "2006",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Beaverton, United States",
             "Headquarters"
           ],
           [
-            "LEI 5493003XT3L9QCM0BU59",
+            "UEI F4EVAJHGWSU5",
             "Register"
           ]
         ],
         "overview": [
           [
-            "2006",
-            "Registered"
-          ],
-          [
-            "Wilmington, United States",
+            "Beaverton, United States",
             "Headquarters"
           ],
           [
-            "LEI 5493003XT3L9QCM0BU59",
+            "UEI F4EVAJHGWSU5",
             "Register"
           ]
         ]
@@ -855215,75 +855207,37 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ],
-        "overview": [
-          {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "icon": "landmark",
-            "date": "",
-            "desc": "Federal spending records",
-            "color": "orange"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ],
-        "overview": [
-          {
-            "name": "US Department of Defense",
-            "role": "Customer · federal contracts",
-            "x": 0.28,
-            "y": 0.12,
-            "icon": "landmark",
-            "edge": "verified"
-          }
-        ]
+        "workspace": [],
+        "overview": []
       },
       "evidence": [
         {
-          "claim": "Legal entity REXEL USA, INC., LEI 5493003XT3L9QCM0BU59",
+          "claim": "Legal entity REXEL USA INC, UEI F4EVAJHGWSU5",
           "sources": 1,
-          "date": "09 Dec 2026",
+          "date": "22 Dec 2026",
           "status": "Verified",
-          "source": "GLEIF",
-          "href": "https://api.gleif.org/api/v1/lei-records/5493003XT3L9QCM0BU59"
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/eeab95e0-147e-9f84-2fd2-ae2b4cff5e5b-C/latest"
         },
         {
-          "claim": "Recipient of US Department of Defense contracts",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
           "sources": 1,
-          "date": "",
+          "date": "22 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
-          "href": "https://www.usaspending.gov/recipient/c40e8a5c-d3f7-c7d4-338d-7ecf93719eae-C/latest"
+          "href": "https://www.usaspending.gov/recipient/eeab95e0-147e-9f84-2fd2-ae2b4cff5e5b-C/latest"
         },
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "09 Dec 2026",
+          "date": "22 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -855291,60 +855245,81 @@
       ],
       "footprint": [
         [
-          "Wilmington",
+          "Beaverton",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "REXEL USA, INC. is a US company registered in 2006, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead": "REXEL USA INC is a US company, with its seat in Beaverton. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
-        "figures": [],
+        "figures": [
+          {
+            "value": "US$10K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
         "facts": [
           [
-            "2006",
-            "Registered",
-            null
-          ],
-          [
-            "Wilmington, United States",
+            "Beaverton, United States",
             "Headquarters",
             null
           ],
           [
-            "LEI 5493003XT3L9QCM0BU59",
+            "UEI F4EVAJHGWSU5",
             "Register",
             1
           ]
         ],
         "activity": [
           {
-            "title": "US Department of Defense contracts",
-            "sub": "Recipient profile on USAspending.gov",
-            "status": "Contracts",
-            "date": "",
-            "iso": "",
+            "title": "Hotel power PLUG",
+            "sub": "Defense Logistics Agency · US$10K · 2026",
+            "status": "Contract",
+            "date": "21 Apr 2026",
+            "iso": "2026-04-21",
             "ongoing": false,
             "src": 2
           }
         ],
-        "network": [],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$20K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
         "products": [],
         "news": [],
         "sources": [
           {
-            "title": "GLEIF · LEI 5493003XT3L9QCM0BU59",
-            "url": "https://api.gleif.org/api/v1/lei-records/5493003XT3L9QCM0BU59"
+            "title": "Register · UEI F4EVAJHGWSU5",
+            "url": "https://www.usaspending.gov/recipient/eeab95e0-147e-9f84-2fd2-ae2b4cff5e5b-C/latest"
           },
           {
-            "title": "USAspending.gov recipient profile",
-            "url": "https://www.usaspending.gov/recipient/c40e8a5c-d3f7-c7d4-338d-7ecf93719eae-C/latest"
+            "title": "USAspending.gov · SPMYM226P5934",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPMYM226P5934_9700_-NONE-_-NONE-"
           }
         ]
       },
-      "card_hash": "8ad2eff2d45a362b"
+      "card_hash": "cee1a3f700e2914d"
     },
     "overhaul-support-services-llc": {
       "developments": [],
