@@ -1389888,6 +1389888,184 @@
         ]
       },
       "card_hash": "008b3f2ee9908980"
+    },
+    "alwayys-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ALWAYYS LLC is a US company, with its seat in Marietta. US federal spending records show US$9K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "ALWAYYS LLC is a US company, with its seat in Marietta. US federal spending records show US$9K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Marietta, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z4VFD1Z29AB2",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Marietta, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI Z4VFD1Z29AB2",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ALWAYYS LLC, UEI Z4VFD1Z29AB2",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c3f2ab2f-606d-7b7e-dab7-f2dceda1cfc4-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c3f2ab2f-606d-7b7e-dab7-f2dceda1cfc4-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Marietta",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ALWAYYS LLC is a US company, with its seat in Marietta. US federal spending records show US$9K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$9K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Marietta, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI Z4VFD1Z29AB2",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P2404",
+            "sub": "Defense Logistics Agency · US$9K · 2026–2027",
+            "status": "Contract",
+            "date": "27 Aug 2026",
+            "iso": "2026-08-27",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M026P4215",
+            "sub": "Defense Logistics Agency · US$0K · 2026–2027",
+            "status": "Contract",
+            "date": "12 Aug 2026",
+            "iso": "2026-08-12",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$18K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI Z4VFD1Z29AB2",
+            "url": "https://www.usaspending.gov/recipient/c3f2ab2f-606d-7b7e-dab7-f2dceda1cfc4-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P2404",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P2404_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P4215",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P4215_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b13c118ec412bf63"
     }
   }
 }
