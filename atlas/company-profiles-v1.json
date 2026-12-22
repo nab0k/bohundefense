@@ -1388918,6 +1388918,170 @@
         ]
       },
       "card_hash": "7d369ff6cf002ab3"
+    },
+    "spectrum-control-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SPECTRUM CONTROL, INC. is a US company, with its seat in Ann Arbor. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SPECTRUM CONTROL, INC. is a US company, with its seat in Ann Arbor. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Ann Arbor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI H2D7XZEEQLD8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Ann Arbor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI H2D7XZEEQLD8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SPECTRUM CONTROL, INC., UEI H2D7XZEEQLD8",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e1ccbafe-d4d0-8cec-ec3a-b03b288e61f0-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e1ccbafe-d4d0-8cec-ec3a-b03b288e61f0-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Ann Arbor",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SPECTRUM CONTROL, INC. is a US company, with its seat in Ann Arbor. US federal spending records show US$10K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$10K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Ann Arbor, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI H2D7XZEEQLD8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Passive COAX, equalizers IAW drawings",
+            "sub": "Department of the Navy · US$10K · 2026",
+            "status": "Contract",
+            "date": "11 Jun 2026",
+            "iso": "2026-06-11",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$20K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI H2D7XZEEQLD8",
+            "url": "https://www.usaspending.gov/recipient/e1ccbafe-d4d0-8cec-ec3a-b03b288e61f0-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0016426PW039",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016426PW039_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "64bc7c305a17588f"
     }
   }
 }
