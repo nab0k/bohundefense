@@ -1382996,6 +1382996,465 @@
         ]
       },
       "card_hash": "65de2f17f4e5ad80"
+    },
+    "quindar-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "QUINDAR INC. is a US company, with its seat in Arvada. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "QUINDAR INC. is a US company, with its seat in Arvada. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Arvada, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SWCLSMYF98J1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Arvada, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SWCLSMYF98J1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity QUINDAR INC., UEI SWCLSMYF98J1",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4d5abbb0-0464-e549-2e65-dfa92d5b5a6c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4d5abbb0-0464-e549-2e65-dfa92d5b5a6c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Arvada",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "QUINDAR INC. is a US company, with its seat in Arvada. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Arvada, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SWCLSMYF98J1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "CLOUD-BASED MULTI-MISSION automated satellite operations platform",
+            "sub": "Department of the Air Force · US$3.1M · 2023–2026",
+            "status": "Contract",
+            "date": "04 Aug 2023",
+            "iso": "2023-08-04",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Quindar WILL adapt their spacecraft mission management platform to enable communications orchestration through SPACE-BAS",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2026",
+            "status": "Contract",
+            "date": "01 Jan 2025",
+            "iso": "2025-01-01",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Intelligent HIGH-SIDE mission management for proliferated space operations",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2027",
+            "status": "Contract",
+            "date": "18 Sep 2025",
+            "iso": "2025-09-18",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$6.2M · 3 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SWCLSMYF98J1",
+            "url": "https://www.usaspending.gov/recipient/4d5abbb0-0464-e549-2e65-dfa92d5b5a6c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864923P1106",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864923P1106_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA254125CB010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA254125CB010_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0455",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0455_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF546",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF546_9700_HQ085926DF436_9700"
+          }
+        ]
+      },
+      "card_hash": "3fceb8d00fd93477"
+    },
+    "stratin-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "STRATIN LLC is a US company, with its seat in Hawthorne. US federal spending records show US$600K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 5 contracts; the largest customer is the Department of the Army.",
+        "overview": "STRATIN LLC is a US company, with its seat in Hawthorne. US federal spending records show US$600K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 5 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Hawthorne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MJZSUKN6B2N8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Hawthorne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MJZSUKN6B2N8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity STRATIN LLC, UEI MJZSUKN6B2N8",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4d9c90e7-9101-5b51-dd0d-ca86d687e1ef-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4d9c90e7-9101-5b51-dd0d-ca86d687e1ef-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Hawthorne",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "STRATIN LLC is a US company, with its seat in Hawthorne. US federal spending records show US$600K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 5 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$600K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$250K",
+            "label": "largest customer: Department of the Army",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Hawthorne, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MJZSUKN6B2N8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Long range strike system 3",
+            "sub": "Department of the Air Force · US$1.8M · 2024–2026",
+            "status": "Contract",
+            "date": "19 Aug 2024",
+            "iso": "2024-08-19",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Stratin LLC SBIR direct to phase II beacon for assured landing location DEVELOP, DEMONSTRATE, and deliver solutions that",
+            "sub": "Department of the Army · US$1.6M · 2025–2027",
+            "status": "Contract",
+            "date": "21 Apr 2025",
+            "iso": "2025-04-21",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "SBIR PH I, topic A254-048, stratin engineering",
+            "sub": "Department of the Army · US$250K · 2026",
+            "status": "Contract",
+            "date": "13 Apr 2026",
+            "iso": "2026-04-13",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "873AUTHORITY",
+            "sub": "Department of the Navy · US$240K · 2025–2027",
+            "status": "Contract",
+            "date": "17 Nov 2025",
+            "iso": "2025-11-17",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Camera blinding AREA denial system (CBADS)",
+            "sub": "Department of the Air Force · US$110K · 2026",
+            "status": "Contract",
+            "date": "23 Jul 2026",
+            "iso": "2026-07-23",
+            "ongoing": false,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$2.1M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$2.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              6
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$480K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MJZSUKN6B2N8",
+            "url": "https://www.usaspending.gov/recipient/4d9c90e7-9101-5b51-dd0d-ca86d687e1ef-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA238524CB032",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238524CB032_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA120",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA120_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170126CA170",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170126CA170_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6426726C7003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6426726C7003_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0237",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0237_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "96283b6f5e26be3f"
     }
   }
 }
