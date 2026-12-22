@@ -1381359,6 +1381359,920 @@
         ]
       },
       "card_hash": "c91cece40018c1d8"
+    },
+    "affinity-group-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AFFINITY GROUP LLC is a US company, with its seat in Penns Grove. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "AFFINITY GROUP LLC is a US company, with its seat in Penns Grove. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Penns Grove, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CGZAXL7T85K5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Penns Grove, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CGZAXL7T85K5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AFFINITY GROUP LLC, UEI CGZAXL7T85K5",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/83524423-2a4a-aa82-4c6b-12edcaf571fd-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/83524423-2a4a-aa82-4c6b-12edcaf571fd-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Penns Grove",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AFFINITY GROUP LLC is a US company, with its seat in Penns Grove. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$12K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Penns Grove, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CGZAXL7T85K5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M826P1395",
+            "sub": "Defense Logistics Agency · US$8K · 2026",
+            "status": "Contract",
+            "date": "21 Apr 2026",
+            "iso": "2026-04-21",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526P1737",
+            "sub": "Defense Logistics Agency · US$3K · 2026",
+            "status": "Contract",
+            "date": "04 Feb 2026",
+            "iso": "2026-02-04",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M526V4233",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "28 Apr 2026",
+            "iso": "2026-04-28",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M826V1972",
+            "sub": "Defense Logistics Agency · US$0K · 2026–2027",
+            "status": "Contract",
+            "date": "18 Sep 2026",
+            "iso": "2026-09-18",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$24K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CGZAXL7T85K5",
+            "url": "https://www.usaspending.gov/recipient/83524423-2a4a-aa82-4c6b-12edcaf571fd-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826P1395",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826P1395_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1737",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1737_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V4233",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V4233_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M826V1972",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M826V1972_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "78ec5a8a6d9e3b2e"
+    },
+    "delnard-solutions-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DELNARD SOLUTIONS, LLC is a US company, with its seat in Naperville. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "DELNARD SOLUTIONS, LLC is a US company, with its seat in Naperville. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Naperville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RYGCELXHQDS7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Naperville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RYGCELXHQDS7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DELNARD SOLUTIONS, LLC, UEI RYGCELXHQDS7",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/e6294677-1185-d60b-87f6-bc20c65f0a22-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/e6294677-1185-d60b-87f6-bc20c65f0a22-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Naperville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DELNARD SOLUTIONS, LLC is a US company, with its seat in Naperville. US federal spending records show US$14K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$14K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Naperville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI RYGCELXHQDS7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE4A726PF827",
+            "sub": "Defense Logistics Agency · US$12K · 2026–2027",
+            "status": "Contract",
+            "date": "25 Aug 2026",
+            "iso": "2026-08-25",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M526V6960",
+            "sub": "Defense Logistics Agency · US$1K · 2026",
+            "status": "Contract",
+            "date": "25 Aug 2026",
+            "iso": "2026-08-25",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Contract SPE7M026P4069",
+            "sub": "Defense Logistics Agency · US$0K · 2026",
+            "status": "Contract",
+            "date": "03 Aug 2026",
+            "iso": "2026-08-03",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Contract SPE7M026P4336",
+            "sub": "Defense Logistics Agency · US$0K · 2026",
+            "status": "Contract",
+            "date": "19 Aug 2026",
+            "iso": "2026-08-19",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$27K · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI RYGCELXHQDS7",
+            "url": "https://www.usaspending.gov/recipient/e6294677-1185-d60b-87f6-bc20c65f0a22-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE4A726PF827",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726PF827_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526V6960",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526V6960_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P4069",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P4069_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P4336",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P4336_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "58ba695d4fdd95d9"
+    },
+    "edobenin-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EDOBENIN LLC is a US company, with its seat in Mableton. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "EDOBENIN LLC is a US company, with its seat in Mableton. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Mableton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KF2YVJK8MSC9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Mableton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KF2YVJK8MSC9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EDOBENIN LLC, UEI KF2YVJK8MSC9",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/821aaf64-3d5c-f282-6169-1a09e6b4a813-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/821aaf64-3d5c-f282-6169-1a09e6b4a813-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Mableton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EDOBENIN LLC is a US company, with its seat in Mableton. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$12K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Mableton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KF2YVJK8MSC9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Electrode",
+            "sub": "Department of the Navy · US$12K · 2026–2027",
+            "status": "Contract",
+            "date": "06 Jul 2026",
+            "iso": "2026-07-06",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$24K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KF2YVJK8MSC9",
+            "url": "https://www.usaspending.gov/recipient/821aaf64-3d5c-f282-6169-1a09e6b4a813-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0010426PBX73",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0010426PBX73_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "aa5df11c10ab0d44"
+    },
+    "mission-critical-solutions-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MISSION CRITICAL SOLUTIONS, LLC is a US company, with its seat in Alum Bank. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "MISSION CRITICAL SOLUTIONS, LLC is a US company, with its seat in Alum Bank. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Alum Bank, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FZTMTK97S8A5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Alum Bank, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FZTMTK97S8A5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MISSION CRITICAL SOLUTIONS, LLC, UEI FZTMTK97S8A5",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c37a7312-7743-73c3-c4d0-5bf73a22540e-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c37a7312-7743-73c3-c4d0-5bf73a22540e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Alum Bank",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MISSION CRITICAL SOLUTIONS, LLC is a US company, with its seat in Alum Bank. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$12K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Alum Bank, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FZTMTK97S8A5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Antenna mounts",
+            "sub": "Department of the Navy · US$12K · 2025–2026",
+            "status": "Contract",
+            "date": "26 Nov 2025",
+            "iso": "2025-11-26",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$25K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FZTMTK97S8A5",
+            "url": "https://www.usaspending.gov/recipient/c37a7312-7743-73c3-c4d0-5bf73a22540e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6660426F0032",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6660426F0032_9700_N6660421AJ106_9700"
+          }
+        ]
+      },
+      "card_hash": "d4de24d9fd6c1c82"
+    },
+    "utrs-advanced-manufacturing-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UTRS ADVANCED MANUFACTURING LLC is a US company, with its seat in Marlton. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "UTRS ADVANCED MANUFACTURING LLC is a US company, with its seat in Marlton. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Marlton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S6NAL5AGXNH4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Marlton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S6NAL5AGXNH4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UTRS ADVANCED MANUFACTURING LLC, UEI S6NAL5AGXNH4",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5ebc3885-bdfb-18d4-0962-d3eb1bde8829-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5ebc3885-bdfb-18d4-0962-d3eb1bde8829-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Marlton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UTRS ADVANCED MANUFACTURING LLC is a US company, with its seat in Marlton. US federal spending records show US$12K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$12K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Marlton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI S6NAL5AGXNH4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M226P0409",
+            "sub": "Defense Logistics Agency · US$8K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Nov 2025",
+            "iso": "2025-11-03",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Contract SPE7M226P3623",
+            "sub": "Defense Logistics Agency · US$4K · 2026–2027",
+            "status": "Contract",
+            "date": "26 Aug 2026",
+            "iso": "2026-08-26",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$24K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI S6NAL5AGXNH4",
+            "url": "https://www.usaspending.gov/recipient/5ebc3885-bdfb-18d4-0962-d3eb1bde8829-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P0409",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P0409_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SPE7M226P3623",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M226P3623_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "06a891a5634e7524"
     }
   }
 }
