@@ -1389082,6 +1389082,206 @@
         ]
       },
       "card_hash": "64bc7c305a17588f"
+    },
+    "digital-optics-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DIGITAL OPTICS TECHNOLOGIES INC is a US company, with its seat in Rolling Meadows. US federal spending records show US$140K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "DIGITAL OPTICS TECHNOLOGIES INC is a US company, with its seat in Rolling Meadows. US federal spending records show US$140K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Rolling Meadows, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LBJAKW4NY6A5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Rolling Meadows, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LBJAKW4NY6A5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DIGITAL OPTICS TECHNOLOGIES INC, UEI LBJAKW4NY6A5",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c1ae2f22-32ef-a48c-434c-7daa1ac7e008-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c1ae2f22-32ef-a48c-434c-7daa1ac7e008-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rolling Meadows",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DIGITAL OPTICS TECHNOLOGIES INC is a US company, with its seat in Rolling Meadows. US federal spending records show US$140K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$140K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Rolling Meadows, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LBJAKW4NY6A5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "STTR II AF22D-T006 F2-17762 O-DOLS: on demand optically levitated sensors",
+            "sub": "Department of the Air Force · US$1.6M · 2025–2027",
+            "status": "Contract",
+            "date": "25 Jun 2025",
+            "iso": "2025-06-25",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Isotopic quantum NON-DEGENERACY based superluminal laser gyroscopes and accelerometers for GPS denied navigation",
+            "sub": "Department of the Air Force · US$1.5M · 2021–2026",
+            "status": "Contract",
+            "date": "30 Mar 2021",
+            "iso": "2021-03-30",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$140K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Nov 2025",
+            "iso": "2025-11-03",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$3.1M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$280K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LBJAKW4NY6A5",
+            "url": "https://www.usaspending.gov/recipient/c1ae2f22-32ef-a48c-434c-7daa1ac7e008-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA945325CX040",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945325CX040_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864921P0959",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864921P0959_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833526C0119",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526C0119_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "79d37b52df79504d"
     }
   }
 }
