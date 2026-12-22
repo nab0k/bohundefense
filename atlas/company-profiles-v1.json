@@ -1372800,6 +1372800,986 @@
         ]
       },
       "card_hash": "f6196adc0ef4c095"
+    },
+    "avathon-government-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AVATHON GOVERNMENT, INC. is a US company, with its seat in Austin. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "AVATHON GOVERNMENT, INC. is a US company, with its seat in Austin. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Austin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TBL7YJPTJP99",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Austin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TBL7YJPTJP99",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AVATHON GOVERNMENT, INC., UEI TBL7YJPTJP99",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/06364f06-8409-83cf-f941-f774612247f3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/06364f06-8409-83cf-f941-f774612247f3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Austin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AVATHON GOVERNMENT, INC. is a US company, with its seat in Austin. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Austin, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI TBL7YJPTJP99",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contested logistics (CL) capability that provides a software suite for intelligence and visualization of IN-TRANSIT asse",
+            "sub": "Department of the Army · US$2.0M · 2025–2027",
+            "status": "Contract",
+            "date": "01 Oct 2025",
+            "iso": "2025-10-01",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2026–2035",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$2.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI TBL7YJPTJP99",
+            "url": "https://www.usaspending.gov/recipient/06364f06-8409-83cf-f941-f774612247f3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W912CH25CA024",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH25CA024_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF766",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF766_9700_HQ085926DF908_9700"
+          }
+        ]
+      },
+      "card_hash": "487c65a165ff41f4"
+    },
+    "epitome-research-and-innovations-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EPITOME RESEARCH AND INNOVATIONS INC. is a US company, with its seat in Herndon. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "EPITOME RESEARCH AND INNOVATIONS INC. is a US company, with its seat in Herndon. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Herndon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RBDWWCXXXCG5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Herndon, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI RBDWWCXXXCG5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EPITOME RESEARCH AND INNOVATIONS INC., UEI RBDWWCXXXCG5",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/0d1d428b-b997-2b4b-f124-351f6fb7a9b3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/0d1d428b-b997-2b4b-f124-351f6fb7a9b3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Herndon",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EPITOME RESEARCH AND INNOVATIONS INC. is a US company, with its seat in Herndon. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Herndon, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI RBDWWCXXXCG5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Small business innovative research (SBIR) phase II topic A244-002, epitome research and INNOVATIONS, INC.",
+            "sub": "Department of the Army · US$1.9M · 2025–2027",
+            "status": "Contract",
+            "date": "06 Aug 2025",
+            "iso": "2025-08-06",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "STTR phase I_T24C-002-0002_A personal artificial intelligence radiation health physicist companion for radiological envi",
+            "sub": "Defense Threat Reduction Agency · US$206K · 2025–2026",
+            "status": "Contract",
+            "date": "16 Jun 2025",
+            "iso": "2025-06-16",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$1.9M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Threat Reduction Agency",
+            "sub": "Customer · US$206K · 1 contract",
+            "status": "verified",
+            "src": [
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI RBDWWCXXXCG5",
+            "url": "https://www.usaspending.gov/recipient/0d1d428b-b997-2b4b-f124-351f6fb7a9b3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA234",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA234_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HDTRA225PE009",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HDTRA225PE009_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE637",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE637_9700_HQ085926DF211_9700"
+          }
+        ]
+      },
+      "card_hash": "f36fe03eeffa2ed9"
+    },
+    "precursor-spc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PRECURSOR SPC is a US company, with its seat in Seattle. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "PRECURSOR SPC is a US company, with its seat in Seattle. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Seattle, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZWR7NKHBLJ51",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Seattle, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZWR7NKHBLJ51",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PRECURSOR SPC, UEI ZWR7NKHBLJ51",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/1e90fe8b-7a5b-5f8f-8fa0-a2fbee371e22-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/1e90fe8b-7a5b-5f8f-8fa0-a2fbee371e22-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Seattle",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PRECURSOR SPC is a US company, with its seat in Seattle. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Seattle, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ZWR7NKHBLJ51",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "DAY of launch space weather for assured access to SPACE, mission ASSURANCE, and launch support",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2026",
+            "status": "Contract",
+            "date": "20 May 2025",
+            "iso": "2025-05-20",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ZWR7NKHBLJ51",
+            "url": "https://www.usaspending.gov/recipient/1e90fe8b-7a5b-5f8f-8fa0-a2fbee371e22-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0313",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0313_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE580",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE580_9700_HQ085926DF418_9700"
+          }
+        ]
+      },
+      "card_hash": "7ae8e8d01003c960"
+    },
+    "university-of-houston-system": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UNIVERSITY OF HOUSTON SYSTEM is a US company, with its seat in Houston. US federal spending records show US$60K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Health Agency.",
+        "overview": "UNIVERSITY OF HOUSTON SYSTEM is a US company, with its seat in Houston. US federal spending records show US$60K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Health Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QKWEF8XLMTT3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QKWEF8XLMTT3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UNIVERSITY OF HOUSTON SYSTEM, UEI QKWEF8XLMTT3",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a95b9572-dc03-ba8d-34a5-edc32a8efc03-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a95b9572-dc03-ba8d-34a5-edc32a8efc03-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Houston",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UNIVERSITY OF HOUSTON SYSTEM is a US company, with its seat in Houston. US federal spending records show US$60K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Health Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$60K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Defense Health Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Houston, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI QKWEF8XLMTT3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "University of houston - affordable UAS power generation",
+            "sub": "Department of the Air Force · US$323K · 2024–2026",
+            "status": "Contract",
+            "date": "01 Apr 2024",
+            "iso": "2024-04-01",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Research to develop intervention software for MILITARY-SPECIFIC personalized normative feedback INTERVENTION.",
+            "sub": "Defense Health Agency · US$60K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Mar 2026",
+            "iso": "2026-03-09",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$323K · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Health Agency",
+            "sub": "Customer · US$119K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI QKWEF8XLMTT3",
+            "url": "https://www.usaspending.gov/recipient/a95b9572-dc03-ba8d-34a5-edc32a8efc03-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA239124CB013",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA239124CB013_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HT942626CE006",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HT942626CE006_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "10252fd5a043f2da"
+    },
+    "xtenti-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "XTENTI, LLC is a US company, with its seat in Dallas. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "XTENTI, LLC is a US company, with its seat in Dallas. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Dallas, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GZB2JB8U6FL1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Dallas, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GZB2JB8U6FL1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity XTENTI, LLC, UEI GZB2JB8U6FL1",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/05fae826-cc0c-e1ae-337e-45033bef86e4-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/05fae826-cc0c-e1ae-337e-45033bef86e4-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dallas",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "XTENTI, LLC is a US company, with its seat in Dallas. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 4 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Dallas, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI GZB2JB8U6FL1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "The united states space force (USSF) requires the ability to relocate OUR assets from contested areas to positions where",
+            "sub": "Department of the Air Force · US$1.9M · 2025–2026",
+            "status": "Contract",
+            "date": "29 May 2025",
+            "iso": "2025-05-29",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "The ability to manifest and DE-MANIFEST SATELLITES/PAYLOADS from a mission LIKE rideshare PAYLOADS, flying a MASS simula",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2026",
+            "status": "Contract",
+            "date": "20 Jun 2025",
+            "iso": "2025-06-20",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Proliferated PRE-POSITIONED payload (P4) construct and FANTM-RIDE rapid dispenser hotswap (RDH) operational demonstratio",
+            "sub": "Department of the Air Force · US$1.7M · 2024–2026",
+            "status": "Contract",
+            "date": "04 Jun 2024",
+            "iso": "2024-06-04",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "The contractor shall provide all necessary MATERIALS, LABOR, equipment and facilities incidental to the performance of t",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$5.4M · 3 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI GZB2JB8U6FL1",
+            "url": "https://www.usaspending.gov/recipient/05fae826-cc0c-e1ae-337e-45033bef86e4-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA254125CB043",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA254125CB043_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA254125CB046",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA254125CB046_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P0389",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0389_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE954",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE954_9700_HQ085926DE707_9700"
+          }
+        ]
+      },
+      "card_hash": "124e62e905d2e287"
     }
   }
 }
