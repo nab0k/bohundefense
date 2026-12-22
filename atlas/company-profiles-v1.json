@@ -1385754,6 +1385754,197 @@
         ]
       },
       "card_hash": "edbdbda29d4bed54"
+    },
+    "qore-health-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "QORE HEALTH INC is a US company, with its seat in Miami. US federal spending records show US$185K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "QORE HEALTH INC is a US company, with its seat in Miami. US federal spending records show US$185K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Miami, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MD4WEMQA3NB7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Miami, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MD4WEMQA3NB7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity QORE HEALTH INC, UEI MD4WEMQA3NB7",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/7cfaf8be-fadf-8f7f-e20f-e157a2c397c7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7cfaf8be-fadf-8f7f-e20f-e157a2c397c7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Miami",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "QORE HEALTH INC is a US company, with its seat in Miami. US federal spending records show US$185K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$185K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Miami, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MD4WEMQA3NB7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "EN route medical monitoring and AIR-TO-GROUND triage",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2027",
+            "status": "Contract",
+            "date": "23 May 2025",
+            "iso": "2025-05-23",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Trusted artificial intelligence in combat CARE: enabling LIFE-SAVING decisions by MULTI-CAPABLE airmen at the point of i",
+            "sub": "Department of the Air Force · US$110K · 2026",
+            "status": "Contract",
+            "date": "17 Jul 2026",
+            "iso": "2026-07-17",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Autonomous CHEMICAL, BIOLOGICAL, RADIOLOGICAL, NUCLEAR, and explosive detection and remote medical diagnostics for agile",
+            "sub": "Department of the Air Force · US$75K · 2026",
+            "status": "Contract",
+            "date": "30 Jun 2026",
+            "iso": "2026-06-30",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$2.2M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MD4WEMQA3NB7",
+            "url": "https://www.usaspending.gov/recipient/7cfaf8be-fadf-8f7f-e20f-e157a2c397c7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0367",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0367_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0218",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0218_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0055",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0055_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "6cba9b772d83c7d4"
     }
   }
 }
