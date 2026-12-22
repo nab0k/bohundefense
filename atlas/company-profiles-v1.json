@@ -82214,8 +82214,8 @@
         ]
       ],
       "about": {
-        "workspace": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$41.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,402 contracts; the largest customer is the Department of the Navy.",
-        "overview": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$41.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,402 contracts; the largest customer is the Department of the Navy."
+        "workspace": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$41.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,398 contracts; the largest customer is the Department of the Navy.",
+        "overview": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$41.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,398 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -82294,7 +82294,7 @@
       ],
       "page": {
         "v": 2,
-        "lead": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$41.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,402 contracts; the largest customer is the Department of the Navy.",
+        "lead": "LOCKHEED MARTIN CORPORATION is a US company, with its seat in Fort Worth. US federal spending records show US$41.3B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,398 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
@@ -82307,7 +82307,7 @@
             ]
           },
           {
-            "value": "1,402",
+            "value": "1,398",
             "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
             "src": [
               1
@@ -82524,7 +82524,7 @@
           }
         ]
       },
-      "card_hash": "96e1e79d6a774284"
+      "card_hash": "5663b2729dfaa15f"
     },
     "echodyne-corp": {
       "developments": [],
@@ -140444,7 +140444,7 @@
           }
         ]
       },
-      "card_hash": "faf744b093d17e20"
+      "card_hash": "f852aa78511c3a65"
     },
     "sitime": {
       "developments": [],
@@ -551961,8 +551961,59 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Professional Logistic Systems",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "SAXAS Parts manufacturing",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SAXAS Commercial",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "SAXAS Defence",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Professional Logistic Systems",
+              "Professional Logistic Systems for On- and Offroad",
+              "grey"
+            ],
+            [
+              "SAXAS Parts manufacturing",
+              "SAXAS Parts manufacturing",
+              "grey"
+            ],
+            [
+              "SAXAS Commercial",
+              "SAXAS COMMERCIAL",
+              "grey"
+            ],
+            [
+              "SAXAS Defence",
+              "SAXAS DEFENCE",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -552070,7 +552121,7 @@
           }
         ]
       },
-      "card_hash": "16f18f936e5ee320"
+      "card_hash": "ea4f7458a6df035e"
     },
     "groupe-abilis": {
       "developments": [
@@ -1346368,6 +1346419,1000 @@
         ]
       },
       "card_hash": "f334f00def92a3ab"
+    },
+    "aarno-labs-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AARNO LABS LLC is a US company, with its seat in Cambridge. US federal spending records show US$2.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "overview": "AARNO LABS LLC is a US company, with its seat in Cambridge. US federal spending records show US$2.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Advanced Research Projects Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Cambridge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E24AMLJUN625",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Cambridge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E24AMLJUN625",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AARNO LABS LLC, UEI E24AMLJUN625",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c14bb7fb-a6bb-76a1-4ea2-decd6bd4d6eb-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c14bb7fb-a6bb-76a1-4ea2-decd6bd4d6eb-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Cambridge",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AARNO LABS LLC is a US company, with its seat in Cambridge. US federal spending records show US$2.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 2 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Defense Advanced Research Projects Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Cambridge, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI E24AMLJUN625",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Enhanced SBOM for optimized software sustainment (E-BOSS) PROGRAM.",
+            "sub": "Defense Advanced Research Projects Agency · US$3.4M · 2024–2026",
+            "status": "Contract",
+            "date": "07 Oct 2024",
+            "iso": "2024-10-07",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Machine learning and OPTIMIZATION-GUIDED compilers for heterogeneous architectures (MOCHA) PROGRAM.",
+            "sub": "Defense Advanced Research Projects Agency · US$2.5M · 2025–2028",
+            "status": "Contract",
+            "date": "05 Sep 2025",
+            "iso": "2025-09-05",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Advanced Research Projects Agency",
+            "sub": "Customer · US$8.7M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI E24AMLJUN625",
+            "url": "https://www.usaspending.gov/recipient/c14bb7fb-a6bb-76a1-4ea2-decd6bd4d6eb-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HR001124C0486",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HR001124C0486_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HR001125CE038",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HR001125CE038_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "c4eaa05a7c9cbb0b"
+    },
+    "dynport-vaccine-company-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "DYNPORT VACCINE COMPANY LLC is a US company, with its seat in Frederick. US federal spending records show US$327K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "DYNPORT VACCINE COMPANY LLC is a US company, with its seat in Frederick. US federal spending records show US$327K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Frederick, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LXNEGTYDR755",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Frederick, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LXNEGTYDR755",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity DYNPORT VACCINE COMPANY LLC, UEI LXNEGTYDR755",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cca5c0c6-57c5-98cd-f48e-73158ddba53a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cca5c0c6-57c5-98cd-f48e-73158ddba53a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Frederick",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "DYNPORT VACCINE COMPANY LLC is a US company, with its seat in Frederick. US federal spending records show US$327K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$327K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Frederick, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LXNEGTYDR755",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Stability testing",
+            "sub": "Department of the Army · US$17.4M · 2021–2026",
+            "status": "Contract",
+            "date": "06 Aug 2021",
+            "iso": "2021-08-06",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$17.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LXNEGTYDR755",
+            "url": "https://www.usaspending.gov/recipient/cca5c0c6-57c5-98cd-f48e-73158ddba53a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911QY21C0093",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911QY21C0093_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "53d88ab8aff9e6f5"
+    },
+    "intelliepi-ir-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "INTELLIEPI IR, INC is a US company, with its seat in Richardson. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 7 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "INTELLIEPI IR, INC is a US company, with its seat in Richardson. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 7 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Richardson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI P3M5PR5BJG26",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Richardson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI P3M5PR5BJG26",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity INTELLIEPI IR, INC, UEI P3M5PR5BJG26",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5fef8473-1987-ff71-7a4a-f7fa8fc11646-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5fef8473-1987-ff71-7a4a-f7fa8fc11646-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Richardson",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "INTELLIEPI IR, INC is a US company, with its seat in Richardson. US federal spending records show US$2.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 7 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$2.5M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "7",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$2.0M",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Richardson, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI P3M5PR5BJG26",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Small business innovative research (SBIR) phase II, \"FORWARD looking infrared (FLIR) DUAL BAND focal plane array in HIGH",
+            "sub": "Department of the Army · US$2.0M · 2024–2026",
+            "status": "Contract",
+            "date": "20 May 2024",
+            "iso": "2024-05-20",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "MULTI-WAFER production molecular BEAM epitaxy for reduced COST midwave infrared sensors",
+            "sub": "Department of the Air Force · US$1.8M · 2026–2027",
+            "status": "Contract",
+            "date": "17 Aug 2026",
+            "iso": "2026-08-17",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Small business innovation research (SBIR) phase II, topic A23-006, advanced II-V avalanche photodiode structures in the ",
+            "sub": "Department of the Army · US$1.1M · 2025–2027",
+            "status": "Contract",
+            "date": "09 May 2025",
+            "iso": "2025-05-09",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "SBIR phase I, topic number A254-032, emerging materials for cryogenic optical modulation",
+            "sub": "Department of the Army · US$250K · 2026",
+            "status": "Contract",
+            "date": "02 Apr 2026",
+            "iso": "2026-04-02",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "A254-047 PH I - design and characterization of transversely coupled cavity SURFACE-EMITTING lasers (TCSELS) for advanced",
+            "sub": "Department of the Army · US$250K · 2026–2027",
+            "status": "Contract",
+            "date": "28 Sep 2026",
+            "iso": "2026-09-28",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Interband cascade laser based infrared scene projector",
+            "sub": "Department of the Air Force · US$200K · 2026",
+            "status": "Contract",
+            "date": "26 Jun 2026",
+            "iso": "2026-06-26",
+            "ongoing": true,
+            "src": 7
+          },
+          {
+            "title": "GASB MWIR EPI WAFER, prime grade",
+            "sub": "Department of the Navy · US$49K · 2026",
+            "status": "Contract",
+            "date": "11 Sep 2026",
+            "iso": "2026-09-11",
+            "ongoing": false,
+            "src": 8
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$4.1M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$4.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              3,
+              7
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$98K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              8
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI P3M5PR5BJG26",
+            "url": "https://www.usaspending.gov/recipient/5fef8473-1987-ff71-7a4a-f7fa8fc11646-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W5170124C0187",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170124C0187_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA230426C0010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA230426C0010_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170125CA126",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170125CA126_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170126CA247",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170126CA247_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W5170126CA011",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170126CA011_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA865126PB003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865126PB003_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0017326P5083",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0017326P5083_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "cd1bc2b18f425f4b"
+    },
+    "symetrica-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SYMETRICA INC is a US company, with its seat in Westford. US federal spending records show US$291K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "SYMETRICA INC is a US company, with its seat in Westford. US federal spending records show US$291K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Westford, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GQBMUVPJCFE5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Westford, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GQBMUVPJCFE5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SYMETRICA INC, UEI GQBMUVPJCFE5",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/39b5f451-21ae-41b8-3507-b58feb4b27e7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/39b5f451-21ae-41b8-3507-b58feb4b27e7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Westford",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SYMETRICA INC is a US company, with its seat in Westford. US federal spending records show US$291K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$291K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Westford, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI GQBMUVPJCFE5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "RIID systems acquisition support service",
+            "sub": "Department of the Army · US$11.4M · 2021–2026",
+            "status": "Contract",
+            "date": "29 Mar 2021",
+            "iso": "2021-03-29",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$11.6M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI GQBMUVPJCFE5",
+            "url": "https://www.usaspending.gov/recipient/39b5f451-21ae-41b8-3507-b58feb4b27e7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W911QY21F0186",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911QY21F0186_9700_W911QY18D0153_9700"
+          }
+        ]
+      },
+      "card_hash": "9fce75aaef736f5f"
+    },
+    "thinkorbital-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-22",
+      "status_label": "Reviewed card · 22 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THINKORBITAL INC. is a US company, with its seat in Boulder. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "THINKORBITAL INC. is a US company, with its seat in Boulder. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Boulder, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JVNVLEJFNUH3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Boulder, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI JVNVLEJFNUH3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THINKORBITAL INC., UEI JVNVLEJFNUH3",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/9c4742b5-e31f-99b9-99fb-a300fccf2f5b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 22 Dec 2026",
+          "sources": 1,
+          "date": "22 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9c4742b5-e31f-99b9-99fb-a300fccf2f5b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "22 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Boulder",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THINKORBITAL INC. is a US company, with its seat in Boulder. US federal spending records show US$3.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 22 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 22 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 22 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Boulder, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI JVNVLEJFNUH3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Thinkorbital tacfi",
+            "sub": "Department of the Air Force · US$4.7M · 2025–2027",
+            "status": "Contract",
+            "date": "11 Aug 2025",
+            "iso": "2025-08-11",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Orbital staging of assets",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2027",
+            "status": "Contract",
+            "date": "29 Aug 2025",
+            "iso": "2025-08-29",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Spacecraft stability requirements and image resolution for X-RAY PAYLOADS.",
+            "sub": "Department of the Air Force · US$250K · 2026",
+            "status": "Contract",
+            "date": "16 Sep 2026",
+            "iso": "2026-09-16",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Thinkx constellation modeling for strategic space domain awareness deployment",
+            "sub": "Department of the Air Force · US$110K · 2026",
+            "status": "Contract",
+            "date": "22 Jun 2026",
+            "iso": "2026-06-22",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "Rapid internal threat detection at the tactical EDGE",
+            "sub": "Department of the Air Force · US$75K · 2026",
+            "status": "Contract",
+            "date": "30 Jun 2026",
+            "iso": "2026-06-30",
+            "ongoing": false,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$10.0M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI JVNVLEJFNUH3",
+            "url": "https://www.usaspending.gov/recipient/9c4742b5-e31f-99b9-99fb-a300fccf2f5b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA880925CB008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA880925CB008_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0478",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0478_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA230426C0031",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA230426C0031_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0332",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0332_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0154",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0154_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "47e8b7cb7a15d2bf"
     }
   }
 }
