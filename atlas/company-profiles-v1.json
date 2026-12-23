@@ -1413218,6 +1413218,907 @@
         ]
       },
       "card_hash": "6b0fa95876c263ee"
+    },
+    "autonoma-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AUTONOMA INC. is a US company, with its seat in Auburn. US federal spending records show US$215K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "overview": "AUTONOMA INC. is a US company, with its seat in Auburn. US federal spending records show US$215K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Auburn, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QCUECFQN22H3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Auburn, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QCUECFQN22H3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AUTONOMA INC., UEI QCUECFQN22H3",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a5d39035-d218-8411-76a3-baa9a7c3d816-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a5d39035-d218-8411-76a3-baa9a7c3d816-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Auburn",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AUTONOMA INC. is a US company, with its seat in Auburn. US federal spending records show US$215K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 3 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$215K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$140K",
+            "label": "largest customer: Department of the Navy",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Auburn, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI QCUECFQN22H3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Adaptive autoverse digital TWIN for accelerating depot operations through virtual TESTING.",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2027",
+            "status": "Contract",
+            "date": "15 May 2025",
+            "iso": "2025-05-15",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$140K · 2025–2026",
+            "status": "Contract",
+            "date": "03 Nov 2025",
+            "iso": "2025-11-03",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "AUTOVERSE-ENTRY control point (ECP) : HIGH-FIDELITY simulations to enhance entry control point SECURITY, THROUGHPUT, and",
+            "sub": "Department of the Air Force · US$75K · 2026",
+            "status": "Contract",
+            "date": "19 Jun 2026",
+            "iso": "2026-06-19",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.4M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$280K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI QCUECFQN22H3",
+            "url": "https://www.usaspending.gov/recipient/a5d39035-d218-8411-76a3-baa9a7c3d816-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0233",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0233_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833526C0117",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526C0117_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0175",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0175_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "2d9114c9a61e0c23"
+    },
+    "chaos-1-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CHAOS 1, INC. is a US company, with its seat in Hawthorne. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "CHAOS 1, INC. is a US company, with its seat in Hawthorne. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Hawthorne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SVJPL2JRG2D9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Hawthorne, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SVJPL2JRG2D9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CHAOS 1, INC., UEI SVJPL2JRG2D9",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/61afafcd-6979-47bc-512c-b98e77424174-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/61afafcd-6979-47bc-512c-b98e77424174-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Hawthorne",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CHAOS 1, INC. is a US company, with its seat in Hawthorne. US federal spending records show US$11.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$11.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Hawthorne, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SVJPL2JRG2D9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Advanced MULTI-STATIC radar capability",
+            "sub": "Department of the Air Force · US$13.1M · 2024–2028",
+            "status": "Contract",
+            "date": "18 Apr 2024",
+            "iso": "2024-04-18",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Griffin - PASSIVE, expeditionary AIR defense radar",
+            "sub": "Department of the Air Force · US$1.2M · 2025–2027",
+            "status": "Contract",
+            "date": "28 Jul 2025",
+            "iso": "2025-07-28",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2026–2035",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$26.1M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SVJPL2JRG2D9",
+            "url": "https://www.usaspending.gov/recipient/61afafcd-6979-47bc-512c-b98e77424174-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864924P0424",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0424_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864925P0336",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864925P0336_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG189",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG189_9700_HQ085926DG165_9700"
+          }
+        ]
+      },
+      "card_hash": "e410c122dfa93254"
+    },
+    "las-defense-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "LAS DEFENSE INC is a US company, with its seat in Rockledge. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "LAS DEFENSE INC is a US company, with its seat in Rockledge. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Rockledge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YQN4WSX4AQS7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Rockledge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YQN4WSX4AQS7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity LAS DEFENSE INC, UEI YQN4WSX4AQS7",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/f16c4582-dd71-47dd-8e3c-43127e0634cf-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/f16c4582-dd71-47dd-8e3c-43127e0634cf-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Rockledge",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "LAS DEFENSE INC is a US company, with its seat in Rockledge. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Rockledge, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI YQN4WSX4AQS7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M026P2547",
+            "sub": "Defense Logistics Agency · US$3K · 2026",
+            "status": "Contract",
+            "date": "22 Apr 2026",
+            "iso": "2026-04-22",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$5K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI YQN4WSX4AQS7",
+            "url": "https://www.usaspending.gov/recipient/f16c4582-dd71-47dd-8e3c-43127e0634cf-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M026P2547",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M026P2547_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "4031b0daae710646"
+    },
+    "pqsecure-technologies-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "PQSECURE TECHNOLOGIES, LLC is a US company, with its seat in Boca Raton. US federal spending records show US$800K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "PQSECURE TECHNOLOGIES, LLC is a US company, with its seat in Boca Raton. US federal spending records show US$800K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Boca Raton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EKFZDL58D5K5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Boca Raton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EKFZDL58D5K5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity PQSECURE TECHNOLOGIES, LLC, UEI EKFZDL58D5K5",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/dfd83ff7-83c7-efa0-7e80-b3d64af9baaa-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/dfd83ff7-83c7-efa0-7e80-b3d64af9baaa-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Boca Raton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "PQSECURE TECHNOLOGIES, LLC is a US company, with its seat in Boca Raton. US federal spending records show US$800K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$800K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Boca Raton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EKFZDL58D5K5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "HW/SW design and implementation",
+            "sub": "Department of the Navy · US$2.0M · 2024–2026",
+            "status": "Contract",
+            "date": "20 Dec 2024",
+            "iso": "2024-12-20",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2.8M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EKFZDL58D5K5",
+            "url": "https://www.usaspending.gov/recipient/dfd83ff7-83c7-efa0-7e80-b3d64af9baaa-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6523625C1019",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6523625C1019_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "1da6cc215eaecd3c"
+    },
+    "robert-rhoades-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ROBERT RHOADES INC is a US company, with its seat in Enterprise. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "ROBERT RHOADES INC is a US company, with its seat in Enterprise. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Enterprise, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FNANB1LJGJK3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Enterprise, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FNANB1LJGJK3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ROBERT RHOADES INC, UEI FNANB1LJGJK3",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/331df1d6-7f7e-3eb2-076f-27d1884f0f1f-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/331df1d6-7f7e-3eb2-076f-27d1884f0f1f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Enterprise",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ROBERT RHOADES INC is a US company, with its seat in Enterprise. US federal spending records show US$3K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Enterprise, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FNANB1LJGJK3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Hanchey DATA DROP purchase",
+            "sub": "Department of the Army · US$3K · 2026",
+            "status": "Contract",
+            "date": "10 Aug 2026",
+            "iso": "2026-08-10",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$5K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FNANB1LJGJK3",
+            "url": "https://www.usaspending.gov/recipient/331df1d6-7f7e-3eb2-076f-27d1884f0f1f-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W9124G26PA010",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W9124G26PA010_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "8a0a6b6724cdcffa"
     }
   }
 }
