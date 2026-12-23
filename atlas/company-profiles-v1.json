@@ -1459129,6 +1459129,170 @@
         ]
       },
       "card_hash": "f8b9b69bdeb3faff"
+    },
+    "clarifai-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CLARIFAI, INC. is a US company, with its seat in Mclean. US federal spending records show US$62K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "CLARIFAI, INC. is a US company, with its seat in Mclean. US federal spending records show US$62K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Mclean, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LEDKTXJMC9D7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Mclean, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LEDKTXJMC9D7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CLARIFAI, INC., UEI LEDKTXJMC9D7",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/cdbad95a-ae16-5b33-a58f-bd0d7f69f1ed-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/cdbad95a-ae16-5b33-a58f-bd0d7f69f1ed-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Mclean",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CLARIFAI, INC. is a US company, with its seat in Mclean. US federal spending records show US$62K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$62K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Mclean, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LEDKTXJMC9D7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Topic NO. AFX255-DPCSO3, SBIR phase II proposal F2D-18446 - enhancing imagery exploitation intelligence through AI augme",
+            "sub": "Department of the Air Force · US$62K · 2026",
+            "status": "Contract",
+            "date": "05 Mar 2026",
+            "iso": "2026-03-05",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$125K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LEDKTXJMC9D7",
+            "url": "https://www.usaspending.gov/recipient/cdbad95a-ae16-5b33-a58f-bd0d7f69f1ed-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0013",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0013_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "32555791ca6718aa"
     }
   }
 }
