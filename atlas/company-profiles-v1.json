@@ -1452940,6 +1452940,4381 @@
         ]
       },
       "card_hash": "ae69a23a58885acf"
+    },
+    "a-tek-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "A-TEK, Inc. is a US company, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "A-TEK, Inc. is a US company, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300WT0D7VOUZAZ856",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300WT0D7VOUZAZ856",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity A-TEK, Inc., LEI 549300WT0D7VOUZAZ856",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300WT0D7VOUZAZ856"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c2c1f451-73ec-3014-acb8-a8cbbd380dd3-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c2c1f451-73ec-3014-acb8-a8cbbd380dd3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "A-TEK, Inc. is a US company, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300WT0D7VOUZAZ856",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300WT0D7VOUZAZ856",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300WT0D7VOUZAZ856"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/c2c1f451-73ec-3014-acb8-a8cbbd380dd3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF567",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF567_9700_HQ085926DE952_9700"
+          }
+        ]
+      },
+      "card_hash": "f8146f2fad0f7821"
+    },
+    "axiom-space-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "AXIOM SPACE, INC. is a US company registered in 2016, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "AXIOM SPACE, INC. is a US company registered in 2016, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2016",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 9845000453NDHBEC9510",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2016",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 9845000453NDHBEC9510",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity AXIOM SPACE, INC., LEI 9845000453NDHBEC9510",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/9845000453NDHBEC9510"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b86453e4-d917-78e1-6af2-eb04bcaf9b47-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b86453e4-d917-78e1-6af2-eb04bcaf9b47-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "AXIOM SPACE, INC. is a US company registered in 2016, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2016",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 9845000453NDHBEC9510",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2026–2035",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 9845000453NDHBEC9510",
+            "url": "https://api.gleif.org/api/v1/lei-records/9845000453NDHBEC9510"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/b86453e4-d917-78e1-6af2-eb04bcaf9b47-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG423",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG423_9700_HQ085926DG194_9700"
+          }
+        ]
+      },
+      "card_hash": "1ca2faa068fac437"
+    },
+    "chip-design-systems-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CHIP DESIGN SYSTEMS INC is a US company, with its seat in Hockessin. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "CHIP DESIGN SYSTEMS INC is a US company, with its seat in Hockessin. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Hockessin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PN31T8TQRHX3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Hockessin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PN31T8TQRHX3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CHIP DESIGN SYSTEMS INC, UEI PN31T8TQRHX3",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4da0ce0a-04af-f56d-9cad-246fbdff6712-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4da0ce0a-04af-f56d-9cad-246fbdff6712-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Hockessin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CHIP DESIGN SYSTEMS INC is a US company, with its seat in Hockessin. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Hockessin, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PN31T8TQRHX3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PN31T8TQRHX3",
+            "url": "https://www.usaspending.gov/recipient/4da0ce0a-04af-f56d-9cad-246fbdff6712-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF284",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF284_9700_HQ085926DE415_9700"
+          }
+        ]
+      },
+      "card_hash": "9e7cdefff9140a9c"
+    },
+    "craft-engineering-associates-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CRAFT ENGINEERING ASSOCIATES, INC. is a US company, with its seat in Hampton. US federal spending records show US$66K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "CRAFT ENGINEERING ASSOCIATES, INC. is a US company, with its seat in Hampton. US federal spending records show US$66K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Hampton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NKLDGVL7SCM4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Hampton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI NKLDGVL7SCM4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CRAFT ENGINEERING ASSOCIATES, INC., UEI NKLDGVL7SCM4",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/541abdd6-c14e-4e6c-688e-72a71377c5b9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/541abdd6-c14e-4e6c-688e-72a71377c5b9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Hampton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CRAFT ENGINEERING ASSOCIATES, INC. is a US company, with its seat in Hampton. US federal spending records show US$66K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$66K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Hampton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI NKLDGVL7SCM4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "OFF-SHORE cargo HANDLING, vertical launch system (VLS)",
+            "sub": "Department of the Navy · US$336K · 2025–2026",
+            "status": "Contract",
+            "date": "06 Jun 2025",
+            "iso": "2025-06-06",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$401K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI NKLDGVL7SCM4",
+            "url": "https://www.usaspending.gov/recipient/541abdd6-c14e-4e6c-688e-72a71377c5b9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0016725F1060",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0016725F1060_9700_N0016718D0005_9700"
+          }
+        ]
+      },
+      "card_hash": "771c68320b7d5673"
+    },
+    "gpd-optoelectronics-corp": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GPD OPTOELECTRONICS CORP. is a US company, with its seat in Salem. US federal spending records show US$410K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "GPD OPTOELECTRONICS CORP. is a US company, with its seat in Salem. US federal spending records show US$410K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Salem, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CSM2GTWRTJV5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Salem, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CSM2GTWRTJV5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GPD OPTOELECTRONICS CORP., UEI CSM2GTWRTJV5",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/7d5e32d8-7792-06ff-2bf9-99e51b4456a8-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7d5e32d8-7792-06ff-2bf9-99e51b4456a8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Salem",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GPD OPTOELECTRONICS CORP. is a US company, with its seat in Salem. US federal spending records show US$410K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$410K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Salem, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CSM2GTWRTJV5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "GPD optoelectronics submits a proposal for a combined FINE track and datacom sensor for FREE space optical communication",
+            "sub": "Department of the Navy · US$788K · 2025–2027",
+            "status": "Contract",
+            "date": "24 Jul 2025",
+            "iso": "2025-07-24",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$1.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CSM2GTWRTJV5",
+            "url": "https://www.usaspending.gov/recipient/7d5e32d8-7792-06ff-2bf9-99e51b4456a8-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001425C1127",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001425C1127_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "610b712299b2de98"
+    },
+    "international-fabric-machines-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "INTERNATIONAL FABRIC MACHINES INC. is a US company, with its seat in Cambridge. US federal spending records show US$246K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "INTERNATIONAL FABRIC MACHINES INC. is a US company, with its seat in Cambridge. US federal spending records show US$246K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Cambridge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI P124N9N835M1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Cambridge, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI P124N9N835M1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity INTERNATIONAL FABRIC MACHINES INC., UEI P124N9N835M1",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a2e993eb-6add-234e-2116-c00c1ac31bd3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a2e993eb-6add-234e-2116-c00c1ac31bd3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Cambridge",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "INTERNATIONAL FABRIC MACHINES INC. is a US company, with its seat in Cambridge. US federal spending records show US$246K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$246K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Cambridge, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI P124N9N835M1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Autonomous arctic warrior SELF-DRIVING computing garments for HEALTH, performance and lethality",
+            "sub": "Department of the Navy · US$211K · 2026–2029",
+            "status": "Contract",
+            "date": "15 Sep 2026",
+            "iso": "2026-09-15",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Computer fabric combatant FIRE and drone detection",
+            "sub": "Department of the Navy · US$35K · 2026–2027",
+            "status": "Contract",
+            "date": "01 Aug 2026",
+            "iso": "2026-08-01",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$491K · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI P124N9N835M1",
+            "url": "https://www.usaspending.gov/recipient/a2e993eb-6add-234e-2116-c00c1ac31bd3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001426C2406",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001426C2406_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6311626P0527",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6311626P0527_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "2a90b7ffdb602108"
+    },
+    "intrack-radar-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "INTRACK RADAR TECHNOLOGIES, INC. is a US company, with its seat in Colorado Springs. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "INTRACK RADAR TECHNOLOGIES, INC. is a US company, with its seat in Colorado Springs. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Colorado Springs, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI V9TJNRZ78HJ8",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Colorado Springs, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI V9TJNRZ78HJ8",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity INTRACK RADAR TECHNOLOGIES, INC., UEI V9TJNRZ78HJ8",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c1c14fcb-0feb-473d-5770-51910f6ef064-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c1c14fcb-0feb-473d-5770-51910f6ef064-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Colorado Springs",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "INTRACK RADAR TECHNOLOGIES, INC. is a US company, with its seat in Colorado Springs. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Colorado Springs, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI V9TJNRZ78HJ8",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "In track radar COPY from SOW",
+            "sub": "Department of the Air Force · US$1.8M · 2025–2027",
+            "status": "Contract",
+            "date": "15 Jul 2025",
+            "iso": "2025-07-15",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2026–2035",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.8M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI V9TJNRZ78HJ8",
+            "url": "https://www.usaspending.gov/recipient/c1c14fcb-0feb-473d-5770-51910f6ef064-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA254125CB054",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA254125CB054_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG230",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG230_9700_HQ085926DG351_9700"
+          }
+        ]
+      },
+      "card_hash": "789faf0ae8ab5bd8"
+    },
+    "ips-integrated-project-services-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "IPS-INTEGRATED PROJECT SERVICES, LLC is a US company, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "IPS-INTEGRATED PROJECT SERVICES, LLC is a US company, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300ZHTVDG3RYKOM13",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300ZHTVDG3RYKOM13",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity IPS-INTEGRATED PROJECT SERVICES, LLC, LEI 549300ZHTVDG3RYKOM13",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300ZHTVDG3RYKOM13"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a07345e2-7781-2802-b757-86e072ce432f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "IPS-INTEGRATED PROJECT SERVICES, LLC is a US company, with its seat in Wilmington. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300ZHTVDG3RYKOM13",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300ZHTVDG3RYKOM13",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300ZHTVDG3RYKOM13"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/a07345e2-7781-2802-b757-86e072ce432f-C/latest"
+          }
+        ]
+      },
+      "card_hash": "df6f30d36f4d344d"
+    },
+    "mari-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MARI, LLC is a US company, with its seat in Bentonville. US federal spending records show US$254K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "MARI, LLC is a US company, with its seat in Bentonville. US federal spending records show US$254K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Bentonville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QENZCVXK8845",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Bentonville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI QENZCVXK8845",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MARI, LLC, UEI QENZCVXK8845",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/186ecc37-d1df-ee87-7d0d-b3d611e7e44f-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/186ecc37-d1df-ee87-7d0d-b3d611e7e44f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Bentonville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MARI, LLC is a US company, with its seat in Bentonville. US federal spending records show US$254K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$254K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Bentonville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI QENZCVXK8845",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$2.0M · 2022–2026",
+            "status": "Contract",
+            "date": "27 Dec 2022",
+            "iso": "2022-12-27",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "SBIR phase III TOPIC# N21A-T016",
+            "sub": "Department of the Navy · US$250K · 2026–2027",
+            "status": "Contract",
+            "date": "01 Jul 2026",
+            "iso": "2026-07-01",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2.5M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI QENZCVXK8845",
+            "url": "https://www.usaspending.gov/recipient/186ecc37-d1df-ee87-7d0d-b3d611e7e44f-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833523C0035",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833523C0035_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833526F1105",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526F1105_9700_N6833525G0040_9700"
+          }
+        ]
+      },
+      "card_hash": "c8663caf7c084ad5"
+    },
+    "mobilio-co": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MOBILIO CO. is a US company, with its seat in San Francisco. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "MOBILIO CO. is a US company, with its seat in San Francisco. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "San Francisco, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MWLXQQV6L6N1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "San Francisco, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MWLXQQV6L6N1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MOBILIO CO., UEI MWLXQQV6L6N1",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/691effad-fb9e-1c9b-aaba-9ea06946b187-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/691effad-fb9e-1c9b-aaba-9ea06946b187-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Francisco",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MOBILIO CO. is a US company, with its seat in San Francisco. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$100K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "San Francisco, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MWLXQQV6L6N1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR phase I - leveraging the KIPO AI supplier DATA platform to analyze tertiary defense manufacturing capacity - propos",
+            "sub": "Defense Logistics Agency · US$100K · 2026–2027",
+            "status": "Contract",
+            "date": "08 Sep 2026",
+            "iso": "2026-09-08",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "SBIR D2P2 automated datasheet extraction and DRC suite adapted for reverse engineering",
+            "sub": "Department of the Air Force · US$68K · 2025–2027",
+            "status": "Contract",
+            "date": "03 Apr 2025",
+            "iso": "2025-04-03",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$200K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$68K · 1 contract",
+            "status": "verified",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MWLXQQV6L6N1",
+            "url": "https://www.usaspending.gov/recipient/691effad-fb9e-1c9b-aaba-9ea06946b187-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SP470126P0043",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SP470126P0043_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA857125C0020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA857125C0020_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "0665c510de53f07e"
+    },
+    "mosaic-atm-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "MOSAIC ATM, INC. is a US company, with its seat in Leesburg. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "MOSAIC ATM, INC. is a US company, with its seat in Leesburg. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Leesburg, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KJKXBTLUAMA5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Leesburg, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KJKXBTLUAMA5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity MOSAIC ATM, INC., UEI KJKXBTLUAMA5",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/6afe693a-a6cf-7a7b-4e2c-e6ec66154cd9-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6afe693a-a6cf-7a7b-4e2c-e6ec66154cd9-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Leesburg",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "MOSAIC ATM, INC. is a US company, with its seat in Leesburg. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Leesburg, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KJKXBTLUAMA5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KJKXBTLUAMA5",
+            "url": "https://www.usaspending.gov/recipient/6afe693a-a6cf-7a7b-4e2c-e6ec66154cd9-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF654",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF654_9700_HQ085926DF346_9700"
+          }
+        ]
+      },
+      "card_hash": "6e477ad41f3ed7f8"
+    },
+    "national-collegiate-inventors-innovators-alliance-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NATIONAL COLLEGIATE INVENTORS & INNOVATORS ALLIANCE, INC. is a US company, with its seat in Amherst. US federal spending records show US$590K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "overview": "NATIONAL COLLEGIATE INVENTORS & INNOVATORS ALLIANCE, INC. is a US company, with its seat in Amherst. US federal spending records show US$590K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Defense Advanced Research Projects Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Amherst, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D5S9JZ1KDP49",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Amherst, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D5S9JZ1KDP49",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NATIONAL COLLEGIATE INVENTORS & INNOVATORS ALLIANCE, INC., UEI D5S9JZ1KDP49",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/06d04ad7-87ef-1f5c-0a8b-4c7e1b9f9326-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/06d04ad7-87ef-1f5c-0a8b-4c7e1b9f9326-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Amherst",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NATIONAL COLLEGIATE INVENTORS & INNOVATORS ALLIANCE, INC. is a US company, with its seat in Amherst. US federal spending records show US$590K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$590K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Defense Advanced Research Projects Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Amherst, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI D5S9JZ1KDP49",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Switch program (ICCG) base",
+            "sub": "Defense Advanced Research Projects Agency · US$668K · 2025–2028",
+            "status": "Contract",
+            "date": "24 Jan 2025",
+            "iso": "2025-01-24",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Generative optogenetics (GO) independent commercialization consulting group (ICCG) working group",
+            "sub": "Defense Advanced Research Projects Agency · US$307K · 2026–2027",
+            "status": "Contract",
+            "date": "09 Jun 2026",
+            "iso": "2026-06-09",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Advanced Research Projects Agency",
+            "sub": "Customer · US$1.6M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI D5S9JZ1KDP49",
+            "url": "https://www.usaspending.gov/recipient/06d04ad7-87ef-1f5c-0a8b-4c7e1b9f9326-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HR001125C0049",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HR001125C0049_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HR001126CE078",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HR001126CE078_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a574f117867b098f"
+    },
+    "neoskye-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NEOSKYE INC is a US company, with its seat in Newington. US federal spending records show US$280K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "NEOSKYE INC is a US company, with its seat in Newington. US federal spending records show US$280K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Newington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EUNHL9KYVJS7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Newington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EUNHL9KYVJS7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NEOSKYE INC, UEI EUNHL9KYVJS7",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/fa31e6b8-9259-4e73-1913-65500118d99e-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/fa31e6b8-9259-4e73-1913-65500118d99e-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Newington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NEOSKYE INC is a US company, with its seat in Newington. US federal spending records show US$280K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$280K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "US$140K",
+            "label": "largest customer: Department of the Air Force",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Newington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EUNHL9KYVJS7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Development of MULTI-TEAM coordination modeling framework",
+            "sub": "Department of the Air Force · US$140K · 2026–2027",
+            "status": "Contract",
+            "date": "01 Jul 2026",
+            "iso": "2026-07-01",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Research and development",
+            "sub": "Department of the Navy · US$140K · 2026",
+            "status": "Contract",
+            "date": "18 Mar 2026",
+            "iso": "2026-03-18",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$280K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$280K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EUNHL9KYVJS7",
+            "url": "https://www.usaspending.gov/recipient/fa31e6b8-9259-4e73-1913-65500118d99e-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA238426PB020",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238426PB020_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6833526C0214",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526C0214_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d772d00bea278baf"
+    },
+    "novi-space-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NOVI SPACE INC. is a US company, with its seat in Arlington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "NOVI SPACE INC. is a US company, with its seat in Arlington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Arlington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TT19XWV9F2L1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Arlington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI TT19XWV9F2L1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NOVI SPACE INC., UEI TT19XWV9F2L1",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/1995c98e-38b8-8125-620d-e9e9d9131b44-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/1995c98e-38b8-8125-620d-e9e9d9131b44-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Arlington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NOVI SPACE INC. is a US company, with its seat in Arlington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Arlington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI TT19XWV9F2L1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR/STTR phase II R&D",
+            "sub": "Missile Defense Agency · US$1.7M · 2023–2026",
+            "status": "Contract",
+            "date": "14 Aug 2023",
+            "iso": "2023-08-14",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1.7M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI TT19XWV9F2L1",
+            "url": "https://www.usaspending.gov/recipient/1995c98e-38b8-8125-620d-e9e9d9131b44-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ086023C7140",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ086023C7140_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE326",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE326_9700_HQ085926DF389_9700"
+          }
+        ]
+      },
+      "card_hash": "dbc395ea14405877"
+    },
+    "opterus-research-and-development-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "OPTERUS RESEARCH AND DEVELOPMENT, INC is a US company, with its seat in Loveland. US federal spending records show US$600K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "OPTERUS RESEARCH AND DEVELOPMENT, INC is a US company, with its seat in Loveland. US federal spending records show US$600K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Loveland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZJCXCAVCQMR3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Loveland, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI ZJCXCAVCQMR3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity OPTERUS RESEARCH AND DEVELOPMENT, INC, UEI ZJCXCAVCQMR3",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/30cd303a-307c-402b-2191-43c57009896f-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/30cd303a-307c-402b-2191-43c57009896f-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Loveland",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "OPTERUS RESEARCH AND DEVELOPMENT, INC is a US company, with its seat in Loveland. US federal spending records show US$600K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$600K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Loveland, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI ZJCXCAVCQMR3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR phase II topic N221-072",
+            "sub": "Defense Contract Management Agency · US$2.0M · 2023–2027",
+            "status": "Contract",
+            "date": "30 Aug 2023",
+            "iso": "2023-08-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Tension aligned antenna structure",
+            "sub": "Defense Contract Management Agency · US$1.9M · 2019–2025",
+            "status": "Contract",
+            "date": "21 Nov 2019",
+            "iso": "2019-11-21",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$3.9M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$600K",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI ZJCXCAVCQMR3",
+            "url": "https://www.usaspending.gov/recipient/30cd303a-307c-402b-2191-43c57009896f-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833523C0658",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833523C0658_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA945320C0016",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945320C0016_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "662824d41a38903b"
+    },
+    "quantum-ventura-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "QUANTUM VENTURA INC is a US company, with its seat in San Jose. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "QUANTUM VENTURA INC is a US company, with its seat in San Jose. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "San Jose, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GKJ5QRUGNM53",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "San Jose, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI GKJ5QRUGNM53",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity QUANTUM VENTURA INC, UEI GKJ5QRUGNM53",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/6f65566c-63ed-6301-044d-258a89aab929-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/6f65566c-63ed-6301-044d-258a89aab929-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "San Jose",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "QUANTUM VENTURA INC is a US company, with its seat in San Jose. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$100K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "San Jose, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI GKJ5QRUGNM53",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "873AUTHORITY",
+            "sub": "Department of the Navy · US$239K · 2025–2026",
+            "status": "Contract",
+            "date": "23 Jul 2025",
+            "iso": "2025-07-23",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$339K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI GKJ5QRUGNM53",
+            "url": "https://www.usaspending.gov/recipient/6f65566c-63ed-6301-044d-258a89aab929-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6426725C7671",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6426725C7671_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "d3fa2b7ddbe64e44"
+    },
+    "sensor-concepts-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SENSOR CONCEPTS, LLC is a US company, with its seat in Livermore. US federal spending records show US$375K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "SENSOR CONCEPTS, LLC is a US company, with its seat in Livermore. US federal spending records show US$375K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Livermore, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C8WGBJUYCF31",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Livermore, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C8WGBJUYCF31",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SENSOR CONCEPTS, LLC, UEI C8WGBJUYCF31",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/00fbc763-76ac-449a-7585-8917ea8d78fe-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/00fbc763-76ac-449a-7585-8917ea8d78fe-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Livermore",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SENSOR CONCEPTS, LLC is a US company, with its seat in Livermore. US federal spending records show US$375K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$375K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Livermore, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI C8WGBJUYCF31",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "IGF::OT::IGF handheld imaging TOOL (HIT) extended capability",
+            "sub": "Department of the Air Force · US$7.1M · 2017–2026",
+            "status": "Contract",
+            "date": "09 May 2017",
+            "iso": "2017-05-09",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$7.4M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI C8WGBJUYCF31",
+            "url": "https://www.usaspending.gov/recipient/00fbc763-76ac-449a-7585-8917ea8d78fe-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA865017C5268",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865017C5268_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "673626c8a01612dc"
+    },
+    "sequent-logic-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SEQUENT LOGIC LLC is a US company, with its seat in Logan. US federal spending records show US$246K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SEQUENT LOGIC LLC is a US company, with its seat in Logan. US federal spending records show US$246K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Logan, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VK2JWGH1HED4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Logan, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI VK2JWGH1HED4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SEQUENT LOGIC LLC, UEI VK2JWGH1HED4",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a2bff93c-40b8-f34a-3071-b8f21cfee778-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a2bff93c-40b8-f34a-3071-b8f21cfee778-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Logan",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SEQUENT LOGIC LLC is a US company, with its seat in Logan. US federal spending records show US$246K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$246K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Logan, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI VK2JWGH1HED4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR II contract",
+            "sub": "Department of the Air Force · US$1.7M · 2024–2027",
+            "status": "Contract",
+            "date": "30 May 2024",
+            "iso": "2024-05-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "873AUTHORITY",
+            "sub": "Department of the Navy · US$246K · 2025–2027",
+            "status": "Contract",
+            "date": "04 Dec 2025",
+            "iso": "2025-12-04",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$493K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI VK2JWGH1HED4",
+            "url": "https://www.usaspending.gov/recipient/a2bff93c-40b8-f34a-3071-b8f21cfee778-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA237724CB036",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA237724CB036_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N6426726C7008",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6426726C7008_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "1a29bfa04e88d977"
+    },
+    "strategic-technical-services-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "STRATEGIC TECHNICAL SERVICES LLC is a US company, with its seat in Carmel. US federal spending records show US$51K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "overview": "STRATEGIC TECHNICAL SERVICES LLC is a US company, with its seat in Carmel. US federal spending records show US$51K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Carmel, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EFRNQ23VLW91",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Carmel, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EFRNQ23VLW91",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity STRATEGIC TECHNICAL SERVICES LLC, UEI EFRNQ23VLW91",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/7ed4b231-6e0f-beed-83d7-6f05d08aed3c-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/7ed4b231-6e0f-beed-83d7-6f05d08aed3c-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Carmel",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "STRATEGIC TECHNICAL SERVICES LLC is a US company, with its seat in Carmel. US federal spending records show US$51K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$51K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Carmel, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EFRNQ23VLW91",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "New contract to continue windchill services",
+            "sub": "Department of the Army · US$8.7M · 2022–2027",
+            "status": "Contract",
+            "date": "28 Jun 2022",
+            "iso": "2022-06-28",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2026–2035",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$8.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EFRNQ23VLW91",
+            "url": "https://www.usaspending.gov/recipient/7ed4b231-6e0f-beed-83d7-6f05d08aed3c-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W56HZV22C0051",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV22C0051_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF609",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF609_9700_HQ085926DF552_9700"
+          }
+        ]
+      },
+      "card_hash": "776209fbd5afea52"
+    },
+    "telaforce-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TELAFORCE, LLC is a US company registered in 2016, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "TELAFORCE, LLC is a US company registered in 2016, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2016",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 2549000TNCX56WRX8823",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2016",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 2549000TNCX56WRX8823",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TELAFORCE, LLC, LEI 2549000TNCX56WRX8823",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/2549000TNCX56WRX8823"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b8293f24-8342-f9b2-6b62-4dd8a735aff0-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b8293f24-8342-f9b2-6b62-4dd8a735aff0-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Wilmington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TELAFORCE, LLC is a US company registered in 2016, with its seat in Wilmington. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              2
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              2
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "2016",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 2549000TNCX56WRX8823",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 2549000TNCX56WRX8823",
+            "url": "https://api.gleif.org/api/v1/lei-records/2549000TNCX56WRX8823"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/b8293f24-8342-f9b2-6b62-4dd8a735aff0-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE590",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE590_9700_HQ085926DE726_9700"
+          }
+        ]
+      },
+      "card_hash": "f06bc5bdcf5adec3"
+    },
+    "the-regents-of-the-university-of-california": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA is a US company, with its seat in Riverside. US federal spending records show US$369K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA is a US company, with its seat in Riverside. US federal spending records show US$369K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Riverside, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MR5QC5FCAVH5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Riverside, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MR5QC5FCAVH5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THE REGENTS OF THE UNIVERSITY OF CALIFORNIA, UEI MR5QC5FCAVH5",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/9bf7f829-5f05-a40d-9f7c-fdadacaf3e56-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9bf7f829-5f05-a40d-9f7c-fdadacaf3e56-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Riverside",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA is a US company, with its seat in Riverside. US federal spending records show US$369K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$369K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Riverside, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MR5QC5FCAVH5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Loyal sentry II the objective of this effort is to build CARRELS, a platform for HIGH assurance microservices based on t",
+            "sub": "Department of the Air Force · US$749K · 2025–2028",
+            "status": "Contract",
+            "date": "24 Apr 2025",
+            "iso": "2025-04-24",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.1M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MR5QC5FCAVH5",
+            "url": "https://www.usaspending.gov/recipient/9bf7f829-5f05-a40d-9f7c-fdadacaf3e56-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA875025CB041",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875025CB041_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "22eec0964e0527ec"
+    },
+    "trs-technologies-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "TRS TECHNOLOGIES, INC is a US company, with its seat in State College. US federal spending records show US$264K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "TRS TECHNOLOGIES, INC is a US company, with its seat in State College. US federal spending records show US$264K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "State College, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PMYKUK6KNB75",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "State College, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PMYKUK6KNB75",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity TRS TECHNOLOGIES, INC, UEI PMYKUK6KNB75",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/66c458ac-2141-550f-badb-8e4d1643c304-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/66c458ac-2141-550f-badb-8e4d1643c304-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "State College",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "TRS TECHNOLOGIES, INC is a US company, with its seat in State College. US federal spending records show US$264K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$264K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "State College, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PMYKUK6KNB75",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "TRS propose an innovative crystal growth TECHNOLOGY, liquid phase feeding bridgeman (LPF-BRIDGMAN) process",
+            "sub": "Department of the Navy · US$656K · 2025–2029",
+            "status": "Contract",
+            "date": "11 Mar 2025",
+            "iso": "2025-03-11",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$920K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PMYKUK6KNB75",
+            "url": "https://www.usaspending.gov/recipient/66c458ac-2141-550f-badb-8e4d1643c304-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001425C1312",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001425C1312_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "ead509455f26e6c9"
+    },
+    "universities-space-research-association": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UNIVERSITIES SPACE RESEARCH ASSOCIATION is a US company, with its seat in Washington. US federal spending records show US$356K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "UNIVERSITIES SPACE RESEARCH ASSOCIATION is a US company, with its seat in Washington. US federal spending records show US$356K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Washington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300KH8760LS58WK86",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Washington, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300KH8760LS58WK86",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UNIVERSITIES SPACE RESEARCH ASSOCIATION, LEI 549300KH8760LS58WK86",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/549300KH8760LS58WK86"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/26e104c4-1307-f677-c014-ac7fe7ab9e6d-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Washington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UNIVERSITIES SPACE RESEARCH ASSOCIATION is a US company, with its seat in Washington. US federal spending records show US$356K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$356K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              4
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Washington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300KH8760LS58WK86",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Functional exploitation of noise in UTILITY-SCALE quantum optimization -THE interplay between noise and variational quan",
+            "sub": "Department of the Air Force · US$717K · 2025–2027",
+            "status": "Contract",
+            "date": "24 Apr 2025",
+            "iso": "2025-04-24",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.1M · 1 contract",
+            "status": "verified",
+            "src": [
+              2,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300KH8760LS58WK86",
+            "url": "https://search.gleif.org/#/record/549300KH8760LS58WK86"
+          },
+          {
+            "title": "USAspending.gov · FA875025CB040",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875025CB040_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF113",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF113_9700_HQ085926DF578_9700"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 23 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/26e104c4-1307-f677-c014-ac7fe7ab9e6d-C/latest"
+          }
+        ]
+      },
+      "card_hash": "f1c4613e8f11c363"
+    },
+    "voyager-energetics-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "VOYAGER ENERGETICS, INC. is a US company, with its seat in Penrose. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "VOYAGER ENERGETICS, INC. is a US company, with its seat in Penrose. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Penrose, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KVPVC6LALZL7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Penrose, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI KVPVC6LALZL7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity VOYAGER ENERGETICS, INC., UEI KVPVC6LALZL7",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5d675dd1-c0f6-9e20-c653-e99fdf437126-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5d675dd1-c0f6-9e20-c653-e99fdf437126-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Penrose",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "VOYAGER ENERGETICS, INC. is a US company, with its seat in Penrose. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Penrose, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI KVPVC6LALZL7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI KVPVC6LALZL7",
+            "url": "https://www.usaspending.gov/recipient/5d675dd1-c0f6-9e20-c653-e99fdf437126-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG474",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG474_9700_HQ085926DG299_9700"
+          }
+        ]
+      },
+      "card_hash": "bb531688d0c17692"
     }
   }
 }
