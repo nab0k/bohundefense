@@ -1459821,6 +1459821,170 @@
         ]
       },
       "card_hash": "2c661cbc6b40dfd2"
+    },
+    "firealarm-com-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FIREALARM.COM, LLC is a US company, with its seat in East Meadow. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FIREALARM.COM, LLC is a US company, with its seat in East Meadow. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "East Meadow, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C6K5V7DE5454",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "East Meadow, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI C6K5V7DE5454",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FIREALARM.COM, LLC, UEI C6K5V7DE5454",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/171a7a26-6d7a-1c65-0413-ffd815458c16-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/171a7a26-6d7a-1c65-0413-ffd815458c16-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "East Meadow",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FIREALARM.COM, LLC is a US company, with its seat in East Meadow. US federal spending records show US$1K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "East Meadow, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI C6K5V7DE5454",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract SPE7M526P1232",
+            "sub": "Defense Logistics Agency · US$1K · 2025–2026",
+            "status": "Contract",
+            "date": "19 Dec 2025",
+            "iso": "2025-12-19",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI C6K5V7DE5454",
+            "url": "https://www.usaspending.gov/recipient/171a7a26-6d7a-1c65-0413-ffd815458c16-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SPE7M526P1232",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SPE7M526P1232_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "7279b6b54fb80040"
     }
   }
 }
