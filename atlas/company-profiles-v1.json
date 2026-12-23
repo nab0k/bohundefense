@@ -1440571,17 +1440571,25 @@
         ]
       ],
       "about": {
-        "workspace": "MALLINDA INC. is a US company. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
-        "overview": "MALLINDA INC. is a US company. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+        "workspace": "MALLINDA INC. is a US company, with its seat in Denver. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "MALLINDA INC. is a US company, with its seat in Denver. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
+          [
+            "Denver, United States",
+            "Headquarters"
+          ],
           [
             "UEI XXBKVEP4BX88",
             "Register"
           ]
         ],
         "overview": [
+          [
+            "Denver, United States",
+            "Headquarters"
+          ],
           [
             "UEI XXBKVEP4BX88",
             "Register"
@@ -1440635,10 +1440643,15 @@
           "href": ""
         }
       ],
-      "footprint": [],
+      "footprint": [
+        [
+          "Denver",
+          "Registered office"
+        ]
+      ],
       "page": {
         "v": 2,
-        "lead": "MALLINDA INC. is a US company. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead": "MALLINDA INC. is a US company, with its seat in Denver. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
@@ -1440659,6 +1440672,11 @@
           }
         ],
         "facts": [
+          [
+            "Denver, United States",
+            "Headquarters",
+            null
+          ],
           [
             "UEI XXBKVEP4BX88",
             "Register",
@@ -1440701,7 +1440719,7 @@
           }
         ]
       },
-      "card_hash": "62b13028b59585c1"
+      "card_hash": "d5eed518f588a65a"
     },
     "pytho-ai-inc": {
       "developments": [],
@@ -1441872,6 +1441890,182 @@
         ]
       },
       "card_hash": "10b66343fdebd1f5"
+    },
+    "evigilant-com-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-23",
+      "status_label": "Reviewed card · 23 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EVIGILANT.COM, LLC is a US company, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "EVIGILANT.COM, LLC is a US company, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300PRJVJGCXJD5F59",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Dover, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300PRJVJGCXJD5F59",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EVIGILANT.COM, LLC, LEI 549300PRJVJGCXJD5F59",
+          "sources": 1,
+          "date": "23 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/549300PRJVJGCXJD5F59"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ac478787-7c6b-dbf3-5d13-d2b23363c99a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "23 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Dover",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EVIGILANT.COM, LLC is a US company, with its seat in Dover. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Dover, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300PRJVJGCXJD5F59",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300PRJVJGCXJD5F59",
+            "url": "https://api.gleif.org/api/v1/lei-records/549300PRJVJGCXJD5F59"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/ac478787-7c6b-dbf3-5d13-d2b23363c99a-C/latest"
+          }
+        ]
+      },
+      "card_hash": "93a1fdb71260e962"
     }
   }
 }
