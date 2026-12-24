@@ -561738,8 +561738,49 @@
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "STM32 family of 32-bit microcontrollers",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "STM32WL3RK8V6 Sub-GHz Wireless Microcontrollers",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "STM32 Arm Cortex MPUs",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "STM32 family of 32-bit microcontrollers",
+              "STM32 family of 32-bit microcontrollers (MCUs) - STMicroelectronics",
+              "grey"
+            ],
+            [
+              "STM32WL3RK8V6 Sub-GHz Wireless Microcontrollers",
+              "STM32WL3RK8V6 Sub-GHz Wireless Microcontrollers. Sing-core Arm Cortex-M0+ @64 MHz with 64 Kbytes of Flash memory",
+              "grey"
+            ],
+            [
+              "STM32 Arm Cortex MPUs",
+              "STM32 Arm Cortex MPUs - Products - STMicroelectronics",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -561837,16 +561878,30 @@
             ]
           }
         ],
-        "products": [],
+        "products": [
+          {
+            "name": "Filin",
+            "role": "supplies to",
+            "status": "candidate",
+            "quote": "Parmi les entreprises identifiées figurent la société suisse STMicroelectronics, les entités chinoises WinChipHead et MORNSUN, ainsi que les américaines Microchip Technology, Texas Instruments et ON Semiconductor.",
+            "src": [
+              2
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
             "title": "European Commission funding portal · EU_PIC 999977657",
             "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167870/EDF"
+          },
+          {
+            "title": "armees.com",
+            "url": "https://armees.com/guerre-en-ukraine-la-russie-presente-les-premieres-images-du-filin-un-missile-a-haut-pouvoir-explosif-coutant-moins-de-150-000-euros/"
           }
         ]
       },
-      "card_hash": "ef362f1cfbaf2244"
+      "card_hash": "a9227ecf2ffec64d"
     },
     "photonic": {
       "developments": [
@@ -1008810,6 +1008865,24 @@
             "date": "",
             "desc": "Federal spending records",
             "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
           }
         ],
         "overview": [
@@ -1008821,11 +1008894,160 @@
             "date": "",
             "desc": "Federal spending records",
             "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Microcontrollers",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "AI SoCs, Accelerators and MPUs",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Amplifiers and Linear ICs",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Clock and Timing",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Data Converters",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "FPGAs and PLDs",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Interface, Networking and Connectivity",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Memory Products",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "RF and Microwave",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Security",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Sensors and Touch",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Storage",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Microcontrollers",
+              "Microcontrollers",
+              "grey"
+            ],
+            [
+              "AI SoCs, Accelerators and MPUs",
+              "AI SoCs, Accelerators and MPUs",
+              "grey"
+            ],
+            [
+              "Amplifiers and Linear ICs",
+              "Amplifiers and Linear ICs",
+              "grey"
+            ],
+            [
+              "Clock and Timing",
+              "Clock and Timing",
+              "grey"
+            ],
+            [
+              "Data Converters",
+              "Data Converters",
+              "grey"
+            ],
+            [
+              "FPGAs and PLDs",
+              "FPGAs and PLDs",
+              "grey"
+            ],
+            [
+              "Interface, Networking and Connectivity",
+              "Interface, Networking and Connectivity",
+              "grey"
+            ],
+            [
+              "Memory Products",
+              "Memory Products",
+              "grey"
+            ],
+            [
+              "RF and Microwave",
+              "RF and Microwave",
+              "grey"
+            ],
+            [
+              "Security",
+              "Security",
+              "grey"
+            ],
+            [
+              "Sensors and Touch",
+              "Sensors and Touch",
+              "grey"
+            ],
+            [
+              "Storage",
+              "Storage",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -1008857,6 +1009079,22 @@
           "status": "Verified",
           "source": "GLEIF",
           "href": "https://api.gleif.org/api/v1/lei-records/5493007PTFULNYZJ1R12"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3072f51e-2905-ceff-0624-b3ce04a217aa-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3072f51e-2905-ceff-0624-b3ce04a217aa-C/latest"
         },
         {
           "claim": "Recipient of US Department of Defense contracts",
@@ -1008914,10 +1009152,38 @@
             "iso": "",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [],
-        "products": [],
+        "products": [
+          {
+            "name": "Filin",
+            "role": "supplies to",
+            "status": "candidate",
+            "quote": "Parmi les entreprises identifiées figurent la société suisse STMicroelectronics, les entités chinoises WinChipHead et MORNSUN, ainsi que les américaines Microchip Technology, Texas Instruments et ON Semiconductor.",
+            "src": [
+              3
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -1008927,10 +1009193,14 @@
           {
             "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/3072f51e-2905-ceff-0624-b3ce04a217aa-C/latest"
+          },
+          {
+            "title": "armees.com",
+            "url": "https://armees.com/guerre-en-ukraine-la-russie-presente-les-premieres-images-du-filin-un-missile-a-haut-pouvoir-explosif-coutant-moins-de-150-000-euros/"
           }
         ]
       },
-      "card_hash": "036703be20452071"
+      "card_hash": "1cf776ebe2d7315f"
     },
     "northwest-machining-mfg-inc": {
       "developments": [],
@@ -1195928,6 +1196198,15 @@
             "date": "",
             "desc": "Federal spending records",
             "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
           }
         ],
         "overview": [
@@ -1195939,11 +1196218,41 @@
             "date": "",
             "desc": "Federal spending records",
             "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
           }
         ]
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Scale Donovan",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Scale Donovan",
+              "Products Scale data engine Scale GenAI Portfolio Scale Donovan",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [
@@ -1195980,6 +1196289,14 @@
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 18 Dec 2026",
           "sources": 1,
           "date": "18 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/9c44b77f-bdfb-349c-0115-56edc14dd01d-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/9c44b77f-bdfb-349c-0115-56edc14dd01d-C/latest"
@@ -1196091,6 +1196408,15 @@
             "iso": "",
             "ongoing": false,
             "src": 2
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
@@ -1196124,6 +1196450,18 @@
               2,
               6
             ]
+          },
+          {
+            "type": "competitor",
+            "name": "Asage",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Competitor",
+            "status": "verified",
+            "quote": "Asage is operating in an increasingly competitive market, with the likes of Scale AI and Mercor among the better-known companies offering AI training and evaluation services.",
+            "src": [
+              7
+            ]
           }
         ],
         "products": [],
@@ -1196152,10 +1196490,14 @@
           {
             "title": "USAspending.gov · HQ085926FF523",
             "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF523_9700_HQ085926DF526_9700"
+          },
+          {
+            "title": "tech.eu",
+            "url": "https://tech.eu/2026/12/23/the-takedown-of-hollywood-is-a-good-thing-says-ceo-of-ai-startup-asage/"
           }
         ]
       },
-      "card_hash": "6053b76b953900c5"
+      "card_hash": "d8717319af319d0a"
     },
     "medianow-inc": {
       "developments": [],
@@ -1498963,6 +1499305,2645 @@
         ]
       },
       "card_hash": "98e09a1e63d76ab6"
+    },
+    "patria-land-oy": {
+      "developments": [
+        {
+          "date": "15 Dec 2026",
+          "title": "European Defence Fund project 101305018",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101305018/EDF"
+        },
+        {
+          "date": "12 Dec 2025",
+          "title": "European Defence Fund project 101224193",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
+        },
+        {
+          "date": "12 Dec 2025",
+          "title": "European Defence Fund project 101224662",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+        },
+        {
+          "date": "12 Dec 2025",
+          "title": "European Defence Fund project 101224662",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+        },
+        {
+          "date": "06 Dec 2024",
+          "title": "European Defence Fund project 101167893",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167893/EDF"
+        },
+        {
+          "date": "07 Dec 2023",
+          "title": "European Defence Fund project 101121450",
+          "tags": [
+            "EDF"
+          ],
+          "color": "blue",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+        }
+      ],
+      "country": "FI",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L1 · supported · named military products"
+        ]
+      ],
+      "about": {
+        "workspace": "Patria Land Oy is a Finnish company registered in 2010, with its seat in Helsinki. It takes part in 7 European Defence Fund projects (2022–2026). Its website presents military products including Patria NEMO, Patria SONAC ACS, Patria SONAC DTS, Patria TREMOS.",
+        "overview": "Patria Land Oy is a Finnish company registered in 2010, with its seat in Helsinki. It takes part in 7 European Defence Fund projects (2022–2026). Its website presents military products including Patria NEMO, Patria SONAC ACS, Patria SONAC DTS, Patria TREMOS."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2010",
+            "Registered"
+          ],
+          [
+            "Helsinki, Finland",
+            "Headquarters"
+          ],
+          [
+            "Y-tunnus 2357098-9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2010",
+            "Registered"
+          ],
+          [
+            "Helsinki, Finland",
+            "Headquarters"
+          ],
+          [
+            "Y-tunnus 2357098-9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L1"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "European Defence Fund project 101305018",
+            "sub": "EU defence research and development · call EDF-2025-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "15 Dec 2026",
+            "desc": "Call EDF-2025-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101305018/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224193",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "12 Dec 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224662",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "12 Dec 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224662",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "12 Dec 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101167893",
+            "sub": "EU defence research and development · call EDF-2023-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "06 Dec 2024",
+            "desc": "Call EDF-2023-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167893/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development · call EDF-2022-RA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "07 Dec 2023",
+            "desc": "Call EDF-2022-RA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101103043",
+            "sub": "EU defence research and development · call EDF-2021-GROUND-D-2",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "19 Dec 2022",
+            "desc": "Call EDF-2021-GROUND-D-2",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103043/EDF"
+          }
+        ],
+        "overview": [
+          {
+            "title": "European Defence Fund project 101305018",
+            "sub": "EU defence research and development · call EDF-2025-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "15 Dec 2026",
+            "desc": "Call EDF-2025-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101305018/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224193",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "12 Dec 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224662",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "12 Dec 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+          },
+          {
+            "title": "European Defence Fund project 101224662",
+            "sub": "EU defence research and development · call EDF-2024-DA",
+            "status": "Grant",
+            "icon": "coins",
+            "date": "12 Dec 2025",
+            "desc": "Call EDF-2024-DA",
+            "color": "orange",
+            "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+          }
+        ]
+      },
+      "productTree": [
+        {
+          "label": "Patria TRACKX",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Patria NEMO",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "Patria OPTIME",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Patria TADS",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Patria SONAC ACS",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "Patria SONAC DTS",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "Patria CRAWLR",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Patria DOME",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Patria TREMOS",
+          "level": "L0",
+          "icon": "crosshair"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Patria TRACKX",
+              "Patria TRACKX is a newly developed tracked vehicle by Patria. Integrating proven design elements with the latest standards in mobility, prot",
+              "grey"
+            ],
+            [
+              "Patria NEMO",
+              "Patria offers a diverse range of defence solutions, e.g. Patria NEMO turreted mortar system, ARIS and CATCHR tools, and the MUSCL passive ra",
+              "green"
+            ],
+            [
+              "Patria OPTIME",
+              "Enhance efficiency, reduce costs, and ensure seamless operations for your fleets. Patria OPTIME is based on five modules supported by digita",
+              "grey"
+            ],
+            [
+              "Patria TADS",
+              "Patria's training products and services provides modern high value training solutions for planning, resourcing, and implementing a cohesive ",
+              "grey"
+            ],
+            [
+              "Patria SONAC ACS",
+              "Excellence in underwater domain - Mine Warfare, Anti-Submarine Warfare and Surveillance Patria SONAC ACS",
+              "green"
+            ],
+            [
+              "Patria SONAC DTS",
+              "Excellence in underwater domain - Mine Warfare, Anti-Submarine Warfare and Surveillance Patria SONAC ACS Patria SONAC DTS",
+              "green"
+            ],
+            [
+              "Patria CRAWLR",
+              "Improve your critical security with our C5ISTAR solutions. Cyber warfare services Patria CRAWLR",
+              "grey"
+            ],
+            [
+              "Patria DOME",
+              "Improve your critical security with our C5ISTAR solutions. Cyber warfare services Patria CRAWLR Patria DOME",
+              "grey"
+            ],
+            [
+              "Patria TREMOS",
+              "Patria's advanced systems, including the Patria NEMO and Patria TREMOS mortar systems, and Patria drones, represent cutting-edge military te",
+              "green"
+            ]
+          ]
+        }
+      ],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 7 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "European Commission (EDF)",
+            "role": "Funder · 7 projects",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "coins",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Patria Land Oy, Y-tunnus 2357098-9",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Company register",
+          "href": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2357098-9"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101305018",
+          "sources": 1,
+          "date": "15 Dec 2026",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101305018/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101224193",
+          "sources": 1,
+          "date": "12 Dec 2025",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101224662",
+          "sources": 1,
+          "date": "12 Dec 2025",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101224662",
+          "sources": 1,
+          "date": "12 Dec 2025",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101167893",
+          "sources": 1,
+          "date": "06 Dec 2024",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167893/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101121450",
+          "sources": 1,
+          "date": "07 Dec 2023",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+        },
+        {
+          "claim": "Participant in European Defence Fund project 101103043",
+          "sources": 1,
+          "date": "19 Dec 2022",
+          "status": "Verified",
+          "source": "European Commission funding portal",
+          "href": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103043/EDF"
+        },
+        {
+          "claim": "Patria NEMO: “Patria offers a diverse range of defence solutions, e.g. Patria NEMO turreted mortar system, ARIS and CATCHR tools, and the MUSCL passive radar system.”",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.patriagroup.com/"
+        },
+        {
+          "claim": "Patria SONAC ACS: “Excellence in underwater domain - Mine Warfare, Anti-Submarine Warfare and Surveillance Patria SONAC ACS”",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.patriagroup.com/"
+        },
+        {
+          "claim": "Patria SONAC DTS: “Excellence in underwater domain - Mine Warfare, Anti-Submarine Warfare and Surveillance Patria SONAC ACS Patria SONAC DTS”",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.patriagroup.com/"
+        },
+        {
+          "claim": "Patria TREMOS: “Patria's advanced systems, including the Patria NEMO and Patria TREMOS mortar systems, and Patria drones, represent cutting-edge military technology.”",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.patriagroup.com/products-and-services"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Helsinki",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Patria Land Oy is a Finnish company registered in 2010, with its seat in Helsinki. It takes part in 7 European Defence Fund projects (2022–2026). Its website presents military products including Patria NEMO, Patria SONAC ACS, Patria SONAC DTS, Patria TREMOS.",
+        "lead_src": [
+          1,
+          2
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2010",
+            "Registered",
+            null
+          ],
+          [
+            "Helsinki, Finland",
+            "Headquarters",
+            null
+          ],
+          [
+            "Y-tunnus 2357098-9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "European Defence Fund project 101103043",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "19 Dec 2022",
+            "iso": "2022-12-19",
+            "ongoing": false,
+            "src": 7
+          },
+          {
+            "title": "European Defence Fund project 101121450",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "07 Dec 2023",
+            "iso": "2023-12-07",
+            "ongoing": false,
+            "src": 6
+          },
+          {
+            "title": "European Defence Fund project 101167893",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "06 Dec 2024",
+            "iso": "2024-12-06",
+            "ongoing": false,
+            "src": 5
+          },
+          {
+            "title": "European Defence Fund project 101224193",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "12 Dec 2025",
+            "iso": "2025-12-12",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "European Defence Fund project 101224662",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "12 Dec 2025",
+            "iso": "2025-12-12",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "European Defence Fund project 101224662",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "12 Dec 2025",
+            "iso": "2025-12-12",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "European Defence Fund project 101305018",
+            "sub": "EU defence research and development",
+            "status": "Grant",
+            "date": "15 Dec 2026",
+            "iso": "2026-12-15",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "funder",
+            "name": "European Commission · European Defence Fund",
+            "sub": "7 grants",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "BAE SYSTEMS HAGGLUNDS",
+            "country": "SE",
+            "in_catalogue": true,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "Finnish Industrial Share (>30%): Patria Land Oy serves as BAE Systems Hägglunds’ primary partner in Finland for turret assembly/integration and final vehicle delivery, alongside subcontracts awarded to more than 10 Finnish companies",
+            "src": [
+              8
+            ]
+          }
+        ],
+        "products": [
+          {
+            "name": "Patria NEMO",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Patria offers a diverse range of defence solutions, e.g. Patria NEMO turreted mortar system, ARIS and CATCHR tools, and the MUSCL passive radar system.",
+            "src": [
+              9
+            ]
+          },
+          {
+            "name": "Patria SONAC ACS",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Excellence in underwater domain - Mine Warfare, Anti-Submarine Warfare and Surveillance Patria SONAC ACS",
+            "src": [
+              9
+            ]
+          },
+          {
+            "name": "Patria SONAC DTS",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Excellence in underwater domain - Mine Warfare, Anti-Submarine Warfare and Surveillance Patria SONAC ACS Patria SONAC DTS",
+            "src": [
+              9
+            ]
+          },
+          {
+            "name": "Patria TREMOS",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Patria's advanced systems, including the Patria NEMO and Patria TREMOS mortar systems, and Patria drones, represent cutting-edge military technology.",
+            "src": [
+              10
+            ]
+          }
+        ],
+        "news": [],
+        "sources": [
+          {
+            "title": "Company register · Y-tunnus 2357098-9",
+            "url": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2357098-9"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101305018",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101305018/EDF"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101224193",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224193/EDF"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101224662",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101224662/EDF"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101167893",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101167893/EDF"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101121450",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101121450/EDF"
+          },
+          {
+            "title": "EU Funding & Tenders portal · 101103043",
+            "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/44181033/101103043/EDF"
+          },
+          {
+            "title": "timesofdefence.com.tr",
+            "url": "https://www.timesofdefence.com.tr/patria-partners-with-bae-systems-to-assemble-turrets-and-deliver-cv9035-mkiv-nordic-edition-ifvs/"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.patriagroup.com/"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.patriagroup.com/products-and-services"
+          }
+        ]
+      },
+      "card_hash": "5be804a8cfd2384f"
+    },
+    "barbell-logic-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "BARBELL LOGIC INC. is a US company, with its seat in Springfield. US federal spending records show US$74K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "BARBELL LOGIC INC. is a US company, with its seat in Springfield. US federal spending records show US$74K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Springfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI UUL1EN8X76U1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Springfield, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI UUL1EN8X76U1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity BARBELL LOGIC INC., UEI UUL1EN8X76U1",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/a737e2ee-59c8-2a7b-b1cb-1deb01d45ff1-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/a737e2ee-59c8-2a7b-b1cb-1deb01d45ff1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Springfield",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "BARBELL LOGIC INC. is a US company, with its seat in Springfield. US federal spending records show US$74K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$74K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Springfield, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI UUL1EN8X76U1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Specialized physical readiness THRU for special operations units",
+            "sub": "Department of the Air Force · US$1.2M · 2023–2024",
+            "status": "Contract",
+            "date": "17 Feb 2023",
+            "iso": "2023-02-17",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Artificial intelligence coaching for physical readiness dominance",
+            "sub": "Department of the Air Force · US$1.2M · 2024–2026",
+            "status": "Contract",
+            "date": "16 Aug 2024",
+            "iso": "2024-08-16",
+            "ongoing": false,
+            "src": 3
+          },
+          {
+            "title": "Artificial intelligence movement coaching for IN-YOUR-POCKET personal trainer",
+            "sub": "Department of the Air Force · US$74K · 2026",
+            "status": "Contract",
+            "date": "30 Jun 2026",
+            "iso": "2026-06-30",
+            "ongoing": false,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$2.6M · 3 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI UUL1EN8X76U1",
+            "url": "https://www.usaspending.gov/recipient/a737e2ee-59c8-2a7b-b1cb-1deb01d45ff1-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864923P0513",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864923P0513_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P0991",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0991_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0134",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0134_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "1e40671fc137708c"
+    },
+    "coastal-carolina-university": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "COASTAL CAROLINA UNIVERSITY is a US company, with its seat in Conway. US federal spending records show US$92K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "overview": "COASTAL CAROLINA UNIVERSITY is a US company, with its seat in Conway. US federal spending records show US$92K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Conway, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D9KPSNLHD9J5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Conway, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D9KPSNLHD9J5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity COASTAL CAROLINA UNIVERSITY, UEI D9KPSNLHD9J5",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2f6e9b2b-bb6a-afc1-5b23-3682d5a34d59-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2f6e9b2b-bb6a-afc1-5b23-3682d5a34d59-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Conway",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "COASTAL CAROLINA UNIVERSITY is a US company, with its seat in Conway. US federal spending records show US$92K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$92K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Conway, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI D9KPSNLHD9J5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "DATA fusion for remote sending of temperature and humidity levels for vertical profiles",
+            "sub": "Department of the Navy · US$317K · 2023–2027",
+            "status": "Contract",
+            "date": "26 Sep 2023",
+            "iso": "2023-09-26",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$409K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI D9KPSNLHD9J5",
+            "url": "https://www.usaspending.gov/recipient/2f6e9b2b-bb6a-afc1-5b23-3682d5a34d59-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0001423C2033",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001423C2033_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "e6a2c1b4e5ee08dd"
+    },
+    "confidencial-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CONFIDENCIAL INC is a US company, with its seat in Menlo Park. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "CONFIDENCIAL INC is a US company, with its seat in Menlo Park. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Menlo Park, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E945X7GFSV47",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Menlo Park, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI E945X7GFSV47",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CONFIDENCIAL INC, UEI E945X7GFSV47",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/75c8ee91-32b5-8c1e-e228-98ed0fc8d6af-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/75c8ee91-32b5-8c1e-e228-98ed0fc8d6af-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Menlo Park",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CONFIDENCIAL INC is a US company, with its seat in Menlo Park. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$75K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Menlo Park, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI E945X7GFSV47",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Digital watermark for advanced cyber and information security",
+            "sub": "Department of the Air Force · US$75K · 2026",
+            "status": "Contract",
+            "date": "30 Jun 2026",
+            "iso": "2026-06-30",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$150K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI E945X7GFSV47",
+            "url": "https://www.usaspending.gov/recipient/75c8ee91-32b5-8c1e-e228-98ed0fc8d6af-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0205",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0205_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "602a70fff9534834"
+    },
+    "flash-metals-texas-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "FLASH METALS TEXAS INC is a US company, with its seat in Houston. US federal spending records show US$1.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "FLASH METALS TEXAS INC is a US company, with its seat in Houston. US federal spending records show US$1.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI U73XAAQ6MV26",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Houston, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI U73XAAQ6MV26",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity FLASH METALS TEXAS INC, UEI U73XAAQ6MV26",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/1043dc70-5578-36cf-053c-5db1e6843ec0-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/1043dc70-5578-36cf-053c-5db1e6843ec0-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Houston",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "FLASH METALS TEXAS INC is a US company, with its seat in Houston. US federal spending records show US$1.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Houston, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI U73XAAQ6MV26",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "SBIR/STTR BAA 25.4, topic DLA254-003, SBIR phase II entitled \"RECOVERY of gallium from domestic waste STREAMS\"",
+            "sub": "Defense Logistics Agency · US$1.0M · 2026–2028",
+            "status": "Contract",
+            "date": "31 Mar 2026",
+            "iso": "2026-03-31",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$2.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI U73XAAQ6MV26",
+            "url": "https://www.usaspending.gov/recipient/1043dc70-5578-36cf-053c-5db1e6843ec0-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SP470126C0053",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SP470126C0053_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "021a01eea48eea5a"
+    },
+    "isys-incorporated": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "ISYS, INCORPORATED is a US company, with its seat in Littleton. US federal spending records show US$18.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "ISYS, INCORPORATED is a US company, with its seat in Littleton. US federal spending records show US$18.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Littleton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MAUSLF6KFMJ4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Littleton, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI MAUSLF6KFMJ4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity ISYS, INCORPORATED, UEI MAUSLF6KFMJ4",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/c65efa71-d5ab-c70b-69ee-9bf76c2c10d3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/c65efa71-d5ab-c70b-69ee-9bf76c2c10d3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Littleton",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "ISYS, INCORPORATED is a US company, with its seat in Littleton. US federal spending records show US$18.2M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$18.2M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Littleton, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI MAUSLF6KFMJ4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "TECH EXPLOITATION, development & facility operations for the strategic missile warning ground acquisition deltas overhea",
+            "sub": "Department of the Air Force · US$18.2M · 2026–2027",
+            "status": "Contract",
+            "date": "19 Feb 2026",
+            "iso": "2026-02-19",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$36.4M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI MAUSLF6KFMJ4",
+            "url": "https://www.usaspending.gov/recipient/c65efa71-d5ab-c70b-69ee-9bf76c2c10d3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA881026FB001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA881026FB001_9700_47QRCA25DS480_4732"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE122",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE122_9700_HQ085926DE300_9700"
+          }
+        ]
+      },
+      "card_hash": "facf28352179a787"
+    },
+    "jpanalytics-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "JPANALYTICS LLC is a US company, with its seat in East Falmouth. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "JPANALYTICS LLC is a US company, with its seat in East Falmouth. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "East Falmouth, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EP6ATL82LSS4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "East Falmouth, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI EP6ATL82LSS4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity JPANALYTICS LLC, UEI EP6ATL82LSS4",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/85462046-04b5-8a6d-f9e9-b5c65d39b265-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/85462046-04b5-8a6d-f9e9-b5c65d39b265-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "East Falmouth",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "JPANALYTICS LLC is a US company, with its seat in East Falmouth. US federal spending records show US$1.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "East Falmouth, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI EP6ATL82LSS4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "ONR SBIR phase II JP analytics LLC",
+            "sub": "Department of the Navy · US$1.1M · 2026–2029",
+            "status": "Contract",
+            "date": "10 Jul 2026",
+            "iso": "2026-07-10",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "SBIR phase II base",
+            "sub": "Department of the Navy · US$697K · 2026–2027",
+            "status": "Contract",
+            "date": "07 Apr 2026",
+            "iso": "2026-04-07",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$3.6M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI EP6ATL82LSS4",
+            "url": "https://www.usaspending.gov/recipient/85462046-04b5-8a6d-f9e9-b5c65d39b265-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6833526C1059",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6833526C1059_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0002426C3062",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426C3062_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "e168dc26f88e714b"
+    },
+    "netrias-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NETRIAS, LLC is a US company, with its seat in Annapolis. US federal spending records show US$1.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Defense Threat Reduction Agency.",
+        "overview": "NETRIAS, LLC is a US company, with its seat in Annapolis. US federal spending records show US$1.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Defense Threat Reduction Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Annapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HC4YMJZ9X9P3",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Annapolis, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI HC4YMJZ9X9P3",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NETRIAS, LLC, UEI HC4YMJZ9X9P3",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/8be23895-72c9-091f-347b-1c54c09d8b2a-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8be23895-72c9-091f-347b-1c54c09d8b2a-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Annapolis",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NETRIAS, LLC is a US company, with its seat in Annapolis. US federal spending records show US$1.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Defense Threat Reduction Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.3M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Defense Threat Reduction Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Annapolis, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI HC4YMJZ9X9P3",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Pathogen agnostic platform for harmonizing and evaluating MULTI-OMICS knowledge",
+            "sub": "Defense Contract Management Agency · US$1.3M · 2026–2027",
+            "status": "Contract",
+            "date": "08 Jun 2026",
+            "iso": "2026-06-08",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Contract Management Agency",
+            "sub": "Customer · US$1.3M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Defense Threat Reduction Agency",
+            "sub": "Customer · US$1.3M",
+            "status": "verified",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI HC4YMJZ9X9P3",
+            "url": "https://www.usaspending.gov/recipient/8be23895-72c9-091f-347b-1c54c09d8b2a-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HDTRA126C0003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HDTRA126C0003_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "1f74c5f3be316392"
+    },
+    "spiritech-advanced-products-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "SPIRITECH ADVANCED PRODUCTS, INC. is a US company, with its seat in Jupiter. US federal spending records show US$154K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "SPIRITECH ADVANCED PRODUCTS, INC. is a US company, with its seat in Jupiter. US federal spending records show US$154K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Jupiter, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DW1BZN2H1L71",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Jupiter, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI DW1BZN2H1L71",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity SPIRITECH ADVANCED PRODUCTS, INC., UEI DW1BZN2H1L71",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/d67008d6-ee68-ec2f-d38d-95cda3a49381-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/d67008d6-ee68-ec2f-d38d-95cda3a49381-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Jupiter",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "SPIRITECH ADVANCED PRODUCTS, INC. is a US company, with its seat in Jupiter. US federal spending records show US$154K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$154K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Jupiter, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI DW1BZN2H1L71",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Enhancements to SCRAMJET/RAMJET HEAT exchanger analysis TOOL (SRHEAT)",
+            "sub": "Department of the Air Force · US$858K · 2020–2027",
+            "status": "Contract",
+            "date": "12 Nov 2020",
+            "iso": "2020-11-12",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI DW1BZN2H1L71",
+            "url": "https://www.usaspending.gov/recipient/d67008d6-ee68-ec2f-d38d-95cda3a49381-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA865021C2419",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865021C2419_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "b0e104c0bdcd4b90"
+    },
+    "the-curators-of-the-university-of-missouri": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THE CURATORS OF THE UNIVERSITY OF MISSOURI is a US company, with its seat in Columbia. US federal spending records show US$463K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "THE CURATORS OF THE UNIVERSITY OF MISSOURI is a US company, with its seat in Columbia. US federal spending records show US$463K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Columbia, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI G0G4PRB87K0V5MXIV248",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Columbia, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI G0G4PRB87K0V5MXIV248",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THE CURATORS OF THE UNIVERSITY OF MISSOURI, LEI G0G4PRB87K0V5MXIV248",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/G0G4PRB87K0V5MXIV248"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/466bb7e5-0742-3fc2-5029-530901df9261-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Columbia",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THE CURATORS OF THE UNIVERSITY OF MISSOURI is a US company, with its seat in Columbia. US federal spending records show US$463K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$463K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Navy",
+            "src": [
+              4
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Columbia, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI G0G4PRB87K0V5MXIV248",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Pulsed tactical effector for regulated attack (PTERA)",
+            "sub": "Department of the Navy · US$18.1M · 2021–2026",
+            "status": "Contract",
+            "date": "27 Aug 2021",
+            "iso": "2021-08-27",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Covert unmanned cyber and kountermeasures for offensive operations (CUCKOO)",
+            "sub": "Department of the Navy · US$7.4M · 2023–2029",
+            "status": "Contract",
+            "date": "22 Sep 2023",
+            "iso": "2023-09-22",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$26.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI G0G4PRB87K0V5MXIV248",
+            "url": "https://search.gleif.org/#/record/G0G4PRB87K0V5MXIV248"
+          },
+          {
+            "title": "USAspending.gov · N0001421C1049",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001421C1049_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0001423C1051",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001423C1051_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 24 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/466bb7e5-0742-3fc2-5029-530901df9261-C/latest"
+          }
+        ]
+      },
+      "card_hash": "e0c90bceb3b9a15c"
+    },
+    "the-research-foundation-for-the-state-university-of-new-york": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK is a US company, with its seat in Stony Brook. US federal spending records show US$4.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 4 contracts; the largest customer is the Department of the Army.",
+        "overview": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK is a US company, with its seat in Stony Brook. US federal spending records show US$4.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 4 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Stony Brook, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI M746VC6XMNH9",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Stony Brook, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI M746VC6XMNH9",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK, UEI M746VC6XMNH9",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/3313e5e7-fa36-d54b-e36d-0e1e09cc0c30-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/3313e5e7-fa36-d54b-e36d-0e1e09cc0c30-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Stony Brook",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THE RESEARCH FOUNDATION FOR THE STATE UNIVERSITY OF NEW YORK is a US company, with its seat in Stony Brook. US federal spending records show US$4.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 4 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$4.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Stony Brook, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI M746VC6XMNH9",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Hierarchical reliability and resiliency research for flying microgrid",
+            "sub": "Department of the Air Force · US$5.1M · 2024–2028",
+            "status": "Contract",
+            "date": "20 Aug 2024",
+            "iso": "2024-08-20",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Research and development",
+            "sub": "Missile Defense Agency · US$4.7M · 2025–2027",
+            "status": "Contract",
+            "date": "25 Feb 2025",
+            "iso": "2025-02-25",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Integrated generative AI and active inference IDIQ",
+            "sub": "Department of the Army · US$4.0M · 2026–2027",
+            "status": "Contract",
+            "date": "01 Jun 2026",
+            "iso": "2026-06-01",
+            "ongoing": true,
+            "src": 4
+          },
+          {
+            "title": "Fabrication of scalable nanoscale electronics provide nanoscale electronic device fabrication and testing services for C",
+            "sub": "Department of the Air Force · US$800K · 2025–2028",
+            "status": "Contract",
+            "date": "01 Apr 2025",
+            "iso": "2025-04-01",
+            "ongoing": true,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$8.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$6.3M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$4.7M · 1 contract",
+            "status": "verified",
+            "src": [
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI M746VC6XMNH9",
+            "url": "https://www.usaspending.gov/recipient/3313e5e7-fa36-d54b-e36d-0e1e09cc0c30-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA239124CB024",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA239124CB024_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ086025C6000",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ086025C6000_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W911QX26FA048",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W911QX26FA048_9700_W911QX26DA003_9700"
+          },
+          {
+            "title": "USAspending.gov · FA875025CB031",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA875025CB031_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "cc91dee31dffbce7"
+    },
+    "thermoai-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THERMOAI INC is a US company, with its seat in Alexandria. US federal spending records show US$1.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "THERMOAI INC is a US company, with its seat in Alexandria. US federal spending records show US$1.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Alexandria, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LNFRKV1LFNM5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Alexandria, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI LNFRKV1LFNM5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THERMOAI INC, UEI LNFRKV1LFNM5",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/31b154b7-a899-f3a1-e675-4cbc4c600f83-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/31b154b7-a899-f3a1-e675-4cbc4c600f83-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Alexandria",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THERMOAI INC is a US company, with its seat in Alexandria. US federal spending records show US$1.4M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$1.4M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Alexandria, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI LNFRKV1LFNM5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Contract N0002426C3037",
+            "sub": "Department of the Navy · US$1.3M · 2026–2028",
+            "status": "Contract",
+            "date": "20 Mar 2026",
+            "iso": "2026-03-20",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Modular predictive maintenance to increase mission readiness for all legacy AIR force systems",
+            "sub": "Department of the Air Force · US$75K · 2026",
+            "status": "Contract",
+            "date": "29 Jun 2026",
+            "iso": "2026-06-29",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$2.6M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$150K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI LNFRKV1LFNM5",
+            "url": "https://www.usaspending.gov/recipient/31b154b7-a899-f3a1-e675-4cbc4c600f83-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N0002426C3037",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0002426C3037_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864926P0045",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0045_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "340f663caca392a3"
     }
   }
 }
