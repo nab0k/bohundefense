@@ -1505125,6 +1505125,182 @@
         ]
       },
       "card_hash": "a7ac4834aa9cf218"
+    },
+    "elmet-technologies-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "Elmet Technologies LLC is a US company, with its seat in Portland. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "Elmet Technologies LLC is a US company, with its seat in Portland. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Portland, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493008BMX9MLJ7F9S92",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Portland, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 5493008BMX9MLJ7F9S92",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity Elmet Technologies LLC, LEI 5493008BMX9MLJ7F9S92",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/5493008BMX9MLJ7F9S92"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/51b531fb-d48c-dfe7-0b30-1ba3bafc6732-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Portland",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "Elmet Technologies LLC is a US company, with its seat in Portland. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "Portland, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 5493008BMX9MLJ7F9S92",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 5493008BMX9MLJ7F9S92",
+            "url": "https://api.gleif.org/api/v1/lei-records/5493008BMX9MLJ7F9S92"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/51b531fb-d48c-dfe7-0b30-1ba3bafc6732-C/latest"
+          }
+        ]
+      },
+      "card_hash": "745900e4a089e15b"
     }
   }
 }
