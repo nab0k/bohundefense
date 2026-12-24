@@ -1492775,6 +1492775,596 @@
         ]
       },
       "card_hash": "43fd75ce9ec616aa"
+    },
+    "certus-core-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CERTUS CORE, INC. is a US company, with its seat in Tampa. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "CERTUS CORE, INC. is a US company, with its seat in Tampa. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tampa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D7KGSXWL9NL7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tampa, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI D7KGSXWL9NL7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CERTUS CORE, INC., UEI D7KGSXWL9NL7",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/da102289-cec4-851f-4e5e-5f8a56eaf426-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/da102289-cec4-851f-4e5e-5f8a56eaf426-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tampa",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CERTUS CORE, INC. is a US company, with its seat in Tampa. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tampa, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI D7KGSXWL9NL7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "F2-17940 semantic knowledge graph (SKG) to apply generative AI to AIR force DATA",
+            "sub": "Department of the Air Force · US$1.2M · 2024–2026",
+            "status": "Contract",
+            "date": "16 Aug 2024",
+            "iso": "2024-08-16",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$1.2M · 1 contract",
+            "status": "verified",
+            "src": [
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI D7KGSXWL9NL7",
+            "url": "https://www.usaspending.gov/recipient/da102289-cec4-851f-4e5e-5f8a56eaf426-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA864924P1054",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P1054_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG163",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG163_9700_HQ085926DF968_9700"
+          }
+        ]
+      },
+      "card_hash": "716b2203bd4e15da"
+    },
+    "cydecor-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "CYDECOR INC. is a US company, with its seat in Arlington. US federal spending records show US$7.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "overview": "CYDECOR INC. is a US company, with its seat in Arlington. US federal spending records show US$7.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Arlington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YMFLSUHG6JD1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Arlington, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI YMFLSUHG6JD1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity CYDECOR INC., UEI YMFLSUHG6JD1",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/5a2b4109-779b-1f5b-0578-6e9d4095efc7-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/5a2b4109-779b-1f5b-0578-6e9d4095efc7-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Arlington",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "CYDECOR INC. is a US company, with its seat in Arlington. US federal spending records show US$7.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$7.9M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Arlington, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI YMFLSUHG6JD1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Sierra hotel aviation readiness program (SHARP) enterprise suite",
+            "sub": "Department of the Navy · US$8.0M · 2025–2027",
+            "status": "Contract",
+            "date": "15 Aug 2025",
+            "iso": "2025-08-15",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$15.9M · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI YMFLSUHG6JD1",
+            "url": "https://www.usaspending.gov/recipient/5a2b4109-779b-1f5b-0578-6e9d4095efc7-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6600125F3517",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6600125F3517_9700_N0017819D7461_9700"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE174",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE174_9700_HQ085926DE327_9700"
+          }
+        ]
+      },
+      "card_hash": "ceabb95823d6514b"
+    },
+    "hart-scientific-consulting-international-l-l-c": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "HART SCIENTIFIC CONSULTING INTERNATIONAL L.L.C. is a US company, with its seat in Tucson. US federal spending records show US$40K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "HART SCIENTIFIC CONSULTING INTERNATIONAL L.L.C. is a US company, with its seat in Tucson. US federal spending records show US$40K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tucson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XAMFC886KSM5",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tucson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XAMFC886KSM5",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity HART SCIENTIFIC CONSULTING INTERNATIONAL L.L.C., UEI XAMFC886KSM5",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/8f877fb2-601f-015c-49dd-d2b7b0473c4b-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/8f877fb2-601f-015c-49dd-d2b7b0473c4b-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tucson",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "HART SCIENTIFIC CONSULTING INTERNATIONAL L.L.C. is a US company, with its seat in Tucson. US federal spending records show US$40K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 5 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$40K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tucson, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI XAMFC886KSM5",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Adaptive optics system for METER-CLASS space surveillance telescopes",
+            "sub": "Department of the Air Force · US$2.7M · 2018–2026",
+            "status": "Contract",
+            "date": "05 Oct 2018",
+            "iso": "2018-10-05",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "SBIR II for a LASER-GUIDED wavefront compensation system WILL be demonstrated in the uplink BEAM of a sodium guide STAR ",
+            "sub": "Department of the Air Force · US$1.9M · 2024–2027",
+            "status": "Contract",
+            "date": "18 Jun 2024",
+            "iso": "2024-06-18",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Passive aircraft avoidance through EO/IR imaging and reconfigured TBAD",
+            "sub": "Department of the Air Force · US$1.9M · 2024–2026",
+            "status": "Contract",
+            "date": "05 Jul 2024",
+            "iso": "2024-07-05",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "STTR II: demonstrating enhanced return from sodium laser guide stars",
+            "sub": "Department of the Air Force · US$1.2M · 2023–2027",
+            "status": "Contract",
+            "date": "21 Dec 2023",
+            "iso": "2023-12-21",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Deter ARA CALL 012 PUEO: HIGH-SENSITIVITY imaging for faint source and CSO detection in daytime SOW",
+            "sub": "Department of the Air Force · US$235K · 2024–2027",
+            "status": "Contract",
+            "date": "30 Jun 2024",
+            "iso": "2024-06-30",
+            "ongoing": true,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$8.0M · 5 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI XAMFC886KSM5",
+            "url": "https://www.usaspending.gov/recipient/8f877fb2-601f-015c-49dd-d2b7b0473c4b-C/latest"
+          },
+          {
+            "title": "USAspending.gov · FA945119C0578",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945119C0578_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA945124CX060",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945124CX060_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA945124CX055",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945124CX055_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA945124CX003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945124CX003_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA945124CX037",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945124CX037_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "129afba7ba353479"
     }
   }
 }
