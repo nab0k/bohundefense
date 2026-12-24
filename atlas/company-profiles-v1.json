@@ -1504947,6 +1504947,184 @@
         ]
       },
       "card_hash": "f78e8bb8b084df8e"
+    },
+    "global-materials-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "GLOBAL MATERIALS, INC is a US company, with its seat in Lowell. US federal spending records show US$3.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "GLOBAL MATERIALS, INC is a US company, with its seat in Lowell. US federal spending records show US$3.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Lowell, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XF2KLEYAM366",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Lowell, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI XF2KLEYAM366",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity GLOBAL MATERIALS, INC, UEI XF2KLEYAM366",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/1a13340b-c4b1-bfe2-a21d-38bed95d7092-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/1a13340b-c4b1-bfe2-a21d-38bed95d7092-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Lowell",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "GLOBAL MATERIALS, INC is a US company, with its seat in Lowell. US federal spending records show US$3.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$3.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Lowell, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI XF2KLEYAM366",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "DESIGN, OPTIMIZATION, and characterization of hybrids of boron fiber and HM63 carbon fiber for department of defense app",
+            "sub": "Defense Logistics Agency · US$3.0M · 2026–2028",
+            "status": "Contract",
+            "date": "30 Mar 2026",
+            "iso": "2026-03-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "DESIGN, optimizing and qualifying HIGH modulus and HIGH strength HY-BOR for department of defense (DOD) applications - s",
+            "sub": "Defense Logistics Agency · US$1.0M · 2024–2026",
+            "status": "Contract",
+            "date": "30 Sep 2024",
+            "iso": "2024-09-30",
+            "ongoing": false,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$7.0M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI XF2KLEYAM366",
+            "url": "https://www.usaspending.gov/recipient/1a13340b-c4b1-bfe2-a21d-38bed95d7092-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SP470126C0058",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SP470126C0058_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · SP470124C0070",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SP470124C0070_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "a7ac4834aa9cf218"
     }
   }
 }
