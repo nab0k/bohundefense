@@ -1506711,6 +1506711,385 @@
         ]
       },
       "card_hash": "040a2d722cf360f9"
+    },
+    "nantrak-tactical-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "NANTRAK TACTICAL LLC is a US company, with its seat in Franklin. US federal spending records show US$4.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 4 contracts; the largest customer is the Department of the Army.",
+        "overview": "NANTRAK TACTICAL LLC is a US company, with its seat in Franklin. US federal spending records show US$4.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 4 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Franklin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SXDWCUQ84XK7",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Franklin, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI SXDWCUQ84XK7",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity NANTRAK TACTICAL LLC, UEI SXDWCUQ84XK7",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2bad9254-47dc-a262-446f-9283cc098ff3-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2bad9254-47dc-a262-446f-9283cc098ff3-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Franklin",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "NANTRAK TACTICAL LLC is a US company, with its seat in Franklin. US federal spending records show US$4.0M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 4 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$4.0M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "4",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Franklin, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI SXDWCUQ84XK7",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "A254-P030 - 40MM electronic effects payloads",
+            "sub": "Department of the Army · US$2.0M · 2026–2027",
+            "status": "Contract",
+            "date": "30 Jan 2026",
+            "iso": "2026-01-30",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "This award is a sequential phase II contract IAW SBIR/STTR policy directive 2025-3396, and the subject first phase II aw",
+            "sub": "Department of the Army · US$1.8M · 2026–2028",
+            "status": "Contract",
+            "date": "31 Jul 2026",
+            "iso": "2026-07-31",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Tangotrak 40MM satellite navigation warfare and communications decoy electronic warfare projectiles",
+            "sub": "Department of the Air Force · US$1.8M · 2024–2026",
+            "status": "Contract",
+            "date": "01 Jul 2024",
+            "iso": "2024-07-01",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Tangotrak electronic warfare system",
+            "sub": "Department of the Air Force · US$180K · 2026",
+            "status": "Contract",
+            "date": "01 Apr 2026",
+            "iso": "2026-04-01",
+            "ongoing": false,
+            "src": 5
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$7.6M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$2.2M · 2 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI SXDWCUQ84XK7",
+            "url": "https://www.usaspending.gov/recipient/2bad9254-47dc-a262-446f-9283cc098ff3-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W5170126CA039",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170126CA039_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · W50S9E26CA001",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W50S9E26CA001_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA864924P0523",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA864924P0523_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA238526PB003",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA238526PB003_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "6ad3ee426c298acb"
+    },
+    "the-sensor-group-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-24",
+      "status_label": "Reviewed card · 24 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THE SENSOR GROUP LLC is a US company, with its seat in Tucson. US federal spending records show US$250K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "THE SENSOR GROUP LLC is a US company, with its seat in Tucson. US federal spending records show US$250K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tucson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S65NJRD2JG91",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tucson, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI S65NJRD2JG91",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THE SENSOR GROUP LLC, UEI S65NJRD2JG91",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/2e2d12c9-ee43-7d93-26a7-934ee53438e1-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 24 Dec 2026",
+          "sources": 1,
+          "date": "24 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/2e2d12c9-ee43-7d93-26a7-934ee53438e1-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "24 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tucson",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THE SENSOR GROUP LLC is a US company, with its seat in Tucson. US federal spending records show US$250K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 24 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$250K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 24 Dec 2026, almost all Department of the Army",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 24 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tucson, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI S65NJRD2JG91",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Small business technology transfer (STTR) phase I topic A25D-019, underwater sensing in SURF ZONE ENVIRONMENTS.",
+            "sub": "Department of the Army · US$250K · 2026–2027",
+            "status": "Contract",
+            "date": "15 Sep 2026",
+            "iso": "2026-09-15",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Army",
+            "sub": "Customer · US$500K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI S65NJRD2JG91",
+            "url": "https://www.usaspending.gov/recipient/2e2d12c9-ee43-7d93-26a7-934ee53438e1-C/latest"
+          },
+          {
+            "title": "USAspending.gov · W5170126CA231",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W5170126CA231_9700_-NONE-_-NONE-"
+          }
+        ]
+      },
+      "card_hash": "cc93eb48bf2af026"
     }
   }
 }
