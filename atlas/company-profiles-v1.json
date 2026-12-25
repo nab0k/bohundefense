@@ -1514034,6 +1514034,420 @@
         ]
       },
       "card_hash": "7bbfea7e3e14a597"
+    },
+    "eps-corporation": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-25",
+      "status_label": "Reviewed card · 25 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "EPS CORPORATION is a US company, with its seat in Tinton Falls. US federal spending records show US$12.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy.",
+        "overview": "EPS CORPORATION is a US company, with its seat in Tinton Falls. US federal spending records show US$12.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Tinton Falls, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PURFDLBAPH43",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Tinton Falls, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI PURFDLBAPH43",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity EPS CORPORATION, UEI PURFDLBAPH43",
+          "sources": 1,
+          "date": "25 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/40ea46ff-2aa9-5e7a-f57e-f58235feb031-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
+          "sources": 1,
+          "date": "25 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/40ea46ff-2aa9-5e7a-f57e-f58235feb031-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "25 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Tinton Falls",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "EPS CORPORATION is a US company, with its seat in Tinton Falls. US federal spending records show US$12.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 5 contracts; the largest customer is the Department of the Navy.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$12.6M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Navy",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "5",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Tinton Falls, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI PURFDLBAPH43",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Armada container and trailer system",
+            "sub": "Department of the Navy · US$10.6M · 2026–2028",
+            "status": "Contract",
+            "date": "24 Sep 2026",
+            "iso": "2026-09-24",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Armada deployment MASC procurement RFQ 20",
+            "sub": "Department of the Navy · US$2.0M · 2026–2027",
+            "status": "Contract",
+            "date": "28 Sep 2026",
+            "iso": "2026-09-28",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "MK-68 spare parts",
+            "sub": "Department of the Navy · US$1.2M · 2025–2026",
+            "status": "Contract",
+            "date": "23 Sep 2025",
+            "iso": "2025-09-23",
+            "ongoing": false,
+            "src": 4
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 5
+          },
+          {
+            "title": "Minimum guarantee",
+            "sub": "Department of the Navy · 2024–2029",
+            "status": "Contract",
+            "date": "20 Sep 2024",
+            "iso": "2024-09-20",
+            "ongoing": true,
+            "src": 6
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$26.4M · 4 contracts",
+            "status": "verified",
+            "src": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              5
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI PURFDLBAPH43",
+            "url": "https://www.usaspending.gov/recipient/40ea46ff-2aa9-5e7a-f57e-f58235feb031-C/latest"
+          },
+          {
+            "title": "USAspending.gov · N6133126F0164",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6133126F0164_9700_N6133124D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · N6133126F0168",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6133126F0168_9700_N6133124D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · N6133125F0164",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6133125F0164_9700_N6133124D0013_9700"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FE714",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FE714_9700_HQ085926DF197_9700"
+          },
+          {
+            "title": "USAspending.gov · N6133124F0126",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N6133124F0126_9700_N6133124D0013_9700"
+          }
+        ]
+      },
+      "card_hash": "c8952f74a3465ba7"
+    },
+    "streamline-automation-llc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-25",
+      "status_label": "Reviewed card · 25 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "STREAMLINE AUTOMATION LLC is a US company, with its seat in Huntsville. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "STREAMLINE AUTOMATION LLC is a US company, with its seat in Huntsville. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Huntsville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CLW2B8WVV1D4",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Huntsville, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI CLW2B8WVV1D4",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity STREAMLINE AUTOMATION LLC, UEI CLW2B8WVV1D4",
+          "sources": 1,
+          "date": "25 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/4228c47c-1075-ef51-a19b-a7e16daeabf8-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
+          "sources": 1,
+          "date": "25 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/4228c47c-1075-ef51-a19b-a7e16daeabf8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "25 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Huntsville",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "STREAMLINE AUTOMATION LLC is a US company, with its seat in Huntsville. US federal spending records show US$100K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 2 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$100K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Defense Logistics Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "2",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Huntsville, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI CLW2B8WVV1D4",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Small business innovation research phase I - TITLE: efficient fixture development",
+            "sub": "Defense Logistics Agency · US$100K · 2026–2027",
+            "status": "Contract",
+            "date": "10 Sep 2026",
+            "iso": "2026-09-10",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2025–2035",
+            "status": "Contract",
+            "date": "29 Dec 2025",
+            "iso": "2025-12-29",
+            "ongoing": true,
+            "src": 3
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Defense Logistics Agency",
+            "sub": "Customer · US$199K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              3
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI CLW2B8WVV1D4",
+            "url": "https://www.usaspending.gov/recipient/4228c47c-1075-ef51-a19b-a7e16daeabf8-C/latest"
+          },
+          {
+            "title": "USAspending.gov · SP470126P0048",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_SP470126P0048_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FF428",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FF428_9700_HQ085926DE324_9700"
+          }
+        ]
+      },
+      "card_hash": "13352b52df743e42"
     }
   }
 }
