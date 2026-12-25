@@ -134939,10 +134939,20 @@
       "card_hash": "78ec839e9735f511"
     },
     "bluehalo-llc": {
-      "developments": [],
+      "developments": [
+        {
+          "date": "11 Apr 2024",
+          "title": "Contract award by Ministerie van Defensie",
+          "tags": [
+            "TED"
+          ],
+          "color": "blue",
+          "href": "https://ted.europa.eu/en/notice/-/detail/213411-2024"
+        }
+      ],
       "country": "US",
-      "reviewed": "2026-12-20",
-      "status_label": "Reviewed card · 20 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -134952,27 +134962,35 @@
         ]
       ],
       "about": {
-        "workspace": "BLUEHALO, LLC is a US company, with its seat in Dayton. US federal spending records show US$19.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 20 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "BLUEHALO, LLC is a US company, with its seat in Dayton. US federal spending records show US$19.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 20 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "BLUEHALO, LLC is a US company registered in 2023, with its seat in Wilmington. EU procurement records (TED) list a contract award by Ministerie van Defensie (11 Apr 2024). US federal spending records show US$20.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 20 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "BLUEHALO, LLC is a US company registered in 2023, with its seat in Wilmington. EU procurement records (TED) list a contract award by Ministerie van Defensie (11 Apr 2024). US federal spending records show US$20.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 20 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
           [
-            "Dayton, United States",
+            "2023",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "UEI FV5WK6YTN215",
+            "LEI 984500F913A87AE6FB40",
             "Register"
           ]
         ],
         "overview": [
           [
-            "Dayton, United States",
+            "2023",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "UEI FV5WK6YTN215",
+            "LEI 984500F913A87AE6FB40",
             "Register"
           ]
         ]
@@ -134988,37 +135006,83 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "title": "Contract award · Ministerie van Defensie",
+            "sub": "TED notice 213411-2024",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "11 Apr 2024",
+            "desc": "TED notice 213411-2024",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "Contract award · Ministerie van Defensie",
+            "sub": "TED notice 213411-2024",
+            "status": "Contract award",
+            "icon": "landmark",
+            "date": "11 Apr 2024",
+            "desc": "TED notice 213411-2024",
+            "color": "orange"
+          }
+        ]
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "name": "Ministerie van Defensie",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "Ministerie van Defensie",
+            "role": "Customer · TED award",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
       },
       "evidence": [
         {
-          "claim": "Legal entity BLUEHALO, LLC, UEI FV5WK6YTN215",
+          "claim": "Legal entity BLUEHALO, LLC, LEI 984500F913A87AE6FB40",
           "sources": 1,
-          "date": "20 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/7c85f29e-c034-3a2f-18f5-9072f876a712-C/latest"
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/984500F913A87AE6FB40"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 20 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "20 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/7c85f29e-c034-3a2f-18f5-9072f876a712-C/latest"
         },
         {
+          "claim": "Contract award by Ministerie van Defensie (TED 213411-2024)",
+          "sources": 1,
+          "date": "11 Apr 2024",
+          "status": "Verified",
+          "source": "TED (EU procurement journal)",
+          "href": "https://ted.europa.eu/en/notice/-/detail/213411-2024"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "20 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -135026,40 +135090,45 @@
       ],
       "footprint": [
         [
-          "Dayton",
+          "Wilmington",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "BLUEHALO, LLC is a US company, with its seat in Dayton. US federal spending records show US$19.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 20 Dec 2026 across 20 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "BLUEHALO, LLC is a US company registered in 2023, with its seat in Wilmington. EU procurement records (TED) list a contract award by Ministerie van Defensie (11 Apr 2024). US federal spending records show US$20.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 20 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$19.8M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 20 Dec 2026, almost all Department of the Air Force",
+            "value": "US$20.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Air Force",
             "src": [
-              1
+              11
             ]
           },
           {
             "value": "20",
-            "label": "contracts with activity, FY2026–27, to 20 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              11
             ]
           }
         ],
         "facts": [
           [
-            "Dayton, United States",
+            "2023",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters",
             null
           ],
           [
-            "UEI FV5WK6YTN215",
+            "LEI 984500F913A87AE6FB40",
             "Register",
             1
           ]
@@ -135072,7 +135141,7 @@
             "date": "13 Sep 2023",
             "iso": "2023-09-13",
             "ongoing": true,
-            "src": 2
+            "src": 3
           },
           {
             "title": "Petic ANALYSIS, integration and visionary systems scientific research program",
@@ -135081,7 +135150,7 @@
             "date": "13 May 2019",
             "iso": "2019-05-13",
             "ongoing": true,
-            "src": 3
+            "src": 4
           },
           {
             "title": "Molecular and environmental exposure threat assessment technologies to sustain and optimize airman readiness",
@@ -135090,7 +135159,7 @@
             "date": "05 May 2021",
             "iso": "2021-05-05",
             "ongoing": false,
-            "src": 4
+            "src": 5
           },
           {
             "title": "Advanced characterization of materials",
@@ -135099,7 +135168,7 @@
             "date": "03 Jan 2018",
             "iso": "2018-01-03",
             "ongoing": false,
-            "src": 5
+            "src": 6
           },
           {
             "title": "Biotechnology for human health and performance",
@@ -135108,16 +135177,16 @@
             "date": "20 Sep 2023",
             "iso": "2023-09-20",
             "ongoing": true,
-            "src": 6
+            "src": 7
           },
           {
             "title": "Molecular mechanisms of physiological and cognitive performance",
-            "sub": "Department of the Air Force · US$12.8M · 2024–2027",
+            "sub": "Department of the Air Force · US$13.2M · 2024–2027",
             "status": "Contract",
             "date": "26 Aug 2024",
             "iso": "2024-08-26",
             "ongoing": true,
-            "src": 7
+            "src": 8
           },
           {
             "title": "Biosensor technology for human performance and protection - MAST TO7",
@@ -135126,7 +135195,7 @@
             "date": "22 Mar 2024",
             "iso": "2024-03-22",
             "ongoing": true,
-            "src": 8
+            "src": 9
           },
           {
             "title": "Operational sensing and performance monitoring - new TASK order",
@@ -135135,20 +135204,31 @@
             "date": "01 Dec 2022",
             "iso": "2022-12-01",
             "ongoing": true,
-            "src": 9
+            "src": 10
+          },
+          {
+            "title": "Contract award · Ministerie van Defensie",
+            "sub": "TED notice 213411-2024",
+            "status": "Contract award",
+            "date": "11 Apr 2024",
+            "iso": "2024-04-11",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$120.8M · 6 contracts",
+            "sub": "Customer · US$121.5M · 6 contracts",
             "status": "verified",
             "src": [
-              1,
-              2,
-              3
-            ]
+              3,
+              4,
+              7,
+              12
+            ],
+            "quote": "AeroVironment’s subsidiary BlueHalo has announced a $99.8 million ceiling IDIQ contract from the US Air Force for the Leveraged Orbital Battlespace Optimization (LOBO) program, covering space research and development."
           },
           {
             "type": "customer",
@@ -135156,8 +135236,8 @@
             "sub": "Customer · US$46.7M · 2 contracts",
             "status": "verified",
             "src": [
-              4,
-              5
+              5,
+              6
             ]
           }
         ],
@@ -135165,8 +135245,12 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI FV5WK6YTN215",
-            "url": "https://www.usaspending.gov/recipient/7c85f29e-c034-3a2f-18f5-9072f876a712-C/latest"
+            "title": "GLEIF · LEI 984500F913A87AE6FB40",
+            "url": "https://api.gleif.org/api/v1/lei-records/984500F913A87AE6FB40"
+          },
+          {
+            "title": "TED notice 213411-2024",
+            "url": "https://ted.europa.eu/en/notice/-/detail/213411-2024"
           },
           {
             "title": "USAspending.gov · FA238423C0006",
@@ -135199,10 +135283,18 @@
           {
             "title": "USAspending.gov · FA865023F6444",
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA865023F6444_9700_FA865019D6109_9700"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 25 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/7c85f29e-c034-3a2f-18f5-9072f876a712-C/latest"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/lobo-space-program-contract-bluehalo/"
           }
         ]
       },
-      "card_hash": "9e981fb763555969"
+      "card_hash": "9018fa90f143d8b8"
     },
     "exail-robotics-belgium": {
       "developments": [
