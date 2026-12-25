@@ -10150,8 +10150,8 @@
     "raytheon-company": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-21",
-      "status_label": "Reviewed card · 21 Dec 2026",
+      "reviewed": "2026-11-21",
+      "status_label": "Reviewed card · 21 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -10161,27 +10161,35 @@
         ]
       ],
       "about": {
-        "workspace": "RAYTHEON COMPANY is a US company, with its seat in Andover. US federal spending records show US$21.9B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,307 contracts; the largest customer is the Department of the Navy.",
-        "overview": "RAYTHEON COMPANY is a US company, with its seat in Andover. US federal spending records show US$21.9B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,307 contracts; the largest customer is the Department of the Navy."
+        "workspace": "RAYTHEON COMPANY is a US company registered in 1953, with its seat in Wilmington. US federal spending records show US$23.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1,476 contracts; the largest customer is the Department of the Navy.",
+        "overview": "RAYTHEON COMPANY is a US company registered in 1953, with its seat in Wilmington. US federal spending records show US$23.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1,476 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
           [
-            "Andover, United States",
+            "1953",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "UEI VTEWM5QSE598",
+            "LEI YR6K3WJN0KKLUPZSNL57",
             "Register"
           ]
         ],
         "overview": [
           [
-            "Andover, United States",
+            "1953",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "UEI VTEWM5QSE598",
+            "LEI YR6K3WJN0KKLUPZSNL57",
             "Register"
           ]
         ]
@@ -10197,37 +10205,83 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
       },
       "evidence": [
         {
-          "claim": "Legal entity RAYTHEON COMPANY, UEI VTEWM5QSE598",
+          "claim": "Legal entity RAYTHEON COMPANY, LEI YR6K3WJN0KKLUPZSNL57",
           "sources": 1,
-          "date": "21 Dec 2026",
+          "date": "21 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/YR6K3WJN0KKLUPZSNL57"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 21 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "21 Dec 2026",
+          "date": "21 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
         },
         {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/01c4a3a3-b4c5-ce4e-822b-d17f09985001-C/latest"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "21 Dec 2026",
+          "date": "21 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -10235,47 +10289,52 @@
       ],
       "footprint": [
         [
-          "Andover",
+          "Wilmington",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "RAYTHEON COMPANY is a US company, with its seat in Andover. US federal spending records show US$21.9B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 21 Dec 2026 across 1,307 contracts; the largest customer is the Department of the Navy.",
+        "lead": "RAYTHEON COMPANY is a US company registered in 1953, with its seat in Wilmington. US federal spending records show US$23.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1,476 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$21.9B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 21 Dec 2026",
+            "value": "US$23.6B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              11
             ]
           },
           {
-            "value": "1,307",
-            "label": "contracts with activity, FY2026–27, to 21 Dec 2026",
+            "value": "1,476",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              11
             ]
           },
           {
-            "value": "US$9.4B",
+            "value": "US$10.0B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              11
             ]
           }
         ],
         "facts": [
           [
-            "Andover, United States",
+            "1953",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters",
             null
           ],
           [
-            "UEI VTEWM5QSE598",
+            "LEI YR6K3WJN0KKLUPZSNL57",
             "Register",
             1
           ]
@@ -10288,7 +10347,7 @@
             "date": "19 Dec 2014",
             "iso": "2014-12-19",
             "ongoing": false,
-            "src": 2
+            "src": 3
           },
           {
             "title": "AN/SPY-6(V) hardware production",
@@ -10297,7 +10356,7 @@
             "date": "31 Mar 2022",
             "iso": "2022-03-31",
             "ongoing": true,
-            "src": 3
+            "src": 4
           },
           {
             "title": "Undefinitized contract action (UCA) for lower TIER AIR and missile defense system (LTAMDS)",
@@ -10306,7 +10365,7 @@
             "date": "31 Jul 2024",
             "iso": "2024-07-31",
             "ongoing": true,
-            "src": 4
+            "src": 5
           },
           {
             "title": "Advanced medium range AIR-TO-AIR missile (AMRAAM)LOTS 39-40",
@@ -10315,7 +10374,7 @@
             "date": "31 Jul 2025",
             "iso": "2025-07-31",
             "ongoing": true,
-            "src": 5
+            "src": 6
           },
           {
             "title": "FY 23-25 SM-3 block IIA AURS",
@@ -10324,7 +10383,7 @@
             "date": "25 Jul 2024",
             "iso": "2024-07-25",
             "ongoing": true,
-            "src": 6
+            "src": 7
           },
           {
             "title": "Lot 24-26 production - FMS",
@@ -10333,16 +10392,16 @@
             "date": "27 Sep 2024",
             "iso": "2024-09-27",
             "ongoing": true,
-            "src": 7
+            "src": 8
           },
           {
             "title": "SM-3 BLK IIA RDT&E guided missile rounds",
-            "sub": "Defense Contract Management Agency · US$2.8B · 2015–2025",
+            "sub": "Missile Defense Agency · US$2.8B · 2015–2026",
             "status": "Contract",
             "date": "22 Jul 2015",
             "iso": "2015-07-22",
             "ongoing": false,
-            "src": 8
+            "src": 9
           },
           {
             "title": "Advanced medium range AIR to AIR missile (AMRAAM) production lot 37",
@@ -10351,70 +10410,83 @@
             "date": "20 Jun 2023",
             "iso": "2023-06-20",
             "ongoing": true,
-            "src": 9
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$14.5B · 1 contract",
+            "sub": "Customer · US$15.2B · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              3
-            ]
+              4,
+              11,
+              21
+            ],
+            "quote": "On August 17, 2026, the Department of the Navy announced a $22.9 billion multiyear contract with Raytheon to accelerate Tomahawk production."
           },
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$14.0B · 2 contracts",
+            "sub": "Customer · US$14.4B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
-              2,
-              4
-            ]
+              3,
+              5,
+              11,
+              18
+            ],
+            "quote": "Raytheon has contracts to supply LTAMDS to the US Army and Poland and says other countries have shown strong interest."
           },
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$10.7B · 2 contracts",
+            "sub": "Customer · US$11.2B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
-              5,
-              9
+              6,
+              10,
+              11
             ]
           },
           {
             "type": "customer",
             "name": "Missile Defense Agency",
-            "sub": "Customer · US$6.0B · 1 contract",
+            "sub": "Customer · US$8.8B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
-              6
+              7,
+              9,
+              11
             ]
           },
           {
             "type": "customer",
             "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$5.9B · 2 contracts",
+            "sub": "Customer · US$3.2B · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              7,
-              8
+              8,
+              11
             ]
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$287.7M",
+            "sub": "Customer · US$445.4M",
             "status": "verified",
             "src": [
-              1
+              11
             ]
           },
           {
@@ -10424,7 +10496,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10434,7 +10506,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10444,7 +10516,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10454,7 +10526,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10464,7 +10536,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10474,7 +10546,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10484,7 +10556,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10494,7 +10566,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10504,7 +10576,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10514,7 +10586,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10524,7 +10596,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
             ]
           },
           {
@@ -10534,16 +10606,323 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              12
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Egypt",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$692.4M",
+            "status": "verified",
+            "quote": "A $692.4 million firm-fixed-price modification for Raytheon to build four NASAMS air defense fire units for Egypt.",
+            "src": [
+              13,
+              14
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "Ursa Major",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Supplier",
+            "status": "verified",
+            "quote": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
+            "src": [
+              15,
+              16
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "Avio USA",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Supplier",
+            "status": "verified",
+            "quote": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
+            "src": [
+              15,
+              16
+            ]
+          },
+          {
+            "type": "owner",
+            "name": "RTX",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Owner",
+            "status": "verified",
+            "quote": "la estadounidense Raytheon, filial de RTX",
+            "src": [
+              17,
+              18
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "DARPA",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "Raytheon to develop all-optical signal processing for DARPA to speed threat response",
+            "src": [
+              19
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of War",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "The SM-6 is one of several munitions Raytheon is producing at accelerated rates under a series of contracts with the Department of War.",
+            "src": [
+              20
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Poland",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Raytheon has contracts to supply LTAMDS to the US Army and Poland and says other countries have shown strong interest.",
+            "src": [
+              18
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "US Space Force",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$13.3M · reported, not confirmed",
+            "status": "candidate",
+            "quote": "The Space Force has awarded Raytheon $13.3 million to study whether GPS monitoring station equipment built for the cancelled $6.27 billion OCX program can be re-used, with work due by March 31, 2027.",
+            "src": [
+              23
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "U.S. Army Contracting Command",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$692.4M · reported, not confirmed",
+            "status": "candidate",
+            "quote": "The U.S. Army Contracting Command (Redstone Arsenal, Alabama) awarded Raytheon (RTX) a $692,424,194 firm-fixed-price, undefinitized contract modification (P00001 to contract W31P4Q-26-C-0008) on December 21, 2026",
+            "src": [
+              24
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Pentagon",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$22.9B · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Last month Raytheon hired Ursa Major and Avio USA to jointly design and qualify a new Tomahawk booster, after the Pentagon gave Raytheon a $22.9 billion, seven-year contract in August intended to lift Tomahawk output to more than 1,000 missiles a year.",
+            "src": [
+              16
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "KONGSBERG",
+            "country": "NO",
+            "in_catalogue": true,
+            "sub": "Supplier · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Kongsberg’s Norwegian supply chain",
+            "src": [
+              24
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Allemagne",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "En cause : les conditions financières exigées par les fabricants MBDA et Raytheon, qui réclamaient un paiement anticipé de près de 570 millions d’euros, soit environ 30 % du montant total du contrat.",
+            "src": [
+              25
             ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "SM-6",
+            "role": "makes",
+            "status": "verified",
+            "quote": "The SM-6 is one of several munitions Raytheon is producing at accelerated rates under a series of contracts with the Department of War.",
+            "src": [
+              20
+            ]
+          },
+          {
+            "name": "NASAMS",
+            "role": "makes",
+            "status": "verified",
+            "quote": "A $692.4 million firm-fixed-price modification for Raytheon to build four NASAMS air defense fire units for Egypt.",
+            "src": [
+              13,
+              17
+            ]
+          },
+          {
+            "name": "MIM-104 Patriot",
+            "role": "makes",
+            "status": "verified",
+            "quote": "The MIM-104 Patriot is a ground-based air and missile defense system developed by Raytheon, now part of RTX.",
+            "src": [
+              26
+            ]
+          },
+          {
+            "name": "ESSM Block 2",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Raytheon leads the multinational industry consortium responsible for the manufacture and delivery of ESSM Block 2.",
+            "src": [
+              27,
+              28
+            ]
+          },
+          {
+            "name": "AIM-120 Advanced Medium-Range Air-to-Air Missiles (AMRAAMs)",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "The announcement follows a September award to RTX subsidiary Raytheon for a five-year AMRAAM production contract , with options for two additional years, valued at up to $20.7 billion.",
+            "src": [
+              29
+            ]
+          },
+          {
+            "name": "Mk 54",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "Fabricado por Raytheon, el Mk 54 es un torpedo ligero destinado a la lucha antisubmarina que se encuentra en servicio tanto en la Real Armada Australiana como en la Real Fuerza Aérea Australiana.",
+            "src": [
+              30
+            ]
+          },
+          {
+            "name": "DeepStrike JR3",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "Parallèlement, Raytheon développe une solution concurrente, le DeepStrike JR3 , également basé sur un pod de 24 roquettes récupérables.",
+            "src": [
+              31
+            ]
+          },
+          {
+            "name": "Tomahawk",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "manufactured for the missile program by Raytheon, an RTX business.",
+            "src": [
+              21,
+              32
+            ]
+          },
+          {
+            "name": "Marine-Flugkörper",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "baut der zu RTX gehörende US-Rüstungskonzern Raytheon seine Produktion in dieser Waffenkategorie",
+            "src": [
+              33
+            ]
+          },
+          {
+            "name": "AIM-9X Sidewinder",
+            "role": "supplies to",
+            "status": "verified",
+            "quote": "The War Zone said it has asked the F-35 Joint Program Office and Raytheon , the AIM-9X prime contractor, for information.",
+            "src": [
+              34
+            ]
+          },
+          {
+            "name": "Photonic Integrated Circuit Architectures for Scalable System Objectives, or PICASSO, program",
+            "role": "supplies to",
+            "status": "verified",
+            "quote": "The RTX business will design and demonstrate photonic circuits under the Photonic Integrated Circuit Architectures for Scalable System Objectives, or PICASSO, program.",
+            "src": [
+              19
+            ]
+          },
+          {
+            "name": "AN/APG-82(V)1 AESA radar",
+            "role": "supplies to",
+            "status": "candidate",
+            "quote": "Equipped with Raytheon’s AN/APG-82(V)1 AESA radar",
+            "src": [
+              35
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2027-03-31",
+            "kind": "Customer",
+            "title": "Customer: US Space Force",
+            "line": "The Space Force has awarded Raytheon $13.3 million to study whether GPS monitoring station equipment built for the cancelled $6.27 billion OCX program can be re-used, with work due by March 31, 2027.",
+            "src": 23
+          },
+          {
+            "iso": "2026-12-21",
+            "kind": "Customer",
+            "title": "Customer: U.S. Army Contracting Command",
+            "line": "The U.S. Army Contracting Command (Redstone Arsenal, Alabama) awarded Raytheon (RTX) a $692,424,194 firm-fixed-price, undefinitized contract modification (P00001 to contract W31P4Q-26-C-0008) on December 21, 2026",
+            "src": 24
+          },
+          {
+            "iso": "2026-11-01",
+            "kind": "Supplier",
+            "title": "Supplier: Ursa Major",
+            "line": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
+            "src": 15
+          },
+          {
+            "iso": "2026-11-01",
+            "kind": "Supplier",
+            "title": "Supplier: Avio USA",
+            "line": "RTX business Raytheon has awarded a joint multi-year contract to Ursa Major and Avio USA to design, develop, and qualify a new solid rocket motor (SRM) booster for the U.S. Navy’s Tactical Tomahawk long-range cruise missile program",
+            "src": 15
+          },
+          {
+            "iso": "2026-08-17",
+            "kind": "Customer",
+            "title": "Customer: U.S. Navy",
+            "line": "On August 17, 2026, the Department of the Navy announced a $22.9 billion multiyear contract with Raytheon to accelerate Tomahawk production.",
+            "src": 21
+          },
+          {
+            "iso": "2025-08-01",
+            "kind": "Customer",
+            "title": "Customer: Pentagon",
+            "line": "Last month Raytheon hired Ursa Major and Avio USA to jointly design and qualify a new Tomahawk booster, after the Pentagon gave Raytheon a $22.9 billion, seven-year contract in August intended to lift Tomahawk output to more than 1,000 missiles a year.",
+            "src": 16
+          }
+        ],
         "sources": [
           {
-            "title": "Register · UEI VTEWM5QSE598",
-            "url": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
+            "title": "GLEIF · LEI YR6K3WJN0KKLUPZSNL57",
+            "url": "https://api.gleif.org/api/v1/lei-records/YR6K3WJN0KKLUPZSNL57"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/01c4a3a3-b4c5-ce4e-822b-d17f09985001-C/latest"
           },
           {
             "title": "USAspending.gov · W31P4Q15C0022",
@@ -10578,12 +10957,108 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA867523C0037_9700_-NONE-_-NONE-"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 25 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "defensebook.com",
+            "url": "https://defensebook.com/who-pays-when-a-pentagon-contract-overruns-fixed-price-vs-cost-plus/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/12/22/egypt-nasams-contract-raytheon/"
+          },
+          {
+            "title": "timesofdefence.com.tr",
+            "url": "https://www.timesofdefence.com.tr/raytheon-awards-joint-multi-year-contract-to-ursa-major-and-avio-usa-to-design-develop-and-qualify-solid-rocket-motor-booster-for-tomahawk-cruise-missile/"
+          },
+          {
+            "title": "defensebook.com",
+            "url": "https://defensebook.com/anduril-awards-ursa-major-multimillion-dollar-deal-to-become-second-rocket-motor-source/"
+          },
+          {
+            "title": "infodefensa.com",
+            "url": "https://www.infodefensa.com/texto-diario/mostrar/6141805/egipto-sera-primer-pais-africano-incorporar-sistema-defensa-antiaerea-nasams-raytheon-kongsberg"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/ltamds-radar-andover-integration-hub/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/raytheon-to-develop-all-optical-signal-processing-for-darpa-to-speed-threat-response/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/raytheon-ramps-up-sm-6-production-to-reach-hundreds-of-missiles-a-year/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/military-ordnance/l3harris-tomahawk-missile-production-navy-partnership/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/naval-maritime/raytheon-navy-ram-missile-launcher-contract/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/12/02/raytheon-ocx-gps-monitoring-station-reuse/"
+          },
+          {
+            "title": "timesofdefence.com.tr",
+            "url": "https://www.timesofdefence.com.tr/u-s-army-awards-raytheon-692-4m-contract-modification-to-build-four-nasams-fire-units-for-egypt/"
+          },
+          {
+            "title": "armees.com",
+            "url": "https://armees.com/lallemagne-achete-400-missiles-patriot-destines-a-son-armee-a-lotan-et-a-lukraine/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/global-news/iran-claims-patriot-strike-kuwait-airbase/"
+          },
+          {
+            "title": "navalnews.com",
+            "url": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/raytheon-continues-essm-block-2-production-ramp-up-as-programme-marks-1000th-missile-delivery/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/u-s-navy-says-essm-block-2-deliveries-reach-1000-for-12-nation-nato-seasparrow-consortium/"
+          },
+          {
+            "title": "twz.com",
+            "url": "https://www.twz.com/air/japan-to-assemble-amraam-missiles-as-u-s-moves-to-dramatically-boost-aim-120-production"
+          },
+          {
+            "title": "defensayseguridad.es",
+            "url": "https://defensayseguridad.es/australia-desarrollara-y-producira-el-torpedo-mk-54-de-raytheon/"
+          },
+          {
+            "title": "zonearmee.com",
+            "url": "https://www.zonearmee.com/lockheed-martin-teste-avec-succes-son-nouveau-pod-reutilisable-jr3-pour-entrainement-himars/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/12/04/l3harris-tomahawk-warhead-production-indian-head/"
+          },
+          {
+            "title": "hartpunkt.de",
+            "url": "https://www.hartpunkt.de/raytheon-sondiert-moegliche-koproduktion-von-marine-flugkoerpern-in-deutschland/"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/aim-9x-sidewinder-f-35a-white-paint/"
+          },
+          {
+            "title": "timesofdefence.com.tr",
+            "url": "https://www.timesofdefence.com.tr/u-s-air-force-begins-permanent-f-15ex-eagle-ii-deployment-at-kadena-air-base-okinawa-restoring-resident-air-superiority-presence-after-47-years/"
           }
         ]
       },
-      "card_hash": "a75417d59cb64b07"
+      "card_hash": "b91cc2e73dc3a3d4"
     },
     "mbda-france": {
       "developments": [
@@ -83382,8 +83857,8 @@
     "grid-aero": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-23",
-      "status_label": "Reviewed card · 23 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -83393,8 +83868,8 @@
         ]
       ],
       "about": {
-        "workspace": "GRID AERO, INC. is a US company, with its seat in San Leandro. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "GRID AERO, INC. is a US company, with its seat in San Leandro. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "GRID AERO, INC. is a US company, with its seat in San Leandro. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "GRID AERO, INC. is a US company, with its seat in San Leandro. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -83443,15 +83918,15 @@
         {
           "claim": "Legal entity GRID AERO, INC., UEI UCUUUPMD6RZ9",
           "sources": 1,
-          "date": "23 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/c4c42e01-8ca2-11a0-560c-cc5611cbbabe-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "23 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/c4c42e01-8ca2-11a0-560c-cc5611cbbabe-C/latest"
@@ -83459,7 +83934,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "23 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -83473,21 +83948,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "GRID AERO, INC. is a US company, with its seat in San Leandro. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "GRID AERO, INC. is a US company, with its seat in San Leandro. US federal spending records show US$75K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$75K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026, almost all Department of the Air Force",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Air Force",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               1
             ]
@@ -83528,7 +84003,27 @@
             ]
           }
         ],
-        "products": [],
+        "products": [
+          {
+            "name": "Lifter",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Founded in 2024, Grid Aero developed the Lifter, an autonomous aircraft with modular payload capacity that the company describes as a “pickup truck of the skies.”",
+            "src": [
+              3,
+              4
+            ]
+          },
+          {
+            "name": "Lifter Lite Group 5 UAV",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Dubois describes the company’s flagship Lifter Lite Group 5 UAV as a “pickup truck,” but, like, flying.",
+            "src": [
+              4
+            ]
+          }
+        ],
         "news": [],
         "sources": [
           {
@@ -83538,10 +84033,18 @@
           {
             "title": "USAspending.gov · FA864926P0042",
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA864926P0042_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "defensenews.com",
+            "url": "https://www.defensenews.com/industry/techwatch/2026/11/02/oshkosh-partners-with-startup-to-build-military-drones/"
+          },
+          {
+            "title": "tectonicdefense.com",
+            "url": "https://www.tectonicdefense.com/oshkosh-and-grid-aero-team-up-for-logistics-uavs/"
           }
         ]
       },
-      "card_hash": "5312ffe12ce648e9"
+      "card_hash": "e8e05fd6b04a06a1"
     },
     "spirit-aerosystems": {
       "developments": [],
@@ -83557,8 +84060,8 @@
         ]
       ],
       "about": {
-        "workspace": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense in FY2026–27, to 25 Nov 2026 across 7 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
-        "overview": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense in FY2026–27, to 25 Nov 2026 across 7 contracts; the largest customer is the Defense Advanced Research Projects Agency."
+        "workspace": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "overview": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency."
       },
       "facts": {
         "workspace": [
@@ -83613,7 +84116,7 @@
           "href": "https://www.usaspending.gov/recipient/ffac358d-5bca-d246-3d77-7444047d57b4-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
           "date": "25 Nov 2026",
           "status": "Verified",
@@ -83637,21 +84140,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense in FY2026–27, to 25 Nov 2026 across 7 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "lead": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$4.3M",
-            "label": "US Department of Defense obligations, FY2026–27, to 25 Nov 2026, almost all Defense Advanced Research Projects Agency",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Defense Advanced Research Projects Agency",
             "src": [
               1
             ]
           },
           {
-            "value": "7",
-            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
+            "value": "8",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               1
             ]
@@ -83707,13 +84210,22 @@
             "src": 5
           },
           {
+            "title": "Industrialization of OXIDE/OXIDE composites for hypersonic",
+            "sub": "Defense Contract Management Agency · US$8.6M · 2021–2025",
+            "status": "Contract",
+            "date": "02 Aug 2021",
+            "iso": "2021-08-02",
+            "ongoing": false,
+            "src": 6
+          },
+          {
             "title": "Certificationof bonded aircraft structures by process control",
             "sub": "Department of the Air Force · US$6.4M · 2021–2026",
             "status": "Contract",
             "date": "20 Aug 2021",
             "iso": "2021-08-20",
-            "ongoing": true,
-            "src": 6
+            "ongoing": false,
+            "src": 7
           },
           {
             "title": "Large scale additive manufacturing for hypersonics",
@@ -83722,7 +84234,7 @@
             "date": "27 Sep 2022",
             "iso": "2022-09-27",
             "ongoing": false,
-            "src": 7
+            "src": 8
           },
           {
             "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
@@ -83731,7 +84243,7 @@
             "date": "29 Dec 2025",
             "iso": "2025-12-29",
             "ongoing": true,
-            "src": 8
+            "src": 9
           }
         ],
         "network": [
@@ -83743,7 +84255,7 @@
             "src": [
               2,
               4,
-              6
+              7
             ]
           },
           {
@@ -83759,10 +84271,11 @@
           {
             "type": "customer",
             "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$12.8M · 1 contract",
+            "sub": "Customer · US$21.4M · 2 contracts",
             "status": "verified",
             "src": [
-              5
+              5,
+              6
             ]
           },
           {
@@ -83772,7 +84285,7 @@
             "status": "verified",
             "src": [
               1,
-              8
+              9
             ]
           }
         ],
@@ -83800,6 +84313,10 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA239425CB057_9700_-NONE-_-NONE-"
           },
           {
+            "title": "USAspending.gov · FA865021C5252",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA865021C5252_9700_-NONE-_-NONE-"
+          },
+          {
             "title": "USAspending.gov · FA865021C5222",
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA865021C5222_9700_-NONE-_-NONE-"
           },
@@ -83813,7 +84330,7 @@
           }
         ]
       },
-      "card_hash": "c366a835485afe50"
+      "card_hash": "9f5b1a8730b616e9"
     },
     "art-craft-fabricators-inc": {
       "developments": [],
@@ -84085,8 +84602,8 @@
     "aerovironment": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-05",
-      "status_label": "Reviewed card · 05 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -84096,8 +84613,8 @@
         ]
       ],
       "about": {
-        "workspace": "AEROVIRONMENT, INC is a US company, with its seat in Simi Valley. US federal spending records show US$868.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 70 contracts; the largest customer is the Department of the Army.",
-        "overview": "AEROVIRONMENT, INC is a US company, with its seat in Simi Valley. US federal spending records show US$868.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 70 contracts; the largest customer is the Department of the Army."
+        "workspace": "AEROVIRONMENT, INC is a US company, with its seat in Simi Valley. US federal spending records show US$1.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 78 contracts; the largest customer is the Department of the Army.",
+        "overview": "AEROVIRONMENT, INC is a US company, with its seat in Simi Valley. US federal spending records show US$1.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 78 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -84106,7 +84623,7 @@
             "Headquarters"
           ],
           [
-            "UEI MWKWXVSSC518",
+            "LEI 529900PGHVI29YLZ6221",
             "Register"
           ]
         ],
@@ -84116,7 +84633,7 @@
             "Headquarters"
           ],
           [
-            "UEI MWKWXVSSC518",
+            "LEI 529900PGHVI29YLZ6221",
             "Register"
           ]
         ]
@@ -84135,8 +84652,29 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Tomahawk GCS",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Tomahawk GCS",
+              "Tomahawk GCS",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -84144,17 +84682,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity AEROVIRONMENT, INC, UEI MWKWXVSSC518",
+          "claim": "Legal entity AEROVIRONMENT, INC, LEI 529900PGHVI29YLZ6221",
           "sources": 1,
-          "date": "05 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/2a80bcad-447f-ea4d-89ad-31b8dab4c2ca-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/529900PGHVI29YLZ6221"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 5 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "05 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/2a80bcad-447f-ea4d-89ad-31b8dab4c2ca-C/latest"
@@ -84162,7 +84700,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "05 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -84176,30 +84714,30 @@
       ],
       "page": {
         "v": 2,
-        "lead": "AEROVIRONMENT, INC is a US company, with its seat in Simi Valley. US federal spending records show US$868.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 5 Dec 2026 across 70 contracts; the largest customer is the Department of the Army.",
+        "lead": "AEROVIRONMENT, INC is a US company, with its seat in Simi Valley. US federal spending records show US$1.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 78 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$868.6M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 5 Dec 2026",
+            "value": "US$1.0B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "70",
-            "label": "contracts with activity, FY2026–27, to 5 Dec 2026",
+            "value": "78",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "US$705.8M",
+            "value": "US$514.9M",
             "label": "largest customer: Department of the Army",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -84210,7 +84748,7 @@
             null
           ],
           [
-            "UEI MWKWXVSSC518",
+            "LEI 529900PGHVI29YLZ6221",
             "Register",
             1
           ]
@@ -84235,13 +84773,22 @@
             "src": 3
           },
           {
+            "title": "Seminole SUAS",
+            "sub": "Department of the Air Force · US$310.2M · 2026–2027",
+            "status": "Contract",
+            "date": "23 Sep 2026",
+            "iso": "2026-09-23",
+            "ongoing": true,
+            "src": 4
+          },
+          {
             "title": "LOW altitude stalking and strike ordnance SCD is a",
             "sub": "Department of the Army · US$256.8M · 2026–2027",
             "status": "Contract",
             "date": "02 Jan 2026",
             "iso": "2026-01-02",
             "ongoing": true,
-            "src": 4
+            "src": 5
           },
           {
             "title": "Loitered MUNITIONS, switchblade 300 and 600 all UP rounds",
@@ -84250,7 +84797,7 @@
             "date": "18 Jan 2025",
             "iso": "2025-01-18",
             "ongoing": true,
-            "src": 5
+            "src": 6
           },
           {
             "title": "Delivery order to purchase all UP ROUNDS, FIRE control systems and smart battery chargers",
@@ -84259,7 +84806,7 @@
             "date": "30 Aug 2024",
             "iso": "2024-08-30",
             "ongoing": false,
-            "src": 6
+            "src": 7
           },
           {
             "title": "Award in support of TUAS battalion reconnaissance UAV REQUIREMENT.",
@@ -84268,24 +84815,15 @@
             "date": "03 Jun 2026",
             "iso": "2026-06-03",
             "ongoing": false,
-            "src": 7
-          },
-          {
-            "title": "This effort is focused on providing operational utility of these systems for use by department of WAR (DOW) personnel fo",
-            "sub": "Department of the Army · US$80.6M · 2026–2027",
-            "status": "Contract",
-            "date": "02 Jul 2026",
-            "iso": "2026-07-02",
-            "ongoing": true,
             "src": 8
           },
           {
-            "title": "PUMA AE 3, PUMA LE, PUMA ACCESSORIES, ERA, PUMA software update KIT, contractor logistics supports services (CLS), OCONU",
-            "sub": "Department of the Army · US$62.6M · 2025–2028",
+            "title": "This effort is focused on providing operational utility of these systems for use by department of WAR (DOW) personnel fo",
+            "sub": "Department of the Army · US$80.6M · 2026",
             "status": "Contract",
-            "date": "30 Apr 2025",
-            "iso": "2025-04-30",
-            "ongoing": true,
+            "date": "02 Jul 2026",
+            "iso": "2026-07-02",
+            "ongoing": false,
             "src": 9
           }
         ],
@@ -84293,30 +84831,35 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$2.3B · 8 contracts",
+            "sub": "Customer · US$2.0B · 7 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
-            ]
+              3,
+              5,
+              12
+            ],
+            "quote": "The Army awarded AeroVironment the E-HEL production contract in September 2026, saying it would provide soldiers with a scalable, affordable directed-energy capability."
           },
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$139.4M",
+            "sub": "Customer · US$799.6M · 1 contract",
             "status": "verified",
             "src": [
-              1
-            ]
+              4,
+              10,
+              14
+            ],
+            "quote": "The U.S. Air Force has awarded AeroVironment $12.93 million for a LOCUST X3 laser weapon for its 704th Test Group"
           },
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$22.8M",
+            "sub": "Customer · US$25.7M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -84325,16 +84868,69 @@
             "sub": "Customer · US$556K",
             "status": "verified",
             "src": [
-              1
+              10
+            ]
+          },
+          {
+            "type": "supplier",
+            "name": "Leonardo DRS",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Supplier",
+            "status": "verified",
+            "quote": "Leonardo DRS wurde von Aerovironment mit der integration wichtiger Subsysteme beauftragt.",
+            "src": [
+              11,
+              12
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Middle East",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$405.0M",
+            "status": "verified",
+            "quote": "AeroVironment says it received a $405 million Middle East order for LOCUST X3 laser systems",
+            "src": [
+              13
             ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "Switchblade 600",
+            "role": "makes",
+            "status": "verified",
+            "quote": "The first, announced on May 6, 2024, included AeroVironment’s Switchblade 600 loitering munition",
+            "src": [
+              15
+            ]
+          },
+          {
+            "name": "LOCUST X3",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Aerovironment übernimmt die Fertigung des 30-Kilowatt-Systems Locust X3, Leonardo DRS steuert zentrale Komponenten für Energieversorgung und Kühlung bei.",
+            "src": [
+              11,
+              16
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2026-09-01",
+            "kind": "Customer",
+            "title": "Customer: U.S. Army",
+            "line": "The Army awarded AeroVironment the E-HEL production contract in September 2026, saying it would provide soldiers with a scalable, affordable directed-energy capability.",
+            "src": 12
+          }
+        ],
         "sources": [
           {
-            "title": "Register · UEI MWKWXVSSC518",
-            "url": "https://www.usaspending.gov/recipient/2a80bcad-447f-ea4d-89ad-31b8dab4c2ca-C/latest"
+            "title": "GLEIF · LEI 529900PGHVI29YLZ6221",
+            "url": "https://search.gleif.org/#/record/529900PGHVI29YLZ6221"
           },
           {
             "title": "USAspending.gov · W31P4Q20C0024",
@@ -84343,6 +84939,10 @@
           {
             "title": "USAspending.gov · W58RGZ23C0007",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ23C0007_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA862926FB074",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA862926FB074_9700_FA862926DB008_9700"
           },
           {
             "title": "USAspending.gov · W91CRB26FA055",
@@ -84365,12 +84965,36 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA117_9700_W912CH26DA073_9700"
           },
           {
-            "title": "USAspending.gov · W58RGZ25C0019",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ25C0019_9700_-NONE-_-NONE-"
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 25 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/2a80bcad-447f-ea4d-89ad-31b8dab4c2ca-C/latest"
+          },
+          {
+            "title": "militaeraktuell.at",
+            "url": "https://militaeraktuell.at/leonardo-us-army-laserwaffen-drohnenabwehr/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/leonardo-drs-to-support-aerovironments-locust-x3-production-for-u-s-armys-first-high-energy-laser-weapon-production-program/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/aerovironment-says-it-received-a-405-million-middle-east-order-for-locust-x3-laser-systems/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/12/08/air-force-locust-x3-laser-weapon/"
+          },
+          {
+            "title": "militaryai.ai",
+            "url": "https://militaryai.ai/replicator-drone-initiative-guide/"
+          },
+          {
+            "title": "edrmagazine.eu",
+            "url": "https://www.edrmagazine.eu/leonardo-drs-selected-by-av-for-u-s-armys-enduring-high-energy-laser-production-program"
           }
         ]
       },
-      "card_hash": "c38e69e0b60a7c6a"
+      "card_hash": "82ecc53f2e5b908e"
     },
     "gm-defense": {
       "developments": [],
@@ -84386,8 +85010,8 @@
         ]
       ],
       "about": {
-        "workspace": "GM DEFENSE LLC is a US company, with its seat in Warren. US federal spending records show US$262.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 226 contracts; the largest customer is the Department of the Army.",
-        "overview": "GM DEFENSE LLC is a US company, with its seat in Warren. US federal spending records show US$262.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 226 contracts; the largest customer is the Department of the Army."
+        "workspace": "GM DEFENSE LLC is a US company, with its seat in Warren. US federal spending records show US$474.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 358 contracts; the largest customer is the Department of the Army.",
+        "overview": "GM DEFENSE LLC is a US company, with its seat in Warren. US federal spending records show US$474.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 358 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -84442,7 +85066,7 @@
           "href": "https://www.usaspending.gov/recipient/cec0f228-893b-bedf-9285-e4d369a0e62f-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
           "date": "25 Nov 2026",
           "status": "Verified",
@@ -84466,21 +85090,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "GM DEFENSE LLC is a US company, with its seat in Warren. US federal spending records show US$262.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 226 contracts; the largest customer is the Department of the Army.",
+        "lead": "GM DEFENSE LLC is a US company, with its seat in Warren. US federal spending records show US$474.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 358 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$262.6M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Nov 2026, almost all Department of the Army",
+            "value": "US$474.7M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Army",
             "src": [
               1
             ]
           },
           {
-            "value": "226",
-            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
+            "value": "358",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               1
             ]
@@ -84500,13 +85124,22 @@
         ],
         "activity": [
           {
+            "title": "The purpose of this delivery order is to obligate funding for 1,530 ISV utility production vehicles and winch KIT UTILIT",
+            "sub": "Department of the Army · US$304.6M · 2026–2027",
+            "status": "Contract",
+            "date": "24 Sep 2026",
+            "iso": "2026-09-24",
+            "ongoing": true,
+            "src": 2
+          },
+          {
             "title": "The purpose of this delivery order is to procure 691 ISVS and winch KITS as WELL as obligate funding for a portion of IP",
-            "sub": "Department of the Army · US$105.9M · 2026–2027",
+            "sub": "Department of the Army · US$141.4M · 2026–2027",
             "status": "Contract",
             "date": "11 Jun 2026",
             "iso": "2026-06-11",
             "ongoing": true,
-            "src": 2
+            "src": 3
           },
           {
             "title": "Acquire 829 ISV vehicles with ABS/ESC KITS and vehicle covers",
@@ -84515,7 +85148,7 @@
             "date": "24 Sep 2025",
             "iso": "2025-09-24",
             "ongoing": false,
-            "src": 3
+            "src": 4
           },
           {
             "title": "The purpose of this delivery order is to procure 206 infantry squad VEHICLES, ANTI-LOCK braking SYSTEM/ELECTRONIC stabil",
@@ -84524,7 +85157,7 @@
             "date": "30 Sep 2025",
             "iso": "2025-09-30",
             "ongoing": true,
-            "src": 4
+            "src": 5
           },
           {
             "title": "The purpose of this delivery order is to procure 121 infantry squad VEHICLES, ANTI-LOCK braking SYSTEM/ELECTRONIC stabil",
@@ -84533,7 +85166,16 @@
             "date": "04 Mar 2026",
             "iso": "2026-03-04",
             "ongoing": true,
-            "src": 5
+            "src": 6
+          },
+          {
+            "title": "ISV ICS WD 0066-033 multiple sites (FY25)",
+            "sub": "Department of the Army · US$14.6M · 2024–2025",
+            "status": "Contract",
+            "date": "26 Sep 2024",
+            "iso": "2024-09-26",
+            "ongoing": false,
+            "src": 7
           },
           {
             "title": "Delivery order W56HZV-24-F-0108 to contract W56HZV-20-D-0066 is issued pursuant to clause 252.216-7006 (ORDERING)AND par",
@@ -84542,33 +85184,15 @@
             "date": "26 Jan 2024",
             "iso": "2024-01-26",
             "ongoing": false,
-            "src": 6
-          },
-          {
-            "title": "Award utility TECH manuals for ISV-U",
-            "sub": "Department of the Army · US$2.4M · 2026–2027",
-            "status": "Contract",
-            "date": "25 Feb 2026",
-            "iso": "2026-02-25",
-            "ongoing": true,
-            "src": 7
-          },
-          {
-            "title": "HD SUV",
-            "sub": "Department of the Army · US$1.4M · 2025–2026",
-            "status": "Contract",
-            "date": "29 Sep 2025",
-            "iso": "2025-09-29",
-            "ongoing": false,
             "src": 8
           },
           {
-            "title": "TASK order W912CH-25-F-0070 for the refurbishment of TWENTY-SEVEN (27) ISVS as detailed in the attachment 15 and incorpo",
-            "sub": "Department of the Army · US$1.2M · 2025–2027",
+            "title": "ISV ICS WD 0066-032 multiple sites (FY24)",
+            "sub": "Department of the Army · US$4.6M · 2024",
             "status": "Contract",
-            "date": "23 Jan 2025",
-            "iso": "2025-01-23",
-            "ongoing": true,
+            "date": "12 Apr 2024",
+            "iso": "2024-04-12",
+            "ongoing": false,
             "src": 9
           }
         ],
@@ -84576,7 +85200,7 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$533.8M · 8 contracts",
+            "sub": "Customer · US$1.1B · 8 contracts",
             "status": "verified",
             "src": [
               1,
@@ -84587,7 +85211,7 @@
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$2.4M",
+            "sub": "Customer · US$5.5M",
             "status": "verified",
             "src": [
               1
@@ -84624,6 +85248,10 @@
             "url": "https://www.usaspending.gov/recipient/cec0f228-893b-bedf-9285-e4d369a0e62f-C/latest"
           },
           {
+            "title": "USAspending.gov · W912CH26FA328",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA328_9700_W56HZV20D0066_9700"
+          },
+          {
             "title": "USAspending.gov · W912CH26F0339",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0339_9700_W56HZV20D0066_9700"
           },
@@ -84640,20 +85268,16 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0123_9700_W56HZV20D0066_9700"
           },
           {
+            "title": "USAspending.gov · W912CH24F0169",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH24F0169_9700_W56HZV20D0066_9700"
+          },
+          {
             "title": "USAspending.gov · W56HZV24F0108",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W56HZV24F0108_9700_W56HZV20D0066_9700"
           },
           {
-            "title": "USAspending.gov · W912CH26F0091",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0091_9700_W56HZV20D0066_9700"
-          },
-          {
-            "title": "USAspending.gov · W912CH25F0481",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0481_9700_W912CH25D0018_9700"
-          },
-          {
-            "title": "USAspending.gov · W912CH25F0070",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0070_9700_W56HZV20D0066_9700"
+            "title": "USAspending.gov · W912CH24F0022",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH24F0022_9700_W56HZV20D0066_9700"
           },
           {
             "title": "defencematters.eu",
@@ -84665,7 +85289,7 @@
           }
         ]
       },
-      "card_hash": "9467b791b4169bd8"
+      "card_hash": "c7970383650d7072"
     },
     "micro-systems-inc": {
       "developments": [],
