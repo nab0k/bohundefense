@@ -89056,8 +89056,8 @@
     "l3harris-technologies": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-23",
-      "status_label": "Reviewed card · 23 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -89067,27 +89067,27 @@
         ]
       ],
       "about": {
-        "workspace": "L3HARRIS TECHNOLOGIES, INC. is a US company, with its seat in Clifton. US federal spending records show US$696.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 759 contracts; the largest customer is the Department of the Navy.",
-        "overview": "L3HARRIS TECHNOLOGIES, INC. is a US company, with its seat in Clifton. US federal spending records show US$696.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 759 contracts; the largest customer is the Department of the Navy."
+        "workspace": "L3HARRIS TECHNOLOGIES, INC. is a US company, with its seat in Colorado Springs. US federal spending records show US$698.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 772 contracts; the largest customer is the Department of the Navy. Its website presents military products including FleetLink communications system.",
+        "overview": "L3HARRIS TECHNOLOGIES, INC. is a US company, with its seat in Colorado Springs. US federal spending records show US$698.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 772 contracts; the largest customer is the Department of the Navy. Its website presents military products including FleetLink communications system."
       },
       "facts": {
         "workspace": [
           [
-            "Clifton, United States",
+            "Colorado Springs, United States",
             "Headquarters"
           ],
           [
-            "UEI LB5KVANFKPY7",
+            "LEI 549300UTE50ZMDBG8A20",
             "Register"
           ]
         ],
         "overview": [
           [
-            "Clifton, United States",
+            "Colorado Springs, United States",
             "Headquarters"
           ],
           [
-            "UEI LB5KVANFKPY7",
+            "LEI 549300UTE50ZMDBG8A20",
             "Register"
           ]
         ]
@@ -89106,8 +89106,29 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "FleetLink communications system",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "FleetLink communications system",
+              "L3Harris Technologies has completed U.S. Navy operational testing of its FleetLink communications system aboard an Arleigh Burke-class Destr",
+              "green"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -89115,25 +89136,33 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity L3HARRIS TECHNOLOGIES, INC., UEI LB5KVANFKPY7",
+          "claim": "Legal entity L3HARRIS TECHNOLOGIES, INC., LEI 549300UTE50ZMDBG8A20",
           "sources": 1,
-          "date": "23 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/8beded26-8074-58f5-93e9-67ed780b7ac4-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/549300UTE50ZMDBG8A20"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 23 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "23 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/8beded26-8074-58f5-93e9-67ed780b7ac4-C/latest"
         },
         {
+          "claim": "FleetLink communications system: “L3Harris Technologies has completed U.S. Navy operational testing of its FleetLink communications system aboard an Arleigh Burke-class Destroyer.”",
+          "sources": 1,
+          "date": "25 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.l3harris.com/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "23 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -89141,47 +89170,47 @@
       ],
       "footprint": [
         [
-          "Clifton",
+          "Colorado Springs",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "L3HARRIS TECHNOLOGIES, INC. is a US company, with its seat in Clifton. US federal spending records show US$696.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 23 Dec 2026 across 759 contracts; the largest customer is the Department of the Navy.",
+        "lead": "L3HARRIS TECHNOLOGIES, INC. is a US company, with its seat in Colorado Springs. US federal spending records show US$698.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 772 contracts; the largest customer is the Department of the Navy. Its website presents military products including FleetLink communications system.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$696.3M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 23 Dec 2026",
+            "value": "US$698.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "759",
-            "label": "contracts with activity, FY2026–27, to 23 Dec 2026",
+            "value": "772",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "US$398.4M",
+            "value": "US$400.2M",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              10
             ]
           }
         ],
         "facts": [
           [
-            "Clifton, United States",
+            "Colorado Springs, United States",
             "Headquarters",
             null
           ],
           [
-            "UEI LB5KVANFKPY7",
+            "LEI 549300UTE50ZMDBG8A20",
             "Register",
             1
           ]
@@ -89274,11 +89303,11 @@
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$518.8M · 1 contract",
+            "sub": "Customer · US$520.5M · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              6
+              6,
+              10
             ]
           },
           {
@@ -89287,9 +89316,9 @@
             "sub": "Customer · US$373.9M · 2 contracts",
             "status": "verified",
             "src": [
-              1,
               3,
-              8
+              8,
+              10
             ]
           },
           {
@@ -89298,8 +89327,8 @@
             "sub": "Customer · US$312.6M · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              9
+              9,
+              10
             ]
           },
           {
@@ -89308,10 +89337,12 @@
             "sub": "Customer · US$307.9M · 2 contracts",
             "status": "verified",
             "src": [
-              1,
               4,
-              7
-            ]
+              7,
+              10,
+              12
+            ],
+            "quote": "L3Harris Technologies has received a $36 million order in support of the U.S. Army for the Hawkeye™ 4 Lite satellite communications terminal."
           },
           {
             "type": "customer",
@@ -89319,7 +89350,7 @@
             "sub": "Customer · US$15.1M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -89329,7 +89360,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -89339,16 +89370,85 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Netherlands",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$462.0M · reported, not confirmed",
+            "status": "candidate",
+            "quote": "L3Harris Technologies has received a U.S. Army Foreign Military Sales (FMS) order valued at up to $462 million to supply tactical communications equipment to the Netherlands, adding another major procurement package to the country’s FOXTROT military modernization program.",
+            "src": [
+              14
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "LOCKHEED MARTIN CORPORATION",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Customer · US$544.0M · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Lockheed Martin has awarded L3Harris Technologies a $544 million contract for Viper Shield electronic warfare systems for F-16 fighter jets flown by partner nations, with Poland and Peru named among them, the US company said on Tuesday.",
+            "src": [
+              15
             ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "FleetLink communications system",
+            "role": "makes",
+            "status": "supported",
+            "quote": "L3Harris Technologies has completed U.S. Navy operational testing of its FleetLink communications system aboard an Arleigh Burke-class Destroyer.",
+            "src": [
+              16
+            ]
+          },
+          {
+            "name": "Optical Telescope Assembly",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "L3Harris manufactured the telescope’s primary mirror and engineered its Optical Telescope Assembly (OTA), the system responsible for collecting and focusing incoming light.",
+            "src": [
+              17
+            ]
+          },
+          {
+            "name": "Viper Shield",
+            "role": "supplies to",
+            "status": "candidate",
+            "quote": "Lockheed Martin has awarded L3Harris Technologies a $544 million contract for Viper Shield electronic warfare systems for F-16 fighter jets flown by partner nations, with Poland and Peru named among them, the US company said on Tuesday.",
+            "src": [
+              15
+            ]
+          },
+          {
+            "name": "AUKUS Pillar II",
+            "role": "supplies to",
+            "status": "candidate",
+            "quote": "L3Harris Technologies is working on that challenge through an Australian defense innovation program linked to AUKUS Pillar II.",
+            "src": [
+              18
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2026-12-01",
+            "kind": "Customer",
+            "title": "Customer: Netherlands",
+            "line": "L3Harris Technologies has received a U.S. Army Foreign Military Sales (FMS) order valued at up to $462 million to supply tactical communications equipment to the Netherlands, adding another major procurement package to the country’s FOXTROT military modernization program.",
+            "src": 14
+          }
+        ],
         "sources": [
           {
-            "title": "Register · UEI LB5KVANFKPY7",
-            "url": "https://www.usaspending.gov/recipient/8beded26-8074-58f5-93e9-67ed780b7ac4-C/latest"
+            "title": "GLEIF · LEI 549300UTE50ZMDBG8A20",
+            "url": "https://search.gleif.org/#/record/549300UTE50ZMDBG8A20"
           },
           {
             "title": "USAspending.gov · N0001917C0090",
@@ -89383,12 +89483,44 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_H9224126FE004_9700_H9224120D0001_9700"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 25 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/8beded26-8074-58f5-93e9-67ed780b7ac4-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "l3harris.com",
+            "url": "https://www.l3harris.com/newsroom/press-release/2026/11/l3harris-receives-satcom-order-us-army-support-key-command-and"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/l3harris-technologies-posts-record-53-2-billion-backlog/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/defense-contracts/l3harris-netherlands-462m-communications-order/"
+          },
+          {
+            "title": "euroarsenal.com",
+            "url": "https://euroarsenal.com/poland-among-f-16-users-covered-by-544-million-lockheed-order-for-l3harris-jammers/"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.l3harris.com/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/cyber-space-defense/roman-space-telescope-first-images-l3harris-optics/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/naval-maritime/l3harris-australia-aukus-undersea-autonomy/"
           }
         ]
       },
-      "card_hash": "88895bdbff763b3a"
+      "card_hash": "d0b8777ff2917e62"
     },
     "ait-austrian-institute-of-technology-gmbh": {
       "developments": [
@@ -99515,8 +99647,8 @@
     "general-atomics": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-09",
-      "status_label": "Reviewed card · 09 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -99526,8 +99658,8 @@
         ]
       ],
       "about": {
-        "workspace": "GENERAL ATOMICS is a US company, with its seat in San Diego. US federal spending records show US$465.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 97 contracts; the largest customer is the Department of the Navy.",
-        "overview": "GENERAL ATOMICS is a US company, with its seat in San Diego. US federal spending records show US$465.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 97 contracts; the largest customer is the Department of the Navy."
+        "workspace": "GENERAL ATOMICS is a US company, with its seat in San Diego. US federal spending records show US$466.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 105 contracts; the largest customer is the Department of the Navy.",
+        "overview": "GENERAL ATOMICS is a US company, with its seat in San Diego. US federal spending records show US$466.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 105 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -99576,15 +99708,15 @@
         {
           "claim": "Legal entity GENERAL ATOMICS, UEI TVRYQ3N3B8H5",
           "sources": 1,
-          "date": "09 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/e33e9412-0ef8-71d1-941b-300424a00029-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 9 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "09 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/e33e9412-0ef8-71d1-941b-300424a00029-C/latest"
@@ -99592,7 +99724,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "09 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -99606,21 +99738,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "GENERAL ATOMICS is a US company, with its seat in San Diego. US federal spending records show US$465.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 9 Dec 2026 across 97 contracts; the largest customer is the Department of the Navy.",
+        "lead": "GENERAL ATOMICS is a US company, with its seat in San Diego. US federal spending records show US$466.8M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 105 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$465.3M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 9 Dec 2026, almost all Department of the Navy",
+            "value": "US$466.8M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Navy",
             "src": [
               1
             ]
           },
           {
-            "value": "97",
-            "label": "contracts with activity, FY2026–27, to 9 Dec 2026",
+            "value": "105",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               1
             ]
@@ -99721,8 +99853,10 @@
             "src": [
               1,
               2,
-              3
-            ]
+              3,
+              15
+            ],
+            "quote": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones"
           },
           {
             "type": "customer",
@@ -99731,13 +99865,15 @@
             "status": "verified",
             "src": [
               1,
-              7
-            ]
+              7,
+              13
+            ],
+            "quote": "General Atomics Aeronautical Systems has received a U.S. Air Force contract worth up to $82.43 million to maintain and support France’s MQ-9A Reaper remotely piloted aircraft fleet, extending contractor logistics support through the end of 2027."
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$2.0M",
+            "sub": "Customer · US$2.2M",
             "status": "verified",
             "src": [
               1
@@ -99761,10 +99897,193 @@
             "src": [
               10
             ]
+          },
+          {
+            "type": "customer",
+            "name": "AFRL",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · US$99.3M",
+            "status": "verified",
+            "quote": "General Atomics received a $99.3 million contract from AFRL in May 2025 to build a long-endurance, autonomous flying wing aircraft that could fly reconaissance and strike missions, called GHOST .",
+            "src": [
+              11
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "French Air and Space Force",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "General Atomics, Anduril and Boeing have bid to supply collaborative combat drones for French Air and Space Force trials in 2028.",
+            "src": [
+              12
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Taiwan",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "Taiwan has inducted the first two of four General Atomics MQ-9B SeaGuardian drones at Hualien Air Base on its east coast.",
+            "src": [
+              16
+            ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "MQ-9A Reaper",
+            "role": "makes",
+            "status": "verified",
+            "quote": "General Atomics Wins $82.4 Million Contract to Support France’s MQ-9A Reaper Fleet",
+            "src": [
+              13,
+              17
+            ]
+          },
+          {
+            "name": "Wildfire",
+            "role": "makes",
+            "status": "verified",
+            "quote": "General Atomics, maker of the Reaper, is pitching a new design called Wildfire.",
+            "src": [
+              17
+            ]
+          },
+          {
+            "name": "YFQ-42A Vengeance",
+            "role": "makes",
+            "status": "verified",
+            "quote": "General Atomics’ YFQ-42A Vengeance Collaborative Combat Aircraft fired an AIM-120 AMRAAM over the Mojave Desert",
+            "src": [
+              18,
+              19
+            ]
+          },
+          {
+            "name": "Vektrex",
+            "role": "makes",
+            "status": "verified",
+            "quote": "General Atomics hinted at another potential submunition deployment method for its Vektrex maneuvering projectiles from an air-launched missile.",
+            "src": [
+              20
+            ]
+          },
+          {
+            "name": "MQ-9B",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "General Atomics and Saab have flown an airborne early warning radar on an uncrewed MQ-9B, the same aircraft the Royal Air Force operates as Protector",
+            "src": [
+              21
+            ]
+          },
+          {
+            "name": "MQ-9B SeaGuardian",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "General Atomics designed the SeaGuardian for flights exceeding 30 hours.",
+            "src": [
+              16
+            ]
+          },
+          {
+            "name": "YFQ-42 Vengeance",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "General Atomics, which makes the YFQ-42, declined to comment.",
+            "src": [
+              22
+            ]
+          },
+          {
+            "name": "NextGen",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "General Atomics says it is working on a new hybrid-electric-powered flying-wing-type strike/reconnaissance drone called NextGen that could be able to stay aloft for more than 60 hours.",
+            "src": [
+              23
+            ]
+          },
+          {
+            "name": "Gambit 6",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "Separate progress is being made on the newest member of that family, the air-to-surface optimized Gambit 6, with plans now for a live-fire air-to-ground ordnance demonstration early next year.",
+            "src": [
+              23
+            ]
+          },
+          {
+            "name": "Gambit 1",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "These were the intelligence, surveillance, and reconnaissance (ISR) focused Gambit 1, the air-to-air combat-optimized Gambit 2, an uncrewed ‘red air’ aggressor called Gambit 3, and the stealthy flying wing Gambit 4.",
+            "src": [
+              23
+            ]
+          },
+          {
+            "name": "Gambit 2",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "These were the intelligence, surveillance, and reconnaissance (ISR) focused Gambit 1, the air-to-air combat-optimized Gambit 2, an uncrewed ‘red air’ aggressor called Gambit 3, and the stealthy flying wing Gambit 4.",
+            "src": [
+              23
+            ]
+          },
+          {
+            "name": "Gambit 3",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "These were the intelligence, surveillance, and reconnaissance (ISR) focused Gambit 1, the air-to-air combat-optimized Gambit 2, an uncrewed ‘red air’ aggressor called Gambit 3, and the stealthy flying wing Gambit 4.",
+            "src": [
+              23
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2028-01-01",
+            "kind": "Customer",
+            "title": "Customer: French Air and Space Force",
+            "line": "General Atomics, Anduril and Boeing have bid to supply collaborative combat drones for French Air and Space Force trials in 2028.",
+            "src": 12
+          },
+          {
+            "iso": "2027-01-01",
+            "kind": "Customer",
+            "title": "Customer: U.S. Air Force",
+            "line": "General Atomics Aeronautical Systems has received a U.S. Air Force contract worth up to $82.43 million to maintain and support France’s MQ-9A Reaper remotely piloted aircraft fleet, extending contractor logistics support through the end of 2027.",
+            "src": 13
+          },
+          {
+            "iso": "2027-01-01",
+            "kind": "Customer",
+            "title": "Customer: US Air Force",
+            "line": "The US Air Force has awarded General Atomics a $22.6 million no-bid modification to sustain Belgium's MQ-9B SkyGuardian fleet through 2027",
+            "src": 14
+          },
+          {
+            "iso": "2025-05-01",
+            "kind": "Customer",
+            "title": "Customer: AFRL",
+            "line": "General Atomics received a $99.3 million contract from AFRL in May 2025 to build a long-endurance, autonomous flying wing aircraft that could fly reconaissance and strike missions, called GHOST .",
+            "src": 11
+          },
+          {
+            "iso": "2025-01-01",
+            "kind": "Customer",
+            "title": "Customer: U.S. Navy",
+            "line": "The Navy in 2025, it brought Anduril, Boeing, General Atomics and Northrop Grumman into work on designs for future carrier-based drones",
+            "src": 15
+          }
+        ],
         "sources": [
           {
             "title": "Register · UEI TVRYQ3N3B8H5",
@@ -99805,10 +100124,62 @@
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "airandspaceforces.com",
+            "url": "https://www.airandspaceforces.com/general-atomics-afrl-next-steps-autonomous-drones/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/12/04/french-air-force-drone-trials-dassault/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/defense-contracts/france-mq-9a-reaper-general-atomics-support-contract/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/12/02/belgium-mq-9b-skyguardian-support-contract/"
+          },
+          {
+            "title": "militarywatchmagazine.com",
+            "url": "https://militarywatchmagazine.com/article/us-navy-carrier-based-unmanned-fighter"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/taiwan-mq-9b-seaguardian-drones-hualien/"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/massed-modular-aircraft-reaper-replacement-seven-firms/"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/yfq-42a-vengeance-missile-weapons-bay/"
+          },
+          {
+            "title": "twz.com",
+            "url": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay"
+          },
+          {
+            "title": "navalnews.com",
+            "url": "https://www.navalnews.com/event-news/euronaval-2026/2026/11/general-atomics-concept-eyes-vektrex-in-air-launched-missile/"
+          },
+          {
+            "title": "ukdefencejournal.org.uk",
+            "url": "https://ukdefencejournal.org.uk/early-warning-radar-flown-on-protector-type-airframe/"
+          },
+          {
+            "title": "thedefenselog.com",
+            "url": "https://thedefenselog.com/yfq-42-yfq-44-emerald-flag-exercise/"
+          },
+          {
+            "title": "twz.com",
+            "url": "https://www.twz.com/news-features/general-atomics-developing-strike-recon-flying-wing-called-nextgen-that-uses-hybrid-electric-propulsion"
           }
         ]
       },
-      "card_hash": "d539b64d33b9dbe3"
+      "card_hash": "4fbfc80149123b2e"
     },
     "knds-deutschland-tracks-gmbh": {
       "developments": [
