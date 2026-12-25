@@ -77438,8 +77438,8 @@
         ]
       ],
       "about": {
-        "workspace": "SIG SAUER INC. is a US company registered in 2000, with its seat in Dover. US federal spending records show US$607.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 209 contracts; the largest customer is the Department of the Army.",
-        "overview": "SIG SAUER INC. is a US company registered in 2000, with its seat in Dover. US federal spending records show US$607.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 209 contracts; the largest customer is the Department of the Army."
+        "workspace": "SIG SAUER INC. is a US company registered in 2000, with its seat in Dover. US federal spending records show US$356.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 294 contracts; the largest customer is the Department of the Army.",
+        "overview": "SIG SAUER INC. is a US company registered in 2000, with its seat in Dover. US federal spending records show US$356.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 294 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -77540,7 +77540,7 @@
           "href": "https://api.gleif.org/api/v1/lei-records/549300M5DQXUVW4X1L11"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
           "date": "23 Nov 2026",
           "status": "Verified",
@@ -77572,21 +77572,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SIG SAUER INC. is a US company registered in 2000, with its seat in Dover. US federal spending records show US$607.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 209 contracts; the largest customer is the Department of the Army.",
+        "lead": "SIG SAUER INC. is a US company registered in 2000, with its seat in Dover. US federal spending records show US$356.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 294 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$607.6M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Nov 2026, almost all Department of the Army",
+            "value": "US$356.3M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Army",
             "src": [
               2
             ]
           },
           {
-            "value": "209",
-            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
+            "value": "294",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               2
             ]
@@ -77638,22 +77638,31 @@
             "src": 5
           },
           {
+            "title": "Delivery order to procure XM1188 reduced range CARTON, XM1186 general purpose LINKED, XM1186 general purpose CARTON, XM1",
+            "sub": "Department of the Army · US$76.2M · 2025–2027",
+            "status": "Contract",
+            "date": "26 Jun 2025",
+            "iso": "2025-06-26",
+            "ongoing": true,
+            "src": 6
+          },
+          {
             "title": "Delivery order for AMMUNITION.",
             "sub": "Department of the Army · US$73.5M · 2024–2026",
             "status": "Contract",
             "date": "31 May 2024",
             "iso": "2024-05-31",
             "ongoing": false,
-            "src": 6
+            "src": 7
           },
           {
             "title": "To purchase NGSW carbines",
-            "sub": "Department of the Army · US$59.5M · 2026–2027",
+            "sub": "Department of the Army · US$59.5M · 2026",
             "status": "Contract",
             "date": "29 Apr 2026",
             "iso": "2026-04-29",
-            "ongoing": true,
-            "src": 7
+            "ongoing": false,
+            "src": 8
           },
           {
             "title": "Delivery order for XM1188 reduced range CARTON, XM1188 reduced range LINKED, XM1184 special purpose cartridge components",
@@ -77662,23 +77671,14 @@
             "date": "17 Apr 2025",
             "iso": "2025-04-17",
             "ongoing": true,
-            "src": 8
-          },
-          {
-            "title": "To procure XM250 production order weapons and accessories and XM7 spares",
-            "sub": "Department of the Army · US$19.8M · 2025–2027",
-            "status": "Contract",
-            "date": "21 May 2025",
-            "iso": "2025-05-21",
-            "ongoing": true,
             "src": 9
           },
           {
-            "title": "Delivery order for NEXT generation squad weapon ammunition components and TESTING.",
-            "sub": "Department of the Army · US$15.9M · 2024–2027",
+            "title": "Reduced range ammunition and blanks for the NEXT generation squad weapons contract",
+            "sub": "Department of the Army · US$30.3M · 2026–2028",
             "status": "Contract",
-            "date": "05 Aug 2024",
-            "iso": "2024-08-05",
+            "date": "25 Sep 2026",
+            "iso": "2026-09-25",
             "ongoing": true,
             "src": 10
           },
@@ -77696,7 +77696,7 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$1.1B · 8 contracts",
+            "sub": "Customer · US$943.2M · 8 contracts",
             "status": "verified",
             "src": [
               2,
@@ -77707,7 +77707,7 @@
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$1.5M",
+            "sub": "Customer · US$1.9M",
             "status": "verified",
             "src": [
               2
@@ -77725,7 +77725,7 @@
           {
             "type": "customer",
             "name": "U.S. Special Operations Command",
-            "sub": "Customer · US$249K",
+            "sub": "Customer · US$625K",
             "status": "verified",
             "src": [
               2
@@ -77756,6 +77756,10 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25C0021_9700_-NONE-_-NONE-"
           },
           {
+            "title": "USAspending.gov · W15QKN25F0289",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25F0289_9700_W15QKN22D0008_9700"
+          },
+          {
             "title": "USAspending.gov · W15QKN24F0296",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN24F0296_9700_W15QKN22D0008_9700"
           },
@@ -77768,16 +77772,12 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25F0194_9700_W15QKN22D0008_9700"
           },
           {
-            "title": "USAspending.gov · W15QKN25F0229",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN25F0229_9700_W15QKN22D0008_9700"
-          },
-          {
-            "title": "USAspending.gov · W15QKN24F0422",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN24F0422_9700_W15QKN22D0008_9700"
+            "title": "USAspending.gov · W15QKN26FA323",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26FA323_9700_W15QKN22D0008_9700"
           }
         ]
       },
-      "card_hash": "ce9089343a437b23"
+      "card_hash": "d15c9617f2a91c3f"
     },
     "urc-systems-spol-s-r-o": {
       "developments": [],
@@ -82167,8 +82167,8 @@
         ]
       ],
       "about": {
-        "workspace": "Global Military Products, Inc. is a US company registered in 2009, with its seat in Wilmington. US federal spending records show US$255K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 13 contracts; the largest customer is the U.S. Special Operations Command. Its website presents military products including Energetic base compounds, Propellants, Energetic compositions, Utility Ground Vehicles (UGV).",
-        "overview": "Global Military Products, Inc. is a US company registered in 2009, with its seat in Wilmington. US federal spending records show US$255K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 13 contracts; the largest customer is the U.S. Special Operations Command. Its website presents military products including Energetic base compounds, Propellants, Energetic compositions, Utility Ground Vehicles (UGV)."
+        "workspace": "Global Military Products, Inc. is a US company registered in 2009, with its seat in Wilmington. US federal spending records show US$712K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 20 contracts; the largest customer is the U.S. Special Operations Command. Its website presents military products including Energetic base compounds, Propellants, Energetic compositions, Utility Ground Vehicles (UGV).",
+        "overview": "Global Military Products, Inc. is a US company registered in 2009, with its seat in Wilmington. US federal spending records show US$712K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 20 contracts; the largest customer is the U.S. Special Operations Command. Its website presents military products including Energetic base compounds, Propellants, Energetic compositions, Utility Ground Vehicles (UGV)."
       },
       "facts": {
         "workspace": [
@@ -82320,7 +82320,7 @@
           "href": "https://api.gleif.org/api/v1/lei-records/254900F1IGZUPUXNX726"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Nov 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
           "date": "23 Nov 2026",
           "status": "Verified",
@@ -82384,21 +82384,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "Global Military Products, Inc. is a US company registered in 2009, with its seat in Wilmington. US federal spending records show US$255K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Nov 2026 across 13 contracts; the largest customer is the U.S. Special Operations Command. Its website presents military products including Energetic base compounds, Propellants, Energetic compositions, Utility Ground Vehicles (UGV).",
+        "lead": "Global Military Products, Inc. is a US company registered in 2009, with its seat in Wilmington. US federal spending records show US$712K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 20 contracts; the largest customer is the U.S. Special Operations Command. Its website presents military products including Energetic base compounds, Propellants, Energetic compositions, Utility Ground Vehicles (UGV).",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$255K",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Nov 2026, almost all U.S. Special Operations Command",
+            "value": "US$712K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all U.S. Special Operations Command",
             "src": [
               2
             ]
           },
           {
-            "value": "13",
-            "label": "contracts with activity, FY2026–27, to 25 Nov 2026",
+            "value": "20",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               2
             ]
@@ -82432,13 +82432,22 @@
             "src": 3
           },
           {
+            "title": "SAWS RFP 07 155MM HE complete requirements",
+            "sub": "Department of the Army · US$402.0M · 2023–2024",
+            "status": "Contract",
+            "date": "30 Jan 2023",
+            "iso": "2023-01-30",
+            "ongoing": false,
+            "src": 4
+          },
+          {
             "title": "Purchase of ammunition",
             "sub": "Department of the Army · US$306.8M · 2023–2026",
             "status": "Contract",
             "date": "17 Apr 2023",
             "iso": "2023-04-17",
             "ongoing": true,
-            "src": 4
+            "src": 5
           },
           {
             "title": "Special ammunition and weapons systems requirements",
@@ -82447,7 +82456,7 @@
             "date": "03 Jan 2024",
             "iso": "2024-01-03",
             "ongoing": false,
-            "src": 5
+            "src": 6
           },
           {
             "title": "Delivery order for 159,094 60MM FULL range practice cartridge (FRPC) shell bodies and first article TEST.",
@@ -82456,25 +82465,25 @@
             "date": "13 Apr 2026",
             "iso": "2026-04-13",
             "ongoing": true,
-            "src": 6
+            "src": 7
           },
           {
             "title": "Delivery order for 78,886 60MM FPRC shell bodies and 42,885 60MM HE HF-1 shell bodies and AFAT clins for 60MM HE HF-1 (M",
-            "sub": "Department of the Army · US$9.0M · 2025–2027",
+            "sub": "Department of the Army · US$9.0M · 2025–2028",
             "status": "Contract",
             "date": "27 Aug 2025",
             "iso": "2025-08-27",
             "ongoing": true,
-            "src": 7
+            "src": 8
           },
           {
             "title": "Delivery order #2 60/81MM mortar shell bodies",
-            "sub": "Department of the Army · US$5.2M · 2024–2026",
+            "sub": "Department of the Army · US$5.2M · 2024–2029",
             "status": "Contract",
             "date": "24 Sep 2024",
             "iso": "2024-09-24",
             "ongoing": true,
-            "src": 8
+            "src": 9
           },
           {
             "title": "Special ammunition and weapons systems requirements",
@@ -82482,15 +82491,6 @@
             "status": "Contract",
             "date": "27 Sep 2024",
             "iso": "2024-09-27",
-            "ongoing": false,
-            "src": 9
-          },
-          {
-            "title": "Special ammunition and weapons systems requirements",
-            "sub": "Department of the Army · US$3.4M · 2025–2026",
-            "status": "Contract",
-            "date": "29 Sep 2025",
-            "iso": "2025-09-29",
             "ongoing": false,
             "src": 10
           },
@@ -82508,12 +82508,12 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$977.2M · 7 contracts",
+            "sub": "Customer · US$1.4B · 7 contracts",
             "status": "verified",
             "src": [
               3,
               4,
-              6
+              5
             ]
           },
           {
@@ -82522,13 +82522,13 @@
             "sub": "Customer · US$273.3M · 1 contract",
             "status": "verified",
             "src": [
-              5
+              6
             ]
           },
           {
             "type": "customer",
             "name": "U.S. Special Operations Command",
-            "sub": "Customer · US$255K",
+            "sub": "Customer · US$712K",
             "status": "verified",
             "src": [
               2
@@ -82588,6 +82588,10 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC25F0388_9700_W52P1J22D0007_9700"
           },
           {
+            "title": "USAspending.gov · W519TC23F0091",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC23F0091_9700_W52P1J22D0007_9700"
+          },
+          {
             "title": "USAspending.gov · W519TC23F0196",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC23F0196_9700_W52P1J22D0007_9700"
           },
@@ -82612,16 +82616,12 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC24F0476_9700_W52P1J22D0007_9700"
           },
           {
-            "title": "USAspending.gov · W519TC25F0407",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_W519TC25F0407_9700_W52P1J22D0007_9700"
-          },
-          {
             "title": "Company website",
             "url": "https://globalmilitaryproducts.com/defense-supply-solutions/"
           }
         ]
       },
-      "card_hash": "e7534ea0f7288a7b"
+      "card_hash": "ce368f246359096c"
     },
     "u-s-ordnance": {
       "developments": [],
@@ -83367,8 +83367,8 @@
     "lockheed-martin-corporation": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-11-25",
-      "status_label": "Reviewed card · 25 Nov 2026",
+      "reviewed": "2026-12-25",
+      "status_label": "Reviewed card · 25 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -83417,49 +83417,8 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [
-        {
-          "label": "U-Hawk",
-          "level": "L0",
-          "icon": "box",
-          "selected": true
-        },
-        {
-          "label": "Air-Launched Rapid Response Weapon (ARRW)",
-          "level": "L0",
-          "icon": "box"
-        },
-        {
-          "label": "Next Generation Glide Body (NxGB)",
-          "level": "L0",
-          "icon": "box"
-        }
-      ],
-      "productAccordion": [
-        {
-          "level": "L0",
-          "title": "Systems",
-          "dot": "blue",
-          "open": true,
-          "items": [
-            [
-              "U-Hawk",
-              "The S-70UAS U-Hawk is a fully autonomous helicopter that trades a cockpit for 25 percent more cabin space and transformational new capabilit",
-              "grey"
-            ],
-            [
-              "Air-Launched Rapid Response Weapon (ARRW)",
-              "The Air-launched Rapid Response Weapon (ARRW) program combines critical high-speed flight technologies and accelerates the weaponization of ",
-              "grey"
-            ],
-            [
-              "Next Generation Glide Body (NxGB)",
-              "Next Generation Glide Body (NxGB) will be built to support the nation's growing need for scaled production to enable long-range strike optio",
-              "grey"
-            ]
-          ]
-        }
-      ],
+      "productTree": [],
+      "productAccordion": [],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -83469,7 +83428,7 @@
         {
           "claim": "Legal entity LOCKHEED MARTIN CORPORATION, UEI KDT2YLB34NT6",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "25 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest"
@@ -83477,7 +83436,7 @@
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "25 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest"
@@ -83485,7 +83444,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "25 Nov 2026",
+          "date": "25 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -83621,10 +83580,8 @@
             "src": [
               1,
               3,
-              4,
-              11
-            ],
-            "quote": "The US Navy has ordered two control systems for its MQ-25 Stingray tanker drone from Lockheed Martin. The no-bid award is capped at $23.4 million, with $4 million released immediately and work running to June 2028."
+              4
+            ]
           },
           {
             "type": "customer",
@@ -83663,10 +83620,8 @@
             "sub": "Customer · US$4.8B",
             "status": "verified",
             "src": [
-              1,
-              21
-            ],
-            "quote": "The U.S. Air Force awarded Lockheed Martin a $1.6 billion contract for more spare parts in July."
+              1
+            ]
           },
           {
             "type": "customer",
@@ -83686,315 +83641,10 @@
             "src": [
               10
             ]
-          },
-          {
-            "type": "supplier",
-            "name": "BAE Systems",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Supplier",
-            "status": "verified",
-            "quote": "BAE works with Lockheed Martin and the F-35 Joint Program Office.",
-            "src": [
-              15,
-              16
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "Anduril",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "Castelion",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "Mach Industries",
-            "country": "IN",
-            "in_catalogue": true,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "RTX",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "supplier",
-            "name": "Machina",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Supplier",
-            "status": "verified",
-            "quote": "Lockheed Martin awarded Machina a JASSM qualification contract in July, the first time an assembly made in a Machina factory advanced to qualification for a defense missile system.",
-            "src": [
-              18,
-              19
-            ]
-          },
-          {
-            "type": "funder",
-            "name": "NASA",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Funder · US$9.1M",
-            "status": "verified",
-            "quote": "Lockheed Martin is carrying out JOINS under a $9.1 million NASA Tipping Point award, with additional company investment.",
-            "src": [
-              20
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "gouvernement belge",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer · €1.4B",
-            "status": "verified",
-            "quote": "L’achat direct auprès de Lockheed Martin représente 1,38 milliard , incluant une provision de 5 % contre les variations de prix ou du taux de change.",
-            "src": [
-              22
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "US Department of War (DoW)",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer · US$1.0B",
-            "status": "verified",
-            "quote": "Lockheed Martin has received two major contract modifications from the US Department of War (DoW) totalling over $1bn, expanding production and support activities for its MK 48 Heavyweight Torpedo and a range of standoff missile systems.",
-            "src": [
-              23
-            ]
-          },
-          {
-            "type": "subsidiary",
-            "name": "Sikorsky",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Subsidiary",
-            "status": "verified",
-            "quote": "Sikorsky is a Lockheed Martin company.",
-            "src": [
-              24
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Poland",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer",
-            "status": "verified",
-            "quote": "Lockheed Martin has delivered four full mission simulators, which are installed in Poland.",
-            "src": [
-              25
-            ]
-          },
-          {
-            "type": "owner",
-            "name": "ABL Alliance",
-            "country": null,
-            "in_catalogue": true,
-            "sub": "Owner",
-            "status": "verified",
-            "quote": "Around 70 Unite members at the Royal Naval Armaments Depot, employed by AWE plc, Babcock Marine and Lockheed Martin",
-            "src": [
-              26
-            ]
           }
         ],
-        "products": [
-          {
-            "name": "F-35",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The US Navy has exercised a $3.95 billion option for Lockheed Martin to keep supporting F-35s already in service through 2027.",
-            "src": [
-              27,
-              28
-            ]
-          },
-          {
-            "name": "Trident II D5",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Three-stage, solid-propellant SLBM built by Lockheed Martin (entered service 1990); ~13.4 m length, ~59 metric tons launch weight, >4,000 nm (7,408 km) published range, MIRV-capable",
-            "src": [
-              29,
-              30
-            ]
-          },
-          {
-            "name": "C-130J Super Hercules",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin's announcement on December 16 that production has started on the first of 20 new C-130J Super Hercules aircraft for the Royal Australian Air Force (RAAF) at its Marietta, Georgia, facility.",
-            "src": [
-              31
-            ]
-          },
-          {
-            "name": "F-35B",
-            "role": "makes",
-            "status": "verified",
-            "quote": "les États-Unis avec le F-35B de Lockheed Martin",
-            "src": [
-              32,
-              33
-            ]
-          },
-          {
-            "name": "F-16",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The F-16 is a single-engine multirole fighter built by Lockheed Martin and its predecessor companies.",
-            "src": [
-              34,
-              35
-            ]
-          },
-          {
-            "name": "JASSM ACE GL",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Tale missile da crociera a lungo raggio, realizzato da Lockheed Martin, è stato sviluppato per offrire un’alternativa più economica e versatile, integrabile sul lanciatore HIMARS FLEX.…",
-            "src": [
-              36,
-              37
-            ]
-          },
-          {
-            "name": "PAC-3 MSE",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The company is increasing annual PAC-3 MSE production capacity from about 600 to 2,000 interceptors under a seven-year framework agreement signed with the U.S. government in January.",
-            "src": [
-              38,
-              39
-            ]
-          },
-          {
-            "name": "PAC-3",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin has announced plans to expand its PAC-3 missile interceptor family, reinforcing NATO’s layered air and missile defence capabilities across Europe.",
-            "src": [
-              40
-            ]
-          },
-          {
-            "name": "eCASS test stations",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The US Navy awarded Lockheed Martin a no-bid IDIQ worth up to $827 million for 200 eCASS test stations",
-            "src": [
-              41
-            ]
-          },
-          {
-            "name": "JOINS",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin says its robotic welding payload, Joining Demonstrations In-Space, or JOINS, launched inside Northrop Grumman's Cygnus XL spacecraft on a Falcon 9 rocket.",
-            "src": [
-              42
-            ]
-          },
-          {
-            "name": "ExLS launcher",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin to add ExLS launcher production in Ottawa with $2 million investment, supporting exports to Poland",
-            "src": [
-              43
-            ]
-          },
-          {
-            "name": "GMLRS",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin has delivered its 100,000th GMLRS rocket and is now producing nearly 14,000 a year, a rate reached ahead of schedule, according to the company .",
-            "src": [
-              44,
-              45
-            ]
-          }
-        ],
-        "news": [
-          {
-            "iso": "2028-06-01",
-            "kind": "Customer",
-            "title": "Customer: US Navy",
-            "line": "The US Navy has ordered two control systems for its MQ-25 Stingray tanker drone from Lockheed Martin. The no-bid award is capped at $23.4 million, with $4 million released immediately and work running to June 2028.",
-            "src": 11
-          },
-          {
-            "iso": "2026-12-23",
-            "kind": "Customer",
-            "title": "Customer: US Navy",
-            "line": "The US Navy has added $192,786,905 to a Lockheed Martin F-35 modification order, expanding work to retrofit fielded jets and buy kits for life-limit and Block 4 upgrades, the Department of War announced on Tuesday.",
-            "src": 12
-          },
-          {
-            "iso": "2026-12-10",
-            "kind": "Customer",
-            "title": "Customer: U.S. Navy",
-            "line": "Lockheed Martin has received a $3.95 billion contract modification from the U.S. Navy to continue maintenance, logistics and training support for F-35 Lightning II fighter aircraft operated by U.S. military services and international customers.",
-            "src": 13
-          },
-          {
-            "iso": "2026-11-30",
-            "kind": "Funder",
-            "title": "Funder: NASA",
-            "line": "Lockheed Martin is carrying out JOINS under a $9.1 million NASA Tipping Point award, with additional company investment.",
-            "src": 20
-          },
-          {
-            "iso": "2026-10-27",
-            "kind": "Competitor",
-            "title": "Competitor: Anduril",
-            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": 17
-          },
-          {
-            "iso": "2026-10-27",
-            "kind": "Competitor",
-            "title": "Competitor: Castelion",
-            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": 17
-          }
-        ],
+        "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Register · UEI KDT2YLB34NT6",
@@ -84035,156 +83685,16 @@
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/12/22/lockheed-mq-25-stingray-control-systems/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/partners-and-export-buyers-cover-over-half-of-lockheeds-192-8m-f-35-retrofit-add-on/"
-          },
-          {
-            "title": "thedefensewatch.com",
-            "url": "https://thedefensewatch.com/naval-maritime/lockheed-martin-3-95-billion-f35-support-contract/"
-          },
-          {
-            "title": "thedefensewatch.com",
-            "url": "https://thedefensewatch.com/aerospace-aviation/lockheed-martin-192-million-f35-modification-contract/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/bae-systems-says-f-35-electronic-warfare-deliveries-top-1500-with-block-4-deliveries-underway/"
-          },
-          {
-            "title": "naval-technology.com",
-            "url": "https://www.naval-technology.com/news/bae-systems-lrasm-lockheed-martin/"
-          },
-          {
-            "title": "navalnews.com",
-            "url": "https://www.navalnews.com/naval-news/2026/10/lockheed-martin-showcases-1000-km-prsm-inc-4-prototype/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/machina-huntsville-factory-jassm-components/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/news-features/lucas-drones-to-be-built-in-containerized-robotic-micro-factories-designed-to-be-forward-deployed"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/lockheed-martin-space-welding-joins/"
-          },
-          {
-            "title": "defensenews.com",
-            "url": "https://www.defensenews.com/pentagon/2026/11/10/pentagon-cant-track-millions-of-f-35-spare-parts-watchdog-finds/"
-          },
-          {
-            "title": "zonearmee.com",
-            "url": "https://www.zonearmee.com/belgique-debat-sur-lachat-de-11-chasseurs-f-35a-supplementaires/"
-          },
-          {
-            "title": "thedefencenews.com",
-            "url": "https://thedefencenews.com/lockheed-martin-nets-over-1bn-in-us-contracts-for-missiles-torpedoes/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/coast-guard-mh60r-sikorsky/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/poland-f-35a-deliveries-italian-built-husarz/"
-          },
-          {
-            "title": "ukdefencejournal.org.uk",
-            "url": "https://ukdefencejournal.org.uk/coulport-nuclear-base-strike-suspended-after-new-pay-offer/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/f-35-logistics-contract-lockheed-martin/"
-          },
-          {
-            "title": "defensayseguridad.es",
-            "url": "https://defensayseguridad.es/espana-no-necesita-que-le-guste-el-f-35/"
-          },
-          {
-            "title": "timesofdefence.com.tr",
-            "url": "https://www.timesofdefence.com.tr/u-s-navy-reaches-201-successful-trident-ii-d5-launches-in-pacific-fcet-8-tests/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/lockheed-martin-gets-up-to-1-53b-from-us-navy-for-trident-ii-d5-missile-production/"
-          },
-          {
-            "title": "youtube.com",
-            "url": "https://www.youtube.com/watch?v=G5isM7I5NRg"
-          },
-          {
-            "title": "armees.com",
-            "url": "https://armees.com/chine-mysterieux-avion-chasse-furtif-rival-f35b/"
-          },
-          {
-            "title": "defensayseguridad.es",
-            "url": "https://defensayseguridad.es/dejar-a-la-armada-sin-cazas-tambien-es-una-decision-2/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/us-clears-belgium-to-transfer-eight-f-16s-worth-about-80-7m-to-ukraine/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/lockheed-martin-opens-28000-square-foot-welcome-center-at-its-main-f-16-production-site-in-greenville-south-carolina/"
-          },
-          {
-            "title": "aresdifesa.it",
-            "url": "https://aresdifesa.it/il-nuovo-missile-da-crociera-jassm-ace-gl-di-lockheed-martin/"
-          },
-          {
-            "title": "thedefensewatch.com",
-            "url": "https://thedefensewatch.com/military-ordnance/lockheed-martin-jassm-ace-gl-cruise-missile/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/pac-3-interceptor-family-nato-europe/"
-          },
-          {
-            "title": "asiapacificdefencereporter.com",
-            "url": "https://asiapacificdefencereporter.com/lockheed-martin-to-create-new-pac-3-missile-maintenance-facility/"
-          },
-          {
-            "title": "defenceinnovationreview.com",
-            "url": "https://defenceinnovationreview.com/posts/lockheed-martin-scales-pac-3-missile-interceptors-to-counter-nato-threats/"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/12/03/navy-ecass-contract-lockheed-martin/"
-          },
-          {
-            "title": "youtube.com",
-            "url": "https://www.youtube.com/watch?v=XscQfTE6IqY"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/lockheed-martin-to-add-exls-launcher-production-in-ottawa-with-2-million-investment-supporting-exports-to-poland/"
-          },
-          {
-            "title": "ukdefencejournal.org.uk",
-            "url": "https://ukdefencejournal.org.uk/lockheed-delivers-one-hundred-thousandth-gmlrs-rocket/"
-          },
-          {
-            "title": "asiapacificdefencereporter.com",
-            "url": "https://asiapacificdefencereporter.com/lockheed-martin-reaches-gmlrs-production-milestone/"
           }
         ]
       },
-      "card_hash": "aa6fcfc4da44f86b"
+      "card_hash": "80fce90aeed4ee61"
     },
     "echodyne-corp": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-16",
-      "status_label": "Reviewed card · 16 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -84194,8 +83704,8 @@
         ]
       ],
       "about": {
-        "workspace": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
-        "overview": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
+        "workspace": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "overview": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1 contracts; the largest customer is the Department of the Army."
       },
       "facts": {
         "workspace": [
@@ -84244,15 +83754,15 @@
         {
           "claim": "Legal entity ECHODYNE CORP, UEI PQ2DF16FQHA3",
           "sources": 1,
-          "date": "16 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/ae97ccab-aa0c-7794-4613-c4189587d8ad-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 16 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "16 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/ae97ccab-aa0c-7794-4613-c4189587d8ad-C/latest"
@@ -84260,7 +83770,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "16 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -84274,24 +83784,29 @@
       ],
       "page": {
         "v": 2,
-        "lead": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 16 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
+        "lead": "ECHODYNE CORP is a US company, with its seat in Kirkland. US federal spending records show US$3.5M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 1 contracts; the largest customer is the Department of the Army.",
         "lead_src": [
           1
         ],
         "figures": [
           {
             "value": "US$3.5M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 16 Dec 2026, almost all Department of the Army",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Army",
             "src": [
               1
             ]
           },
           {
             "value": "1",
-            "label": "contracts with activity, FY2026–27, to 16 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               1
             ]
+          },
+          {
+            "value": "US$4.8B",
+            "label": "raised from 1 investor, as reported in the press",
+            "src": []
           }
         ],
         "facts": [
@@ -84325,12 +83840,78 @@
             "status": "verified",
             "src": [
               1,
-              2
+              2,
+              6
+            ],
+            "quote": "Echodyne: Up to $250 million."
+          },
+          {
+            "type": "customer",
+            "name": "Joint Interagency Task Force 401",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "Die Zusammenarbeit folgt auf jüngste Aufträge beider Unternehmen durch die US-amerikanische Joint Interagency Task Force 401, die den Ausbau der Drohnenabwehr vorantreibt.",
+            "src": [
+              3
+            ]
+          },
+          {
+            "type": "investor",
+            "name": "Shield AI",
+            "country": "US",
+            "in_catalogue": true,
+            "sub": "Investor · US$4.8B",
+            "status": "verified",
+            "quote": "$4.8B will be paid to Echodyne when the deal closes",
+            "src": [
+              4
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "U.S. and allied forces",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "In September, Joint Interagency Task Force 401 awarded Echodyne a contract with a $250 million ceiling to supply counter-drone radar to U.S. and allied forces.",
+            "src": [
+              5
             ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "EchoShield",
+            "role": "makes",
+            "status": "verified",
+            "quote": "Zum Einsatz kommt unter anderem das Radarsystem EchoShield des US-Herstellers Echodyne.",
+            "src": [
+              7,
+              8
+            ]
+          },
+          {
+            "name": "Murmus",
+            "role": "supplies to",
+            "status": "candidate",
+            "quote": "Zum Einsatz kommt unter anderem das Radarsystem EchoShield des US-Herstellers Echodyne.",
+            "src": [
+              7
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2026-09-29",
+            "kind": "Customer",
+            "title": "Customer: U.S. Army",
+            "line": "Echodyne: Up to $250 million.",
+            "src": 6
+          }
+        ],
         "sources": [
           {
             "title": "Register · UEI PQ2DF16FQHA3",
@@ -84339,10 +83920,34 @@
           {
             "title": "USAspending.gov · W912CH26PA005",
             "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26PA005_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "militaeraktuell.at",
+            "url": "https://militaeraktuell.at/echodyne-acs-gemeinsame-drohnenabwehrloesung/"
+          },
+          {
+            "title": "tectonicdefense.com",
+            "url": "https://www.tectonicdefense.com/shield-ai-raises-2-5b-to-buy-echodyne-for-5-3b/"
+          },
+          {
+            "title": "defence-industry.eu",
+            "url": "https://defence-industry.eu/shield-to-acquire-radar-maker-echodyne-in-a-deal-valued-at-up-to-5-3-billion/"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/aerospace-aviation/drones-uavs/l3harris-500m-us-army-counter-uas-contract/"
+          },
+          {
+            "title": "militaeraktuell.at",
+            "url": "https://militaeraktuell.at/murmus-tschechiens-mobiles-drohnenabwehrsystem/"
+          },
+          {
+            "title": "drones-magazin.de",
+            "url": "https://www.drones-magazin.de/presse/echodyne-echoshield-selected-for-bae-systems-anti-threat-system/"
           }
         ]
       },
-      "card_hash": "ec41d14c7e66b93f"
+      "card_hash": "e555949683557674"
     },
     "grid-aero": {
       "developments": [],
