@@ -1535800,6 +1535800,195 @@
         ]
       },
       "card_hash": "cbb29b986cea53a3"
+    },
+    "the-tone-knows-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-25",
+      "status_label": "Reviewed card · 25 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "THE TONE KNOWS INC. is a US company registered in 2017, with its seat in Las Vegas. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "overview": "THE TONE KNOWS INC. is a US company registered in 2017, with its seat in Las Vegas. US federal spending records list it as a recipient of contracts from the US Department of Defense."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "2017",
+            "Registered"
+          ],
+          [
+            "Las Vegas, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900MKKFHVZ0YR8M64",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "2017",
+            "Registered"
+          ],
+          [
+            "Las Vegas, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 254900MKKFHVZ0YR8M64",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity THE TONE KNOWS INC., LEI 254900MKKFHVZ0YR8M64",
+          "sources": 1,
+          "date": "25 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/254900MKKFHVZ0YR8M64"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/95694a03-6fee-4122-9d02-77dfe1704fad-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "25 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Las Vegas",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "THE TONE KNOWS INC. is a US company registered in 2017, with its seat in Las Vegas. US federal spending records list it as a recipient of contracts from the US Department of Defense.",
+        "lead_src": [
+          1
+        ],
+        "figures": [],
+        "facts": [
+          [
+            "2017",
+            "Registered",
+            null
+          ],
+          [
+            "Las Vegas, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 254900MKKFHVZ0YR8M64",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          }
+        ],
+        "network": [],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 254900MKKFHVZ0YR8M64",
+            "url": "https://api.gleif.org/api/v1/lei-records/254900MKKFHVZ0YR8M64"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
+            "url": "https://www.usaspending.gov/recipient/95694a03-6fee-4122-9d02-77dfe1704fad-C/latest"
+          }
+        ]
+      },
+      "card_hash": "f3d8ca547cc9ca6f"
     }
   }
 }
