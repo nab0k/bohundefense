@@ -151619,8 +151619,8 @@
     "rockwell-collins-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-17",
-      "status_label": "Reviewed card · 17 Dec 2026",
+      "reviewed": "2026-11-26",
+      "status_label": "Reviewed card · 26 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -151630,8 +151630,8 @@
         ]
       ],
       "about": {
-        "workspace": "ROCKWELL COLLINS, INC. is a US company, with its seat in Cedar Rapids. US federal spending records show US$414.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 750 contracts; the largest customer is the Department of the Navy.",
-        "overview": "ROCKWELL COLLINS, INC. is a US company, with its seat in Cedar Rapids. US federal spending records show US$414.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 750 contracts; the largest customer is the Department of the Navy."
+        "workspace": "ROCKWELL COLLINS, INC. is a US company, with its seat in Cedar Rapids. US federal spending records show US$500.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 812 contracts; the largest customer is the Department of the Navy.",
+        "overview": "ROCKWELL COLLINS, INC. is a US company, with its seat in Cedar Rapids. US federal spending records show US$500.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 812 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -151640,7 +151640,7 @@
             "Headquarters"
           ],
           [
-            "UEI J4Q3HP6NHK47",
+            "LEI XO75O7GICH1NPWLBRL05",
             "Register"
           ]
         ],
@@ -151650,7 +151650,7 @@
             "Headquarters"
           ],
           [
-            "UEI J4Q3HP6NHK47",
+            "LEI XO75O7GICH1NPWLBRL05",
             "Register"
           ]
         ]
@@ -151678,17 +151678,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity ROCKWELL COLLINS, INC., UEI J4Q3HP6NHK47",
+          "claim": "Legal entity ROCKWELL COLLINS, INC., LEI XO75O7GICH1NPWLBRL05",
           "sources": 1,
-          "date": "17 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/fbaf2f7a-d2a8-a4b8-2388-3abc483658a7-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/XO75O7GICH1NPWLBRL05"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 17 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 26 Dec 2026",
           "sources": 1,
-          "date": "17 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/fbaf2f7a-d2a8-a4b8-2388-3abc483658a7-C/latest"
@@ -151696,7 +151696,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "17 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -151710,30 +151710,30 @@
       ],
       "page": {
         "v": 2,
-        "lead": "ROCKWELL COLLINS, INC. is a US company, with its seat in Cedar Rapids. US federal spending records show US$414.7M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 17 Dec 2026 across 750 contracts; the largest customer is the Department of the Navy.",
+        "lead": "ROCKWELL COLLINS, INC. is a US company, with its seat in Cedar Rapids. US federal spending records show US$500.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 812 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$414.7M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 17 Dec 2026",
+            "value": "US$500.9M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 26 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "750",
-            "label": "contracts with activity, FY2026–27, to 17 Dec 2026",
+            "value": "812",
+            "label": "contracts with activity, FY2026–27, to 26 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "US$237.9M",
+            "value": "US$310.2M",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -151744,7 +151744,7 @@
             null
           ],
           [
-            "UEI J4Q3HP6NHK47",
+            "LEI XO75O7GICH1NPWLBRL05",
             "Register",
             1
           ]
@@ -151827,61 +151827,61 @@
           {
             "type": "customer",
             "name": "Department of the Navy",
-            "sub": "Customer · US$808.2M · 3 contracts",
+            "sub": "Customer · US$880.4M · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              6
+              6,
+              7
             ]
           },
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$446.7M · 3 contracts",
+            "sub": "Customer · US$457.5M · 3 contracts",
             "status": "verified",
             "src": [
-              1,
               3,
-              4
+              4,
+              5
             ]
           },
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$106.5M · 1 contract",
+            "sub": "Customer · US$106.7M · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              9
+              9,
+              10
             ]
           },
           {
             "type": "customer",
             "name": "Defense Contract Management Agency",
-            "sub": "Customer · US$68.4M · 1 contract",
+            "sub": "Customer · US$69.8M · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              8
+              8,
+              10
             ]
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$31.4M",
+            "sub": "Customer · US$32.2M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
             "type": "customer",
             "name": "U.S. Special Operations Command",
-            "sub": "Customer · US$3.8M",
+            "sub": "Customer · US$4.6M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -151889,8 +151889,8 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI J4Q3HP6NHK47",
-            "url": "https://www.usaspending.gov/recipient/fbaf2f7a-d2a8-a4b8-2388-3abc483658a7-C/latest"
+            "title": "GLEIF · LEI XO75O7GICH1NPWLBRL05",
+            "url": "https://search.gleif.org/#/record/XO75O7GICH1NPWLBRL05"
           },
           {
             "title": "USAspending.gov · N6134017C0007",
@@ -151923,10 +151923,14 @@
           {
             "title": "USAspending.gov · FA860621F0014",
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA860621F0014_9700_FA860621D0001_9700"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 26 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/fbaf2f7a-d2a8-a4b8-2388-3abc483658a7-C/latest"
           }
         ]
       },
-      "card_hash": "bcd425b3cd72708a"
+      "card_hash": "455e89e65b6fc091"
     },
     "rockwell-collins-deutschland-gmbh": {
       "developments": [
