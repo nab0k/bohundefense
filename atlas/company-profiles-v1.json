@@ -1544740,6 +1544740,210 @@
         ]
       },
       "card_hash": "76968aaaa8ecac46"
+    },
+    "university-of-toledo": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-26",
+      "status_label": "Reviewed card · 26 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "UNIVERSITY OF TOLEDO is a US company, with its seat in Toledo. US federal spending records show US$6.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "UNIVERSITY OF TOLEDO is a US company, with its seat in Toledo. US federal spending records show US$6.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Toledo, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300530V11GF5PZA78",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Toledo, United States",
+            "Headquarters"
+          ],
+          [
+            "LEI 549300530V11GF5PZA78",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity UNIVERSITY OF TOLEDO, LEI 549300530V11GF5PZA78",
+          "sources": 1,
+          "date": "26 Dec 2026",
+          "status": "Verified",
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/549300530V11GF5PZA78"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 26 Dec 2026",
+          "sources": 1,
+          "date": "26 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/1f5108d9-5286-7556-c916-694becf718e8-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "26 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Toledo",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "UNIVERSITY OF TOLEDO is a US company, with its seat in Toledo. US federal spending records show US$6.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$6.3M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 26 Dec 2026, almost all Department of the Air Force",
+            "src": [
+              5
+            ]
+          },
+          {
+            "value": "3",
+            "label": "contracts with activity, FY2026–27, to 26 Dec 2026",
+            "src": [
+              5
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Toledo, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "LEI 549300530V11GF5PZA78",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Photovoltaic sheets for HIGH-SPECIFIC-POWER SPACE-BASED energy harvesting (PVS-EH)",
+            "sub": "Department of the Air Force · US$12.5M · 2021–2028",
+            "status": "Contract",
+            "date": "01 Feb 2021",
+            "iso": "2021-02-01",
+            "ongoing": true,
+            "src": 2
+          },
+          {
+            "title": "New materials for space power (NM4SP), STAR north american industry classification system (NAICS): 541715",
+            "sub": "Department of the Air Force · US$11.7M · 2024–2029",
+            "status": "Contract",
+            "date": "31 Jul 2024",
+            "iso": "2024-07-31",
+            "ongoing": true,
+            "src": 3
+          },
+          {
+            "title": "Effusion cooling for hypersonic ground testing",
+            "sub": "Department of the Navy · US$3.0M · 2024–2027",
+            "status": "Contract",
+            "date": "31 Jul 2024",
+            "iso": "2024-07-31",
+            "ongoing": true,
+            "src": 4
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Department of the Air Force",
+            "sub": "Customer · US$30.5M · 2 contracts",
+            "status": "verified",
+            "src": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Department of the Navy",
+            "sub": "Customer · US$3.0M · 1 contract",
+            "status": "verified",
+            "src": [
+              4
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "GLEIF · LEI 549300530V11GF5PZA78",
+            "url": "https://search.gleif.org/#/record/549300530V11GF5PZA78"
+          },
+          {
+            "title": "USAspending.gov · FA945321C0056",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945321C0056_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · FA945324CX004",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_FA945324CX004_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0001424C1519",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001424C1519_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 26 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/1f5108d9-5286-7556-c916-694becf718e8-C/latest"
+          }
+        ]
+      },
+      "card_hash": "c9eeb55bd755ef9e"
     }
   }
 }
