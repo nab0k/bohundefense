@@ -83380,8 +83380,8 @@
     "lockheed-martin-corporation": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-11-25",
-      "status_label": "Reviewed card · 25 Nov 2026",
+      "reviewed": "2026-12-25",
+      "status_label": "Reviewed card · 25 Dec 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -83430,49 +83430,8 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [
-        {
-          "label": "U-Hawk",
-          "level": "L0",
-          "icon": "box",
-          "selected": true
-        },
-        {
-          "label": "Air-Launched Rapid Response Weapon (ARRW)",
-          "level": "L0",
-          "icon": "box"
-        },
-        {
-          "label": "Next Generation Glide Body (NxGB)",
-          "level": "L0",
-          "icon": "box"
-        }
-      ],
-      "productAccordion": [
-        {
-          "level": "L0",
-          "title": "Systems",
-          "dot": "blue",
-          "open": true,
-          "items": [
-            [
-              "U-Hawk",
-              "The S-70UAS U-Hawk is a fully autonomous helicopter that trades a cockpit for 25 percent more cabin space and transformational new capabilit",
-              "grey"
-            ],
-            [
-              "Air-Launched Rapid Response Weapon (ARRW)",
-              "The Air-launched Rapid Response Weapon (ARRW) program combines critical high-speed flight technologies and accelerates the weaponization of ",
-              "grey"
-            ],
-            [
-              "Next Generation Glide Body (NxGB)",
-              "Next Generation Glide Body (NxGB) will be built to support the nation's growing need for scaled production to enable long-range strike optio",
-              "grey"
-            ]
-          ]
-        }
-      ],
+      "productTree": [],
+      "productAccordion": [],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -83482,7 +83441,7 @@
         {
           "claim": "Legal entity LOCKHEED MARTIN CORPORATION, UEI KDT2YLB34NT6",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "25 Dec 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest"
@@ -83490,7 +83449,7 @@
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "25 Nov 2026",
+          "date": "25 Dec 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest"
@@ -83498,7 +83457,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "25 Nov 2026",
+          "date": "25 Dec 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -83634,10 +83593,8 @@
             "src": [
               1,
               3,
-              4,
-              11
-            ],
-            "quote": "The US Navy has ordered two control systems for its MQ-25 Stingray tanker drone from Lockheed Martin. The no-bid award is capped at $23.4 million, with $4 million released immediately and work running to June 2028."
+              4
+            ]
           },
           {
             "type": "customer",
@@ -83676,10 +83633,8 @@
             "sub": "Customer · US$4.8B",
             "status": "verified",
             "src": [
-              1,
-              21
-            ],
-            "quote": "The U.S. Air Force awarded Lockheed Martin a $1.6 billion contract for more spare parts in July."
+              1
+            ]
           },
           {
             "type": "customer",
@@ -83699,315 +83654,10 @@
             "src": [
               10
             ]
-          },
-          {
-            "type": "supplier",
-            "name": "BAE Systems",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Supplier",
-            "status": "verified",
-            "quote": "BAE works with Lockheed Martin and the F-35 Joint Program Office.",
-            "src": [
-              15,
-              16
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "Anduril",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "Castelion",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "Mach Industries",
-            "country": "IN",
-            "in_catalogue": true,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "competitor",
-            "name": "RTX",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Competitor",
-            "status": "verified",
-            "quote": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": [
-              17
-            ]
-          },
-          {
-            "type": "supplier",
-            "name": "Machina",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Supplier",
-            "status": "verified",
-            "quote": "Lockheed Martin awarded Machina a JASSM qualification contract in July, the first time an assembly made in a Machina factory advanced to qualification for a defense missile system.",
-            "src": [
-              18,
-              19
-            ]
-          },
-          {
-            "type": "funder",
-            "name": "NASA",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Funder · US$9.1M",
-            "status": "verified",
-            "quote": "Lockheed Martin is carrying out JOINS under a $9.1 million NASA Tipping Point award, with additional company investment.",
-            "src": [
-              20
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "gouvernement belge",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer · €1.4B",
-            "status": "verified",
-            "quote": "L’achat direct auprès de Lockheed Martin représente 1,38 milliard , incluant une provision de 5 % contre les variations de prix ou du taux de change.",
-            "src": [
-              22
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "US Department of War (DoW)",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer · US$1.0B",
-            "status": "verified",
-            "quote": "Lockheed Martin has received two major contract modifications from the US Department of War (DoW) totalling over $1bn, expanding production and support activities for its MK 48 Heavyweight Torpedo and a range of standoff missile systems.",
-            "src": [
-              23
-            ]
-          },
-          {
-            "type": "subsidiary",
-            "name": "Sikorsky",
-            "country": "US",
-            "in_catalogue": true,
-            "sub": "Subsidiary",
-            "status": "verified",
-            "quote": "Sikorsky is a Lockheed Martin company.",
-            "src": [
-              24
-            ]
-          },
-          {
-            "type": "customer",
-            "name": "Poland",
-            "country": null,
-            "in_catalogue": false,
-            "sub": "Customer",
-            "status": "verified",
-            "quote": "Lockheed Martin has delivered four full mission simulators, which are installed in Poland.",
-            "src": [
-              25
-            ]
-          },
-          {
-            "type": "owner",
-            "name": "ABL Alliance",
-            "country": null,
-            "in_catalogue": true,
-            "sub": "Owner",
-            "status": "verified",
-            "quote": "Around 70 Unite members at the Royal Naval Armaments Depot, employed by AWE plc, Babcock Marine and Lockheed Martin",
-            "src": [
-              26
-            ]
           }
         ],
-        "products": [
-          {
-            "name": "F-35",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The US Navy has exercised a $3.95 billion option for Lockheed Martin to keep supporting F-35s already in service through 2027.",
-            "src": [
-              27,
-              28
-            ]
-          },
-          {
-            "name": "Trident II D5",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Three-stage, solid-propellant SLBM built by Lockheed Martin (entered service 1990); ~13.4 m length, ~59 metric tons launch weight, >4,000 nm (7,408 km) published range, MIRV-capable",
-            "src": [
-              29,
-              30
-            ]
-          },
-          {
-            "name": "C-130J Super Hercules",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin's announcement on December 16 that production has started on the first of 20 new C-130J Super Hercules aircraft for the Royal Australian Air Force (RAAF) at its Marietta, Georgia, facility.",
-            "src": [
-              31
-            ]
-          },
-          {
-            "name": "F-35B",
-            "role": "makes",
-            "status": "verified",
-            "quote": "les États-Unis avec le F-35B de Lockheed Martin",
-            "src": [
-              32,
-              33
-            ]
-          },
-          {
-            "name": "F-16",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The F-16 is a single-engine multirole fighter built by Lockheed Martin and its predecessor companies.",
-            "src": [
-              34,
-              35
-            ]
-          },
-          {
-            "name": "JASSM ACE GL",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Tale missile da crociera a lungo raggio, realizzato da Lockheed Martin, è stato sviluppato per offrire un’alternativa più economica e versatile, integrabile sul lanciatore HIMARS FLEX.…",
-            "src": [
-              36,
-              37
-            ]
-          },
-          {
-            "name": "PAC-3 MSE",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The company is increasing annual PAC-3 MSE production capacity from about 600 to 2,000 interceptors under a seven-year framework agreement signed with the U.S. government in January.",
-            "src": [
-              38,
-              39
-            ]
-          },
-          {
-            "name": "PAC-3",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin has announced plans to expand its PAC-3 missile interceptor family, reinforcing NATO’s layered air and missile defence capabilities across Europe.",
-            "src": [
-              40
-            ]
-          },
-          {
-            "name": "eCASS test stations",
-            "role": "makes",
-            "status": "verified",
-            "quote": "The US Navy awarded Lockheed Martin a no-bid IDIQ worth up to $827 million for 200 eCASS test stations",
-            "src": [
-              41
-            ]
-          },
-          {
-            "name": "JOINS",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin says its robotic welding payload, Joining Demonstrations In-Space, or JOINS, launched inside Northrop Grumman's Cygnus XL spacecraft on a Falcon 9 rocket.",
-            "src": [
-              42
-            ]
-          },
-          {
-            "name": "ExLS launcher",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin to add ExLS launcher production in Ottawa with $2 million investment, supporting exports to Poland",
-            "src": [
-              43
-            ]
-          },
-          {
-            "name": "GMLRS",
-            "role": "makes",
-            "status": "verified",
-            "quote": "Lockheed Martin has delivered its 100,000th GMLRS rocket and is now producing nearly 14,000 a year, a rate reached ahead of schedule, according to the company .",
-            "src": [
-              44,
-              45
-            ]
-          }
-        ],
-        "news": [
-          {
-            "iso": "2028-06-01",
-            "kind": "Customer",
-            "title": "Customer: US Navy",
-            "line": "The US Navy has ordered two control systems for its MQ-25 Stingray tanker drone from Lockheed Martin. The no-bid award is capped at $23.4 million, with $4 million released immediately and work running to June 2028.",
-            "src": 11
-          },
-          {
-            "iso": "2026-12-23",
-            "kind": "Customer",
-            "title": "Customer: US Navy",
-            "line": "The US Navy has added $192,786,905 to a Lockheed Martin F-35 modification order, expanding work to retrofit fielded jets and buy kits for life-limit and Block 4 upgrades, the Department of War announced on Tuesday.",
-            "src": 12
-          },
-          {
-            "iso": "2026-12-10",
-            "kind": "Customer",
-            "title": "Customer: U.S. Navy",
-            "line": "Lockheed Martin has received a $3.95 billion contract modification from the U.S. Navy to continue maintenance, logistics and training support for F-35 Lightning II fighter aircraft operated by U.S. military services and international customers.",
-            "src": 13
-          },
-          {
-            "iso": "2026-11-30",
-            "kind": "Funder",
-            "title": "Funder: NASA",
-            "line": "Lockheed Martin is carrying out JOINS under a $9.1 million NASA Tipping Point award, with additional company investment.",
-            "src": 20
-          },
-          {
-            "iso": "2026-10-27",
-            "kind": "Competitor",
-            "title": "Competitor: Anduril",
-            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": 17
-          },
-          {
-            "iso": "2026-10-27",
-            "kind": "Competitor",
-            "title": "Competitor: Castelion",
-            "line": "Lockheed Martin’s prototype will go against submissions from Anduril, Castelion, Mach Industries and RTX.",
-            "src": 17
-          }
-        ],
+        "products": [],
+        "news": [],
         "sources": [
           {
             "title": "Register · UEI KDT2YLB34NT6",
@@ -84048,150 +83698,10 @@
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/12/22/lockheed-mq-25-stingray-control-systems/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/partners-and-export-buyers-cover-over-half-of-lockheeds-192-8m-f-35-retrofit-add-on/"
-          },
-          {
-            "title": "thedefensewatch.com",
-            "url": "https://thedefensewatch.com/naval-maritime/lockheed-martin-3-95-billion-f35-support-contract/"
-          },
-          {
-            "title": "thedefensewatch.com",
-            "url": "https://thedefensewatch.com/aerospace-aviation/lockheed-martin-192-million-f35-modification-contract/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/bae-systems-says-f-35-electronic-warfare-deliveries-top-1500-with-block-4-deliveries-underway/"
-          },
-          {
-            "title": "naval-technology.com",
-            "url": "https://www.naval-technology.com/news/bae-systems-lrasm-lockheed-martin/"
-          },
-          {
-            "title": "navalnews.com",
-            "url": "https://www.navalnews.com/naval-news/2026/10/lockheed-martin-showcases-1000-km-prsm-inc-4-prototype/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/machina-huntsville-factory-jassm-components/"
-          },
-          {
-            "title": "twz.com",
-            "url": "https://www.twz.com/news-features/lucas-drones-to-be-built-in-containerized-robotic-micro-factories-designed-to-be-forward-deployed"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/lockheed-martin-space-welding-joins/"
-          },
-          {
-            "title": "defensenews.com",
-            "url": "https://www.defensenews.com/pentagon/2026/11/10/pentagon-cant-track-millions-of-f-35-spare-parts-watchdog-finds/"
-          },
-          {
-            "title": "zonearmee.com",
-            "url": "https://www.zonearmee.com/belgique-debat-sur-lachat-de-11-chasseurs-f-35a-supplementaires/"
-          },
-          {
-            "title": "thedefencenews.com",
-            "url": "https://thedefencenews.com/lockheed-martin-nets-over-1bn-in-us-contracts-for-missiles-torpedoes/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/coast-guard-mh60r-sikorsky/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/poland-f-35a-deliveries-italian-built-husarz/"
-          },
-          {
-            "title": "ukdefencejournal.org.uk",
-            "url": "https://ukdefencejournal.org.uk/coulport-nuclear-base-strike-suspended-after-new-pay-offer/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/f-35-logistics-contract-lockheed-martin/"
-          },
-          {
-            "title": "defensayseguridad.es",
-            "url": "https://defensayseguridad.es/espana-no-necesita-que-le-guste-el-f-35/"
-          },
-          {
-            "title": "timesofdefence.com.tr",
-            "url": "https://www.timesofdefence.com.tr/u-s-navy-reaches-201-successful-trident-ii-d5-launches-in-pacific-fcet-8-tests/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/lockheed-martin-gets-up-to-1-53b-from-us-navy-for-trident-ii-d5-missile-production/"
-          },
-          {
-            "title": "youtube.com",
-            "url": "https://www.youtube.com/watch?v=G5isM7I5NRg"
-          },
-          {
-            "title": "armees.com",
-            "url": "https://armees.com/chine-mysterieux-avion-chasse-furtif-rival-f35b/"
-          },
-          {
-            "title": "defensayseguridad.es",
-            "url": "https://defensayseguridad.es/dejar-a-la-armada-sin-cazas-tambien-es-una-decision-2/"
-          },
-          {
-            "title": "defensebook.com",
-            "url": "https://defensebook.com/us-clears-belgium-to-transfer-eight-f-16s-worth-about-80-7m-to-ukraine/"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/lockheed-martin-opens-28000-square-foot-welcome-center-at-its-main-f-16-production-site-in-greenville-south-carolina/"
-          },
-          {
-            "title": "aresdifesa.it",
-            "url": "https://aresdifesa.it/il-nuovo-missile-da-crociera-jassm-ace-gl-di-lockheed-martin/"
-          },
-          {
-            "title": "thedefensewatch.com",
-            "url": "https://thedefensewatch.com/military-ordnance/lockheed-martin-jassm-ace-gl-cruise-missile/"
-          },
-          {
-            "title": "thedefenselog.com",
-            "url": "https://thedefenselog.com/pac-3-interceptor-family-nato-europe/"
-          },
-          {
-            "title": "asiapacificdefencereporter.com",
-            "url": "https://asiapacificdefencereporter.com/lockheed-martin-to-create-new-pac-3-missile-maintenance-facility/"
-          },
-          {
-            "title": "defenceinnovationreview.com",
-            "url": "https://defenceinnovationreview.com/posts/lockheed-martin-scales-pac-3-missile-interceptors-to-counter-nato-threats/"
-          },
-          {
-            "title": "defensewarroom.com",
-            "url": "https://defensewarroom.com/2026/12/03/navy-ecass-contract-lockheed-martin/"
-          },
-          {
-            "title": "youtube.com",
-            "url": "https://www.youtube.com/watch?v=XscQfTE6IqY"
-          },
-          {
-            "title": "defence-industry.eu",
-            "url": "https://defence-industry.eu/lockheed-martin-to-add-exls-launcher-production-in-ottawa-with-2-million-investment-supporting-exports-to-poland/"
-          },
-          {
-            "title": "ukdefencejournal.org.uk",
-            "url": "https://ukdefencejournal.org.uk/lockheed-delivers-one-hundred-thousandth-gmlrs-rocket/"
-          },
-          {
-            "title": "asiapacificdefencereporter.com",
-            "url": "https://asiapacificdefencereporter.com/lockheed-martin-reaches-gmlrs-production-milestone/"
           }
         ]
       },
-      "card_hash": "aa6fcfc4da44f86b"
+      "card_hash": "80fce90aeed4ee61"
     },
     "echodyne-corp": {
       "developments": [],
@@ -84658,27 +84168,35 @@
         ]
       ],
       "about": {
-        "workspace": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
-        "overview": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency."
+        "workspace": "SPIRIT AEROSYSTEMS, INC. is a US company registered in 2004, with its seat in Wilmington. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "overview": "SPIRIT AEROSYSTEMS, INC. is a US company registered in 2004, with its seat in Wilmington. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency."
       },
       "facts": {
         "workspace": [
           [
-            "Wichita, United States",
+            "2004",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "UEI NWPXRE6THD37",
+            "LEI ZD2NBKV6GCC3UMGBM518",
             "Register"
           ]
         ],
         "overview": [
           [
-            "Wichita, United States",
+            "2004",
+            "Registered"
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters"
           ],
           [
-            "UEI NWPXRE6THD37",
+            "LEI ZD2NBKV6GCC3UMGBM518",
             "Register"
           ]
         ]
@@ -84694,29 +84212,101 @@
         "defence": []
       },
       "programmes": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ],
+        "overview": [
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "icon": "landmark",
+            "date": "",
+            "desc": "Federal spending records",
+            "color": "orange"
+          }
+        ]
       },
       "productTree": [],
       "productAccordion": [],
       "technologies": [],
       "relationships": {
-        "workspace": [],
-        "overview": []
+        "workspace": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ],
+        "overview": [
+          {
+            "name": "US Department of Defense",
+            "role": "Customer · federal contracts",
+            "x": 0.28,
+            "y": 0.12,
+            "icon": "landmark",
+            "edge": "verified"
+          }
+        ]
       },
       "evidence": [
         {
-          "claim": "Legal entity SPIRIT AEROSYSTEMS INC, UEI NWPXRE6THD37",
+          "claim": "Legal entity SPIRIT AEROSYSTEMS, INC., LEI ZD2NBKV6GCC3UMGBM518",
           "sources": 1,
           "date": "25 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/ffac358d-5bca-d246-3d77-7444047d57b4-C/latest"
+          "source": "GLEIF",
+          "href": "https://api.gleif.org/api/v1/lei-records/ZD2NBKV6GCC3UMGBM518"
         },
         {
           "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
           "date": "25 Nov 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ffac358d-5bca-d246-3d77-7444047d57b4-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/ffac358d-5bca-d246-3d77-7444047d57b4-C/latest"
+        },
+        {
+          "claim": "Recipient of US Department of Defense contracts",
+          "sources": 1,
+          "date": "",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/ffac358d-5bca-d246-3d77-7444047d57b4-C/latest"
@@ -84732,13 +84322,13 @@
       ],
       "footprint": [
         [
-          "Wichita",
+          "Wilmington",
           "Registered office"
         ]
       ],
       "page": {
         "v": 2,
-        "lead": "SPIRIT AEROSYSTEMS INC is a US company, with its seat in Wichita. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
+        "lead": "SPIRIT AEROSYSTEMS, INC. is a US company registered in 2004, with its seat in Wilmington. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 8 contracts; the largest customer is the Defense Advanced Research Projects Agency.",
         "lead_src": [
           1
         ],
@@ -84747,25 +84337,30 @@
             "value": "US$4.3M",
             "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Defense Advanced Research Projects Agency",
             "src": [
-              1
+              2
             ]
           },
           {
             "value": "8",
             "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
-              1
+              2
             ]
           }
         ],
         "facts": [
           [
-            "Wichita, United States",
+            "2004",
+            "Registered",
+            null
+          ],
+          [
+            "Wilmington, United States",
             "Headquarters",
             null
           ],
           [
-            "UEI NWPXRE6THD37",
+            "LEI ZD2NBKV6GCC3UMGBM518",
             "Register",
             1
           ]
@@ -84778,7 +84373,7 @@
             "date": "05 Sep 2024",
             "iso": "2024-09-05",
             "ongoing": true,
-            "src": 2
+            "src": 3
           },
           {
             "title": "Caliente WING TEST",
@@ -84787,7 +84382,7 @@
             "date": "12 Mar 2024",
             "iso": "2024-03-12",
             "ongoing": true,
-            "src": 3
+            "src": 4
           },
           {
             "title": "Conformable reusable airframe structures for hypersonic (CRASH)",
@@ -84796,7 +84391,7 @@
             "date": "24 Sep 2024",
             "iso": "2024-09-24",
             "ongoing": true,
-            "src": 4
+            "src": 5
           },
           {
             "title": "Hypersonic AIR-BREATHER research and manufacturing expansion (HARMEX)",
@@ -84805,7 +84400,7 @@
             "date": "30 Sep 2025",
             "iso": "2025-09-30",
             "ongoing": true,
-            "src": 5
+            "src": 6
           },
           {
             "title": "Industrialization of OXIDE/OXIDE composites for hypersonic",
@@ -84814,7 +84409,7 @@
             "date": "02 Aug 2021",
             "iso": "2021-08-02",
             "ongoing": false,
-            "src": 6
+            "src": 7
           },
           {
             "title": "Certificationof bonded aircraft structures by process control",
@@ -84823,7 +84418,7 @@
             "date": "20 Aug 2021",
             "iso": "2021-08-20",
             "ongoing": false,
-            "src": 7
+            "src": 8
           },
           {
             "title": "Large scale additive manufacturing for hypersonics",
@@ -84832,7 +84427,7 @@
             "date": "27 Sep 2022",
             "iso": "2022-09-27",
             "ongoing": false,
-            "src": 8
+            "src": 9
           },
           {
             "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
@@ -84841,7 +84436,25 @@
             "date": "29 Dec 2025",
             "iso": "2025-12-29",
             "ongoing": true,
-            "src": 9
+            "src": 10
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
+          },
+          {
+            "title": "US Department of Defense contracts",
+            "sub": "Recipient profile on USAspending.gov",
+            "status": "Contracts",
+            "date": "",
+            "iso": "",
+            "ongoing": false,
+            "src": 2
           }
         ],
         "network": [
@@ -84851,9 +84464,9 @@
             "sub": "Customer · US$43.7M · 4 contracts",
             "status": "verified",
             "src": [
-              2,
-              4,
-              7
+              3,
+              5,
+              8
             ]
           },
           {
@@ -84862,8 +84475,8 @@
             "sub": "Customer · US$22.5M · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              3
+              2,
+              4
             ]
           },
           {
@@ -84872,8 +84485,8 @@
             "sub": "Customer · US$21.4M · 2 contracts",
             "status": "verified",
             "src": [
-              5,
-              6
+              6,
+              7
             ]
           },
           {
@@ -84882,8 +84495,8 @@
             "sub": "Customer · US$1K · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              9
+              2,
+              10
             ]
           }
         ],
@@ -84891,7 +84504,11 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI NWPXRE6THD37",
+            "title": "GLEIF · LEI ZD2NBKV6GCC3UMGBM518",
+            "url": "https://api.gleif.org/api/v1/lei-records/ZD2NBKV6GCC3UMGBM518"
+          },
+          {
+            "title": "USAspending.gov recipient profile",
             "url": "https://www.usaspending.gov/recipient/ffac358d-5bca-d246-3d77-7444047d57b4-C/latest"
           },
           {
@@ -84928,7 +84545,7 @@
           }
         ]
       },
-      "card_hash": "9f5b1a8730b616e9"
+      "card_hash": "dccb04ed1592ffec"
     },
     "art-craft-fabricators-inc": {
       "developments": [],
@@ -109173,8 +108790,8 @@
     "general-dynamics-land-systems": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-03",
-      "status_label": "Reviewed card · 03 Dec 2026",
+      "reviewed": "2026-11-25",
+      "status_label": "Reviewed card · 25 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -109184,8 +108801,8 @@
         ]
       ],
       "about": {
-        "workspace": "GENERAL DYNAMICS LAND SYSTEMS INC. is a US company, with its seat in Sterling Heights. US federal spending records show US$2.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 207 contracts; the largest customer is the Department of the Army.",
-        "overview": "GENERAL DYNAMICS LAND SYSTEMS INC. is a US company, with its seat in Sterling Heights. US federal spending records show US$2.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 207 contracts; the largest customer is the Department of the Army."
+        "workspace": "GENERAL DYNAMICS LAND SYSTEMS INC. is a US company, with its seat in Sterling Heights. US federal spending records show US$1.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 223 contracts; the largest customer is the Department of the Army. Its website presents military products including Light Armored Vehicle (LAV), LAV II, Armoured Combat Support Vehicle (ACSV).",
+        "overview": "GENERAL DYNAMICS LAND SYSTEMS INC. is a US company, with its seat in Sterling Heights. US federal spending records show US$1.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 223 contracts; the largest customer is the Department of the Army. Its website presents military products including Light Armored Vehicle (LAV), LAV II, Armoured Combat Support Vehicle (ACSV)."
       },
       "facts": {
         "workspace": [
@@ -109223,8 +108840,79 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "Light Armored Vehicle (LAV)",
+          "level": "L0",
+          "icon": "crosshair",
+          "selected": true
+        },
+        {
+          "label": "LAV II",
+          "level": "L0",
+          "icon": "crosshair"
+        },
+        {
+          "label": "LAV III",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "LAV 6.0",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "LAV 700",
+          "level": "L0",
+          "icon": "box"
+        },
+        {
+          "label": "Armoured Combat Support Vehicle (ACSV)",
+          "level": "L0",
+          "icon": "crosshair"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "Light Armored Vehicle (LAV)",
+              "The Light Armored Vehicle (LAV) is the most versatile and widely deployed 8×8 combat vehicle in the world.",
+              "green"
+            ],
+            [
+              "LAV II",
+              "The LAV II is a highly versatile and adaptable 8×8 platform that continues to be widely used by armed forces around the world.",
+              "green"
+            ],
+            [
+              "LAV III",
+              "The LAV III is renowned for its balance of mobility, protection and firepower.",
+              "grey"
+            ],
+            [
+              "LAV 6.0",
+              "The LAV 6.0 is an advanced, highly mobile, versatile family of vehicles providing a balance of protection, mobility and lethality to meet th",
+              "grey"
+            ],
+            [
+              "LAV 700",
+              "The LAV 700 features state-of-the-art digital command and control architecture, including health and usage monitoring systems.",
+              "grey"
+            ],
+            [
+              "Armoured Combat Support Vehicle (ACSV)",
+              "Based on the LAV 6.0 platform, the Armoured Combat Support Vehicle (ACSV) is a modern multirole armored vehicle sharing many of the LAV 6.0’",
+              "green"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -109234,23 +108922,47 @@
         {
           "claim": "Legal entity GENERAL DYNAMICS LAND SYSTEMS INC., UEI HAWKSQF848W7",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "Contract register",
           "href": "https://www.usaspending.gov/recipient/99938bc0-e262-06ff-9f94-386fd3da88dc-C/latest"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 3 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 25 Dec 2026",
           "sources": 1,
-          "date": "03 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/99938bc0-e262-06ff-9f94-386fd3da88dc-C/latest"
         },
         {
+          "claim": "Light Armored Vehicle (LAV): “The Light Armored Vehicle (LAV) is the most versatile and widely deployed 8×8 combat vehicle in the world.”",
+          "sources": 1,
+          "date": "25 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.gdls.com/lav/"
+        },
+        {
+          "claim": "LAV II: “The LAV II is a highly versatile and adaptable 8×8 platform that continues to be widely used by armed forces around the world.”",
+          "sources": 1,
+          "date": "25 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.gdls.com/lav/"
+        },
+        {
+          "claim": "Armoured Combat Support Vehicle (ACSV): “Based on the LAV 6.0 platform, the Armoured Combat Support Vehicle (ACSV) is a modern multirole armored vehicle sharing many of the LAV 6.0’s advanced features in mobility, protection and modularity.”",
+          "sources": 1,
+          "date": "25 Nov 2026",
+          "status": "Supported",
+          "source": "Company website",
+          "href": "https://www.gdls.com/lav/"
+        },
+        {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "03 Dec 2026",
+          "date": "25 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -109264,21 +108976,21 @@
       ],
       "page": {
         "v": 2,
-        "lead": "GENERAL DYNAMICS LAND SYSTEMS INC. is a US company, with its seat in Sterling Heights. US federal spending records show US$2.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 3 Dec 2026 across 207 contracts; the largest customer is the Department of the Army.",
+        "lead": "GENERAL DYNAMICS LAND SYSTEMS INC. is a US company, with its seat in Sterling Heights. US federal spending records show US$1.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 25 Dec 2026 across 223 contracts; the largest customer is the Department of the Army. Its website presents military products including Light Armored Vehicle (LAV), LAV II, Armoured Combat Support Vehicle (ACSV).",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$2.6B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 3 Dec 2026, almost all Department of the Army",
+            "value": "US$1.6B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 25 Dec 2026, almost all Department of the Army",
             "src": [
               1
             ]
           },
           {
-            "value": "207",
-            "label": "contracts with activity, FY2026–27, to 3 Dec 2026",
+            "value": "223",
+            "label": "contracts with activity, FY2026–27, to 25 Dec 2026",
             "src": [
               1
             ]
@@ -109335,7 +109047,7 @@
           },
           {
             "title": "Abrams engineering program is a modification to the existing abrams FLEET.",
-            "sub": "Department of the Army · US$757.1M · 2025–2031",
+            "sub": "Department of the Army · US$757.6M · 2025–2031",
             "status": "Contract",
             "date": "30 Jun 2025",
             "iso": "2025-06-30",
@@ -109374,18 +109086,20 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$9.6B · 8 contracts",
+            "sub": "Customer · US$8.6B · 8 contracts",
             "status": "verified",
             "src": [
               1,
               2,
-              3
-            ]
+              3,
+              11
+            ],
+            "quote": "General Dynamics Land Systems has won a $5.354 billion contract to keep building M1A2 SEPv3 Abrams tanks through December 2036"
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$64.1M",
+            "sub": "Customer · US$33.5M",
             "status": "verified",
             "src": [
               1
@@ -109451,8 +109165,53 @@
             ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "Light Armored Vehicle (LAV)",
+            "role": "makes",
+            "status": "supported",
+            "quote": "The Light Armored Vehicle (LAV) is the most versatile and widely deployed 8×8 combat vehicle in the world.",
+            "src": [
+              13
+            ]
+          },
+          {
+            "name": "LAV II",
+            "role": "makes",
+            "status": "supported",
+            "quote": "The LAV II is a highly versatile and adaptable 8×8 platform that continues to be widely used by armed forces around the world.",
+            "src": [
+              13
+            ]
+          },
+          {
+            "name": "Armoured Combat Support Vehicle (ACSV)",
+            "role": "makes",
+            "status": "supported",
+            "quote": "Based on the LAV 6.0 platform, the Armoured Combat Support Vehicle (ACSV) is a modern multirole armored vehicle sharing many of the LAV 6.0’s advanced features in mobility, protection and modularity.",
+            "src": [
+              13
+            ]
+          },
+          {
+            "name": "M1A2 SEPv3 Abrams tanks",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "General Dynamics Land Systems has won a $5.354 billion contract to keep building M1A2 SEPv3 Abrams tanks through December 2036",
+            "src": [
+              11
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2036-01-01",
+            "kind": "Customer",
+            "title": "Customer: US Army",
+            "line": "General Dynamics Land Systems has won a $5.354 billion contract to keep building M1A2 SEPv3 Abrams tanks through December 2036",
+            "src": 11
+          }
+        ],
         "sources": [
           {
             "title": "Register · UEI HAWKSQF848W7",
@@ -109493,10 +109252,22 @@
           {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/12/10/army-abrams-sepv3-production-contract/"
+          },
+          {
+            "title": "defensewarroom.com",
+            "url": "https://defensewarroom.com/2026/11/19/army-stryker-sustainment-contract-general-dynamics/"
+          },
+          {
+            "title": "Company website",
+            "url": "https://www.gdls.com/lav/"
           }
         ]
       },
-      "card_hash": "90cb00ca021002c5"
+      "card_hash": "b69e4b327ac0cca8"
     },
     "havocai": {
       "developments": [],
