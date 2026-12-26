@@ -153790,8 +153790,8 @@
     "transdigm-inc": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-15",
-      "status_label": "Reviewed card · 15 Dec 2026",
+      "reviewed": "2026-11-26",
+      "status_label": "Reviewed card · 26 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -153801,8 +153801,8 @@
         ]
       ],
       "about": {
-        "workspace": "TRANSDIGM INC is a US company, with its seat in Cleveland. US federal spending records show US$8.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 71 contracts; the largest customer is the Defense Logistics Agency.",
-        "overview": "TRANSDIGM INC is a US company, with its seat in Cleveland. US federal spending records show US$8.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 71 contracts; the largest customer is the Defense Logistics Agency."
+        "workspace": "TRANSDIGM INC is a US company, with its seat in Cleveland. US federal spending records show US$9.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 78 contracts; the largest customer is the Defense Logistics Agency.",
+        "overview": "TRANSDIGM INC is a US company, with its seat in Cleveland. US federal spending records show US$9.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 78 contracts; the largest customer is the Defense Logistics Agency."
       },
       "facts": {
         "workspace": [
@@ -153811,7 +153811,7 @@
             "Headquarters"
           ],
           [
-            "UEI KU8MSC4HELN8",
+            "LEI 88Q84GB3X55CF5OC7582",
             "Register"
           ]
         ],
@@ -153821,7 +153821,7 @@
             "Headquarters"
           ],
           [
-            "UEI KU8MSC4HELN8",
+            "LEI 88Q84GB3X55CF5OC7582",
             "Register"
           ]
         ]
@@ -153849,17 +153849,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity TRANSDIGM INC, UEI KU8MSC4HELN8",
+          "claim": "Legal entity TRANSDIGM INC, LEI 88Q84GB3X55CF5OC7582",
           "sources": 1,
-          "date": "15 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/c080e701-d3c5-c803-881d-2aea28966f2f-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/88Q84GB3X55CF5OC7582"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 15 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 26 Dec 2026",
           "sources": 1,
-          "date": "15 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/c080e701-d3c5-c803-881d-2aea28966f2f-C/latest"
@@ -153867,7 +153867,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "15 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -153881,23 +153881,23 @@
       ],
       "page": {
         "v": 2,
-        "lead": "TRANSDIGM INC is a US company, with its seat in Cleveland. US federal spending records show US$8.6M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 15 Dec 2026 across 71 contracts; the largest customer is the Defense Logistics Agency.",
+        "lead": "TRANSDIGM INC is a US company, with its seat in Cleveland. US federal spending records show US$9.1M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 78 contracts; the largest customer is the Defense Logistics Agency.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$8.6M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 15 Dec 2026, almost all Defense Logistics Agency",
+            "value": "US$9.1M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 26 Dec 2026, almost all Defense Logistics Agency",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "71",
-            "label": "contracts with activity, FY2026–27, to 15 Dec 2026",
+            "value": "78",
+            "label": "contracts with activity, FY2026–27, to 26 Dec 2026",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -153908,7 +153908,7 @@
             null
           ],
           [
-            "UEI KU8MSC4HELN8",
+            "LEI 88Q84GB3X55CF5OC7582",
             "Register",
             1
           ]
@@ -153956,7 +153956,7 @@
             "status": "Contract",
             "date": "18 Jun 2026",
             "iso": "2026-06-18",
-            "ongoing": true,
+            "ongoing": false,
             "src": 6
           },
           {
@@ -153991,12 +153991,12 @@
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$13.5M · 8 contracts",
+            "sub": "Customer · US$14.0M · 8 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              4
             ]
           }
         ],
@@ -154004,8 +154004,8 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI KU8MSC4HELN8",
-            "url": "https://www.usaspending.gov/recipient/c080e701-d3c5-c803-881d-2aea28966f2f-C/latest"
+            "title": "GLEIF · LEI 88Q84GB3X55CF5OC7582",
+            "url": "https://search.gleif.org/#/record/88Q84GB3X55CF5OC7582"
           },
           {
             "title": "USAspending.gov · SPE4A726P3539",
@@ -154038,16 +154038,20 @@
           {
             "title": "USAspending.gov · SPE4A726P2179",
             "url": "https://www.usaspending.gov/award/CONT_AWD_SPE4A726P2179_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 26 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/c080e701-d3c5-c803-881d-2aea28966f2f-C/latest"
           }
         ]
       },
-      "card_hash": "93e9012748b48a39"
+      "card_hash": "5f30dbb5823acdbc"
     },
     "york-space-systems": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-12",
-      "status_label": "Reviewed card · 12 Dec 2026",
+      "reviewed": "2026-11-26",
+      "status_label": "Reviewed card · 26 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -154057,8 +154061,8 @@
         ]
       ],
       "about": {
-        "workspace": "YORK SPACE SYSTEMS LLC is a US company, with its seat in Greenwood Village. US federal spending records show US$2.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
-        "overview": "YORK SPACE SYSTEMS LLC is a US company, with its seat in Greenwood Village. US federal spending records show US$2.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
+        "workspace": "YORK SPACE SYSTEMS LLC is a US company, with its seat in Greenwood Village. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "overview": "YORK SPACE SYSTEMS LLC is a US company, with its seat in Greenwood Village. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force."
       },
       "facts": {
         "workspace": [
@@ -154067,7 +154071,7 @@
             "Headquarters"
           ],
           [
-            "UEI RJ1ZS7LZTSX9",
+            "LEI 254900J8KGJRA60FOA48",
             "Register"
           ]
         ],
@@ -154077,7 +154081,7 @@
             "Headquarters"
           ],
           [
-            "UEI RJ1ZS7LZTSX9",
+            "LEI 254900J8KGJRA60FOA48",
             "Register"
           ]
         ]
@@ -154096,8 +154100,39 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "S-Class Spacecraft",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        },
+        {
+          "label": "Spacecraft Components",
+          "level": "L0",
+          "icon": "box"
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "S-Class Spacecraft",
+              "YORK'S s-class spacecraft is the multi-mission rapid deployment solution for any mission.",
+              "grey"
+            ],
+            [
+              "Spacecraft Components",
+              "direct supply chain control over essential spacecraft components",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -154105,17 +154140,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity YORK SPACE SYSTEMS LLC, UEI RJ1ZS7LZTSX9",
+          "claim": "Legal entity YORK SPACE SYSTEMS LLC, LEI 254900J8KGJRA60FOA48",
           "sources": 1,
-          "date": "12 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/269beb88-ed09-2f6f-5da7-2edd34b85304-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/254900J8KGJRA60FOA48"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 12 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 26 Dec 2026",
           "sources": 1,
-          "date": "12 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/269beb88-ed09-2f6f-5da7-2edd34b85304-C/latest"
@@ -154123,7 +154158,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "12 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -154137,23 +154172,23 @@
       ],
       "page": {
         "v": 2,
-        "lead": "YORK SPACE SYSTEMS LLC is a US company, with its seat in Greenwood Village. US federal spending records show US$2.9M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 12 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
+        "lead": "YORK SPACE SYSTEMS LLC is a US company, with its seat in Greenwood Village. US federal spending records show US$4.3M obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 3 contracts; the largest customer is the Department of the Air Force.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$2.9M",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 12 Dec 2026, almost all Department of the Air Force",
+            "value": "US$4.3M",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 26 Dec 2026, almost all Department of the Air Force",
             "src": [
-              1
+              5
             ]
           },
           {
             "value": "3",
-            "label": "contracts with activity, FY2026–27, to 12 Dec 2026",
+            "label": "contracts with activity, FY2026–27, to 26 Dec 2026",
             "src": [
-              1
+              5
             ]
           }
         ],
@@ -154164,7 +154199,7 @@
             null
           ],
           [
-            "UEI RJ1ZS7LZTSX9",
+            "LEI 254900J8KGJRA60FOA48",
             "Register",
             1
           ]
@@ -154172,11 +154207,11 @@
         "activity": [
           {
             "title": "Space transport layer tranche 0 (QTY. 10 space VEHICLES)",
-            "sub": "Department of the Air Force · US$126.5M · 2020–2026",
+            "sub": "Department of the Air Force · US$128.0M · 2020–2027",
             "status": "Contract",
             "date": "31 Aug 2020",
             "iso": "2020-08-31",
-            "ongoing": false,
+            "ongoing": true,
             "src": 2
           },
           {
@@ -154202,12 +154237,12 @@
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$129.4M · 2 contracts",
+            "sub": "Customer · US$132.3M · 2 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              5
             ]
           },
           {
@@ -154216,8 +154251,20 @@
             "sub": "Customer · US$1K · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              4
+              4,
+              5
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "Space Systems Command",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer",
+            "status": "verified",
+            "quote": "SSC has since awarded contracts to Rocket Lab, York Space Systems, Northrop Grumman, Lockheed Martin, and Amazon LEO for Government.",
+            "src": [
+              6
             ]
           }
         ],
@@ -154225,8 +154272,8 @@
         "news": [],
         "sources": [
           {
-            "title": "Register · UEI RJ1ZS7LZTSX9",
-            "url": "https://www.usaspending.gov/recipient/269beb88-ed09-2f6f-5da7-2edd34b85304-C/latest"
+            "title": "GLEIF · LEI 254900J8KGJRA60FOA48",
+            "url": "https://search.gleif.org/#/record/254900J8KGJRA60FOA48"
           },
           {
             "title": "USAspending.gov · HQ085020C0008",
@@ -154239,10 +154286,18 @@
           {
             "title": "USAspending.gov · HQ085926FG053",
             "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG053_9700_HQ085926DF691_9700"
+          },
+          {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 26 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/269beb88-ed09-2f6f-5da7-2edd34b85304-C/latest"
+          },
+          {
+            "title": "airandspaceforces.com",
+            "url": "https://www.airandspaceforces.com/space-force-viasat-450m-ops-center-data-network/"
           }
         ]
       },
-      "card_hash": "e590a8afd8f990d0"
+      "card_hash": "f3859c3b6da2a6f6"
     },
     "crystal-group-inc": {
       "developments": [],
