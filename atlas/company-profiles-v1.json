@@ -155676,8 +155676,8 @@
     "sikorsky-aircraft-corporation": {
       "developments": [],
       "country": "US",
-      "reviewed": "2026-12-06",
-      "status_label": "Reviewed card · 06 Dec 2026",
+      "reviewed": "2026-11-26",
+      "status_label": "Reviewed card · 26 Nov 2026",
       "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
       "sectors": [],
       "meta": [
@@ -155687,8 +155687,8 @@
         ]
       ],
       "about": {
-        "workspace": "SIKORSKY AIRCRAFT CORPORATION is a US company, with its seat in Stratford. US federal spending records show US$3.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 7,930 contracts; the largest customer is the Department of the Navy.",
-        "overview": "SIKORSKY AIRCRAFT CORPORATION is a US company, with its seat in Stratford. US federal spending records show US$3.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 7,930 contracts; the largest customer is the Department of the Navy."
+        "workspace": "SIKORSKY AIRCRAFT CORPORATION is a US company, with its seat in Stratford. US federal spending records show US$3.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 8,750 contracts; the largest customer is the Department of the Navy.",
+        "overview": "SIKORSKY AIRCRAFT CORPORATION is a US company, with its seat in Stratford. US federal spending records show US$3.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 8,750 contracts; the largest customer is the Department of the Navy."
       },
       "facts": {
         "workspace": [
@@ -155697,7 +155697,7 @@
             "Headquarters"
           ],
           [
-            "UEI UTJWTSLMFNG4",
+            "LEI 54930054HRQM5ZB1WZ32",
             "Register"
           ]
         ],
@@ -155707,7 +155707,7 @@
             "Headquarters"
           ],
           [
-            "UEI UTJWTSLMFNG4",
+            "LEI 54930054HRQM5ZB1WZ32",
             "Register"
           ]
         ]
@@ -155726,8 +155726,29 @@
         "workspace": [],
         "overview": []
       },
-      "productTree": [],
-      "productAccordion": [],
+      "productTree": [
+        {
+          "label": "LampreyMMAUV™",
+          "level": "L0",
+          "icon": "box",
+          "selected": true
+        }
+      ],
+      "productAccordion": [
+        {
+          "level": "L0",
+          "title": "Systems",
+          "dot": "blue",
+          "open": true,
+          "items": [
+            [
+              "LampreyMMAUV™",
+              "The LampreyMMAUV™ multi-mission autonomous undersea vehicle is a new class of smart, stealthy, do-it-all submersibles built to disrupt and d",
+              "grey"
+            ]
+          ]
+        }
+      ],
       "technologies": [],
       "relationships": {
         "workspace": [],
@@ -155735,17 +155756,17 @@
       },
       "evidence": [
         {
-          "claim": "Legal entity SIKORSKY AIRCRAFT CORPORATION, UEI UTJWTSLMFNG4",
+          "claim": "Legal entity SIKORSKY AIRCRAFT CORPORATION, LEI 54930054HRQM5ZB1WZ32",
           "sources": 1,
-          "date": "06 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
-          "source": "Contract register",
-          "href": "https://www.usaspending.gov/recipient/d64537c9-5482-dd40-cdd4-5cf07b66329d-C/latest"
+          "source": "GLEIF",
+          "href": "https://search.gleif.org/#/record/54930054HRQM5ZB1WZ32"
         },
         {
-          "claim": "Contracts with the US Department of Defense, FY2026–27, to 6 Dec 2026",
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 26 Dec 2026",
           "sources": 1,
-          "date": "06 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Verified",
           "source": "USAspending.gov",
           "href": "https://www.usaspending.gov/recipient/d64537c9-5482-dd40-cdd4-5cf07b66329d-C/latest"
@@ -155753,7 +155774,7 @@
         {
           "claim": "Technologies, financials and relationships beyond these records",
           "sources": 0,
-          "date": "06 Dec 2026",
+          "date": "26 Nov 2026",
           "status": "Not assessed yet",
           "source": "BOHUN",
           "href": ""
@@ -155767,30 +155788,30 @@
       ],
       "page": {
         "v": 2,
-        "lead": "SIKORSKY AIRCRAFT CORPORATION is a US company, with its seat in Stratford. US federal spending records show US$3.0B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 6 Dec 2026 across 7,930 contracts; the largest customer is the Department of the Navy.",
+        "lead": "SIKORSKY AIRCRAFT CORPORATION is a US company, with its seat in Stratford. US federal spending records show US$3.6B obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 8,750 contracts; the largest customer is the Department of the Navy.",
         "lead_src": [
           1
         ],
         "figures": [
           {
-            "value": "US$3.0B",
-            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 6 Dec 2026",
+            "value": "US$3.6B",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 26 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "7,930",
-            "label": "contracts with activity, FY2026–27, to 6 Dec 2026",
+            "value": "8,750",
+            "label": "contracts with activity, FY2026–27, to 26 Dec 2026",
             "src": [
-              1
+              10
             ]
           },
           {
-            "value": "US$2.1B",
+            "value": "US$2.2B",
             "label": "largest customer: Department of the Navy",
             "src": [
-              1
+              10
             ]
           }
         ],
@@ -155801,7 +155822,7 @@
             null
           ],
           [
-            "UEI UTJWTSLMFNG4",
+            "LEI 54930054HRQM5ZB1WZ32",
             "Register",
             1
           ]
@@ -155826,21 +155847,21 @@
             "src": 3
           },
           {
+            "title": "ACAT 1D - CRH",
+            "sub": "Department of the Air Force · US$6.3B · 2014–2029",
+            "status": "Contract",
+            "date": "26 Jun 2014",
+            "iso": "2014-06-26",
+            "ongoing": true,
+            "src": 4
+          },
+          {
             "title": "Contract N0001906C0081",
             "sub": "Department of the Navy · US$6.1B · 2006–2026",
             "status": "Contract",
             "date": "03 Jan 2006",
             "iso": "2006-01-03",
             "ongoing": false,
-            "src": 4
-          },
-          {
-            "title": "ACAT 1D - CRH",
-            "sub": "Department of the Air Force · US$6.0B · 2014–2028",
-            "status": "Contract",
-            "date": "26 Jun 2014",
-            "iso": "2014-06-26",
-            "ongoing": true,
             "src": 5
           },
           {
@@ -155884,12 +155905,12 @@
           {
             "type": "customer",
             "name": "Department of the Army",
-            "sub": "Customer · US$36.0B · 5 contracts",
+            "sub": "Customer · US$36.3B · 5 contracts",
             "status": "verified",
             "src": [
-              1,
               2,
-              3
+              3,
+              6
             ]
           },
           {
@@ -155898,28 +155919,30 @@
             "sub": "Customer · US$12.2B · 2 contracts",
             "status": "verified",
             "src": [
-              1,
-              4,
-              8
-            ]
+              5,
+              8,
+              10,
+              12
+            ],
+            "quote": "The U.S. Navy has awarded Sikorsky Aircraft, a Lockheed Martin subsidiary, a $1.8 billion contract to develop and deliver 25 specially configured MH-60R/CG helicopters for the U.S. Coast Guard."
           },
           {
             "type": "customer",
             "name": "Department of the Air Force",
-            "sub": "Customer · US$6.1B · 1 contract",
+            "sub": "Customer · US$6.7B · 1 contract",
             "status": "verified",
             "src": [
-              1,
-              5
+              4,
+              10
             ]
           },
           {
             "type": "customer",
             "name": "Defense Logistics Agency",
-            "sub": "Customer · US$112.1M",
+            "sub": "Customer · US$124.1M",
             "status": "verified",
             "src": [
-              1
+              10
             ]
           },
           {
@@ -155929,7 +155952,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -155939,7 +155962,7 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
             ]
           },
           {
@@ -155949,16 +155972,46 @@
             "status": "verified",
             "sub": "Sub-contractor · 2025",
             "src": [
-              10
+              11
+            ]
+          },
+          {
+            "type": "customer",
+            "name": "U.S. Coast Guard",
+            "country": null,
+            "in_catalogue": false,
+            "sub": "Customer · reported, not confirmed",
+            "status": "candidate",
+            "quote": "The U.S. Navy has awarded Sikorsky Aircraft, a Lockheed Martin subsidiary, a $1.8 billion contract to develop and deliver 25 specially configured MH-60R/CG helicopters for the U.S. Coast Guard.",
+            "src": [
+              12
             ]
           }
         ],
-        "products": [],
-        "news": [],
+        "products": [
+          {
+            "name": "MH-60R/CG",
+            "role": "makes",
+            "status": "candidate",
+            "quote": "Sikorsky is developing a configuration that combines equipment and experience from several existing H-60 platforms.",
+            "src": [
+              12
+            ]
+          }
+        ],
+        "news": [
+          {
+            "iso": "2026-11-30",
+            "kind": "Customer",
+            "title": "Customer: U.S. Navy",
+            "line": "The U.S. Navy has awarded Sikorsky Aircraft, a Lockheed Martin subsidiary, a $1.8 billion contract to develop and deliver 25 specially configured MH-60R/CG helicopters for the U.S. Coast Guard.",
+            "src": 12
+          }
+        ],
         "sources": [
           {
-            "title": "Register · UEI UTJWTSLMFNG4",
-            "url": "https://www.usaspending.gov/recipient/d64537c9-5482-dd40-cdd4-5cf07b66329d-C/latest"
+            "title": "GLEIF · LEI 54930054HRQM5ZB1WZ32",
+            "url": "https://search.gleif.org/#/record/54930054HRQM5ZB1WZ32"
           },
           {
             "title": "USAspending.gov · W58RGZ12C0008",
@@ -155969,12 +156022,12 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ08C0003_9700_-NONE-_-NONE-"
           },
           {
-            "title": "USAspending.gov · N0001906C0081",
-            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001906C0081_9700_-NONE-_-NONE-"
-          },
-          {
             "title": "USAspending.gov · FA862914C2403",
             "url": "https://www.usaspending.gov/award/CONT_AWD_FA862914C2403_9700_-NONE-_-NONE-"
+          },
+          {
+            "title": "USAspending.gov · N0001906C0081",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_N0001906C0081_9700_-NONE-_-NONE-"
           },
           {
             "title": "USAspending.gov · W58RGZ17C0009",
@@ -155993,12 +156046,20 @@
             "url": "https://www.usaspending.gov/award/CONT_AWD_DAAH2302C0006_9700_-NONE-_-NONE-"
           },
           {
+            "title": "USAspending.gov · US Department of Defense · FY2026–27, to 26 Dec 2026",
+            "url": "https://www.usaspending.gov/recipient/d64537c9-5482-dd40-cdd4-5cf07b66329d-C/latest"
+          },
+          {
             "title": "USAspending.gov · sub-award",
             "url": "https://www.usaspending.gov/search"
+          },
+          {
+            "title": "thedefensewatch.com",
+            "url": "https://thedefensewatch.com/aerospace-aviation/mh-60r-cg-helicopters-us-coast-guard-contract/"
           }
         ]
       },
-      "card_hash": "098ad513b0631e63"
+      "card_hash": "fd7214231b76dc2a"
     },
     "kopin-targeting-corporation": {
       "developments": [],
@@ -1542675,6 +1542736,170 @@
         ]
       },
       "card_hash": "9cb339ac30379503"
+    },
+    "infinity-fuel-cell-and-hydrogen-inc": {
+      "developments": [],
+      "country": "US",
+      "reviewed": "2026-12-26",
+      "status_label": "Reviewed card · 26 Dec 2026",
+      "method": "BOHUN slice 3 card (register, EU Defence Fund, TED, USAspending, company website; level by rule)",
+      "sectors": [],
+      "meta": [
+        [
+          "shield",
+          "Defence participation L3 · verified · contracts with defence customers"
+        ]
+      ],
+      "about": {
+        "workspace": "INFINITY FUEL CELL AND HYDROGEN, INC. is a US company, with its seat in Windsor. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "overview": "INFINITY FUEL CELL AND HYDROGEN, INC. is a US company, with its seat in Windsor. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency."
+      },
+      "facts": {
+        "workspace": [
+          [
+            "Windsor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FMTDSAHPVCN1",
+            "Register"
+          ]
+        ],
+        "overview": [
+          [
+            "Windsor, United States",
+            "Headquarters"
+          ],
+          [
+            "UEI FMTDSAHPVCN1",
+            "Register"
+          ]
+        ]
+      },
+      "attributes": [
+        "Defence L3"
+      ],
+      "taxonomy": {
+        "domains": [],
+        "capabilities": [],
+        "roles": [],
+        "levels": [],
+        "defence": []
+      },
+      "programmes": {
+        "workspace": [],
+        "overview": []
+      },
+      "productTree": [],
+      "productAccordion": [],
+      "technologies": [],
+      "relationships": {
+        "workspace": [],
+        "overview": []
+      },
+      "evidence": [
+        {
+          "claim": "Legal entity INFINITY FUEL CELL AND HYDROGEN, INC., UEI FMTDSAHPVCN1",
+          "sources": 1,
+          "date": "26 Dec 2026",
+          "status": "Verified",
+          "source": "Contract register",
+          "href": "https://www.usaspending.gov/recipient/b4dcf13d-9c02-2f28-ef68-6b1f840c9b70-C/latest"
+        },
+        {
+          "claim": "Contracts with the US Department of Defense, FY2026–27, to 26 Dec 2026",
+          "sources": 1,
+          "date": "26 Dec 2026",
+          "status": "Verified",
+          "source": "USAspending.gov",
+          "href": "https://www.usaspending.gov/recipient/b4dcf13d-9c02-2f28-ef68-6b1f840c9b70-C/latest"
+        },
+        {
+          "claim": "Technologies, financials and relationships beyond these records",
+          "sources": 0,
+          "date": "26 Dec 2026",
+          "status": "Not assessed yet",
+          "source": "BOHUN",
+          "href": ""
+        }
+      ],
+      "footprint": [
+        [
+          "Windsor",
+          "Registered office"
+        ]
+      ],
+      "page": {
+        "v": 2,
+        "lead": "INFINITY FUEL CELL AND HYDROGEN, INC. is a US company, with its seat in Windsor. US federal spending records show US$0K obligated to it by the Department of Defense for defence goods and defence R&D in FY2026–27, to 26 Dec 2026 across 1 contracts; the largest customer is the Missile Defense Agency.",
+        "lead_src": [
+          1
+        ],
+        "figures": [
+          {
+            "value": "US$0K",
+            "label": "US Department of Defense obligations for defence goods and R&D, FY2026–27, to 26 Dec 2026, almost all Missile Defense Agency",
+            "src": [
+              1
+            ]
+          },
+          {
+            "value": "1",
+            "label": "contracts with activity, FY2026–27, to 26 Dec 2026",
+            "src": [
+              1
+            ]
+          }
+        ],
+        "facts": [
+          [
+            "Windsor, United States",
+            "Headquarters",
+            null
+          ],
+          [
+            "UEI FMTDSAHPVCN1",
+            "Register",
+            1
+          ]
+        ],
+        "activity": [
+          {
+            "title": "Scalable homeland innovative enterprise layered defense (SHIELD) initial ORDER.",
+            "sub": "Missile Defense Agency · US$0K · 2026–2035",
+            "status": "Contract",
+            "date": "21 Jan 2026",
+            "iso": "2026-01-21",
+            "ongoing": true,
+            "src": 2
+          }
+        ],
+        "network": [
+          {
+            "type": "customer",
+            "name": "Missile Defense Agency",
+            "sub": "Customer · US$1K · 1 contract",
+            "status": "verified",
+            "src": [
+              1,
+              2
+            ]
+          }
+        ],
+        "products": [],
+        "news": [],
+        "sources": [
+          {
+            "title": "Register · UEI FMTDSAHPVCN1",
+            "url": "https://www.usaspending.gov/recipient/b4dcf13d-9c02-2f28-ef68-6b1f840c9b70-C/latest"
+          },
+          {
+            "title": "USAspending.gov · HQ085926FG191",
+            "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085926FG191_9700_HQ085926DG340_9700"
+          }
+        ]
+      },
+      "card_hash": "4eaad99f1e159c6b"
     }
   }
 }
